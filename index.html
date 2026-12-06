@@ -38,14 +38,13 @@ body{background:var(--bg);color:var(--ink);font:15px/1.6 "Noto Sans JP",system-u
 .legend b{font-weight:700}
 .gview .legend{display:block}
 .para{position:relative;padding:18px 0 6px;border-bottom:1px solid var(--line)}
-.ts{position:absolute;top:20px;left:0;font:600 11px/1 system-ui;color:var(--sub);background:none;border:0;padding:0;cursor:pointer}
+.ts{position:absolute;z-index:1;top:4px;left:0;font:600 11px/1 system-ui;color:var(--sub);background:none;border:0;padding:0;cursor:pointer}
 .sent{position:relative;padding:6px 10px 8px;margin:0 -10px;border-radius:8px;cursor:pointer;transition:background .25s}
 .sent.now{background:var(--now)}
 .en{font:400 18px/1.7 Literata,Georgia,serif;margin:0;padding-top:12px}
 .sent+.sent .en{padding-top:0}
 .ja{font-size:13px;color:var(--sub);margin:3px 0 0;padding-left:2px}
-.hideja .ja{filter:blur(5px);transition:filter .2s}
-.hideja .sent:hover .ja{filter:none}
+.hideja .ja{display:none}
 .w{border-bottom:1.5px solid var(--acc);color:var(--accink)}
 .bview .body{position:relative}
 @media(min-width:1180px){.bview .body{padding-right:220px}.bview .vocline{display:none}.mnote{position:absolute;right:0;width:200px;font-size:12px;line-height:1.35;padding-left:8px;border-left:2px solid var(--acc)}.mnote b{display:block;font:600 12.5px Literata,serif;color:var(--accink)}.lead{position:absolute;inset:0;pointer-events:none;overflow:visible}}
@@ -77,6 +76,16 @@ body{background:var(--bg);color:var(--ink);font:15px/1.6 "Noto Sans JP",system-u
 .spd input::-moz-range-thumb{width:20px;height:20px;border-radius:50%;background:var(--bg);border:2px solid var(--acc)}
 .spd output{font:600 13px system-ui;font-variant-numeric:tabular-nums;width:48px;text-align:right}
 .err{padding:20px;color:var(--sub)}
+.wcount{color:var(--sub);font-size:12.5px;margin:14px 0 4px}
+.wlist{list-style:none;margin:0;padding:0}
+.wrow{padding:12px 4px;border-bottom:1px solid var(--line);cursor:pointer}
+.wrow:hover{background:var(--panel)}
+.wl{display:flex;flex-wrap:wrap;gap:4px 12px;align-items:baseline}
+.wv{font:600 18px Literata,Georgia,serif;color:var(--voc)}
+.wm{font-size:14px}
+.wctx{margin:4px 0 0;font:15px/1.55 Literata,Georgia,serif;color:var(--sub)}
+.wctx mark{background:none;color:var(--ink);border-bottom:1.5px solid var(--acc)}
+@media(max-width:959px){.spd{display:none!important}.stage{padding-bottom:8px}.ctl{margin-top:8px;flex-wrap:nowrap}.ctl button{flex:1}.ctl .grp{flex:2;display:flex}.ctl .grp button{flex:1}.meta{margin-bottom:6px}.ttl{font-size:18px}}
 .tabs button{white-space:nowrap;flex:none}
 @media(max-width:600px){.tabs{flex-wrap:wrap}.legend{flex-basis:100%;margin-left:4px}.ctl{gap:4px}.ctl button{height:30px;padding:0 10px;font-size:12px}.spd .lbl{display:none}.spd{flex-basis:100%;max-width:none}.en{font-size:17px}}
 </style>
@@ -89,8 +98,8 @@ body{background:var(--bg);color:var(--ink);font:15px/1.6 "Noto Sans JP",system-u
     <div class="vid"><div id="player"></div></div>
     <div class="ctl">
       <label class="spd"><span class="lbl">速度</span><input type="range" id="rate" min="0.5" max="1.5" step="0.05" value="1"><output id="rateOut">1.00×</output></label>
-      <button id="loop" aria-pressed="false">段落リピート</button>
-      <button id="hideja" aria-pressed="false">訳を隠す</button>
+      <span class="grp"><button id="back3" aria-label="3秒戻る">↺ 3秒</button><button id="fwd3" aria-label="3秒進む">3秒 ↻</button></span>
+      <button id="hideja" aria-pressed="false">訳を消す</button>
     </div>
     <div class="prog">段落<ol id="prog"></ol></div>
   </section>
@@ -98,6 +107,7 @@ body{background:var(--bg);color:var(--ink);font:15px/1.6 "Noto Sans JP",system-u
     <div class="tabs" role="tablist">
       <button role="tab" aria-selected="true" data-v="b">本文</button>
       <button role="tab" aria-selected="false" data-v="g">文法</button>
+      <button role="tab" aria-selected="false" data-v="w">単語</button>
       <span class="legend"><b class="b3">［ ］</b>名詞節 <b class="b1">〈 〉</b>関係詞節 <b class="b2">（ ）</b>副詞節 <b class="sl">/</b>意味の塊</span>
     </div>
     <div id="text"></div>
@@ -108,7 +118,7 @@ body{background:var(--bg);color:var(--ink);font:15px/1.6 "Noto Sans JP",system-u
 <script>
 {
 const $=s=>document.querySelector(s);
-let capOff=false,L=null,player=null,view='b',follow=true,followTimer=0,loopOn=false,starts=[],nowIdx=-1;
+let capOff=false,L=null,player=null,view='b',follow=true,followTimer=0,starts=[],nowIdx=-1;
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const fmt=t=>`${String(Math.floor(t/60)).padStart(2,'0')}:${String(Math.floor(t%60)).padStart(2,'0')}`;
 
@@ -122,20 +132,29 @@ function computeStarts(){
 }
 function render(){
   const T=$('#text');
+  if(view==='w')return renderWords(T);
   T.className=view==='b'?'bview':'gview';
   $('#reader').classList.toggle('gview',view==='g');
   let k=0;
   T.innerHTML=L.paras.map((p,pi)=>`<div class="para" data-p="${pi}"><button class="ts" data-t="${p.t}">${fmt(p.t)}</button>${view==='b'?'<div class="body">':''}`+p.sents.map(s=>{
     const i=k++;
     const voc=s.voc.length?s.voc.map(([w,m])=>`<span class="vw">${esc(w)}</span> ${esc(m)}`).join('　'):'';
-    if(view==='b') return `<div class="sent" data-i="${i}"><p class="en">${s.body}</p><p class="ja">${esc(s.ja)}</p>${voc?`<div class="vocline"><span class="vl">語句</span>${voc}</div>`:''}</div>`;
+    if(view==='b') return `<div class="sent" data-i="${i}"><p class="en">${s.body.replace(/<span class="w"[^>]*>(.*?)<\/span>/g,'$1')}</p><p class="ja">${esc(s.ja)}</p></div>`;
     const notes=s.notes.map(n=>`<div class="note"><div class="nt"><span class="no">${n.no}</span>${n.title}</div><p>${n.expl}</p><div class="row"><span class="lb">型</span><span>${n.pattern}</span></div><div class="row"><span class="lb">例</span><span class="ex">${n.example}</span></div></div>`).join('');
     return `<div class="sent" data-i="${i}"><p class="en">${s.gram}</p><p class="ja">${esc(s.ja)}</p>${voc?`<p class="gvoc"><span class="vl">語句</span>${voc}</p>`:''}${notes}</div>`;
   }).join('')+(view==='b'?'</div>':'')+`</div>`).join('');
-  requestAnimationFrame(view==='b'?layoutNotes:drawArrows);
+  if(view==='g')requestAnimationFrame(drawArrows);
   if(nowIdx>=0)mark(nowIdx,false);
 }
-function layoutNotes(){
+function renderWords(T){
+  T.className='wview';$('#reader').classList.remove('gview');
+  let k=0;const rows=[];
+  L.paras.forEach(p=>p.sents.forEach(s=>{const i=k++;s.voc.forEach(([w,m])=>rows.push({w,m,i,en:s.body}));}));
+  T.innerHTML=`<p class="wcount">${rows.length}語 ・ タップするとその文から再生</p><ol class="wlist">`+rows.map(r=>{
+    const ctx=r.en.replace(/<span class="w" data-m="[^"]*">(.*?)<\/span>/g,(m,x)=>x===esc(r.w)?`<mark>${x}</mark>`:x);
+    return `<li class="wrow" data-i="${r.i}"><div class="wl"><span class="wv">${esc(r.w)}</span><span class="wm">${esc(r.m)}</span></div><p class="wctx">${ctx}</p></li>`;}).join('')+'</ol>';
+}
+function layoutNotes(){return;
   if(view!=='b'||innerWidth<1180)return;
   document.querySelectorAll('.bview .body').forEach(b=>{
     b.querySelectorAll('.mnote,.lead').forEach(e=>e.remove());
@@ -177,13 +196,15 @@ function drawArrows(){
   });
 }
 function mark(i,scroll=true){
+  if(view==='w'){document.querySelectorAll('#prog li').forEach((li,pi)=>li.classList.toggle('on',pi<=starts[i].pi));return;}
   document.querySelectorAll('.sent.now').forEach(e=>e.classList.remove('now'));
   const el=document.querySelector(`.sent[data-i="${i}"]`);if(!el)return;
   el.classList.add('now');
   document.querySelectorAll('#prog li').forEach((li,pi)=>li.classList.toggle('on',pi<=starts[i].pi));
   if(scroll&&follow){
-    const stageH=innerWidth<960?$('#stage').offsetHeight+48:80;
-    const y=el.getBoundingClientRect().top+scrollY-stageH-(innerHeight-stageH)*.25;
+    const tabsH=$('.tabs').offsetHeight;
+    const stageH=(innerWidth<960?$('#stage').offsetHeight:0)+tabsH+8;
+    const y=el.getBoundingClientRect().top+scrollY-stageH;
     scrollTo({top:y,behavior:'smooth'});
   }
 }
@@ -191,10 +212,6 @@ function tick(){
   if(!player||!player.getCurrentTime)return;
   const t=player.getCurrentTime();
   let i=0;while(i+1<starts.length&&starts[i+1].t<=t)i++;
-  if(loopOn&&nowIdx>=0){
-    const pi=starts[nowIdx].pi,end=pi<L.paras.length-1?L.paras[pi+1].t:L.duration;
-    if(t>=end-.15){player.seekTo(L.paras[pi].t,true);return;}
-  }
   if(i!==nowIdx){nowIdx=i;mark(i);}
 }
 function seek(t){if(player&&player.seekTo){player.seekTo(t,true);player.playVideo();}}
@@ -203,11 +220,13 @@ $('#follow').onclick=()=>{follow=true;$('#follow').hidden=true;if(nowIdx>=0)mark
 ['wheel','touchmove'].forEach(ev=>addEventListener(ev,()=>{if(player&&player.getPlayerState&&player.getPlayerState()===1)pauseFollow();},{passive:true}));
 $('#text').addEventListener('click',e=>{
   if(e.target.closest('.note'))return;
+  const wr=e.target.closest('.wrow');if(wr){const i=+wr.dataset.i;seek(starts[i].t);nowIdx=i;return;}
   const ts=e.target.closest('.ts');if(ts){seek(+ts.dataset.t);return;}
   const s=e.target.closest('.sent');if(s){const i=+s.dataset.i;seek(starts[i].t);nowIdx=i;follow=true;$('#follow').hidden=true;mark(i);}
 });
 document.querySelectorAll('.tabs button').forEach(b=>b.onclick=()=>{
   view=b.dataset.v;document.querySelectorAll('.tabs button').forEach(x=>x.setAttribute('aria-selected',x===b));render();
+  const top=$('#reader').getBoundingClientRect().top+scrollY-(innerWidth<960?$('#stage').offsetHeight:0);if(scrollY>top)scrollTo({top});
   try{localStorage.setItem('view',view)}catch(_){}
 });
 const rate=$('#rate'),rateOut=$('#rateOut');
@@ -215,11 +234,12 @@ const showRate=()=>{rateOut.textContent=(+rate.value).toFixed(2)+'×';const pct=
 rate.addEventListener('input',showRate);
 rate.addEventListener('change',()=>{if(!player||!player.setPlaybackRate)return;player.setPlaybackRate(+rate.value);setTimeout(()=>{const a=player.getPlaybackRate&&player.getPlaybackRate();if(a&&Math.abs(a-rate.value)>.001){rate.value=a;showRate();}},400);});
 showRate();
-$('#loop').onclick=e=>{loopOn=!loopOn;e.currentTarget.setAttribute('aria-pressed',loopOn);};
-$('#hideja').onclick=e=>{const on=document.body.classList.toggle('hideja');e.currentTarget.setAttribute('aria-pressed',on);};
+const skip=d=>{if(!player||!player.getCurrentTime)return;player.seekTo(Math.max(0,player.getCurrentTime()+d),true);};
+$('#back3').onclick=()=>skip(-3);$('#fwd3').onclick=()=>skip(3);
+$('#hideja').onclick=e=>{const on=document.body.classList.toggle('hideja');e.currentTarget.setAttribute('aria-pressed',on);e.currentTarget.textContent=on?'訳を表示':'訳を消す';requestAnimationFrame(()=>view==='g'&&drawArrows());};
 const setStageH=()=>document.documentElement.style.setProperty('--stageH',innerWidth<960?$('#stage').offsetHeight+'px':'0px');
-let rz;addEventListener('resize',()=>{clearTimeout(rz);rz=setTimeout(()=>{setStageH();view==='b'?layoutNotes():drawArrows();},150)});
-document.fonts&&document.fonts.ready.then(()=>view==='b'?layoutNotes():drawArrows());
+let rz;addEventListener('resize',()=>{clearTimeout(rz);rz=setTimeout(()=>{setStageH();view==='g'&&drawArrows();},150)});
+document.fonts&&document.fonts.ready.then(()=>view==='g'&&drawArrows());
 
 fetch('lesson.json?'+Date.now()).then(r=>r.json()).then(d=>{
   L=d;computeStarts();
