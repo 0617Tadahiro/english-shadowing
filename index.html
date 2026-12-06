@@ -76,6 +76,13 @@ body{background:var(--bg);color:var(--ink);font:15px/1.6 "Noto Sans JP",system-u
 .spd input::-moz-range-thumb{width:20px;height:20px;border-radius:50%;background:var(--bg);border:2px solid var(--acc)}
 .spd output{font:600 13px system-ui;font-variant-numeric:tabular-nums;width:48px;text-align:right}
 .err{padding:20px;color:var(--sub)}
+.novid .vid{aspect-ratio:auto;height:0;visibility:hidden}
+.novid .ctl,.novid .prog{display:none!important}
+.novid .stage{position:static;height:auto;border-right:0;border-bottom:1px solid var(--line);padding-bottom:10px}
+.novid .tabs{top:0}
+.novid .sent.now{background:none}
+.novid .sent{cursor:auto}
+@media(min-width:960px){.novid .app{grid-template-columns:minmax(0,1fr)}.novid .stage,.novid .reader{width:100%;max-width:880px;margin:0 auto}.novid .stage{padding:24px 36px 12px}}
 .wcount{color:var(--sub);font-size:12.5px;margin:14px 0 4px}
 .wcard{padding:14px 2px;border-bottom:1px solid var(--line);cursor:pointer}
 .wcard:hover{background:var(--panel)}
@@ -207,7 +214,7 @@ function mark(i,scroll=true){
   document.querySelectorAll('#prog li').forEach((li,pi)=>li.classList.toggle('on',pi<=starts[i].pi));
   if(scroll&&follow){
     const tabsH=$('.tabs').offsetHeight;
-    const stageH=(innerWidth<960?$('#stage').offsetHeight:0)+tabsH+8;
+    const stageH=(stickyStage()?$('#stage').offsetHeight:0)+tabsH+8;
     const y=el.getBoundingClientRect().top+scrollY-stageH;
     scrollTo({top:y,behavior:'smooth'});
   }
@@ -226,11 +233,11 @@ $('#text').addEventListener('click',e=>{
   if(e.target.closest('.note'))return;
   const wr=e.target.closest('.wcard');if(wr){const i=+wr.dataset.i;seek(starts[i].t);nowIdx=i;return;}
   const ts=e.target.closest('.ts');if(ts){seek(+ts.dataset.t);return;}
-  const s=e.target.closest('.sent');if(s){const i=+s.dataset.i;seek(starts[i].t);nowIdx=i;follow=true;$('#follow').hidden=true;mark(i);}
+  const s=view!=='g'&&e.target.closest('.sent');if(s){const i=+s.dataset.i;seek(starts[i].t);nowIdx=i;follow=true;$('#follow').hidden=true;mark(i);}
 });
 document.querySelectorAll('.tabs button').forEach(b=>b.onclick=()=>{
-  view=b.dataset.v;document.querySelectorAll('.tabs button').forEach(x=>x.setAttribute('aria-selected',x===b));render();
-  const top=$('#reader').getBoundingClientRect().top+scrollY-(innerWidth<960?$('#stage').offsetHeight:0);if(scrollY>top)scrollTo({top});
+  view=b.dataset.v;document.querySelectorAll('.tabs button').forEach(x=>x.setAttribute('aria-selected',x===b));applyView();render();
+  const top=$('#reader').getBoundingClientRect().top+scrollY-(stickyStage()?$('#stage').offsetHeight:0);if(scrollY>top)scrollTo({top});
   try{localStorage.setItem('view',view)}catch(_){}
 });
 const rate=$('#rate'),rateOut=$('#rateOut');
@@ -241,7 +248,9 @@ showRate();
 const skip=d=>{if(!player||!player.getCurrentTime)return;player.seekTo(Math.max(0,player.getCurrentTime()+d),true);};
 $('#back3').onclick=()=>skip(-3);$('#fwd3').onclick=()=>skip(3);
 $('#hideja').onclick=e=>{const on=document.body.classList.toggle('hideja');e.currentTarget.setAttribute('aria-pressed',on);e.currentTarget.textContent=on?'訳を表示':'訳を消す';requestAnimationFrame(()=>view==='g'&&drawArrows());};
-const setStageH=()=>document.documentElement.style.setProperty('--stageH',innerWidth<960?$('#stage').offsetHeight+'px':'0px');
+const stickyStage=()=>innerWidth<960&&!document.body.classList.contains('novid');
+const setStageH=()=>document.documentElement.style.setProperty('--stageH',stickyStage()?$('#stage').offsetHeight+'px':'0px');
+const applyView=()=>{const nv=view==='g';if(nv&&player&&player.pauseVideo&&player.getPlayerState&&player.getPlayerState()===1)player.pauseVideo();document.body.classList.toggle('novid',nv);setStageH();};
 let rz;addEventListener('resize',()=>{clearTimeout(rz);rz=setTimeout(()=>{setStageH();view==='g'&&drawArrows();},150)});
 document.fonts&&document.fonts.ready.then(()=>view==='g'&&drawArrows());
 
@@ -254,7 +263,7 @@ fetch('lesson.json?'+Date.now()).then(r=>r.json()).then(d=>{
   $('#meta').innerHTML=`${esc(L.source)} ・ <a href="${esc(L.ted)}" target="_blank" rel="noopener">TEDで見る</a>`;
   $('#prog').innerHTML=L.paras.map(p=>`<li data-t="${p.t}"></li>`).join('');
   $('#prog').onclick=e=>{const li=e.target.closest('li');if(li)seek(+li.dataset.t);};
-  render();setStageH();
+  applyView();render();
   const mk=()=>{player=new YT.Player('player',{videoId:L.id,playerVars:{playsinline:1,rel:0,modestbranding:1,cc_load_policy:0},events:{onReady:()=>setInterval(tick,250),onStateChange:e=>{if(e.data===1&&!capOff){try{player.unloadModule('captions');player.unloadModule('cc');}catch(_){}capOff=true;}}}});};
   if(window.YT&&YT.Player)mk();else window.onYouTubeIframeAPIReady=mk;
 }).catch(()=>{$('#text').innerHTML='<p class="err">教材データを読み込めませんでした。</p>';});
