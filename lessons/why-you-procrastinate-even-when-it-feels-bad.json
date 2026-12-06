@@ -1,0 +1,1153 @@
+{
+ "id": "FWTNMzK9vG4",
+ "title": "Why you procrastinate even when it feels bad",
+ "source": "TED-Ed",
+ "duration": 318,
+ "ted": "https://www.ted.com/talks/ted_ed_why_you_procrastinate_even_when_it_feels_bad",
+ "slug": "why-you-procrastinate-even-when-it-feels-bad",
+ "added": "2026-12-06",
+ "minutes": 5,
+ "paras": [
+  {
+   "t": 7,
+   "sents": [
+    {
+     "body": "It’s 5 p.m. and you’ve just realized that report you’ve been <span class=\"w\" data-m=\"先延ばしにする\">putting off</span> is <span class=\"w\" data-m=\"期限の・提出予定の\">due</span> tomorrow.",
+     "gram": "It’s 5 p.m. <span class=\"sl\">/</span> and you’ve just <span class=\"g\">realized<sup>1</sup></span> <span class=\"sl\">/</span> <span class=\"b3\">［</span><span class=\"ante\" data-a=\"a1\">that report</span> <span class=\"b1 rel\" data-a=\"a1\"><span class=\"b1\">〈</span></span><span class=\"g\">you’ve been putting off<sup>1</sup></span><span class=\"b1\">〉</span> is due tomorrow<span class=\"b3\">］</span>.",
+     "ja": "午後5時、ずっと先延ばしにしてきたあのレポートの締め切りが明日だと気づいたところだ。",
+     "voc": [
+      [
+       "putting off",
+       "先延ばしにする",
+       "ˈpʊtɪŋ ɔːf"
+      ],
+      [
+       "due",
+       "期限の・提出予定の",
+       "duː"
+      ]
+     ],
+     "notes": [
+      {
+       "no": 1,
+       "title": "接続詞 that の省略 ＋ 関係代名詞の省略",
+       "expl": "realized の後ろに接続詞 that が省略されていて、［ ］全体が realized の目的語。中の that は接続詞ではなく「あの」の意味で report に付いている。さらに report (that) you’ve been putting off と関係代名詞も省略されている。",
+       "pattern": "realize (that) S V ＝ 〜だと気づく",
+       "example": "I realized the meeting I forgot about was today."
+      }
+     ],
+     "len": 89
+    },
+    {
+     "body": "It’s time to <span class=\"w\" data-m=\"本腰を入れて取りかかる\">buckle down</span>, open your computer... and check your phone.",
+     "gram": "<span class=\"g\">It’s time to<sup>2</sup></span> buckle down, <span class=\"sl\">/</span> open your computer... <span class=\"sl\">/</span> and check your phone.",
+     "ja": "さあ本腰を入れて、パソコンを開いて…スマホをチェックする。",
+     "voc": [
+      [
+       "buckle down",
+       "本腰を入れて取りかかる",
+       "ˌbʌkəl ˈdaʊn"
+      ]
+     ],
+     "notes": [
+      {
+       "no": 2,
+       "title": "It’s time to do",
+       "expl": "「〜する時間だ・もう〜すべきときだ」。ここでは buckle down / open / check の3つを並べ、最後の check your phone でオチをつけている。",
+       "pattern": "It’s time to do ＝ 〜する時間だ",
+       "example": "It’s time to get ready for work."
+      }
+     ],
+     "len": 69
+    },
+    {
+     "body": "Maybe <span class=\"w\" data-m=\"（たまったものを）見て追いつく\">catch up on</span> your favorite YouTube channel?",
+     "gram": "Maybe <span class=\"g\">catch up on<sup>3</sup></span> your favorite YouTube channel?",
+     "ja": "お気に入りのYouTubeチャンネルでもまとめて見ようか？",
+     "voc": [
+      [
+       "catch up on",
+       "（たまったものを）見て追いつく",
+       "ˌkætʃ ˈʌp ɑːn"
+      ]
+     ],
+     "notes": [
+      {
+       "no": 3,
+       "title": "主語のない形で自分に提案",
+       "expl": "Maybe (I should) catch up on... の省略。独り言で「〜しようかな」と自分に提案する口語的な言い方。",
+       "pattern": "Maybe ＋ 動詞の原形? ＝ 〜しようかな",
+       "example": "Maybe grab a coffee first?"
+      }
+     ],
+     "len": 48
+    },
+    {
+     "body": "Actually, you should probably make dinner first.",
+     "gram": "Actually, <span class=\"sl\">/</span> you <span class=\"g\">should probably<sup>4</sup></span> make dinner first.",
+     "ja": "いや、まずは夕飯を作ったほうがいいかも。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 4,
+       "title": "should probably",
+       "expl": "「たぶん〜したほうがいい」。should に probably を添えて、控えめな提案・自分への言い聞かせにする。",
+       "pattern": "S should probably do",
+       "example": "We should probably leave now."
+      }
+     ],
+     "len": 48
+    },
+    {
+     "body": "You usually like cooking, though it’s hard to enjoy with this work <span class=\"w\" data-m=\"（心配事が）頭にのしかかって\">hanging over your head</span>, and oh— it’s actually pretty late!",
+     "gram": "You usually like cooking, <span class=\"sl\">/</span> <span class=\"b2\">（</span><span class=\"g\">though<sup>5</sup></span> it’s hard to enjoy <span class=\"sl\">/</span> <span class=\"g\">with this work hanging over your head<sup>6</sup></span><span class=\"b2\">）</span>, <span class=\"sl\">/</span> and oh— <span class=\"sl\">/</span> it’s actually pretty late!",
+     "ja": "料理はいつもなら好きだけど、この仕事が頭にのしかかっていると楽しめないし、あっ、もうけっこう遅い！",
+     "voc": [
+      [
+       "hanging over your head",
+       "（心配事が）頭にのしかかって",
+       "ˈhæŋɪŋ ˌoʊvər jʊər ˈhɛd"
+      ]
+     ],
+     "notes": [
+      {
+       "no": 5,
+       "title": "文の後ろに付く though",
+       "expl": "「〜だけどね」と、前の内容に軽い反対・補足を付け足す。although より口語的で、文の後半に置くことが多い。",
+       "pattern": "S V, though S V ＝ 〜だけど",
+       "example": "I like the job, though it’s a bit far."
+      },
+      {
+       "no": 6,
+       "title": "付帯状況の with",
+       "expl": "with ＋ 名詞 ＋ -ing で「〜が…している状態で」。ここでは「この仕事が頭の上にぶら下がった状態で」＝気がかりなまま。",
+       "pattern": "with O -ing ＝ Oが〜している状態で",
+       "example": "I can’t sleep with the TV on."
+      }
+     ],
+     "len": 125
+    },
+    {
+     "body": "Maybe you should just try again in the morning?",
+     "gram": "Maybe you should just try again <span class=\"sl\">/</span> in the morning?",
+     "ja": "朝にもう一回やればいいか？",
+     "voc": [],
+     "notes": [],
+     "len": 47
+    },
+    {
+     "body": "This is the cycle of <span class=\"w\" data-m=\"先延ばし（癖）\">procrastination</span>, and I promise you, we have all been there.",
+     "gram": "This is the cycle of procrastination, <span class=\"sl\">/</span> and I promise you, <span class=\"sl\">/</span> <span class=\"g\">we have all been there<sup>7</sup></span>.",
+     "ja": "これが先延ばしのサイクルで、誓って言うけど、誰もが経験したことがある。",
+     "voc": [
+      [
+       "procrastination",
+       "先延ばし（癖）",
+       "prəˌkræstəˈneɪʃən"
+      ]
+     ],
+     "notes": [
+      {
+       "no": 7,
+       "title": "have been there",
+       "expl": "直訳は「そこに行ったことがある」だが、口語では「同じ経験をしたことがある・気持ちは分かる」。",
+       "pattern": "I’ve been there. ＝ その気持ち分かる",
+       "example": "Missing a deadline? We’ve all been there."
+      }
+     ],
+     "len": 80
+    },
+    {
+     "body": "But why do we keep <span class=\"w\" data-m=\"先延ばしにする\">procrastinating</span> even when we know it’s bad for us?",
+     "gram": "But why do we <span class=\"g\">keep procrastinating<sup>8</sup></span> <span class=\"sl\">/</span> <span class=\"b2\">（</span><span class=\"g\">even when<sup>9</sup></span> we know <span class=\"b3\">［</span>it’s bad for us<span class=\"b3\">］</span><span class=\"b2\">）</span>?",
+     "ja": "でも、悪いと分かっていても、なぜ先延ばしを続けてしまうのだろう？",
+     "voc": [
+      [
+       "procrastinating",
+       "先延ばしにする",
+       "prəˈkræstɪˌneɪtɪŋ"
+      ]
+     ],
+     "notes": [
+      {
+       "no": 8,
+       "title": "keep -ing",
+       "expl": "「〜し続ける」。keep の後ろは動名詞（-ing）。",
+       "pattern": "keep -ing ＝ 〜し続ける",
+       "example": "He kept checking his phone during the meeting."
+      },
+      {
+       "no": 9,
+       "title": "even when ＋ 名詞節の that 省略",
+       "expl": "even when S V で「〜するときでさえ」。know の後ろには that が省略された名詞節［it’s bad for us］がある。",
+       "pattern": "even when S V ＝ 〜するときでさえ",
+       "example": "She smiles even when she’s tired."
+      }
+     ],
+     "len": 69
+    }
+   ]
+  },
+  {
+   "t": 49,
+   "sents": [
+    {
+     "body": "To be clear, putting something off isn’t always procrastinating.",
+     "gram": "<span class=\"g\">To be clear<sup>10</sup></span>, <span class=\"sl\">/</span> putting something off <span class=\"sl\">/</span> <span class=\"g\">isn’t always<sup>11</sup></span> procrastinating.",
+     "ja": "はっきりさせておくと、何かを後回しにすることが、いつも先延ばしだとは限らない。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 10,
+       "title": "To be clear",
+       "expl": "「はっきりさせておくと・誤解のないように言うと」。議論の前提を整理するときの決まり文句で、会議やプレゼンで使いやすい。",
+       "pattern": "To be clear, S V",
+       "example": "To be clear, I’m not against the plan."
+      },
+      {
+       "no": 11,
+       "title": "部分否定 not always",
+       "expl": "「いつも〜というわけではない」。全否定（決して〜ない）ではない点に注意。",
+       "pattern": "not always ＝ 必ずしも〜ではない",
+       "example": "Expensive hotels aren’t always better."
+      }
+     ],
+     "len": 64
+    },
+    {
+     "body": "Responsible time management requires deciding which tasks are important and which ones can wait.",
+     "gram": "Responsible time management <span class=\"sl\">/</span> requires deciding <span class=\"sl\">/</span> <span class=\"b3\">［</span><span class=\"g\">which tasks are important<sup>12</sup></span><span class=\"b3\">］</span> <span class=\"sl\">/</span> and <span class=\"b3\">［</span>which ones can wait<span class=\"b3\">］</span>.",
+     "ja": "責任ある時間管理には、どのタスクが重要で、どれを後回しにできるかを決めることが必要だ。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 12,
+       "title": "which ＋ 名詞 の間接疑問",
+       "expl": "which tasks are important（どのタスクが重要か）が名詞のかたまりとして deciding の目的語になっている。2つ目の which ones は which tasks の言い換え。",
+       "pattern": "which 名詞 S V ＝ どの〜が…か",
+       "example": "I can’t decide which hotel is better."
+      }
+     ],
+     "len": 96
+    },
+    {
+     "body": "Procrastination is when we avoid a task we said we would do, for no good reason, <span class=\"w\" data-m=\"〜にもかかわらず\">despite</span> expecting our behavior to bring negative <span class=\"w\" data-m=\"（悪い）結果\">consequences</span>.",
+     "gram": "Procrastination is <span class=\"b3\">［</span>when we avoid <span class=\"ante\" data-a=\"a2\">a task</span> <span class=\"b1 rel\" data-a=\"a2\"><span class=\"b1\">〈</span></span><span class=\"g\">we said we would do<sup>13</sup></span><span class=\"b1\">〉</span>, <span class=\"sl\">/</span> for no good reason, <span class=\"sl\">/</span> <span class=\"g\">despite expecting<sup>14</sup></span> our behavior <span class=\"sl\">/</span> to bring negative consequences<span class=\"b3\">］</span>.",
+     "ja": "先延ばしとは、やると言ったタスクを、正当な理由もなく、自分の行動が悪い結果を招くと分かっていながら避けることだ。",
+     "voc": [
+      [
+       "despite",
+       "〜にもかかわらず",
+       "dɪˈspaɪt"
+      ],
+      [
+       "consequences",
+       "（悪い）結果",
+       "ˈkɑːnsəˌkwɛnsɪz"
+      ]
+     ],
+     "notes": [
+      {
+       "no": 13,
+       "title": "関係詞節の中に S say が挟まる形",
+       "expl": "a task (that) we said we would do。we said を外すと a task (that) we would do となり、「やると言った（やるつもりの）タスク」。",
+       "pattern": "名詞 (that) S said S would do",
+       "example": "This is the book I told you I would lend you."
+      },
+      {
+       "no": 14,
+       "title": "despite ＋ 動名詞 ＋ expect O to do",
+       "expl": "despite は前置詞なので後ろは名詞か動名詞。expect O to do は「Oが〜すると予想する」。",
+       "pattern": "despite -ing ＝ 〜するにもかかわらず",
+       "example": "He went out despite feeling sick."
+      }
+     ],
+     "len": 143
+    },
+    {
+     "body": "Obviously, it’s <span class=\"w\" data-m=\"不合理な\">irrational</span> to do something you expect to harm you.",
+     "gram": "Obviously, <span class=\"sl\">/</span> <span class=\"g\">it’s irrational to do<sup>15</sup></span> <span class=\"ante\" data-a=\"a3\">something</span> <span class=\"b1 rel\" data-a=\"a3\"><span class=\"b1\">〈</span></span>you expect to harm you<span class=\"b1\">〉</span>.",
+     "ja": "当然ながら、自分を傷つけると分かっていることをするのは不合理だ。",
+     "voc": [
+      [
+       "irrational",
+       "不合理な",
+       "ɪˈræʃənəl"
+      ]
+     ],
+     "notes": [
+      {
+       "no": 15,
+       "title": "形式主語 It ... to do",
+       "expl": "It は仮の主語で、本当の主語は to do 以下。後ろの something (that) you expect to harm you は関係代名詞の省略。",
+       "pattern": "It is 形容詞 to do ＝ 〜するのは…だ",
+       "example": "It’s important to sleep well before an exam."
+      }
+     ],
+     "len": 66
+    },
+    {
+     "body": "But <span class=\"w\" data-m=\"皮肉なことに\">ironically</span>, procrastination is the result of our bodies trying to protect us, specifically by avoiding a task we see as <span class=\"w\" data-m=\"脅威となる\">threatening</span>.",
+     "gram": "But ironically, <span class=\"sl\">/</span> procrastination is the result of <span class=\"g\">our bodies trying to protect us<sup>16</sup></span>, <span class=\"sl\">/</span> specifically <span class=\"sl\">/</span> <span class=\"g\">by avoiding<sup>17</sup></span> <span class=\"ante\" data-a=\"a4\">a task</span> <span class=\"b1 rel\" data-a=\"a4\"><span class=\"b1\">〈</span></span><span class=\"g\">we see as threatening<sup>18</sup></span><span class=\"b1\">〉</span>.",
+     "ja": "でも皮肉なことに、先延ばしは体が私たちを守ろうとした結果で、具体的には、脅威だと感じるタスクを避けることで守ろうとしているのだ。",
+     "voc": [
+      [
+       "ironically",
+       "皮肉なことに",
+       "aɪˈrɑːnɪkli"
+      ],
+      [
+       "threatening",
+       "脅威となる",
+       "ˈθrɛtənɪŋ"
+      ]
+     ],
+     "notes": [
+      {
+       "no": 16,
+       "title": "動名詞の意味上の主語",
+       "expl": "of の後ろの trying（〜しようとすること）をするのは our bodies。「体が私たちを守ろうとすること」の結果、と読む。",
+       "pattern": "前置詞 ＋ 名詞 ＋ -ing ＝ （名詞）が〜すること",
+       "example": "I’m tired of my neighbor playing loud music."
+      },
+      {
+       "no": 17,
+       "title": "手段の by -ing",
+       "expl": "「〜することによって」。体が私たちを守るやり方を具体的に説明している。",
+       "pattern": "by -ing ＝ 〜することによって",
+       "example": "You can save money by cooking at home."
+      },
+      {
+       "no": 18,
+       "title": "see A as B の A が前に出た形",
+       "expl": "a task (that) we see as threatening。元は we see a task as threatening（タスクを脅威とみなす）で、a task が先行詞として前に出ている。",
+       "pattern": "名詞 (that) S see as 形容詞",
+       "example": "That’s the risk we see as most serious."
+      }
+     ],
+     "len": 136
+    }
+   ]
+  },
+  {
+   "t": 86,
+   "sents": [
+    {
+     "body": "When you realize you need to write that report, your brain responds like it would to any <span class=\"w\" data-m=\"迫ってくる\">incoming</span> threat.",
+     "gram": "<span class=\"b2\">（</span>When you realize <span class=\"b3\">［</span>you need to write that report<span class=\"b3\">］</span><span class=\"b2\">）</span>, <span class=\"sl\">/</span> your brain responds <span class=\"sl\">/</span> <span class=\"b2\">（</span><span class=\"g\">like it would<sup>19</sup></span> to any incoming threat<span class=\"b2\">）</span>.",
+     "ja": "あのレポートを書かなければと気づくと、脳は、迫ってくるほかの脅威に対するのと同じように反応する。",
+     "voc": [
+      [
+       "incoming",
+       "迫ってくる",
+       "ˈɪnˌkʌmɪŋ"
+      ]
+     ],
+     "notes": [
+      {
+       "no": 19,
+       "title": "接続詞の like ＋ 省略",
+       "expl": "like it would (respond) to... で「〜に（反応する）のと同じように」。like は口語で as と同じ働きをする。",
+       "pattern": "like S would ＝ Sがするように",
+       "example": "Treat it like you would treat your own money."
+      }
+     ],
+     "len": 105
+    },
+    {
+     "body": "Your <span class=\"w\" data-m=\"扁桃体\">amygdala</span>, a set of <span class=\"w\" data-m=\"神経細胞\">neurons</span> involved in emotional processing and threat identification, releases hormones including <span class=\"w\" data-m=\"アドレナリン\">adrenaline</span> that <span class=\"w\" data-m=\"〜を引き起こす・始める\">kick off</span> a fear response.",
+     "gram": "Your amygdala, <span class=\"sl\">/</span> <span class=\"g\">a set of neurons<sup>20</sup></span> <span class=\"g\">involved in<sup>21</sup></span> emotional processing and threat identification, <span class=\"sl\">/</span> releases <span class=\"ante\" data-a=\"a5\">hormones</span> including adrenaline <span class=\"sl\">/</span> <span class=\"b1 rel\" data-a=\"a5\"><span class=\"b1\">〈</span></span><span class=\"g\">that kick off<sup>22</sup></span> a fear response<span class=\"b1\">〉</span>.",
+     "ja": "扁桃体（感情の処理や脅威の識別に関わる神経細胞の集まり）が、アドレナリンなどのホルモンを放出し、それが恐怖反応を引き起こす。",
+     "voc": [
+      [
+       "amygdala",
+       "扁桃体",
+       "əˈmɪɡdələ"
+      ],
+      [
+       "neurons",
+       "神経細胞",
+       "ˈnʊrɑːnz"
+      ],
+      [
+       "adrenaline",
+       "アドレナリン",
+       "əˈdrɛnəlɪn"
+      ],
+      [
+       "kick off",
+       "〜を引き起こす・始める",
+       "ˌkɪk ˈɔːf"
+      ]
+     ],
+     "notes": [
+      {
+       "no": 20,
+       "title": "同格（カンマで挟んだ説明）",
+       "expl": "Your amygdala と a set of neurons ... identification は同じもの。カンマで挟んで「扁桃体、つまり〜の神経細胞の集まり」と説明を差し込んでいる。主語 Your amygdala の動詞は releases。",
+       "pattern": "A, B（説明）, V",
+       "example": "Mr. Sato, our new manager, starts on Monday."
+      },
+      {
+       "no": 21,
+       "title": "過去分詞の後置修飾",
+       "expl": "involved in ... / associated with ... が直前の名詞を後ろから説明している（which are involved in ... の省略と考える）。",
+       "pattern": "名詞 ＋ 過去分詞 ... ＝ 〜された（名詞）",
+       "example": "Costs associated with the renovation were high."
+      },
+      {
+       "no": 22,
+       "title": "関係代名詞 that の先行詞",
+       "expl": "that kick off の先行詞は adrenaline ではなく hormones。動詞が kicks ではなく kick（複数形）になっているのが手がかり。",
+       "pattern": "名詞 including 例 that V",
+       "example": "Tools including the app that help you study are free."
+      }
+     ],
+     "len": 161
+    },
+    {
+     "body": "This <span class=\"w\" data-m=\"ストレスによる\">stress-induced</span> panic can <span class=\"w\" data-m=\"圧倒する\">overpower</span> the <span class=\"w\" data-m=\"（神経の）信号・衝動\">impulses</span> from your <span class=\"w\" data-m=\"前頭前皮質\">prefrontal cortex</span>, which typically help you think long term and <span class=\"w\" data-m=\"調整する・整える\">regulate</span> your emotions.",
+     "gram": "This stress-induced panic <span class=\"sl\">/</span> can overpower <span class=\"ante\" data-a=\"a6\">the impulses</span> from your prefrontal cortex, <span class=\"sl\">/</span> <span class=\"b1 rel\" data-a=\"a6\"><span class=\"b1\">〈</span></span><span class=\"g\">which typically help<sup>23</sup></span> you think long term <span class=\"sl\">/</span> and regulate your emotions<span class=\"b1\">〉</span>.",
+     "ja": "このストレスによるパニックは、ふだんは長期的に考えたり感情を整えたりするのを助ける、前頭前皮質からの信号を圧倒してしまう。",
+     "voc": [
+      [
+       "stress-induced",
+       "ストレスによる",
+       "ˈstrɛs ɪnˌduːst"
+      ],
+      [
+       "overpower",
+       "圧倒する",
+       "ˌoʊvərˈpaʊər"
+      ],
+      [
+       "impulses",
+       "（神経の）信号・衝動",
+       "ˈɪmpʌlsɪz"
+      ],
+      [
+       "prefrontal cortex",
+       "前頭前皮質",
+       "priˌfrʌntəl ˈkɔːrtɛks"
+      ],
+      [
+       "regulate",
+       "調整する・整える",
+       "ˈrɛɡjəˌleɪt"
+      ]
+     ],
+     "notes": [
+      {
+       "no": 23,
+       "title": "非制限用法の , which",
+       "expl": "カンマ＋which で前の名詞に補足説明を付ける。先行詞は prefrontal cortex ではなく the impulses（動詞が helps ではなく help）。help O do は「Oが〜するのを助ける」。",
+       "pattern": "名詞, which V ＝ （名詞）で、それは〜",
+       "example": "We use the app, which helps us track bookings."
+      }
+     ],
+     "len": 150
+    },
+    {
+     "body": "And it’s <span class=\"w\" data-m=\"〜の真っ只中で\">in the midst of</span> this fight, flight, or freeze response that you decide to handle the threat by avoiding it <span class=\"w\" data-m=\"〜を優先して・〜を選んで\">in favor of</span> some less stressful task.",
+     "gram": "And <span class=\"g\">it’s<sup>24</sup></span> in the midst of this fight, flight, or freeze response <span class=\"sl\">/</span> <span class=\"g\">that<sup>24</sup></span> you decide to handle the threat <span class=\"sl\">/</span> by avoiding it <span class=\"sl\">/</span> in favor of some less stressful task.",
+     "ja": "そして、この「闘う・逃げる・固まる」反応の真っ只中でこそ、あなたは、もっとストレスの少ない作業を選んで脅威を避けることで対処しようと決めてしまうのだ。",
+     "voc": [
+      [
+       "in the midst of",
+       "〜の真っ只中で",
+       "ɪn ðə ˈmɪdst əv"
+      ],
+      [
+       "in favor of",
+       "〜を優先して・〜を選んで",
+       "ɪn ˈfeɪvər əv"
+      ]
+     ],
+     "notes": [
+      {
+       "no": 24,
+       "title": "強調構文 It is X that ...",
+       "expl": "It’s と that に挟まれた in the midst of ... response が強調されている。「まさに〜の最中にこそ、…する」。",
+       "pattern": "It is X that S V ＝ …するのはまさにXだ",
+       "example": "It was in Kyoto that I first tried matcha."
+      }
+     ],
+     "len": 153
+    }
+   ]
+  },
+  {
+   "t": 125,
+   "sents": [
+    {
+     "body": "This response might seem extreme— <span class=\"w\" data-m=\"なにしろ・結局のところ\">after all</span>, it’s just a deadline, not a bear attack.",
+     "gram": "This response <span class=\"g\">might seem<sup>25</sup></span> extreme— <span class=\"sl\">/</span> after all, <span class=\"sl\">/</span> it’s just a deadline, <span class=\"sl\">/</span> <span class=\"g\">not a bear attack<sup>26</sup></span>.",
+     "ja": "この反応は大げさに思えるかもしれない。なにしろ、ただの締め切りで、クマに襲われるわけではないのだから。",
+     "voc": [
+      [
+       "after all",
+       "なにしろ・結局のところ",
+       "ˌæftər ˈɔːl"
+      ]
+     ],
+     "notes": [
+      {
+       "no": 25,
+       "title": "might seem",
+       "expl": "「〜に思えるかもしれない」。相手が感じそうな反論を先に認めてから、本題に入るときの言い方。",
+       "pattern": "It might seem 形容詞, but ...",
+       "example": "It might seem expensive, but it’s worth it."
+      },
+      {
+       "no": 26,
+       "title": "A, not B",
+       "expl": "「BではなくA」。ここでは it’s just a deadline, not a bear attack で「ただの締め切りで、クマの襲撃ではない」。",
+       "pattern": "A, not B ＝ BではなくA",
+       "example": "It’s a meeting, not a party."
+      }
+     ],
+     "len": 85
+    },
+    {
+     "body": "But we’re most likely to procrastinate tasks that <span class=\"w\" data-m=\"呼び起こす\">evoke</span> negative feelings, such as <span class=\"w\" data-m=\"強い不安・恐れ\">dread</span>, <span class=\"w\" data-m=\"無能さ・力不足\">incompetence</span>, and <span class=\"w\" data-m=\"自信のなさ・不安\">insecurity</span>.",
+     "gram": "But we’re <span class=\"g\">most likely to procrastinate<sup>27</sup></span> <span class=\"ante\" data-a=\"a7\">tasks</span> <span class=\"sl\">/</span> <span class=\"b1 rel\" data-a=\"a7\"><span class=\"b1\">〈</span></span>that evoke negative feelings<span class=\"b1\">〉</span>, <span class=\"sl\">/</span> such as dread, incompetence, and insecurity.",
+     "ja": "でも、私たちが最も先延ばししやすいのは、不安、力不足の感覚、自信のなさといったネガティブな感情を呼び起こすタスクだ。",
+     "voc": [
+      [
+       "evoke",
+       "呼び起こす",
+       "ɪˈvoʊk"
+      ],
+      [
+       "dread",
+       "強い不安・恐れ",
+       "drɛd"
+      ],
+      [
+       "incompetence",
+       "無能さ・力不足",
+       "ɪnˈkɑːmpɪtəns"
+      ],
+      [
+       "insecurity",
+       "自信のなさ・不安",
+       "ˌɪnsɪˈkjʊrəti"
+      ]
+     ],
+     "notes": [
+      {
+       "no": 27,
+       "title": "be likely to do",
+       "expl": "「〜しそうだ・〜しがちだ」。most likely で「最も〜しやすい」。後ろの tasks が〈that ...〉で説明されている。",
+       "pattern": "S is likely to do",
+       "example": "Prices are likely to rise next year."
+      }
+     ],
+     "len": 119
+    },
+    {
+     "body": "Studies of procrastinating university students have found <span class=\"w\" data-m=\"参加者\">participants</span> were more likely to put off tasks they <span class=\"w\" data-m=\"感じた・認識した\">perceived</span> as stressful or challenging.",
+     "gram": "Studies of procrastinating university students <span class=\"sl\">/</span> <span class=\"g\">have found<sup>28</sup></span> <span class=\"b3\">［</span>participants were more likely to put off <span class=\"ante\" data-a=\"a8\">tasks</span> <span class=\"b1 rel\" data-a=\"a8\"><span class=\"b1\">〈</span></span>they perceived as stressful or challenging<span class=\"b1\">〉</span><span class=\"b3\">］</span>.",
+     "ja": "先延ばしする大学生の研究では、参加者は、ストレスが多い、または難しいと感じたタスクを後回しにしやすいことが分かった。",
+     "voc": [
+      [
+       "participants",
+       "参加者",
+       "pɑːrˈtɪsɪpənts"
+      ],
+      [
+       "perceived",
+       "感じた・認識した",
+       "pərˈsiːvd"
+      ]
+     ],
+     "notes": [
+      {
+       "no": 28,
+       "title": "find (that) S V",
+       "expl": "研究結果を伝える定番。「〜だと分かった」。have found の後ろに that が省略された名詞節が続く。中の tasks (that) they perceived as ... は perceive A as B の A が前に出た形。",
+       "pattern": "Studies have found (that) S V",
+       "example": "Studies have found that sleep improves memory."
+      }
+     ],
+     "len": 148
+    },
+    {
+     "body": "And the <span class=\"w\" data-m=\"認識・感じ方\">perception</span> of how difficult the task is increases while you’re putting it off.",
+     "gram": "And the perception of <span class=\"b3\">［</span><span class=\"g\">how difficult the task is<sup>29</sup></span><span class=\"b3\">］</span> <span class=\"sl\">/</span> <span class=\"g\">increases<sup>30</sup></span> <span class=\"sl\">/</span> <span class=\"b2\">（</span>while you’re putting it off<span class=\"b2\">）</span>.",
+     "ja": "しかも、そのタスクがどれだけ難しいかという感じ方は、後回しにしている間に大きくなっていく。",
+     "voc": [
+      [
+       "perception",
+       "認識・感じ方",
+       "pərˈsɛpʃən"
+      ]
+     ],
+     "notes": [
+      {
+       "no": 29,
+       "title": "how ＋ 形容詞 ＋ S V の名詞節",
+       "expl": "how difficult the task is（そのタスクがどれだけ難しいか）が名詞のかたまりで、前置詞 of の目的語になっている。",
+       "pattern": "how 形容詞 S is ＝ Sがどれほど〜か",
+       "example": "I didn’t realize how big the hotel was."
+      },
+      {
+       "no": 30,
+       "title": "長い主語と動詞",
+       "expl": "主語は the perception of how difficult the task is まで。is は名詞節の中の動詞で、文全体の動詞は increases。",
+       "pattern": "［長い主語］ ＋ V",
+       "example": "The number of guests who booked online increased."
+      }
+     ],
+     "len": 86
+    },
+    {
+     "body": "In one experiment, students were given <span class=\"w\" data-m=\"（思い出させる）通知\">reminders</span> to study throughout the day.",
+     "gram": "In one experiment, <span class=\"sl\">/</span> students <span class=\"g\">were given<sup>31</sup></span> reminders to study <span class=\"sl\">/</span> throughout the day.",
+     "ja": "ある実験では、学生たちに1日を通して、勉強するよう促す通知が送られた。",
+     "voc": [
+      [
+       "reminders",
+       "（思い出させる）通知",
+       "rɪˈmaɪndərz"
+      ]
+     ],
+     "notes": [
+      {
+       "no": 31,
+       "title": "give O1 O2 の受け身",
+       "expl": "元の文は (They) gave students reminders。人を主語にした受け身で students were given reminders となる。",
+       "pattern": "S was given O ＝ SはOを与えられた",
+       "example": "Each guest was given a welcome drink."
+      }
+     ],
+     "len": 77
+    },
+    {
+     "body": "While they were studying, most reported that it wasn’t so bad.",
+     "gram": "<span class=\"b2\">（</span>While they were studying<span class=\"b2\">）</span>, <span class=\"sl\">/</span> most reported <span class=\"b3\">［</span>that it wasn’t so bad<span class=\"b3\">］</span>.",
+     "ja": "勉強している最中は、ほとんどの人がそれほど悪くないと答えた。",
+     "voc": [],
+     "notes": [],
+     "len": 62
+    },
+    {
+     "body": "But when they were procrastinating, they <span class=\"w\" data-m=\"一貫して\">consistently</span> rated the idea of studying as very stressful, making it difficult to get started.",
+     "gram": "But <span class=\"b2\">（</span>when they were procrastinating<span class=\"b2\">）</span>, <span class=\"sl\">/</span> they consistently <span class=\"g\">rated<sup>32</sup></span> the idea of studying <span class=\"g\">as<sup>32</sup></span> very stressful, <span class=\"sl\">/</span> <span class=\"g\">making it difficult to get started<sup>33</sup></span>.",
+     "ja": "でも先延ばししているときは、勉強するという考えを一貫してとてもストレスだと評価していて、そのせいで取りかかるのが難しくなっていた。",
+     "voc": [
+      [
+       "consistently",
+       "一貫して",
+       "kənˈsɪstəntli"
+      ]
+     ],
+     "notes": [
+      {
+       "no": 32,
+       "title": "rate A as B",
+       "expl": "「AをBと評価する」。the idea of studying（勉強するという考え）が A、very stressful が B。",
+       "pattern": "rate A as B ＝ AをBと評価する",
+       "example": "Guests rated the service as excellent."
+      },
+      {
+       "no": 33,
+       "title": "結果の分詞構文（, -ing）と make",
+       "expl": "文末の , -ing は「その結果〜する」。making it difficult to do は形式目的語 it（＝ to do 以下）。making the threat even more intense は make O C（OをCにする）。",
+       "pattern": "S V ..., making it 形容詞 to do",
+       "example": "It rained all day, making it hard to go out."
+      }
+     ],
+     "len": 135
+    }
+   ]
+  },
+  {
+   "t": 175,
+   "sents": [
+    {
+     "body": "Because procrastination is motivated by our negative feelings, some individuals are more <span class=\"w\" data-m=\"〜の影響を受けやすい\">susceptible to</span> it than others.",
+     "gram": "<span class=\"b2\">（</span>Because procrastination is motivated by our negative feelings<span class=\"b2\">）</span>, <span class=\"sl\">/</span> some individuals are more <span class=\"g\">susceptible to it<sup>34</sup></span> than others.",
+     "ja": "先延ばしはネガティブな感情から生まれるので、人によって陥りやすさが違う。",
+     "voc": [
+      [
+       "susceptible to",
+       "〜の影響を受けやすい",
+       "səˈsɛptəbəl tuː"
+      ]
+     ],
+     "notes": [
+      {
+       "no": 34,
+       "title": "be susceptible to A",
+       "expl": "「Aの影響を受けやすい・Aにかかりやすい」。病気・影響・誘惑などに使う。",
+       "pattern": "be susceptible to A",
+       "example": "Children are more susceptible to colds."
+      }
+     ],
+     "len": 119
+    },
+    {
+     "body": "People who have difficulty regulating their emotions and those who struggle with low <span class=\"w\" data-m=\"自己肯定感\">self-esteem</span> are much more likely to procrastinate, <span class=\"w\" data-m=\"〜に関係なく\">regardless of</span> how good they are at time management.",
+     "gram": "<span class=\"ante\" data-a=\"a9\">People</span> <span class=\"b1 rel\" data-a=\"a9\"><span class=\"b1\">〈</span></span>who <span class=\"g\">have difficulty regulating<sup>35</sup></span> their emotions<span class=\"b1\">〉</span> <span class=\"sl\">/</span> and <span class=\"ante\" data-a=\"a10\">those</span> <span class=\"b1 rel\" data-a=\"a10\"><span class=\"b1\">〈</span></span>who struggle with low self-esteem<span class=\"b1\">〉</span> <span class=\"sl\">/</span> are much more likely to procrastinate, <span class=\"sl\">/</span> <span class=\"g\">regardless of<sup>36</sup></span> <span class=\"b3\">［</span>how good they are at time management<span class=\"b3\">］</span>.",
+     "ja": "感情をコントロールするのが苦手な人や、自己肯定感の低さに悩む人は、時間管理がどれだけ得意かに関係なく、ずっと先延ばししやすい。",
+     "voc": [
+      [
+       "self-esteem",
+       "自己肯定感",
+       "ˌsɛlf ɪˈstiːm"
+      ],
+      [
+       "regardless of",
+       "〜に関係なく",
+       "rɪˈɡɑːrdləs əv"
+      ]
+     ],
+     "notes": [
+      {
+       "no": 35,
+       "title": "have difficulty -ing",
+       "expl": "「〜するのに苦労する」。difficulty の後ろは in -ing の in が省略されて -ing が直接来る。",
+       "pattern": "have difficulty -ing",
+       "example": "I had difficulty finding the hotel."
+      },
+      {
+       "no": 36,
+       "title": "regardless of ＋ 名詞節",
+       "expl": "「〜に関係なく」。後ろの how good they are at time management（どれだけ時間管理が得意か）が名詞のかたまり。",
+       "pattern": "regardless of how 形容詞 S V",
+       "example": "Regardless of how busy you are, take a break."
+      }
+     ],
+     "len": 187
+    },
+    {
+     "body": "However, it&#x27;s a common <span class=\"w\" data-m=\"誤解\">misconception</span> that all <span class=\"w\" data-m=\"先延ばしする人\">procrastinators</span> are lazy.",
+     "gram": "However, <span class=\"sl\">/</span> <span class=\"g\">it&#x27;s<sup>37</sup></span> a common misconception <span class=\"sl\">/</span> <span class=\"b3\">［</span><span class=\"g\">that<sup>37</sup></span> all procrastinators are lazy<span class=\"b3\">］</span>.",
+     "ja": "ただし、先延ばしする人はみんな怠け者だというのは、よくある誤解だ。",
+     "voc": [
+      [
+       "misconception",
+       "誤解",
+       "ˌmɪskənˈsɛpʃən"
+      ],
+      [
+       "procrastinators",
+       "先延ばしする人",
+       "prəˈkræstɪˌneɪtərz"
+      ]
+     ],
+     "notes": [
+      {
+       "no": 37,
+       "title": "形式主語 It ... that",
+       "expl": "It は仮の主語で、本当の主語は that all procrastinators are lazy。「〜というのはよくある誤解だ」。",
+       "pattern": "It’s a common misconception that S V",
+       "example": "It’s a common misconception that hotels are always expensive."
+      }
+     ],
+     "len": 71
+    },
+    {
+     "body": "In the body and brain, laziness is marked by no energy and general <span class=\"w\" data-m=\"無気力\">apathy</span>.",
+     "gram": "In the body and brain, <span class=\"sl\">/</span> laziness <span class=\"g\">is marked by<sup>38</sup></span> no energy and general apathy.",
+     "ja": "体と脳の面から見ると、怠惰とは、エネルギーがなく全体的に無気力な状態のことだ。",
+     "voc": [
+      [
+       "apathy",
+       "無気力",
+       "ˈæpəθi"
+      ]
+     ],
+     "notes": [
+      {
+       "no": 38,
+       "title": "be marked by",
+       "expl": "「〜を特徴とする・〜で特徴づけられる」。定義を説明するときの硬めの表現。",
+       "pattern": "S is marked by A",
+       "example": "The period was marked by rapid growth."
+      }
+     ],
+     "len": 74
+    },
+    {
+     "body": "When you’re feeling lazy, you’re more likely to <span class=\"w\" data-m=\"ぼんやり過ごす\">sit around</span> doing nothing than <span class=\"w\" data-m=\"気をそらす\">distract</span> yourself with unimportant tasks.",
+     "gram": "<span class=\"b2\">（</span>When you’re feeling lazy<span class=\"b2\">）</span>, <span class=\"sl\">/</span> you’re <span class=\"g\">more likely to sit around doing nothing<sup>39</sup></span> <span class=\"sl\">/</span> <span class=\"g\">than distract<sup>39</sup></span> yourself with unimportant tasks.",
+     "ja": "怠けた気分のときは、どうでもいい作業で気をまぎらわすより、何もせずにぼんやりしていることのほうが多い。",
+     "voc": [
+      [
+       "sit around",
+       "ぼんやり過ごす",
+       "ˌsɪt əˈraʊnd"
+      ],
+      [
+       "distract",
+       "気をそらす",
+       "dɪˈstrækt"
+      ]
+     ],
+     "notes": [
+      {
+       "no": 39,
+       "title": "more likely to A than B",
+       "expl": "「BよりAしがちだ」。A（sit around）と B（distract）がどちらも動詞の原形で than の前後に並ぶ。",
+       "pattern": "be more likely to do A than (to) do B",
+       "example": "I’m more likely to walk than take a taxi."
+      }
+     ],
+     "len": 119
+    },
+    {
+     "body": "In fact, many people procrastinate because they care too much.",
+     "gram": "In fact, <span class=\"sl\">/</span> many people procrastinate <span class=\"sl\">/</span> <span class=\"b2\">（</span>because they care too much<span class=\"b2\">）</span>.",
+     "ja": "実際、多くの人は、気にしすぎるからこそ先延ばししてしまう。",
+     "voc": [],
+     "notes": [],
+     "len": 62
+    },
+    {
+     "body": "Procrastinators often report a high fear of failure, putting things off because they’re afraid their work won’t <span class=\"w\" data-m=\"（期待・基準）に応える\">live up to</span> their high standards.",
+     "gram": "Procrastinators often report a high fear of failure, <span class=\"sl\">/</span> <span class=\"g\">putting things off<sup>40</sup></span> <span class=\"sl\">/</span> <span class=\"b2\">（</span>because they’re <span class=\"g\">afraid<sup>41</sup></span> <span class=\"b3\">［</span>their work won’t live up to their high standards<span class=\"b3\">］</span><span class=\"b2\">）</span>.",
+     "ja": "先延ばしする人は失敗への恐れが強いとよく話していて、自分の仕事が高い基準に届かないのではと不安で、物事を後回しにしている。",
+     "voc": [
+      [
+       "live up to",
+       "（期待・基準）に応える",
+       "ˌlɪv ˈʌp tuː"
+      ]
+     ],
+     "notes": [
+      {
+       "no": 40,
+       "title": "分詞構文（説明・付け足し）",
+       "expl": ", putting things off は「そして物事を後回しにしている」と、前の文を具体的に説明している。",
+       "pattern": "S V ..., -ing",
+       "example": "She stayed late, finishing the report."
+      },
+      {
+       "no": 41,
+       "title": "be afraid (that) S V",
+       "expl": "「〜ではないかと心配だ」。afraid の後ろに that が省略された名詞節が続く。",
+       "pattern": "be afraid (that) S V",
+       "example": "I’m afraid we’re running out of time."
+      }
+     ],
+     "len": 144
+    }
+   ]
+  },
+  {
+   "t": 228,
+   "sents": [
+    {
+     "body": "Whatever the reason for procrastination, the results are often the same.",
+     "gram": "<span class=\"b2\">（</span><span class=\"g\">Whatever the reason for procrastination<sup>42</sup></span><span class=\"b2\">）</span>, <span class=\"sl\">/</span> the results are often the same.",
+     "ja": "先延ばしの理由が何であれ、結果はたいてい同じだ。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 42,
+       "title": "Whatever ＋ 名詞（be動詞の省略）",
+       "expl": "Whatever the reason for procrastination (may be) の省略。「〜が何であれ」。",
+       "pattern": "Whatever the 名詞 (is), S V",
+       "example": "Whatever the result, I’m glad I tried."
+      }
+     ],
+     "len": 72
+    },
+    {
+     "body": "Frequent procrastinators are likely to suffer from anxiety and depression, <span class=\"w\" data-m=\"続いている\">ongoing</span> feelings of <span class=\"w\" data-m=\"恥\">shame</span>, higher stress levels and physical <span class=\"w\" data-m=\"体の不調\">ailments</span> <span class=\"w\" data-m=\"〜に関連した\">associated with</span> high stress.",
+     "gram": "Frequent procrastinators are likely to <span class=\"g\">suffer from<sup>43</sup></span> <span class=\"sl\">/</span> anxiety and depression, <span class=\"sl\">/</span> ongoing feelings of shame, <span class=\"sl\">/</span> higher stress levels <span class=\"sl\">/</span> and physical ailments <span class=\"g\">associated with<sup>21</sup></span> high stress.",
+     "ja": "よく先延ばしする人は、不安や抑うつ、続く恥の感情、高いストレス、そしてストレスに関連する体の不調に悩まされやすい。",
+     "voc": [
+      [
+       "ongoing",
+       "続いている",
+       "ˈɑːnˌɡoʊɪŋ"
+      ],
+      [
+       "shame",
+       "恥",
+       "ʃeɪm"
+      ],
+      [
+       "ailments",
+       "体の不調",
+       "ˈeɪlmənts"
+      ],
+      [
+       "associated with",
+       "〜に関連した",
+       "əˈsoʊsiˌeɪtɪd wɪð"
+      ]
+     ],
+     "notes": [
+      {
+       "no": 43,
+       "title": "suffer from",
+       "expl": "「（病気・問題）に苦しむ」。from の後ろに4つの名詞がカンマと and で並んでいる。",
+       "pattern": "suffer from A, B and C",
+       "example": "Many hotels suffer from staff shortages."
+      }
+     ],
+     "len": 173
+    },
+    {
+     "body": "Worst of all, while procrastination hurts us <span class=\"w\" data-m=\"長い目で見ると\">in the long run</span>, it does <span class=\"w\" data-m=\"一時的に\">temporarily</span> reduce our stress level, <span class=\"w\" data-m=\"強化する\">reinforcing</span> it as a bodily response for <span class=\"w\" data-m=\"〜に対処する\">coping with</span> stressful tasks.",
+     "gram": "<span class=\"g\">Worst of all<sup>44</sup></span>, <span class=\"sl\">/</span> <span class=\"b2\">（</span>while procrastination hurts us in the long run<span class=\"b2\">）</span>, <span class=\"sl\">/</span> it <span class=\"g\">does temporarily reduce<sup>45</sup></span> our stress level, <span class=\"sl\">/</span> <span class=\"g\">reinforcing it<sup>33</sup></span> as a bodily response <span class=\"sl\">/</span> for coping with stressful tasks.",
+     "ja": "何より悪いのは、先延ばしは長い目で見れば害になるのに、一時的には本当にストレスを下げてくれるので、ストレスの多いタスクに対処する体の反応として強化されてしまうことだ。",
+     "voc": [
+      [
+       "in the long run",
+       "長い目で見ると",
+       "ɪn ðə ˈlɔːŋ ˌrʌn"
+      ],
+      [
+       "temporarily",
+       "一時的に",
+       "ˌtɛmpəˈrɛrəli"
+      ],
+      [
+       "reinforcing",
+       "強化する",
+       "ˌriːɪnˈfɔːrsɪŋ"
+      ],
+      [
+       "coping with",
+       "〜に対処する",
+       "ˈkoʊpɪŋ wɪð"
+      ]
+     ],
+     "notes": [
+      {
+       "no": 44,
+       "title": "Worst of all",
+       "expl": "「何より悪いのは」。悪い点を並べたあと、一番悪い点を言うときの前置き。良い点なら Best of all。",
+       "pattern": "Worst of all, S V",
+       "example": "Worst of all, it started to rain."
+      },
+      {
+       "no": 45,
+       "title": "強調の do",
+       "expl": "it does reduce は「本当に下げる」と動詞を強調している。while（〜だけれども）の対比と組み合わせて「害はあるけど、一時的には確かに〜」。",
+       "pattern": "S does 動詞の原形 ＝ 本当に〜する",
+       "example": "I do appreciate your help."
+      }
+     ],
+     "len": 175
+    },
+    {
+     "body": "So, how can we break the cycle of procrastination?",
+     "gram": "So, <span class=\"sl\">/</span> how can we break the cycle of procrastination?",
+     "ja": "では、どうすれば先延ばしのサイクルを断ち切れるのだろう？",
+     "voc": [],
+     "notes": [],
+     "len": 50
+    }
+   ]
+  },
+  {
+   "t": 263,
+   "sents": [
+    {
+     "body": "Traditionally, people thought procrastinators needed to <span class=\"w\" data-m=\"養う・育てる\">cultivate</span> <span class=\"w\" data-m=\"自制心・規律\">discipline</span> and practice strict time management.",
+     "gram": "Traditionally, <span class=\"sl\">/</span> people <span class=\"g\">thought<sup>46</sup></span> <span class=\"b3\">［</span>procrastinators <span class=\"g\">needed<sup>46</sup></span> to cultivate discipline <span class=\"sl\">/</span> and practice strict time management<span class=\"b3\">］</span>.",
+     "ja": "従来は、先延ばしする人には、自制心を養い、厳しい時間管理を実践することが必要だと考えられていた。",
+     "voc": [
+      [
+       "cultivate",
+       "養う・育てる",
+       "ˈkʌltɪˌveɪt"
+      ],
+      [
+       "discipline",
+       "自制心・規律",
+       "ˈdɪsəplɪn"
+      ]
+     ],
+     "notes": [
+      {
+       "no": 46,
+       "title": "時制の一致",
+       "expl": "主節が過去形（thought）なので、名詞節の中も過去形（needed）にそろえる。訳は「〜が必要だと考えていた」でOK。",
+       "pattern": "S 過去形 (that) S 過去形",
+       "example": "I thought you were busy."
+      }
+     ],
+     "len": 113
+    },
+    {
+     "body": "But today, many researchers feel <span class=\"w\" data-m=\"正反対\">the exact opposite</span>.",
+     "gram": "But today, <span class=\"sl\">/</span> many researchers feel the exact opposite.",
+     "ja": "でも今では、多くの研究者がその正反対だと考えている。",
+     "voc": [
+      [
+       "the exact opposite",
+       "正反対",
+       "ði ɪɡˌzækt ˈɑːpəzɪt"
+      ]
+     ],
+     "notes": [],
+     "len": 52
+    },
+    {
+     "body": "Being too hard on yourself can <span class=\"w\" data-m=\"重ねる\">layer</span> additional bad emotions onto a task, making the threat even more <span class=\"w\" data-m=\"強烈な\">intense</span>.",
+     "gram": "<span class=\"g\">Being too hard on yourself<sup>47</sup></span> <span class=\"sl\">/</span> can layer additional bad emotions onto a task, <span class=\"sl\">/</span> <span class=\"g\">making the threat even more intense<sup>33</sup></span>.",
+     "ja": "自分に厳しくしすぎると、タスクにさらに嫌な感情が重なって、脅威がいっそう強くなってしまう。",
+     "voc": [
+      [
+       "layer",
+       "重ねる",
+       "ˈleɪər"
+      ],
+      [
+       "intense",
+       "強烈な",
+       "ɪnˈtɛns"
+      ]
+     ],
+     "notes": [
+      {
+       "no": 47,
+       "title": "動名詞の主語 ＋ be hard on",
+       "expl": "主語は Being too hard on yourself（自分に厳しくしすぎること）。be hard on A は「Aに厳しくする」。",
+       "pattern": "Being ... can 動詞",
+       "example": "Being late can hurt your reputation."
+      }
+     ],
+     "len": 110
+    },
+    {
+     "body": "To <span class=\"w\" data-m=\"（流れを）断ち切る\">short-circuit</span> this stress response, we need to <span class=\"w\" data-m=\"（問題に）向き合う・対処する\">address</span> and reduce these negative emotions.",
+     "gram": "<span class=\"g\">To short-circuit this stress response<sup>48</sup></span>, <span class=\"sl\">/</span> we need to address and reduce <span class=\"sl\">/</span> these negative emotions.",
+     "ja": "このストレス反応を断ち切るには、こうしたネガティブな感情に向き合い、減らす必要がある。",
+     "voc": [
+      [
+       "short-circuit",
+       "（流れを）断ち切る",
+       "ˌʃɔːrt ˈsɜːrkɪt"
+      ],
+      [
+       "address",
+       "（問題に）向き合う・対処する",
+       "əˈdrɛs"
+      ]
+     ],
+     "notes": [
+      {
+       "no": 48,
+       "title": "文頭の目的の不定詞",
+       "expl": "To do ..., S V で「〜するためには」。目的を先に示してから、何が必要かを言う。",
+       "pattern": "To do ..., S need to do",
+       "example": "To improve your English, you need to speak every day."
+      }
+     ],
+     "len": 93
+    },
+    {
+     "body": "Some simple strategies include breaking a task into smaller elements or <span class=\"w\" data-m=\"日記に書き出すこと\">journaling</span> about why it&#x27;s <span class=\"w\" data-m=\"ストレスを与える\">stressing you out</span> and addressing those <span class=\"w\" data-m=\"根本にある\">underlying</span> concerns.",
+     "gram": "Some simple strategies include <span class=\"sl\">/</span> <span class=\"g\">breaking<sup>49</sup></span> a task into smaller elements <span class=\"sl\">/</span> or <span class=\"g\">journaling<sup>49</sup></span> about <span class=\"b3\">［</span>why it&#x27;s stressing you out<span class=\"b3\">］</span> <span class=\"sl\">/</span> and <span class=\"g\">addressing<sup>49</sup></span> those underlying concerns.",
+     "ja": "簡単な方法としては、タスクを小さく分けることや、なぜストレスなのかを書き出して、その根本にある不安に向き合うことがある。",
+     "voc": [
+      [
+       "journaling",
+       "日記に書き出すこと",
+       "ˈdʒɜːrnəlɪŋ"
+      ],
+      [
+       "stressing you out",
+       "ストレスを与える",
+       "ˈstrɛsɪŋ ju ˈaʊt"
+      ],
+      [
+       "underlying",
+       "根本にある",
+       "ˌʌndərˈlaɪɪŋ"
+      ]
+     ],
+     "notes": [
+      {
+       "no": 49,
+       "title": "include ＋ 動名詞の並列",
+       "expl": "include の目的語が breaking ... / journaling ... and addressing ... と3つの動名詞で並んでいる。why it's stressing you out は名詞節。",
+       "pattern": "include -ing, -ing and -ing",
+       "example": "My job includes checking emails and meeting clients."
+      }
+     ],
+     "len": 157
+    },
+    {
+     "body": "Try removing nearby <span class=\"w\" data-m=\"気を散らすもの\">distractions</span> that make it easy to <span class=\"w\" data-m=\"衝動的に\">impulsively</span> procrastinate.",
+     "gram": "<span class=\"g\">Try removing<sup>50</sup></span> nearby <span class=\"ante\" data-a=\"a11\">distractions</span> <span class=\"sl\">/</span> <span class=\"b1 rel\" data-a=\"a11\"><span class=\"b1\">〈</span></span>that make it easy to impulsively procrastinate<span class=\"b1\">〉</span>.",
+     "ja": "つい衝動的に先延ばししてしまう原因になる、身近な気を散らすものを取り除いてみよう。",
+     "voc": [
+      [
+       "distractions",
+       "気を散らすもの",
+       "dɪˈstrækʃənz"
+      ],
+      [
+       "impulsively",
+       "衝動的に",
+       "ɪmˈpʌlsɪvli"
+      ]
+     ],
+     "notes": [
+      {
+       "no": 50,
+       "title": "try -ing と make it easy to do",
+       "expl": "try -ing は「試しに〜してみる」（try to do は「〜しようと努力する」）。make it easy to do の it は形式目的語。",
+       "pattern": "try -ing ＝ 試しに〜してみる",
+       "example": "Try turning it off and on again."
+      }
+     ],
+     "len": 80
+    },
+    {
+     "body": "And more than anything, it helps to cultivate an attitude of <span class=\"w\" data-m=\"自分への思いやり\">self-compassion</span>, forgiving yourself, and making a plan to do better next time.",
+     "gram": "And more than anything, <span class=\"sl\">/</span> <span class=\"g\">it helps to cultivate<sup>51</sup></span> an attitude of self-compassion, <span class=\"sl\">/</span> forgiving yourself, <span class=\"sl\">/</span> and making a plan to do better next time.",
+     "ja": "そして何より、自分を許し、次はもっとうまくやる計画を立てるという、自分への思いやりの姿勢を育てることが役に立つ。",
+     "voc": [
+      [
+       "self-compassion",
+       "自分への思いやり",
+       "ˌsɛlf kəmˈpæʃən"
+      ]
+     ],
+     "notes": [
+      {
+       "no": 51,
+       "title": "It helps to do",
+       "expl": "「〜すると役に立つ」。It は形式主語で to cultivate 以下が本当の主語。forgiving ... と making ... は self-compassion の具体的な中身。",
+       "pattern": "It helps to do ＝ 〜すると助けになる",
+       "example": "It helps to take notes during the lecture."
+      }
+     ],
+     "len": 139
+    },
+    {
+     "body": "Because a culture that <span class=\"w\" data-m=\"長引かせる・永続させる\">perpetuates</span> this cycle of stress and procrastination hurts all of us in the long term.",
+     "gram": "<span class=\"b2\">（</span><span class=\"g\">Because<sup>52</sup></span> <span class=\"ante\" data-a=\"a12\">a culture</span> <span class=\"b1 rel\" data-a=\"a12\"><span class=\"b1\">〈</span></span>that perpetuates this cycle of stress and procrastination<span class=\"b1\">〉</span> <span class=\"sl\">/</span> hurts all of us in the long term<span class=\"b2\">）</span>.",
+     "ja": "なぜなら、ストレスと先延ばしのこのサイクルを長引かせる文化は、長い目で見て私たち全員を傷つけるからだ。",
+     "voc": [
+      [
+       "perpetuates",
+       "長引かせる・永続させる",
+       "pərˈpɛtʃuˌeɪts"
+      ]
+     ],
+     "notes": [
+      {
+       "no": 52,
+       "title": "Because で始まる文",
+       "expl": "前の文に理由を付け足す話し言葉の言い方。主語は a culture〈that ...〉で、動詞は hurts。",
+       "pattern": "（前の文）. Because S V.",
+       "example": "Take a break. Because you’ve earned it."
+      }
+     ],
+     "len": 109
+    }
+   ]
+  }
+ ]
+}

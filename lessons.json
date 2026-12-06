@@ -1,5 +1,5 @@
 {
- "current": "is-it-normal-to-talk-to-yourself",
+ "current": "why-you-procrastinate-even-when-it-feels-bad",
  "lessons": [
   {
    "slug": "is-it-normal-to-talk-to-yourself",
@@ -10,6 +10,16 @@
    "added": "2026-12-06",
    "words": 42,
    "sents": 38
+  },
+  {
+   "slug": "why-you-procrastinate-even-when-it-feels-bad",
+   "title": "Why you procrastinate even when it feels bad",
+   "source": "TED-Ed",
+   "minutes": 5,
+   "id": "FWTNMzK9vG4",
+   "added": "2026-12-06",
+   "words": 65,
+   "sents": 43
   }
  ]
 }

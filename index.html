@@ -52,7 +52,7 @@ let data=null,removed=load(),lastRemoved=null,toastT=0,openRow=null;
 if(matchMedia('(hover:hover) and (pointer:fine)').matches)$('#hint').textContent='カーソルを合わせると右に削除ボタンが出ます';
 const fmtDate=d=>{const [y,m,day]=d.split('-');return `${y}/${+m}/${+day} 追加`;};
 function draw(){
-  const items=data.lessons.filter(s=>!removed.includes(s.slug)).sort((a,b)=>b.added.localeCompare(a.added));
+  const items=data.lessons.map((s,i)=>({...s,_i:i})).filter(s=>!removed.includes(s.slug)).sort((a,b)=>b.added.localeCompare(a.added)||b._i-a._i);
   $('#list').innerHTML=items.length?items.map(s=>`<li class="item" data-s="${esc(s.slug)}"><button class="del" tabindex="-1">削除</button><a class="row" href="lesson.html?l=${encodeURIComponent(s.slug)}"><div class="th" style="background-image:url('https://i.ytimg.com/vi/${encodeURIComponent(s.id)}/hqdefault.jpg')"></div><div class="tx"><b>${esc(s.title)}</b><small>${esc(s.source)} ・ 約${esc(s.minutes)}分</small><small>${esc(fmtDate(s.added))}</small></div><button class="trash" aria-label="削除">🗑</button></a></li>`).join('')
     :`<li class="empty">題材はありません。</li>`;
 }
