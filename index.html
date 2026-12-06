@@ -108,7 +108,7 @@ body{background:var(--bg);color:var(--ink);font:15px/1.6 "Noto Sans JP",system-u
 <script>
 {
 const $=s=>document.querySelector(s);
-let L=null,player=null,view='b',follow=true,followTimer=0,loopOn=false,starts=[],nowIdx=-1;
+let capOff=false,L=null,player=null,view='b',follow=true,followTimer=0,loopOn=false,starts=[],nowIdx=-1;
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const fmt=t=>`${String(Math.floor(t/60)).padStart(2,'0')}:${String(Math.floor(t%60)).padStart(2,'0')}`;
 
@@ -231,7 +231,7 @@ fetch('lesson.json?'+Date.now()).then(r=>r.json()).then(d=>{
   $('#prog').innerHTML=L.paras.map(p=>`<li data-t="${p.t}" title="${fmt(p.t)}"></li>`).join('');
   $('#prog').onclick=e=>{const li=e.target.closest('li');if(li)seek(+li.dataset.t);};
   render();setStageH();
-  const mk=()=>{player=new YT.Player('player',{videoId:L.id,playerVars:{playsinline:1,rel:0,modestbranding:1,cc_load_policy:0},events:{onReady:()=>setInterval(tick,250)}});};
+  const mk=()=>{player=new YT.Player('player',{videoId:L.id,playerVars:{playsinline:1,rel:0,modestbranding:1,cc_load_policy:0},events:{onReady:()=>setInterval(tick,250),onStateChange:e=>{if(e.data===1&&!capOff){try{player.unloadModule('captions');player.unloadModule('cc');}catch(_){}capOff=true;}}}});};
   if(window.YT&&YT.Player)mk();else window.onYouTubeIframeAPIReady=mk;
 }).catch(()=>{$('#text').innerHTML='<p class="err">教材データを読み込めませんでした。</p>';});
 }
