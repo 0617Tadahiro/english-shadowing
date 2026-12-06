@@ -77,14 +77,18 @@ body{background:var(--bg);color:var(--ink);font:15px/1.6 "Noto Sans JP",system-u
 .spd output{font:600 13px system-ui;font-variant-numeric:tabular-nums;width:48px;text-align:right}
 .err{padding:20px;color:var(--sub)}
 .wcount{color:var(--sub);font-size:12.5px;margin:14px 0 4px}
-.wlist{list-style:none;margin:0;padding:0}
-.wrow{padding:12px 4px;border-bottom:1px solid var(--line);cursor:pointer}
-.wrow:hover{background:var(--panel)}
-.wl{display:flex;flex-wrap:wrap;gap:4px 12px;align-items:baseline}
-.wv{font:600 18px Literata,Georgia,serif;color:var(--voc)}
-.wm{font-size:14px}
-.wctx{margin:4px 0 0;font:15px/1.55 Literata,Georgia,serif;color:var(--sub)}
-.wctx mark{background:none;color:var(--ink);border-bottom:1.5px solid var(--acc)}
+.wcard{padding:14px 2px;border-bottom:1px solid var(--line);cursor:pointer}
+.wcard:hover{background:var(--panel)}
+.wcard .en{padding-top:0;margin-bottom:6px}
+.u{border-bottom:1.5px solid var(--acc);color:var(--accink)}
+sup.cn{color:var(--acc);font-size:11px;margin-left:1px}
+.wt{width:100%;border-collapse:collapse;font-size:13.5px}
+.wt td{padding:7px 4px;border-top:1px solid var(--line);vertical-align:top}
+.wt td.cn{color:var(--acc);width:20px}
+.wt .wv{width:46%}
+.wt .wv b{display:block;font:600 15.5px Literata,Georgia,serif;color:var(--voc)}
+.ipa{font:12.5px "Noto Sans",system-ui,sans-serif;color:var(--sub)}
+.wt .wm{line-height:1.5}
 @media(max-width:959px){.spd{display:none!important}.stage{padding-bottom:8px}.ctl{margin-top:8px;flex-wrap:nowrap}.ctl button{flex:1}.ctl .grp{flex:2;display:flex}.ctl .grp button{flex:1}.meta{margin-bottom:6px}.ttl{font-size:18px}}
 .tabs button{white-space:nowrap;flex:none}
 @media(max-width:600px){.tabs{flex-wrap:wrap}.legend{flex-basis:100%;margin-left:4px}.ctl{gap:4px}.ctl button{height:30px;padding:0 10px;font-size:12px}.spd .lbl{display:none}.spd{flex-basis:100%;max-width:none}.en{font-size:17px}}
@@ -148,11 +152,11 @@ function render(){
 }
 function renderWords(T){
   T.className='wview';$('#reader').classList.remove('gview');
-  let k=0;const rows=[];
-  L.paras.forEach(p=>p.sents.forEach(s=>{const i=k++;s.voc.forEach(([w,m])=>rows.push({w,m,i,en:s.body}));}));
-  T.innerHTML=`<p class="wcount">${rows.length}語 ・ タップするとその文から再生</p><ol class="wlist">`+rows.map(r=>{
-    const ctx=r.en.replace(/<span class="w" data-m="[^"]*">(.*?)<\/span>/g,(m,x)=>x===esc(r.w)?`<mark>${x}</mark>`:x);
-    return `<li class="wrow" data-i="${r.i}"><div class="wl"><span class="wv">${esc(r.w)}</span><span class="wm">${esc(r.m)}</span></div><p class="wctx">${ctx}</p></li>`;}).join('')+'</ol>';
+  const C='①②③④⑤⑥⑦⑧⑨';let k=0,n=0;const cards=[];
+  L.paras.forEach(p=>p.sents.forEach(s=>{const i=k++;if(!s.voc.length)return;n+=s.voc.length;
+    let j=0;const en=s.body.replace(/<span class="w" data-m="[^"]*">(.*?)<\/span>/g,(m,x)=>`<span class="u">${x}</span><sup class="cn">${C[j++]||''}</sup>`);
+    cards.push(`<div class="wcard" data-i="${i}"><p class="en">${en}</p><table class="wt">${s.voc.map(([w,m,ipa],q)=>`<tr><td class="cn">${C[q]||''}</td><td class="wv"><b>${esc(w)}</b>${ipa?`<span class="ipa">/${esc(ipa)}/</span>`:''}</td><td class="wm">${esc(m)}</td></tr>`).join('')}</table></div>`);}));
+  T.innerHTML=`<p class="wcount">${cards.length}文・${n}語 ・ タップするとその文から再生</p>`+cards.join('');
 }
 function layoutNotes(){return;
   if(view!=='b'||innerWidth<1180)return;
@@ -220,7 +224,7 @@ $('#follow').onclick=()=>{follow=true;$('#follow').hidden=true;if(nowIdx>=0)mark
 ['wheel','touchmove'].forEach(ev=>addEventListener(ev,()=>{if(player&&player.getPlayerState&&player.getPlayerState()===1)pauseFollow();},{passive:true}));
 $('#text').addEventListener('click',e=>{
   if(e.target.closest('.note'))return;
-  const wr=e.target.closest('.wrow');if(wr){const i=+wr.dataset.i;seek(starts[i].t);nowIdx=i;return;}
+  const wr=e.target.closest('.wcard');if(wr){const i=+wr.dataset.i;seek(starts[i].t);nowIdx=i;return;}
   const ts=e.target.closest('.ts');if(ts){seek(+ts.dataset.t);return;}
   const s=e.target.closest('.sent');if(s){const i=+s.dataset.i;seek(starts[i].t);nowIdx=i;follow=true;$('#follow').hidden=true;mark(i);}
 });
