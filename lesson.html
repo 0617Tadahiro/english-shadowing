@@ -129,7 +129,6 @@ sup.cn{color:var(--acc);font-size:11px;margin-left:1px}
       <span class="legend"><b class="b3">［ ］</b>名詞節 <b class="b1">〈 〉</b>関係詞節 <b class="b2">（ ）</b>副詞節 <b class="sl">/</b>意味の塊</span>
     </div>
     <div id="text"></div>
-    <div class="donebox" id="donebox"><button id="doneBtn">✓ この題材を完了にする</button><p>完了にすると一覧に「完了」と表示されます。あとから何度でも復習できます。</p></div>
   </main>
 </div>
 <button class="follow" id="follow" hidden>現在位置に戻る</button>
@@ -263,15 +262,9 @@ let rz;addEventListener('resize',()=>{clearTimeout(rz);rz=setTimeout(()=>{setSta
 document.fonts&&document.fonts.ready.then(()=>view==='g'&&drawArrows());
 
 const SLUG=new URLSearchParams(location.search).get('l');
-const ST=()=>{try{return JSON.parse(localStorage.getItem('status')||'{}')}catch(_){return{}}};
-const saveST=o=>{try{localStorage.setItem('status',JSON.stringify(o))}catch(_){}};
-const today=()=>{const d=new Date();return `${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,'0')}-${String(d.getDate()).padStart(2,'0')}`};
-const setDoneUI=()=>{const st=ST()[SLUG];const b=$('#doneBtn');if(st&&st.done){b.textContent='✓ 完了済み（'+st.done.slice(5).replace('-','/')+'）・取り消す';b.classList.add('on');}else{b.textContent='✓ この題材を完了にする';b.classList.remove('on');}};
-$('#doneBtn').onclick=()=>{const o=ST();o[SLUG]=o[SLUG]||{};if(o[SLUG].done)delete o[SLUG].done;else o[SLUG].done=today();saveST(o);setDoneUI();};
 if(!SLUG){location.replace('./');}
 fetch('lessons/'+SLUG+'.json?'+Date.now()).then(r=>r.json()).then(d=>{
   L=d;computeStarts();
-  {const o=ST();o[SLUG]=o[SLUG]||{};if(!o[SLUG].started)o[SLUG].started=today();saveST(o);setDoneUI();}
   try{view=localStorage.getItem('view')||'b'}catch(_){}
   document.querySelectorAll('.tabs button').forEach(x=>x.setAttribute('aria-selected',x.dataset.v===view));
   document.title=L.title+' | Shadowing Room';

@@ -8,32 +8,28 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Literata:opsz,wght@7..72,400;7..72,600&family=Noto+Sans+JP:wght@400;700&display=swap" rel="stylesheet">
 <style>
-:root{color-scheme:light dark;--bg:light-dark(#ffffff,#12151b);--ink:light-dark(#18202e,#e8ebf0);--sub:light-dark(#5b6472,#9aa3b2);--line:light-dark(#e6e8ec,#2a303a);--panel:light-dark(#f6f7f9,#1a1f27);--acc:#d97706;--accink:light-dark(#92400e,#fbbf24);--nowbg:light-dark(#fff3dc,#3a2a10);--newbg:light-dark(#e8f0ff,#1c2a4a);--newink:light-dark(#1e40af,#9db8ff)}
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#12151b);--ink:light-dark(#18202e,#e8ebf0);--sub:light-dark(#5b6472,#9aa3b2);--line:light-dark(#e6e8ec,#2a303a);--panel:light-dark(#f6f7f9,#1a1f27);--red:#dc2626}
 *{box-sizing:border-box;min-width:0}
 html,body{margin:0}
-body{background:var(--bg);color:var(--ink);font:15px/1.55 "Noto Sans JP",system-ui,sans-serif}
-.wrap{max-width:760px;margin:0 auto;padding:max(18px,env(safe-area-inset-top,0px)) max(16px,env(safe-area-inset-right,0px)) 48px max(16px,env(safe-area-inset-left,0px))}
+body{background:var(--bg);color:var(--ink);font:15px/1.55 "Noto Sans JP",system-ui,sans-serif;overflow-x:clip}
+.wrap{max-width:760px;margin:0 auto;padding:max(18px,env(safe-area-inset-top,0px)) max(16px,env(safe-area-inset-right,0px)) 80px max(16px,env(safe-area-inset-left,0px))}
 .app{font:700 12px system-ui;color:var(--sub);letter-spacing:.02em}
-h1{font:600 clamp(26px,4vw,34px)/1.15 Literata,Georgia,serif;margin:2px 0 16px;letter-spacing:-.01em}
-.pin{display:block;text-decoration:none;color:inherit;border:1px solid var(--line);border-radius:16px;overflow:hidden;margin-bottom:18px}
-.pin .th{aspect-ratio:16/9;background:#000 center/cover}
-.pin .in{padding:12px 14px 14px}
-.pin b{display:block;font:600 19px/1.25 Literata,Georgia,serif;margin:4px 0 2px}
-.pin small{font-size:12.5px;color:var(--sub)}
-@media(min-width:700px){.pin{display:grid;grid-template-columns:52% 1fr}.pin .th{aspect-ratio:auto;min-height:190px}.pin .in{display:flex;flex-direction:column;justify-content:center;padding:18px}}
-.bd{display:inline-block;font-size:11px;font-weight:700;padding:1px 8px;border-radius:9px;background:var(--panel);color:var(--sub)}
-.bd.cur{background:var(--nowbg);color:var(--accink)}
-.bd.new{background:var(--newbg);color:var(--newink)}
-.bd.prog{background:var(--nowbg);color:var(--accink)}
-.chips{display:flex;gap:6px;overflow-x:auto;padding-bottom:10px;margin:0 -16px;padding-left:16px;padding-right:16px;scrollbar-width:none}
-.chips button{font:inherit;font-size:13px;padding:6px 14px;border-radius:16px;border:1px solid var(--line);background:var(--bg);color:var(--ink);white-space:nowrap;cursor:pointer}
-.chips button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+h1{font:600 clamp(26px,4vw,34px)/1.15 Literata,Georgia,serif;margin:2px 0 6px;letter-spacing:-.01em}
+.hint{font-size:12px;color:var(--sub);margin:0 0 10px}
 .list{list-style:none;margin:0;padding:0}
-.row{display:flex;gap:12px;align-items:center;padding:11px 0;border-top:1px solid var(--line);text-decoration:none;color:inherit}
-.row .th{width:112px;aspect-ratio:16/9;border-radius:8px;flex:none;background:#000 center/cover}
-.row b{display:block;font:600 15.5px/1.3 Literata,Georgia,serif;margin:3px 0 1px}
-.row small{font-size:12px;color:var(--sub)}
+.item{position:relative;overflow:hidden;border-top:1px solid var(--line)}
+.del{position:absolute;top:0;right:0;bottom:0;width:88px;border:0;background:var(--red);color:#fff;font:inherit;font-weight:700;font-size:14px;cursor:pointer}
+.row{position:relative;z-index:1;display:flex;gap:12px;align-items:center;padding:12px 0;background:var(--bg);text-decoration:none;color:inherit;transition:transform .2s ease;touch-action:pan-y}
+.row.drag{transition:none}
+.row .th{width:120px;aspect-ratio:16/9;border-radius:8px;flex:none;background:#000 center/cover}
+.row .tx{flex:1}
+.row b{display:block;font:600 16px/1.3 Literata,Georgia,serif;margin-bottom:2px}
+.row small{display:block;font-size:12px;color:var(--sub)}
+.trash{display:none;flex:none;width:36px;height:36px;border-radius:18px;border:1px solid var(--line);background:var(--bg);color:var(--sub);cursor:pointer;font-size:15px}
+@media(hover:hover) and (pointer:fine){.trash{display:block;opacity:0;transition:opacity .15s}.item:hover .trash,.trash:focus-visible{opacity:1}.trash:hover{color:var(--red);border-color:var(--red)}}
 .empty{color:var(--sub);font-size:13px;padding:18px 0;border-top:1px solid var(--line)}
+.toast{position:fixed;left:50%;bottom:max(20px,env(safe-area-inset-bottom,0px));transform:translateX(-50%);display:flex;gap:14px;align-items:center;background:var(--ink);color:var(--bg);padding:10px 12px 10px 18px;border-radius:24px;font-size:14px;box-shadow:0 4px 14px rgba(0,0,0,.2);z-index:9;white-space:nowrap}
+.toast button{font:inherit;font-weight:700;border:0;background:none;color:#fbbf24;cursor:pointer;padding:4px 6px}
 .err{color:var(--sub);padding:20px 0}
 </style>
 </head>
@@ -41,35 +37,52 @@ h1{font:600 clamp(26px,4vw,34px)/1.15 Literata,Georgia,serif;margin:2px 0 16px;l
 <div class="wrap">
   <div class="app">SHADOWING ROOM</div>
   <h1>題材を選ぶ</h1>
-  <div id="pin"></div>
-  <div class="chips" id="chips">
-    <button data-f="all" aria-pressed="true">すべて</button><button data-f="new">新着</button><button data-f="prog">進行中</button><button data-f="done">完了</button><button data-f="TED-Ed">TED-Ed</button><button data-f="TED">TED</button>
-  </div>
+  <p class="hint" id="hint">左にスワイプすると削除できます</p>
   <ul class="list" id="list"></ul>
 </div>
+<div class="toast" id="toast" hidden><span>削除しました</span><button id="undo">元に戻す</button></div>
 <script>
 {
 const $=s=>document.querySelector(s);
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-let ST={};try{ST=JSON.parse(localStorage.getItem('status')||'{}')}catch(_){}
-let data=null,filter='all';
-const state=s=>{const o=ST[s.slug]||{};return o.done?'done':o.started?'prog':'new';};
-const badge=s=>{const st=state(s),o=ST[s.slug]||{};
-  if(st==='done')return `<span class="bd">完了 ・ ${esc(o.done.slice(5).replace('-','/'))}</span>`;
-  if(st==='prog')return `<span class="bd prog">進行中</span>`;return `<span class="bd new">新着</span>`;};
-const thumb=s=>`style="background-image:url('https://i.ytimg.com/vi/${encodeURIComponent(s.id)}/hqdefault.jpg')"`;
-const meta=s=>`${esc(s.source)} ・ 約${esc(s.minutes)}分 ・ 単語${esc(s.words)}`;
+const load=()=>{try{return JSON.parse(localStorage.getItem('removed')||'[]')}catch(_){return[]}};
+const save=a=>{try{localStorage.setItem('removed',JSON.stringify(a))}catch(_){}};
+let data=null,removed=load(),lastRemoved=null,toastT=0,openRow=null;
+if(matchMedia('(hover:hover) and (pointer:fine)').matches)$('#hint').textContent='カーソルを合わせると右に削除ボタンが出ます';
+const fmtDate=d=>{const [y,m,day]=d.split('-');return `${y}/${+m}/${+day} 追加`;};
 function draw(){
-  const cur=data.lessons.find(s=>s.slug===data.current);
-  $('#pin').innerHTML=cur?`<a class="pin" href="lesson.html?l=${encodeURIComponent(cur.slug)}"><div class="th" ${thumb(cur)}></div><div class="in"><span class="bd cur">今週の1本</span> ${state(cur)==='done'?badge(cur):''}<b>${esc(cur.title)}</b><small>${meta(cur)}</small></div></a>`:'';
-  const items=data.lessons.filter(s=>s.slug!==data.current).sort((a,b)=>b.added.localeCompare(a.added)).filter(s=>
-    filter==='all'||filter===state(s)||filter===s.source);
-  $('#list').innerHTML=items.length?items.map(s=>`<li><a class="row" href="lesson.html?l=${encodeURIComponent(s.slug)}"><div class="th" ${thumb(s)}></div><div>${badge(s)}<b>${esc(s.title)}</b><small>${meta(s)}</small></div></a></li>`).join('')
-    :`<li class="empty">${data.lessons.length>1?'この条件の題材はありません。':'ここに過去の題材や新しい題材が並びます。'}</li>`;
+  const items=data.lessons.filter(s=>!removed.includes(s.slug)).sort((a,b)=>b.added.localeCompare(a.added));
+  $('#list').innerHTML=items.length?items.map(s=>`<li class="item" data-s="${esc(s.slug)}"><button class="del" tabindex="-1">削除</button><a class="row" href="lesson.html?l=${encodeURIComponent(s.slug)}"><div class="th" style="background-image:url('https://i.ytimg.com/vi/${encodeURIComponent(s.id)}/hqdefault.jpg')"></div><div class="tx"><b>${esc(s.title)}</b><small>${esc(s.source)} ・ 約${esc(s.minutes)}分</small><small>${esc(fmtDate(s.added))}</small></div><button class="trash" aria-label="削除">🗑</button></a></li>`).join('')
+    :`<li class="empty">題材はありません。</li>`;
 }
-$('#chips').onclick=e=>{const b=e.target.closest('button');if(!b)return;filter=b.dataset.f;$('#chips').querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed',x===b));draw();};
+function remove(slug){
+  removed.push(slug);save(removed);lastRemoved=slug;openRow=null;draw();
+  $('#toast').hidden=false;clearTimeout(toastT);toastT=setTimeout(()=>$('#toast').hidden=true,5000);
+}
+$('#undo').onclick=()=>{if(!lastRemoved)return;removed=removed.filter(x=>x!==lastRemoved);save(removed);lastRemoved=null;$('#toast').hidden=true;draw();};
+const close=()=>{if(openRow){openRow.style.transform='';openRow=null;}};
+$('#list').addEventListener('click',e=>{
+  const it=e.target.closest('.item');if(!it)return;
+  if(e.target.closest('.del')||e.target.closest('.trash')){e.preventDefault();remove(it.dataset.s);return;}
+  const row=e.target.closest('.row');
+  if(row&&openRow){e.preventDefault();close();}
+});
+let sx=0,sy=0,dx=0,dragging=null,horiz=null;
+$('#list').addEventListener('touchstart',e=>{const row=e.target.closest('.row');if(!row)return;if(openRow&&openRow!==row)close();dragging=row;sx=e.touches[0].clientX;sy=e.touches[0].clientY;dx=0;horiz=null;},{passive:true});
+$('#list').addEventListener('touchmove',e=>{
+  if(!dragging)return;const x=e.touches[0].clientX-sx,y=e.touches[0].clientY-sy;
+  if(horiz===null&&(Math.abs(x)>8||Math.abs(y)>8))horiz=Math.abs(x)>Math.abs(y);
+  if(!horiz)return;e.preventDefault();
+  const base=openRow===dragging?-88:0;dx=Math.min(0,Math.max(-120,base+x));
+  dragging.classList.add('drag');dragging.style.transform=`translateX(${dx}px)`;
+},{passive:false});
+$('#list').addEventListener('touchend',()=>{
+  if(!dragging)return;dragging.classList.remove('drag');
+  if(horiz){if(dx<-44){dragging.style.transform='translateX(-88px)';openRow=dragging;}else{dragging.style.transform='';if(openRow===dragging)openRow=null;}}
+  dragging=null;
+});
+document.addEventListener('touchstart',e=>{if(openRow&&!e.target.closest('.item'))close();},{passive:true});
 fetch('lessons.json?'+Date.now()).then(r=>r.json()).then(d=>{data=d;draw();}).catch(()=>{$('#list').innerHTML='<li class="err">題材の一覧を読み込めませんでした。</li>';});
-addEventListener('pageshow',()=>{try{ST=JSON.parse(localStorage.getItem('status')||'{}')}catch(_){};data&&draw();});
 }
 </script>
 </body>
