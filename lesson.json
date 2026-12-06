@@ -1,0 +1,782 @@
+{
+ "id": "iNyUmbmQQZg",
+ "title": "Is it normal to talk to yourself?",
+ "source": "TED-Ed",
+ "duration": 299,
+ "ted": "https://www.ted.com/talks/ted_ed_is_it_normal_to_talk_to_yourself",
+ "paras": [
+  {
+   "t": 7,
+   "sents": [
+    {
+     "body": "As your morning alarm <span class=\"w\" data-m=\"（音が）けたたましく鳴る\">blares</span>, you <span class=\"w\" data-m=\"つぶやく\">mutter</span> to yourself, “Why did I set it so early?”",
+     "gram": "<span class=\"b2\">（</span><span class=\"g\">As<sup>1</sup></span> your morning alarm blares,<span class=\"b2\">）</span> <span class=\"sl\">/</span> you mutter to yourself, <span class=\"sl\">/</span> “Why did I set it so early?”",
+     "ja": "朝の目覚ましがけたたましく鳴り、あなたは「なんでこんなに早くセットしたんだろう」とつぶやく。",
+     "voc": [
+      [
+       "blares",
+       "（音が）けたたましく鳴る"
+      ],
+      [
+       "mutter",
+       "つぶやく"
+      ]
+     ],
+     "notes": [
+      {
+       "no": 1,
+       "title": "As S V, S V（「〜するとき」のas）",
+       "expl": "asは意味が多いけど、ここは「〜するとき・〜すると同時に」。2つの動作がほぼ同時に起きている場面で使う。whenより「同時進行」の感じが強い。",
+       "pattern": "As S V, S V ＝ SがVするとき（と同時に）",
+       "example": "As I walked into the lobby, I noticed a long check-in line."
+      }
+     ],
+     "len": 82
+    },
+    {
+     "body": "While brushing your teeth, you think, “I need a haircut... unless?”",
+     "gram": "<span class=\"g\">While brushing<sup>2</sup></span> your teeth, <span class=\"sl\">/</span> you think, <span class=\"sl\">/</span> “I need a haircut... unless?”",
+     "ja": "歯を磨きながら「髪切らなきゃ…いや、待てよ？」と考える。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 2,
+       "title": "While + -ing ／ 分詞構文",
+       "expl": "While brushing は While you are brushing の主語とbe動詞を省いた形。Rushing out… は接続詞ごと省いた分詞構文で「急いで出ながら」。主語はどちらも後ろの文の主語（you）と同じ。",
+       "pattern": "While + -ing ／ -ing…, S V ＝ 〜しながら、〜していると",
+       "example": "While waiting for the train, I listen to podcasts."
+      }
+     ],
+     "len": 67
+    },
+    {
+     "body": "Rushing out the front door, you reach for your keys and realize they’re not there.",
+     "gram": "<span class=\"g\">Rushing<sup>2</sup></span> out the front door, <span class=\"sl\">/</span> you reach for your keys <span class=\"sl\">/</span> and realize <span class=\"sl\">/</span> <span class=\"b3\">［</span>they’re not there<span class=\"b3\">］</span>.",
+     "ja": "玄関から急いで飛び出し、鍵を取ろうとして、ないことに気づく。",
+     "voc": [],
+     "notes": [],
+     "len": 82
+    },
+    {
+     "body": "Frustrated you shout, “I can’t do anything right!” just in time to notice your neighbor.",
+     "gram": "<span class=\"g\">Frustrated<sup>3</sup></span> <span class=\"sl\">/</span> you shout, <span class=\"sl\">/</span> “I can’t do anything right!” <span class=\"sl\">/</span> <span class=\"g\">just in time to notice<sup>3</sup></span> your neighbor.",
+     "ja": "イライラして「何ひとつまともにできない！」と叫んだところで、ちょうど近所の人がいることに気づく。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 3,
+       "title": "過去分詞の分詞構文 ＋ just in time to do",
+       "expl": "Frustrated は (Being) frustrated の省略で「イライラして」という状態。just in time to do は「ちょうど〜するタイミングで」。ここでは「叫んだ瞬間に隣人に気づく」という皮肉なオチ。",
+       "pattern": "過去分詞, S V ＝ 〜の状態で ／ just in time to do ＝ ちょうど〜に間に合って",
+       "example": "Tired, I went straight to bed. ／ I arrived just in time to catch the last train."
+      }
+     ],
+     "len": 88
+    }
+   ]
+  },
+  {
+   "t": 30,
+   "sents": [
+    {
+     "body": "Being caught talking to yourself can feel embarrassing, and some people even <span class=\"w\" data-m=\"偏見の目で見る・汚名を着せる\">stigmatize</span> this behavior as a sign of mental <span class=\"w\" data-m=\"不安定さ\">instability</span>.",
+     "gram": "<span class=\"g\">Being caught talking to yourself<sup>4</sup></span> <span class=\"sl\">/</span> can feel embarrassing, <span class=\"sl\">/</span> and some people even <span class=\"g\">stigmatize<sup>5</sup></span> this behavior <span class=\"sl\">/</span> <span class=\"g\">as<sup>5</sup></span> a sign of mental instability.",
+     "ja": "独り言を聞かれると恥ずかしく感じるものだし、それを精神的に不安定な証拠だと偏見の目で見る人さえいる。",
+     "voc": [
+      [
+       "stigmatize",
+       "偏見の目で見る・汚名を着せる"
+      ],
+      [
+       "instability",
+       "不安定さ"
+      ]
+     ],
+     "notes": [
+      {
+       "no": 4,
+       "title": "動名詞が主語 ＋ catch O doing",
+       "expl": "主語は Being caught talking to yourself（独り言を言っているところを見られること）。catch O doing「Oが〜しているところを見つける」を受け身にした being caught doing が動名詞になっている。",
+       "pattern": "catch O doing ＝ Oが〜しているところを見つける",
+       "example": "My boss caught me checking my phone."
+      },
+      {
+       "no": 5,
+       "title": "A as B 型の動詞（stigmatize ／ define）",
+       "expl": "「AをBとみなす・定義する」型。regard A as B、see A as B、describe A as B も同じ形。asの後ろがAの中身・評価になる。",
+       "pattern": "V A as B ＝ AをBとして〜する",
+       "example": "We define success as repeat bookings."
+      }
+     ],
+     "len": 134
+    },
+    {
+     "body": "But decades of psychology research show that talking to yourself is completely normal.",
+     "gram": "But decades of psychology research <span class=\"g\">show<sup>6</sup></span> <span class=\"sl\">/</span> <span class=\"b3\">［</span><span class=\"g\">that talking to yourself<sup>6</sup></span> is completely normal<span class=\"b3\">］</span>.",
+     "ja": "しかし数十年にわたる心理学研究によれば、独り言はまったく普通のことだ。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 6,
+       "title": "show that S V ＋ 動名詞の主語",
+       "expl": "show that S V で「〜ということを示す」。that節の中の主語は talking to yourself（動名詞のかたまり）で、is がその動詞。",
+       "pattern": "S show that S V ＝ Sは〜ということを示す",
+       "example": "Studies show that sleeping well improves memory."
+      }
+     ],
+     "len": 86
+    },
+    {
+     "body": "In fact, most, if not all, of us <span class=\"w\" data-m=\"〜を行う・〜に関わる\">engage in</span> some form of self-talk every single day.",
+     "gram": "In fact, <span class=\"sl\">/</span> most, <span class=\"g\">if not all<sup>7</sup></span>, of us <span class=\"sl\">/</span> engage in some form of self-talk <span class=\"sl\">/</span> every single day.",
+     "ja": "実際、全員とは言わないまでもほとんどの人が、毎日何らかの形で自分に話しかけている。",
+     "voc": [
+      [
+       "engage in",
+       "〜を行う・〜に関わる"
+      ]
+     ],
+     "notes": [
+      {
+       "no": 7,
+       "title": "if not 〜 の挿入",
+       "expl": "「全員とは言わないまでも、ほとんどの人が」。if not を挟むことで「もしかすると全員かも」というニュアンスを足している。カンマで挟んで挿入するのが基本。",
+       "pattern": "A, if not B ＝ Bとは言わないまでもA（Bの可能性も含む）",
+       "example": "Many, if not most, guests booked through the website."
+      }
+     ],
+     "len": 83
+    },
+    {
+     "body": "So why do we talk to ourselves? And does what we say matter?",
+     "gram": "So why do we talk to ourselves? <span class=\"sl\">/</span> And does <span class=\"b3\">［</span><span class=\"g\">what we say<sup>8</sup></span><span class=\"b3\">］</span> matter?",
+     "ja": "では、なぜ私たちは自分に話しかけるのか。そして、何を言うかは重要なのだろうか。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 8,
+       "title": "名詞節 what S V が主語",
+       "expl": "what we say（私たちが言うこと）が1つの名詞のかたまりとして主語になっている。matterは動詞で「重要である」。does … matter? で「重要なのか？」。",
+       "pattern": "What S V + V ＝ SがVすることは〜",
+       "example": "What you say in an interview really matters."
+      }
+     ],
+     "len": 60
+    }
+   ]
+  },
+  {
+   "t": 58,
+   "sents": [
+    {
+     "body": "Self-talk refers to the <span class=\"w\" data-m=\"語り・ナレーション\">narration</span> inside your head, sometimes called <span class=\"w\" data-m=\"内言（心の中の言葉）\">inner speech</span>.",
+     "gram": "Self-talk refers to the narration inside your head, <span class=\"sl\">/</span> <span class=\"g\">sometimes called<sup>9</sup></span> inner speech.",
+     "ja": "セルフトークとは頭の中のナレーションのことで、「内言」と呼ばれることもある。",
+     "voc": [
+      [
+       "narration",
+       "語り・ナレーション"
+      ],
+      [
+       "inner speech",
+       "内言（心の中の言葉）"
+      ]
+     ],
+     "notes": [
+      {
+       "no": 9,
+       "title": "過去分詞の後置修飾",
+       "expl": "過去分詞のかたまりが後ろから名詞を説明している。which is (sometimes) called… や that are directed… を省いた形と考えると分かりやすい。",
+       "pattern": "名詞 + 過去分詞… ＝ 〜された（名詞）",
+       "example": "I read a report written by our team."
+      }
+     ],
+     "len": 82
+    },
+    {
+     "body": "It differs from <span class=\"w\" data-m=\"心の中のイメージ\">mental imagery</span> or recalling <span class=\"w\" data-m=\"事実やデータ\">facts and figures</span>.",
+     "gram": "It differs from mental imagery <span class=\"sl\">/</span> or recalling facts and figures.",
+     "ja": "それは心の中のイメージや、事実・数字を思い出すこととは異なる。",
+     "voc": [
+      [
+       "mental imagery",
+       "心の中のイメージ"
+      ],
+      [
+       "facts and figures",
+       "事実やデータ"
+      ]
+     ],
+     "notes": [],
+     "len": 62
+    },
+    {
+     "body": "Specifically, psychologists define self-talk as <span class=\"w\" data-m=\"言葉にされた\">verbalized</span> thoughts directed toward yourself or some <span class=\"w\" data-m=\"側面\">facet</span> of your life.",
+     "gram": "Specifically, <span class=\"sl\">/</span> psychologists <span class=\"g\">define<sup>5</sup></span> self-talk <span class=\"sl\">/</span> <span class=\"g\">as<sup>5</sup></span> verbalized thoughts <span class=\"sl\">/</span> <span class=\"g\">directed toward<sup>9</sup></span> yourself <span class=\"sl\">/</span> or some facet of your life.",
+     "ja": "具体的には、心理学者はセルフトークを「自分自身、または自分の生活のある側面に向けて言葉にされた思考」と定義している。",
+     "voc": [
+      [
+       "verbalized",
+       "言葉にされた"
+      ],
+      [
+       "facet",
+       "側面"
+      ]
+     ],
+     "notes": [],
+     "len": 120
+    },
+    {
+     "body": "This includes personal conversations like “I need to work on my <span class=\"w\" data-m=\"（バスケの）フリースロー\">free throw</span>.”",
+     "gram": "This includes personal conversations <span class=\"sl\">/</span> like “I need to work on my free throw.”",
+     "ja": "これには「フリースローを練習しなきゃ」といった自分との対話が含まれる。",
+     "voc": [
+      [
+       "free throw",
+       "（バスケの）フリースロー"
+      ]
+     ],
+     "notes": [],
+     "len": 76
+    },
+    {
+     "body": "But it also includes <span class=\"w\" data-m=\"ふと浮かぶ考え・振り返り\">reflections</span> you have throughout the day, like “The gym is crowded tonight. I’ll come back tomorrow.”",
+     "gram": "But it also includes <span class=\"ante\" data-a=\"a1\">reflections</span> <span class=\"b1 rel\" data-a=\"a1\"><span class=\"b1\">〈</span></span><span class=\"g\">you have<sup>10</sup></span> throughout the day<span class=\"b1\">〉</span>, <span class=\"sl\">/</span> like “The gym is crowded tonight. <span class=\"sl\">/</span> I’ll come back tomorrow.”",
+     "ja": "さらに「今夜はジムが混んでる。明日また来よう」のような、1日の中でふと浮かぶ振り返りも含まれる。",
+     "voc": [
+      [
+       "reflections",
+       "ふと浮かぶ考え・振り返り"
+      ]
+     ],
+     "notes": [
+      {
+       "no": 10,
+       "title": "目的格の関係代名詞の省略",
+       "expl": "reflections (that) you have… の that が省略されている。名詞のすぐ後ろに「主語＋動詞」が続いたら、関係代名詞の省略を疑う。会話でも頻出。",
+       "pattern": "名詞 + S V ＝ SがVする（名詞）",
+       "example": "The hotel I stayed at last week was great."
+      }
+     ],
+     "len": 121
+    },
+    {
+     "body": "And while most self-talk in adults tends to be silent, speaking to yourself out loud also <span class=\"w\" data-m=\"〜に分類される\">falls into</span> this category.",
+     "gram": "And <span class=\"b2\">（</span><span class=\"g\">while<sup>11</sup></span> most self-talk in adults <span class=\"sl\">/</span> tends to be silent,<span class=\"b2\">）</span> <span class=\"sl\">/</span> speaking to yourself out loud <span class=\"sl\">/</span> also falls into this category.",
+     "ja": "大人のセルフトークの多くは声に出さないものだが、声に出して自分に話しかけることもこれに含まれる。",
+     "voc": [
+      [
+       "falls into",
+       "〜に分類される"
+      ]
+     ],
+     "notes": [
+      {
+       "no": 11,
+       "title": "対比の while",
+       "expl": "ここのwhileは「〜している間」ではなく「〜である一方で」。前半と後半を対比させる。後半の主語は speaking to yourself out loud（動名詞のかたまり）。",
+       "pattern": "While S V, S V ＝ 〜である一方で",
+       "example": "While the room was small, the service was excellent."
+      }
+     ],
+     "len": 115
+    }
+   ]
+  },
+  {
+   "t": 95,
+   "sents": [
+    {
+     "body": "In fact, psychologists believe our first experiences with self-talk are mostly <span class=\"w\" data-m=\"声に出す\">vocal</span>, as children often speak to themselves out loud as they play.",
+     "gram": "In fact, <span class=\"sl\">/</span> psychologists believe <span class=\"sl\">/</span> <span class=\"b3\">［</span>our first experiences with self-talk <span class=\"sl\">/</span> are mostly vocal<span class=\"b3\">］</span>, <span class=\"sl\">/</span> <span class=\"b2\">（</span><span class=\"g\">as<sup>12</sup></span> children often speak to themselves out loud <span class=\"sl\">/</span> <span class=\"b2\">（</span>as they play<span class=\"b2\">）</span><span class=\"b2\">）</span>.",
+     "ja": "実は心理学者は、私たちが最初に経験するセルフトークはほとんどが声に出すものだと考えている。子どもは遊びながら声に出して独り言を言うことがよくあるからだ。",
+     "voc": [
+      [
+       "vocal",
+       "声に出す"
+      ]
+     ],
+     "notes": [
+      {
+       "no": 12,
+       "title": "理由の as",
+       "expl": "最初の as は「〜なので」（理由）、2つ目の as they play は「遊びながら」（同時）。1文に違う意味のasが並んでいる良い例。文脈で判断する。",
+       "pattern": "…, as S V ＝ 〜なので（because より軽い）",
+       "example": "I took a taxi, as it was raining."
+      }
+     ],
+     "len": 146
+    },
+    {
+     "body": "In the 1930s, Russian psychologist Lev Vygotsky <span class=\"w\" data-m=\"仮説を立てた\">hypothesized</span> that this kind of speech was actually key to development.",
+     "gram": "In the 1930s, <span class=\"sl\">/</span> Russian psychologist Lev Vygotsky <span class=\"g\">hypothesized<sup>13</sup></span> <span class=\"sl\">/</span> <span class=\"b3\">［</span>that this kind of speech <span class=\"sl\">/</span> <span class=\"g\">was<sup>13</sup></span> actually key to development<span class=\"b3\">］</span>.",
+     "ja": "1930年代、ロシアの心理学者レフ・ヴィゴツキーは、こうした発話が実は発達の鍵だという仮説を立てた。",
+     "voc": [
+      [
+       "hypothesized",
+       "仮説を立てた"
+      ]
+     ],
+     "notes": [
+      {
+       "no": 13,
+       "title": "時制の一致",
+       "expl": "主節が過去形（hypothesized）なので、that節の中も過去形（was）にそろえる。日本語では「〜だと仮説を立てた」と現在形のように訳してOK。",
+       "pattern": "S 過去形 that S 過去形",
+       "example": "She said that she was tired."
+      }
+     ],
+     "len": 118
+    },
+    {
+     "body": "By repeating conversations they’ve had with adults, children practice managing their behaviors and emotions <span class=\"w\" data-m=\"自分の力で\">on their own</span>.",
+     "gram": "<span class=\"g\">By repeating<sup>14</sup></span> <span class=\"ante\" data-a=\"a2\">conversations</span> <span class=\"b1 rel\" data-a=\"a2\"><span class=\"b1\">〈</span></span><span class=\"g\">they’ve had<sup>10</sup></span> with adults<span class=\"b1\">〉</span>, <span class=\"sl\">/</span> children <span class=\"g\">practice managing<sup>14</sup></span> their behaviors and emotions <span class=\"sl\">/</span> on their own.",
+     "ja": "大人と交わした会話を繰り返すことで、子どもは自分の行動や感情を自分でコントロールする練習をしているというのだ。",
+     "voc": [
+      [
+       "on their own",
+       "自分の力で"
+      ]
+     ],
+     "notes": [
+      {
+       "no": 14,
+       "title": "手段の by + -ing",
+       "expl": "「〜することによって」。手段・方法を表す。practice managing は practice + -ing（〜する練習をする）で、practice の後ろは不定詞ではなく動名詞。",
+       "pattern": "By -ing, S V ＝ 〜することによって ／ practice -ing",
+       "example": "You can improve your English by speaking every day."
+      }
+     ],
+     "len": 121
+    },
+    {
+     "body": "Then, as they grow older, this outward self-talk tends to become <span class=\"w\" data-m=\"内面化される\">internalized</span>, <span class=\"w\" data-m=\"〜へと形を変える\">morphing into</span> a private inner dialogue.",
+     "gram": "Then, <span class=\"sl\">/</span> <span class=\"b2\">（</span>as they grow older,<span class=\"b2\">）</span> <span class=\"sl\">/</span> this outward self-talk <span class=\"sl\">/</span> tends to become internalized, <span class=\"sl\">/</span> <span class=\"g\">morphing into<sup>15</sup></span> a private inner dialogue.",
+     "ja": "そして成長するにつれ、この外に向けた独り言は内面化され、心の中の個人的な対話へと形を変えていく。",
+     "voc": [
+      [
+       "internalized",
+       "内面化される"
+      ],
+      [
+       "morphing into",
+       "〜へと形を変える"
+      ]
+     ],
+     "notes": [
+      {
+       "no": 15,
+       "title": "結果を表す分詞構文",
+       "expl": "カンマ＋-ing が文末にきて「そして〜になる」と結果を表す。and morphs into… と言い換えられる。tend to do は「〜する傾向がある」。",
+       "pattern": "S V…, -ing ＝ そして〜する（結果）",
+       "example": "The company expanded rapidly, becoming the largest operator in the region."
+      }
+     ],
+     "len": 118
+    }
+   ]
+  },
+  {
+   "t": 129,
+   "sents": [
+    {
+     "body": "We know this internal self-talk is important, and can help you plan, <span class=\"w\" data-m=\"（困難を）乗り越える\">work through</span> difficult situations, and even motivate you throughout the day.",
+     "gram": "We know <span class=\"sl\">/</span> <span class=\"b3\">［</span>this internal self-talk is important, <span class=\"sl\">/</span> and can help you plan, <span class=\"sl\">/</span> work through difficult situations, <span class=\"sl\">/</span> and even motivate you <span class=\"sl\">/</span> throughout the day<span class=\"b3\">］</span>.",
+     "ja": "心の中のセルフトークが重要なのはわかっていて、計画を立てたり、困難な状況を乗り越えたり、1日を通してやる気を保ったりするのに役立つ。",
+     "voc": [
+      [
+       "work through",
+       "（困難を）乗り越える"
+      ]
+     ],
+     "notes": [],
+     "len": 145
+    },
+    {
+     "body": "But studying self-talk can be difficult.",
+     "gram": "But studying self-talk <span class=\"sl\">/</span> can be difficult.",
+     "ja": "しかし、セルフトークを研究するのは難しい。",
+     "voc": [],
+     "notes": [],
+     "len": 40
+    },
+    {
+     "body": "It <span class=\"w\" data-m=\"〜に頼る\">relies on</span> study subjects clearly tracking a behavior that’s <span class=\"w\" data-m=\"自然に起こる\">spontaneous</span> and often done without <span class=\"w\" data-m=\"意識的なコントロール\">conscious control</span>.",
+     "gram": "It relies on <span class=\"g\">study subjects clearly tracking<sup>16</sup></span> <span class=\"ante\" data-a=\"a3\">a behavior</span> <span class=\"sl\">/</span> <span class=\"b1 rel\" data-a=\"a3\"><span class=\"b1\">〈</span></span>that’s spontaneous <span class=\"sl\">/</span> and often done without conscious control<span class=\"b1\">〉</span>.",
+     "ja": "自然に起こり、しかも多くは無意識に行われる行動を、被験者自身がはっきり記録することに頼らざるを得ないからだ。",
+     "voc": [
+      [
+       "relies on",
+       "〜に頼る"
+      ],
+      [
+       "spontaneous",
+       "自然に起こる"
+      ],
+      [
+       "conscious control",
+       "意識的なコントロール"
+      ]
+     ],
+     "notes": [
+      {
+       "no": 16,
+       "title": "動名詞の意味上の主語",
+       "expl": "rely on の後ろの tracking（記録すること）を誰がするのかを、直前の study subjects が示している。「被験者がはっきり記録することに頼っている」。",
+       "pattern": "前置詞 + 名詞 + -ing ＝ （名詞）が〜すること",
+       "example": "The plan relies on guests booking early."
+      }
+     ],
+     "len": 116
+    },
+    {
+     "body": "For this reason, scientists are still working to answer basic questions, like, why do some people self-talk more than others? What areas of the brain are <span class=\"w\" data-m=\"活性化される\">activated</span> during self-talk? And how does this activation differ from normal conversation?",
+     "gram": "For this reason, <span class=\"sl\">/</span> scientists are still working <span class=\"sl\">/</span> to answer basic questions, <span class=\"sl\">/</span> like, <span class=\"sl\">/</span> why do some people self-talk more than others? <span class=\"sl\">/</span> What areas of the brain are activated during self-talk? <span class=\"sl\">/</span> And how does this activation differ <span class=\"sl\">/</span> from normal conversation?",
+     "ja": "そのため科学者たちは今も、なぜ人によって独り言の量が違うのか、セルフトーク中に脳のどの部分が活性化するのか、それは普通の会話とどう違うのか、といった基本的な問いの答えを探している。",
+     "voc": [
+      [
+       "activated",
+       "活性化される"
+      ]
+     ],
+     "notes": [],
+     "len": 243
+    },
+    {
+     "body": "One thing we know for certain, however, is that what you say in these conversations can have real impacts on your attitude and performance.",
+     "gram": "<span class=\"ante\" data-a=\"a4\"><span class=\"g\">One thing<sup>17</sup></span></span> <span class=\"b1 rel\" data-a=\"a4\"><span class=\"b1\">〈</span></span><span class=\"g\">we know for certain<sup>17</sup></span><span class=\"b1\">〉</span>, however, <span class=\"sl\">/</span> <span class=\"g\">is<sup>17</sup></span> <span class=\"b3\">［</span><span class=\"g\">that<sup>17</sup></span> <span class=\"b3\">［</span><span class=\"g\">what you say in these conversations<sup>8</sup></span><span class=\"b3\">］</span> <span class=\"sl\">/</span> can have real impacts <span class=\"sl\">/</span> on your attitude and performance<span class=\"b3\">］</span>.",
+     "ja": "ただし1つ確かなのは、こうした自分との会話で何を言うかが、態度やパフォーマンスに実際に影響するということだ。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 17,
+       "title": "One thing … is that S V",
+       "expl": "主語は One thing (that) we know for certain（確かに分かっている1つのこと）。is that S V で「それは〜ということだ」と中身を示す。プレゼンや面接で使いやすい型。",
+       "pattern": "One thing S V is that S V ＝ 〜な1つのことは…ということだ",
+       "example": "One thing I learned from the internship is that numbers tell a story."
+      }
+     ],
+     "len": 139
+    }
+   ]
+  },
+  {
+   "t": 173,
+   "sents": [
+    {
+     "body": "Engaging in self-talk that’s <span class=\"w\" data-m=\"指示的な（やり方を言い聞かせる）\">instructional</span> or <span class=\"w\" data-m=\"やる気を高める\">motivational</span> has been shown to increase focus, boost <span class=\"w\" data-m=\"自己肯定感\">self-esteem</span>, and help <span class=\"w\" data-m=\"取り組む\">tackle</span> everyday tasks.",
+     "gram": "Engaging in <span class=\"ante\" data-a=\"a5\">self-talk</span> <span class=\"sl\">/</span> <span class=\"b1 rel\" data-a=\"a5\"><span class=\"b1\">〈</span></span>that’s instructional or motivational<span class=\"b1\">〉</span> <span class=\"sl\">/</span> <span class=\"g\">has been shown to increase<sup>18</sup></span> focus, <span class=\"sl\">/</span> boost self-esteem, <span class=\"sl\">/</span> and help tackle everyday tasks.",
+     "ja": "指示的・動機づけ的なセルフトークは、集中力を高め、自己肯定感を上げ、日々のタスクに取り組む助けになることが示されている。",
+     "voc": [
+      [
+       "instructional",
+       "指示的な（やり方を言い聞かせる）"
+      ],
+      [
+       "motivational",
+       "やる気を高める"
+      ],
+      [
+       "self-esteem",
+       "自己肯定感"
+      ],
+      [
+       "tackle",
+       "取り組む"
+      ]
+     ],
+     "notes": [
+      {
+       "no": 18,
+       "title": "have been shown to do",
+       "expl": "「〜することが示されている」。研究結果を伝える定番表現（現在完了＋受け身）。主語は Engaging in self-talk that’s instructional or motivational（動名詞のかたまり）で長い。",
+       "pattern": "S has been shown to do ＝ Sは〜することが示されている",
+       "example": "Regular exercise has been shown to improve sleep."
+      }
+     ],
+     "len": 143
+    },
+    {
+     "body": "For example, one study of <span class=\"w\" data-m=\"大学の\">collegiate</span> tennis players found that <span class=\"w\" data-m=\"取り入れること\">incorporating</span> instructional self-talk into practice increased their concentration and accuracy.",
+     "gram": "For example, <span class=\"sl\">/</span> one study of collegiate tennis players found <span class=\"sl\">/</span> <span class=\"b3\">［</span>that incorporating instructional self-talk into practice <span class=\"sl\">/</span> increased their concentration and accuracy<span class=\"b3\">］</span>.",
+     "ja": "たとえば大学テニス選手を対象にしたある研究では、練習に指示的なセルフトークを取り入れたところ、集中力と正確さが向上した。",
+     "voc": [
+      [
+       "collegiate",
+       "大学の"
+      ],
+      [
+       "incorporating",
+       "取り入れること"
+      ]
+     ],
+     "notes": [],
+     "len": 158
+    }
+   ]
+  },
+  {
+   "t": 195,
+   "sents": [
+    {
+     "body": "And just as chatting to a friend can help decrease stress, speaking directly to yourself may also help you <span class=\"w\" data-m=\"調整する・整える\">regulate</span> your emotions.",
+     "gram": "And <span class=\"b2\">（</span><span class=\"g\">just as<sup>19</sup></span> chatting to a friend <span class=\"sl\">/</span> can <span class=\"g\">help decrease<sup>19</sup></span> stress,<span class=\"b2\">）</span> <span class=\"sl\">/</span> speaking directly to yourself <span class=\"sl\">/</span> may also <span class=\"g\">help you regulate<sup>19</sup></span> your emotions.",
+     "ja": "また、友人とのおしゃべりがストレスを減らすのと同じように、自分に直接話しかけることも感情を整える助けになるかもしれない。",
+     "voc": [
+      [
+       "regulate",
+       "調整する・整える"
+      ]
+     ],
+     "notes": [
+      {
+       "no": 19,
+       "title": "just as A, B ／ help (to) do",
+       "expl": "just as A, B で「Aと同じように、Bも」。help は help do、help O do の形で to を省くことが多い。主語の chatting / speaking はどちらも動名詞。",
+       "pattern": "Just as S V, S V ＝ 〜と同じように ／ help (O) do",
+       "example": "Just as practice improves sports skills, daily speaking improves your English."
+      }
+     ],
+     "len": 130
+    },
+    {
+     "body": "<span class=\"w\" data-m=\"距離を置いた\">Distanced</span> self-talk is when you talk to yourself, as if in conversation with another person.",
+     "gram": "Distanced self-talk is <span class=\"sl\">/</span> <span class=\"b3\">［</span>when you talk to yourself, <span class=\"sl\">/</span> <span class=\"g\">as if in conversation<sup>20</sup></span> with another person<span class=\"b3\">］</span>.",
+     "ja": "「距離を置いたセルフトーク」とは、まるで別の人と会話するように自分に話しかけることだ。",
+     "voc": [
+      [
+       "Distanced",
+       "距離を置いた"
+      ]
+     ],
+     "notes": [
+      {
+       "no": 20,
+       "title": "as if ＋ 省略",
+       "expl": "as if (you were) in conversation… の省略。「まるで〜しているかのように」。as if の後ろは主語とbe動詞を省いて前置詞句だけにできる。",
+       "pattern": "as if (S were) … ＝ まるで〜かのように",
+       "example": "He spoke as if (he were) the manager."
+      }
+     ],
+     "len": 92
+    },
+    {
+     "body": "So, rather than “I’m going to <span class=\"w\" data-m=\"（試験を）楽勝で突破する\">crush</span> this exam,” you might think, “Caleb, you are prepared for this test!”",
+     "gram": "So, <span class=\"sl\">/</span> <span class=\"g\">rather than<sup>21</sup></span> “I’m going to crush this exam,” <span class=\"sl\">/</span> you might think, <span class=\"sl\">/</span> “Caleb, you are prepared for this test!”",
+     "ja": "つまり「この試験、楽勝でやってやる」と考える代わりに、「ケイレブ、君はこのテストの準備ができてるよ！」と考えるわけだ。",
+     "voc": [
+      [
+       "crush",
+       "（試験を）楽勝で突破する"
+      ]
+     ],
+     "notes": [
+      {
+       "no": 21,
+       "title": "rather than",
+       "expl": "「〜ではなく、むしろ」。比べるものを前に出して、後ろで本命を言う形。might think は「（こう）考えてもいい」という控えめな提案。",
+       "pattern": "rather than A, B ＝ AではなくB",
+       "example": "Rather than complaining, let’s find a solution."
+      }
+     ],
+     "len": 105
+    },
+    {
+     "body": "One study found that this kind of self-talk was especially beneficial for reducing stress when engaging in <span class=\"w\" data-m=\"不安を引き起こす\">anxiety-inducing</span> tasks, such as meeting new people or public speaking.",
+     "gram": "One study found <span class=\"sl\">/</span> <span class=\"b3\">［</span>that this kind of self-talk was especially beneficial <span class=\"sl\">/</span> for reducing stress <span class=\"sl\">/</span> <span class=\"g\">when engaging in<sup>22</sup></span> anxiety-inducing tasks, <span class=\"sl\">/</span> such as meeting new people <span class=\"sl\">/</span> or public speaking<span class=\"b3\">］</span>.",
+     "ja": "ある研究では、初対面の人に会うことや人前で話すことなど、不安を引き起こす場面でのストレス軽減に、この種のセルフトークが特に効果的だとわかった。",
+     "voc": [
+      [
+       "anxiety-inducing",
+       "不安を引き起こす"
+      ]
+     ],
+     "notes": [
+      {
+       "no": 22,
+       "title": "when + -ing",
+       "expl": "when (people are) engaging in… の省略。while + -ing と同じく、接続詞のあとに -ing を直接続けられる。for reducing は前置詞＋動名詞。",
+       "pattern": "when -ing ＝ 〜するときに",
+       "example": "Be careful when crossing the street."
+      }
+     ],
+     "len": 177
+    }
+   ]
+  },
+  {
+   "t": 230,
+   "sents": [
+    {
+     "body": "But where positive self-talk can help you, negative self-talk can harm you.",
+     "gram": "But <span class=\"b2\">（</span><span class=\"g\">where<sup>23</sup></span> positive self-talk can help you,<span class=\"b2\">）</span> <span class=\"sl\">/</span> negative self-talk can harm you.",
+     "ja": "しかし、ポジティブなセルフトークが助けになる一方で、ネガティブなセルフトークは害になりうる。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 23,
+       "title": "対比の where",
+       "expl": "このwhereは場所ではなく「〜である一方で」（whereasに近い）。help と harm を対にして、前半と後半をきれいに対比させている。",
+       "pattern": "Where S V, S V ＝ 〜である一方で",
+       "example": "Where some see a problem, others see an opportunity."
+      }
+     ],
+     "len": 75
+    },
+    {
+     "body": "Most people are critical of themselves occasionally, but when this behavior gets too frequent or <span class=\"w\" data-m=\"過度に\">excessively</span> negative, it can become <span class=\"w\" data-m=\"有害な\">toxic</span>.",
+     "gram": "Most people are critical of themselves occasionally, <span class=\"sl\">/</span> but <span class=\"b2\">（</span>when this behavior gets too frequent <span class=\"sl\">/</span> or excessively negative,<span class=\"b2\">）</span> <span class=\"sl\">/</span> it can become toxic.",
+     "ja": "たいていの人はときどき自分に厳しくなるものだが、それが頻繁すぎたり過度に否定的になったりすると、有害なものになりうる。",
+     "voc": [
+      [
+       "excessively",
+       "過度に"
+      ],
+      [
+       "toxic",
+       "有害な"
+      ]
+     ],
+     "notes": [],
+     "len": 139
+    },
+    {
+     "body": "High levels of negative self-talk are often <span class=\"w\" data-m=\"〜の予兆となる\">predictive of</span> anxiety in children and adults.",
+     "gram": "High levels of negative self-talk <span class=\"sl\">/</span> are often predictive of anxiety <span class=\"sl\">/</span> in children and adults.",
+     "ja": "ネガティブなセルフトークが多いことは、子どもでも大人でも不安の予兆になることが多い。",
+     "voc": [
+      [
+       "predictive of",
+       "〜の予兆となる"
+      ]
+     ],
+     "notes": [],
+     "len": 89
+    },
+    {
+     "body": "And those who constantly blame themselves for their problems and <span class=\"w\" data-m=\"〜をくよくよ考え続ける\">ruminate on</span> those situations typically experience more intense feelings of <span class=\"w\" data-m=\"抑うつ\">depression</span>.",
+     "gram": "And <span class=\"ante\" data-a=\"a6\"><span class=\"g\">those<sup>24</sup></span></span> <span class=\"b1 rel\" data-a=\"a6\"><span class=\"b1\">〈</span></span><span class=\"g\">who<sup>24</sup></span> constantly blame themselves for their problems <span class=\"sl\">/</span> and ruminate on those situations<span class=\"b1\">〉</span> <span class=\"sl\">/</span> typically experience <span class=\"sl\">/</span> more intense feelings of depression.",
+     "ja": "そして、自分の問題を常に自分のせいにし、その状況をくよくよ考え続ける人は、より強い抑うつ感を経験する傾向がある。",
+     "voc": [
+      [
+       "ruminate on",
+       "〜をくよくよ考え続ける"
+      ],
+      [
+       "depression",
+       "抑うつ"
+      ]
+     ],
+     "notes": [
+      {
+       "no": 24,
+       "title": "those who 〜",
+       "expl": "those who V で「Vする人々」。主語が長くなるので、本当の動詞 experience を見失わないこと。blame と ruminate の2つが who の後ろに and で並んでいる。",
+       "pattern": "those who V ＝ Vする人々",
+       "example": "Those who prepare well usually do well in interviews."
+      }
+     ],
+     "len": 151
+    }
+   ]
+  },
+  {
+   "t": 260,
+   "sents": [
+    {
+     "body": "Today, there’s a field of psychological treatment called <span class=\"w\" data-m=\"認知行動療法\">cognitive behavioral therapy</span>, or CBT, which is partially focused on regulating the tone of self-talk.",
+     "gram": "Today, <span class=\"sl\">/</span> there’s a field of psychological treatment <span class=\"sl\">/</span> called <span class=\"ante\" data-a=\"a7\">cognitive behavioral therapy, or CBT</span>, <span class=\"sl\">/</span> <span class=\"b1 rel\" data-a=\"a7\"><span class=\"b1\">〈</span></span><span class=\"g\">which is<sup>25</sup></span> partially focused on <span class=\"sl\">/</span> regulating the tone of self-talk<span class=\"b1\">〉</span>.",
+     "ja": "現在では、認知行動療法（CBT）と呼ばれる心理療法の分野があり、その一部はセルフトークの調子を整えることに焦点を当てている。",
+     "voc": [
+      [
+       "cognitive behavioral therapy",
+       "認知行動療法"
+      ]
+     ],
+     "notes": [
+      {
+       "no": 25,
+       "title": "非制限用法の , which",
+       "expl": "カンマ＋which で、前の名詞（CBT）に補足説明を付け足している。「CBTというのがあって、それは〜」と前から順に読めばいい。",
+       "pattern": "名詞, which V ＝ （名詞）で、それは〜",
+       "example": "I stayed at a ryokan in Kyoto, which was built 100 years ago."
+      }
+     ],
+     "len": 158
+    },
+    {
+     "body": "Cognitive behavioral therapists often teach strategies to identify cycles of negative thoughts and replace them with neutral or more <span class=\"w\" data-m=\"思いやりのある\">compassionate</span> reflections.",
+     "gram": "Cognitive behavioral therapists often teach strategies <span class=\"sl\">/</span> to identify cycles of negative thoughts <span class=\"sl\">/</span> and <span class=\"g\">replace them with<sup>26</sup></span> neutral or more compassionate reflections.",
+     "ja": "認知行動療法士はよく、ネガティブな思考のサイクルに気づき、それを中立的な、あるいはより思いやりのある考え方に置き換える方法を教える。",
+     "voc": [
+      [
+       "compassionate",
+       "思いやりのある"
+      ]
+     ],
+     "notes": [
+      {
+       "no": 26,
+       "title": "replace A with B",
+       "expl": "「AをBと取り替える」。Aが取り除くもの、withの後ろが新しく入れるもの。ここではネガティブな思考（them）を、中立的・思いやりのある考えに置き換える。",
+       "pattern": "replace A with B ＝ AをBに置き換える",
+       "example": "We replaced the old system with a new one."
+      }
+     ],
+     "len": 159
+    },
+    {
+     "body": "Over time, these tools can improve one&#x27;s mental health.",
+     "gram": "Over time, <span class=\"sl\">/</span> these tools can improve one&#x27;s mental health.",
+     "ja": "時間をかけて、こうした方法はメンタルヘルスを改善しうる。",
+     "voc": [],
+     "notes": [],
+     "len": 55
+    }
+   ]
+  },
+  {
+   "t": 287,
+   "sents": [
+    {
+     "body": "So the next time you find yourself chatting with yourself, remember to be kind.",
+     "gram": "So <span class=\"b2\">（</span><span class=\"g\">the next time<sup>27</sup></span> you <span class=\"g\">find yourself chatting<sup>27</sup></span> with yourself,<span class=\"b2\">）</span> <span class=\"sl\">/</span> remember to be kind.",
+     "ja": "だから次に自分と話している自分に気づいたら、優しくすることを忘れないで。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 27,
+       "title": "the next time S V ／ find oneself doing",
+       "expl": "the next time S V は接続詞のように使って「次にSがVするときは」。find oneself doing は「気づくと〜している」。remember to do は「忘れずに〜する」（これからすること）。",
+       "pattern": "The next time S V, 命令文 ／ find oneself -ing",
+       "example": "The next time you visit Tokyo, let me know."
+      }
+     ],
+     "len": 79
+    },
+    {
+     "body": "That inner voice is a partner you’ll be talking to <span class=\"w\" data-m=\"これから先何年も\">for many years to come</span>.",
+     "gram": "That inner voice is <span class=\"ante\" data-a=\"a8\">a partner</span> <span class=\"sl\">/</span> <span class=\"b1 rel\" data-a=\"a8\"><span class=\"b1\">〈</span></span><span class=\"g\">you’ll be talking to<sup>28</sup></span> <span class=\"sl\">/</span> for many years <span class=\"g\">to come<sup>28</sup></span><span class=\"b1\">〉</span>.",
+     "ja": "その内なる声は、これから何年も話し続けることになるパートナーなのだから。",
+     "voc": [
+      [
+       "for many years to come",
+       "これから先何年も"
+      ]
+     ],
+     "notes": [
+      {
+       "no": 28,
+       "title": "前置詞が後ろに残る関係詞節 ＋ to come",
+       "expl": "a partner (that) you’ll be talking to で、talk to a partner の a partner が前に出て to が後ろに残った形。will be talking は未来進行形で「これから話し続けることになる」。for years to come は「これから先何年も」。",
+       "pattern": "名詞 + S V 前置詞 ＝ SがVする（名詞） ／ for years to come",
+       "example": "This is the hotel I told you about."
+      }
+     ],
+     "len": 74
+    }
+   ]
+  }
+ ]
+}
