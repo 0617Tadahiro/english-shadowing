@@ -140,7 +140,7 @@ function render(){
   T.className=view==='b'?'bview':'gview';
   $('#reader').classList.toggle('gview',view==='g');
   let k=0;
-  T.innerHTML=L.paras.map((p,pi)=>`<div class="para" data-p="${pi}"><button class="ts" data-t="${p.t}">${fmt(p.t)}</button>${view==='b'?'<div class="body">':''}`+p.sents.map(s=>{
+  T.innerHTML=L.paras.map((p,pi)=>`<div class="para" data-p="${pi}">${view==='b'?'<div class="body">':''}`+p.sents.map(s=>{
     const i=k++;
     const voc=s.voc.length?s.voc.map(([w,m])=>`<span class="vw">${esc(w)}</span> ${esc(m)}`).join('　'):'';
     if(view==='b') return `<div class="sent" data-i="${i}"><p class="en">${s.body.replace(/<span class="w"[^>]*>(.*?)<\/span>/g,'$1')}</p><p class="ja">${esc(s.ja)}</p></div>`;
@@ -251,8 +251,8 @@ fetch('lesson.json?'+Date.now()).then(r=>r.json()).then(d=>{
   document.querySelectorAll('.tabs button').forEach(x=>x.setAttribute('aria-selected',x.dataset.v===view));
   document.title=L.title+' | Shadowing Room';
   $('#ttl').textContent=L.title;
-  $('#meta').innerHTML=`${esc(L.source)} ・ ${fmt(L.duration)} ・ <a href="${esc(L.ted)}" target="_blank" rel="noopener">TEDで見る</a>`;
-  $('#prog').innerHTML=L.paras.map(p=>`<li data-t="${p.t}" title="${fmt(p.t)}"></li>`).join('');
+  $('#meta').innerHTML=`${esc(L.source)} ・ <a href="${esc(L.ted)}" target="_blank" rel="noopener">TEDで見る</a>`;
+  $('#prog').innerHTML=L.paras.map(p=>`<li data-t="${p.t}"></li>`).join('');
   $('#prog').onclick=e=>{const li=e.target.closest('li');if(li)seek(+li.dataset.t);};
   render();setStageH();
   const mk=()=>{player=new YT.Player('player',{videoId:L.id,playerVars:{playsinline:1,rel:0,modestbranding:1,cc_load_policy:0},events:{onReady:()=>setInterval(tick,250),onStateChange:e=>{if(e.data===1&&!capOff){try{player.unloadModule('captions');player.unloadModule('cc');}catch(_){}capOff=true;}}}});};
