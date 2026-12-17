@@ -19,8 +19,8 @@
 [hidden]{display:none!important}
 html,body{margin:0}
 body{background:var(--bg);color:var(--ink);font:15px/1.6 "Noto Sans JP",system-ui,sans-serif;overflow-x:clip}
-.app{display:grid;grid-template-columns:minmax(0,1fr);max-width:1320px;margin:0 auto}
-@media(min-width:960px){.app{grid-template-columns:minmax(380px,44%) minmax(0,1fr);gap:0}}
+.app{display:grid;grid-template-columns:minmax(0,1fr);max-width:1760px;margin:0 auto}
+@media(min-width:960px){.app{grid-template-columns:minmax(360px,34%) minmax(0,1fr);gap:0}}
 .stage{position:sticky;top:0;z-index:5;background:var(--bg);padding:max(12px,env(safe-area-inset-top,0px)) max(16px,env(safe-area-inset-right,0px)) 10px max(16px,env(safe-area-inset-left,0px));border-bottom:1px solid var(--line)}
 @media(min-width:960px){.stage{height:100vh;border-bottom:0;border-right:1px solid var(--line);padding:28px 28px 20px;display:flex;flex-direction:column}}
 .ttl{font:600 clamp(20px,2.4vw,28px)/1.15 Literata,Georgia,serif;letter-spacing:-.01em;margin:0 0 2px}
@@ -36,7 +36,7 @@ body{background:var(--bg);color:var(--ink);font:15px/1.6 "Noto Sans JP",system-u
 .prog{display:none}
 @media(min-width:960px){.prog{display:block;margin-top:auto;padding-top:18px;color:var(--sub);font-size:12.5px}.prog ol{margin:6px 0 0;padding:0;list-style:none;display:grid;grid-template-columns:repeat(10,1fr);gap:4px}.prog li{height:6px;border-radius:3px;background:var(--line);cursor:pointer}.prog li.on{background:var(--acc)}}
 .reader{padding:0 max(16px,env(safe-area-inset-right,0px)) 40vh max(16px,env(safe-area-inset-left,0px))}
-@media(min-width:960px){.reader{padding:0 36px 50vh}}
+@media(min-width:960px){.reader{padding:0 48px 50vh}}
 .tabs{position:sticky;top:var(--stageH,0px);z-index:4;background:var(--bg);display:flex;gap:4px;padding:10px 0;border-bottom:1px solid var(--line)}
 @media(min-width:960px){.tabs{top:0;padding-top:24px}}
 .tabs button{font:inherit;font-weight:700;font-size:14px;padding:6px 14px;border:0;border-radius:8px;background:none;color:var(--sub);cursor:pointer}
@@ -54,7 +54,7 @@ body{background:var(--bg);color:var(--ink);font:15px/1.6 "Noto Sans JP",system-u
 .hideja .ja{display:none}
 .w{border-bottom:1.5px solid var(--acc);color:var(--accink)}
 .bview .body{position:relative}
-@media(min-width:1180px){.bview .body{padding-right:220px}.bview .vocline{display:none}.mnote{position:absolute;right:0;width:200px;font-size:12px;line-height:1.35;padding-left:8px;border-left:2px solid var(--acc)}.mnote b{display:block;font:600 12.5px Literata,serif;color:var(--accink)}.lead{position:absolute;inset:0;pointer-events:none;overflow:visible}}
+@media(min-width:1180px){.bview .body{padding-right:0}.bview .vocline{display:none}.mnote{position:absolute;right:0;width:200px;font-size:12px;line-height:1.35;padding-left:8px;border-left:2px solid var(--acc)}.mnote b{display:block;font:600 12.5px Literata,serif;color:var(--accink)}.lead{position:absolute;inset:0;pointer-events:none;overflow:visible}}
 @media(max-width:1179px){.mnote,.lead{display:none}}
 .vocline{font-size:12.5px;color:var(--sub);margin-top:4px;line-height:1.7}
 .vocline .vl,.gview .vl{font-size:10.5px;color:var(--voc);border:1px solid var(--voc);border-radius:3px;padding:0 4px;margin-right:6px}
@@ -77,12 +77,13 @@ body{background:var(--bg);color:var(--ink);font:15px/1.6 "Noto Sans JP",system-u
 .note .lb{flex:none;font-size:10.5px;color:var(--accink);border:1px solid var(--acc);border-radius:3px;padding:0 4px;height:18px;line-height:16px;margin-top:2px}
 .note .ex{font-family:Literata,serif}
 .follow{position:fixed;right:max(16px,env(safe-area-inset-right,0px));bottom:max(16px,env(safe-area-inset-bottom,0px));z-index:6;font:inherit;font-size:13px;padding:10px 16px;border-radius:22px;border:0;background:var(--ink);color:var(--bg);box-shadow:0 2px 8px rgba(0,0,0,.2);cursor:pointer}
-.spd{display:flex;align-items:center;gap:8px;flex:1 1 220px;max-width:340px;height:34px}
+.spd{display:flex;align-items:center;gap:8px;flex:1 1 160px;max-width:240px;height:34px}
 .spd input{flex:1;-webkit-appearance:none;appearance:none;height:6px;border-radius:3px;background:linear-gradient(to right,var(--acc) var(--p,50%),var(--line) var(--p,50%));outline-offset:4px;cursor:pointer}
 .spd input::-webkit-slider-thumb{-webkit-appearance:none;width:22px;height:22px;border-radius:50%;background:var(--bg);border:2px solid var(--acc);box-shadow:0 1px 3px rgba(0,0,0,.2)}
 .spd input::-moz-range-thumb{width:20px;height:20px;border-radius:50%;background:var(--bg);border:2px solid var(--acc)}
 .spd output{font:600 13px system-ui;font-variant-numeric:tabular-nums;width:48px;text-align:right}
 .err{padding:20px;color:var(--sub)}
+.ctl .play{min-width:84px;font-weight:700}
 .back{display:inline-block;font-size:13px;color:var(--sub);text-decoration:none;margin-bottom:4px}
 .donebox{padding:28px 0 0;text-align:center}
 .donebox button{font:inherit;font-weight:700;font-size:15px;height:50px;padding:0 24px;border-radius:25px;border:1.5px solid var(--ink);background:var(--bg);color:var(--ink);cursor:pointer;width:100%;max-width:420px}
@@ -95,7 +96,7 @@ body{background:var(--bg);color:var(--ink);font:15px/1.6 "Noto Sans JP",system-u
 .novid .tabs{top:0}
 .novid .sent.now{background:none}
 .novid .sent{cursor:auto}
-@media(min-width:960px){.novid .app{grid-template-columns:minmax(0,1fr)}.novid .stage,.novid .reader{width:100%;max-width:880px;margin:0 auto}.novid .stage{padding:24px 36px 12px}}
+@media(min-width:960px){.novid .app{grid-template-columns:minmax(0,1fr)}.novid .stage,.novid .reader{width:100%;max-width:1280px;margin:0 auto}.novid .stage{padding:24px 36px 12px}}
 .wcount{color:var(--sub);font-size:12.5px;margin:14px 0 4px}
 .wcard{padding:14px 2px;border-bottom:1px solid var(--line);cursor:pointer}
 .wcard:hover{background:var(--panel)}
@@ -123,6 +124,7 @@ sup.cn{color:var(--acc);font-size:11px;margin-left:1px}
     <div class="vid"><div id="player"></div></div>
     <div class="ctl">
       <label class="spd"><span class="lbl">速度</span><input type="range" id="rate" min="0.5" max="1.5" step="0.05" value="1"><output id="rateOut">1.00×</output></label>
+      <button id="playBtn" class="play" aria-pressed="false">▶ 再生</button>
       <span class="grp"><button id="back3" aria-label="3秒戻る">↺ 3秒</button><button id="fwd3" aria-label="3秒進む">3秒 ↻</button></span>
       <button id="hideja" aria-pressed="false">訳を消す</button>
     </div>
@@ -260,6 +262,7 @@ rate.addEventListener('input',showRate);
 rate.addEventListener('change',()=>{if(!player||!player.setPlaybackRate)return;player.setPlaybackRate(+rate.value);setTimeout(()=>{const a=player.getPlaybackRate&&player.getPlaybackRate();if(a&&Math.abs(a-rate.value)>.001){rate.value=a;showRate();}},400);});
 showRate();
 const skip=d=>{if(!player||!player.getCurrentTime)return;player.seekTo(Math.max(0,player.getCurrentTime()+d),true);};
+$('#playBtn').onclick=()=>{if(!player||!player.getPlayerState)return;const st=player.getPlayerState();st===1||st===3?player.pauseVideo():player.playVideo();};
 $('#back3').onclick=()=>skip(-3);$('#fwd3').onclick=()=>skip(3);
 $('#hideja').onclick=e=>{const on=document.body.classList.toggle('hideja');e.currentTarget.setAttribute('aria-pressed',on);e.currentTarget.textContent=on?'訳を表示':'訳を消す';requestAnimationFrame(()=>view==='g'&&drawArrows());};
 const stickyStage=()=>innerWidth<960&&!document.body.classList.contains('novid');
@@ -280,7 +283,7 @@ fetch('lessons/'+SLUG+'.json?'+Date.now()).then(r=>r.json()).then(d=>{
   $('#prog').innerHTML=L.paras.map(p=>`<li data-t="${p.t}"></li>`).join('');
   $('#prog').onclick=e=>{const li=e.target.closest('li');if(li)seek(+li.dataset.t);};
   applyView();render();
-  const mk=()=>{player=new YT.Player('player',{videoId:L.id,playerVars:{playsinline:1,rel:0,modestbranding:1,cc_load_policy:0},events:{onReady:()=>setInterval(tick,250),onStateChange:e=>{if(e.data===1&&!capOff){try{player.unloadModule('captions');player.unloadModule('cc');}catch(_){}capOff=true;}}}});};
+  const mk=()=>{player=new YT.Player('player',{videoId:L.id,playerVars:{playsinline:1,rel:0,modestbranding:1,cc_load_policy:0,controls:0,iv_load_policy:3,disablekb:1},events:{onReady:()=>setInterval(tick,250),onStateChange:e=>{const pb=$('#playBtn');if(pb){const on=e.data===1||e.data===3;pb.textContent=on?'❚❚ 停止':'▶ 再生';pb.setAttribute('aria-pressed',on);}if(e.data===1&&!capOff){try{player.unloadModule('captions');player.unloadModule('cc');}catch(_){}capOff=true;}}}});};
   if(window.YT&&YT.Player)mk();else window.onYouTubeIframeAPIReady=mk;
 }).catch(()=>{$('#text').innerHTML='<p class="err">教材データを読み込めませんでした。</p>';});
 }
