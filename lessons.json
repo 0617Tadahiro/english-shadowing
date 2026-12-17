@@ -1,5 +1,5 @@
 {
- "current": "why-you-procrastinate-even-when-it-feels-bad",
+ "current": "can-you-change-your-sleep-schedule",
  "lessons": [
   {
    "slug": "is-it-normal-to-talk-to-yourself",
@@ -20,6 +20,16 @@
    "added": "2026-12-06",
    "words": 65,
    "sents": 43
+  },
+  {
+   "slug": "can-you-change-your-sleep-schedule",
+   "title": "Can you change your sleep schedule?",
+   "source": "TED-Ed",
+   "minutes": 4,
+   "id": "Amkg1cdDCpM",
+   "added": "2026-12-17",
+   "words": 65,
+   "sents": 35
   }
  ]
 }

@@ -1,0 +1,1047 @@
+{
+ "id": "Amkg1cdDCpM",
+ "title": "Can you change your sleep schedule?",
+ "source": "TED-Ed",
+ "duration": 252,
+ "ted": "https://www.ted.com/talks/ted_ed_can_you_change_your_sleep_schedule",
+ "slug": "can-you-change-your-sleep-schedule",
+ "added": "2026-12-17",
+ "minutes": 4,
+ "paras": [
+  {
+   "t": 7,
+   "sents": [
+    {
+     "body": "Here we see an <span class=\"w\" data-m=\"朝型の人\">early bird</span> and a <span class=\"w\" data-m=\"夜型の人\">night owl</span> in their natural <span class=\"w\" data-m=\"生息地\">habitats</span>.",
+     "gram": "<span class=\"g\">Here we see<sup>1</sup></span> an early bird and a night owl <span class=\"sl\">/</span> in their natural habitats.",
+     "ja": "ここに見えるのは、自然の生息地にいる朝型の人と夜型の人だ。",
+     "voc": [
+      [
+       "early bird",
+       "朝型の人",
+       "ˈɜːrli ˌbɜːrd"
+      ],
+      [
+       "night owl",
+       "夜型の人",
+       "ˈnaɪt ˌaʊl"
+      ],
+      [
+       "habitats",
+       "生息地",
+       "ˈhæbɪˌtæts"
+      ]
+     ],
+     "notes": [
+      {
+       "no": 1,
+       "title": "Here we see ...",
+       "expl": "動物ドキュメンタリーのナレーション風の言い方。朝型・夜型の人を「生息地にいる動物」に見立てた冗談になっている。",
+       "pattern": "Here we see A ＝ ここに見えるのはA",
+       "example": "Here we see the hotel lobby at its busiest."
+      }
+     ],
+     "len": 68
+    },
+    {
+     "body": "The early bird rises with the sun, <span class=\"w\" data-m=\"ベッドから飛び起きる\">springing out of bed</span> <span class=\"w\" data-m=\"〜にあふれて\">abuzz with</span> energy.",
+     "gram": "The early bird rises with the sun, <span class=\"sl\">/</span> <span class=\"g\">springing out of bed<sup>2</sup></span> <span class=\"sl\">/</span> abuzz with energy.",
+     "ja": "朝型の人は日の出とともに起き、エネルギーいっぱいでベッドから飛び出す。",
+     "voc": [
+      [
+       "springing out of bed",
+       "ベッドから飛び起きる",
+       "ˈsprɪŋɪŋ aʊt əv ˈbɛd"
+      ],
+      [
+       "abuzz with",
+       "〜にあふれて",
+       "əˈbʌz wɪð"
+      ]
+     ],
+     "notes": [
+      {
+       "no": 2,
+       "title": "付帯状況の分詞構文",
+       "expl": ", -ing で「〜しながら」。springing out of bed（飛び起きながら）、stumbling（よろめきながら）と、起き方の様子を付け足している。",
+       "pattern": "S V ..., -ing ＝ 〜しながら",
+       "example": "She walked in, smiling at everyone."
+      }
+     ],
+     "len": 74
+    },
+    {
+     "body": "As the day goes on, they slowly get more and more <span class=\"w\" data-m=\"疲れ果てた\">exhausted</span> until finally <span class=\"w\" data-m=\"（疲れて）ばったり寝る\">crashing</span> around sunset.",
+     "gram": "<span class=\"b2\">（</span><span class=\"g\">As<sup>3</sup></span> the day goes on<span class=\"b2\">）</span>, <span class=\"sl\">/</span> they slowly get <span class=\"g\">more and more exhausted<sup>4</sup></span> <span class=\"sl\">/</span> <span class=\"g\">until finally crashing<sup>5</sup></span> around sunset.",
+     "ja": "日が進むにつれてだんだん疲れていき、日没ごろにはついにばったり寝てしまう。",
+     "voc": [
+      [
+       "exhausted",
+       "疲れ果てた",
+       "ɪɡˈzɔːstɪd"
+      ],
+      [
+       "crashing",
+       "（疲れて）ばったり寝る",
+       "ˈkræʃɪŋ"
+      ]
+     ],
+     "notes": [
+      {
+       "no": 3,
+       "title": "「〜につれて」の as",
+       "expl": "As the day goes on は「1日が進むにつれて」。変化を表す動詞（go on, grow, get older）と一緒だと「〜につれて」の意味になりやすい。",
+       "pattern": "As S V（変化）, S V",
+       "example": "As you get older, you need less sleep."
+      },
+      {
+       "no": 4,
+       "title": "比較級 and 比較級",
+       "expl": "more and more exhausted で「ますます疲れて」。get ＋ 比較級 and 比較級 で変化が進む様子を表す。",
+       "pattern": "get 比較級 and 比較級 ＝ ますます〜になる",
+       "example": "It’s getting colder and colder."
+      },
+      {
+       "no": 5,
+       "title": "until ＋ -ing（主語の省略）",
+       "expl": "until finally crashing は until they finally crash の主語を省いた形。「ついには〜するまで」。",
+       "pattern": "until -ing ＝ 〜するまで",
+       "example": "Keep stirring until boiling."
+      }
+     ],
+     "len": 97
+    },
+    {
+     "body": "<span class=\"w\" data-m=\"一方で\">Meanwhile</span>, the night owl rises long after the sun, <span class=\"w\" data-m=\"よろめく\">stumbling</span> <span class=\"w\" data-m=\"ふらふらと・寝ぼけて\">groggily</span> from their bed.",
+     "gram": "Meanwhile, <span class=\"sl\">/</span> the night owl rises <span class=\"g\">long after<sup>6</sup></span> the sun, <span class=\"sl\">/</span> <span class=\"g\">stumbling<sup>2</sup></span> groggily from their bed.",
+     "ja": "一方、夜型の人は日が昇ってだいぶ経ってから起き、寝ぼけてふらふらとベッドから出てくる。",
+     "voc": [
+      [
+       "Meanwhile",
+       "一方で",
+       "ˈmiːnˌwaɪl"
+      ],
+      [
+       "stumbling",
+       "よろめく",
+       "ˈstʌmblɪŋ"
+      ],
+      [
+       "groggily",
+       "ふらふらと・寝ぼけて",
+       "ˈɡrɑːɡɪli"
+      ]
+     ],
+     "notes": [
+      {
+       "no": 6,
+       "title": "long after",
+       "expl": "「〜のずっと後に」。long が after を強めている。long before なら「ずっと前に」。",
+       "pattern": "long after A ＝ Aのずっと後で",
+       "example": "He arrived long after the meeting started."
+      }
+     ],
+     "len": 85
+    },
+    {
+     "body": "After about 30 minutes— or a cup of coffee— they begin to <span class=\"w\" data-m=\"活気づく・目が覚めてくる\">come to life</span>.",
+     "gram": "After about 30 minutes— <span class=\"sl\">/</span> or a cup of coffee— <span class=\"sl\">/</span> they begin to come to life.",
+     "ja": "30分ほど、あるいはコーヒー1杯のあとで、ようやく目が覚めてくる。",
+     "voc": [
+      [
+       "come to life",
+       "活気づく・目が覚めてくる",
+       "ˌkʌm tə ˈlaɪf"
+      ]
+     ],
+     "notes": [],
+     "len": 71
+    },
+    {
+     "body": "But they don’t really <span class=\"w\" data-m=\"調子が出る\">hit their stride</span> until later in the day, at which point they comfortably <span class=\"w\" data-m=\"すいすい通り過ぎる\">coast past</span> sunset, only heading to bed in the early hours of the morning.",
+     "gram": "But they <span class=\"g\">don’t really hit their stride until<sup>7</sup></span> <span class=\"ante\" data-a=\"a1\">later in the day</span>, <span class=\"sl\">/</span> <span class=\"b1 rel\" data-a=\"a1\"><span class=\"b1\">〈</span></span><span class=\"g\">at which point<sup>8</sup></span> they comfortably coast past sunset, <span class=\"sl\">/</span> <span class=\"g\">only heading<sup>9</sup></span> to bed <span class=\"sl\">/</span> in the early hours of the morning<span class=\"b1\">〉</span>.",
+     "ja": "でも本当に調子が出てくるのは1日の後半になってからで、その頃には日没も軽々と越え、寝るのは明け方近くになる。",
+     "voc": [
+      [
+       "hit their stride",
+       "調子が出る",
+       "ˌhɪt ðɛr ˈstraɪd"
+      ],
+      [
+       "coast past",
+       "すいすい通り過ぎる",
+       "ˈkoʊst ˌpæst"
+      ]
+     ],
+     "notes": [
+      {
+       "no": 7,
+       "title": "not ... until ～",
+       "expl": "「〜まで…しない」＝「〜になって初めて…する」。調子が出るのは1日の後半になってから、という意味。",
+       "pattern": "S don’t V until A ＝ Aになって初めてVする",
+       "example": "I didn’t realize it until later."
+      },
+      {
+       "no": 8,
+       "title": "前置詞 ＋ which（at which point）",
+       "expl": "at which point は「そしてその時点で」。先行詞 later in the day を受けて、そのタイミングで何が起きるかを続けている。and at that point と言い換えられる。",
+       "pattern": "..., at which point S V",
+       "example": "We reached the top at noon, at which point it started to rain."
+      },
+      {
+       "no": 9,
+       "title": "結果を表す only -ing",
+       "expl": ", only heading to bed ... は「結局寝るのは明け方になる」。only -ing で「（結果として）〜するだけ」という流れを表す。",
+       "pattern": "S V ..., only -ing",
+       "example": "He rushed to the station, only missing the train."
+      }
+     ],
+     "len": 168
+    },
+    {
+     "body": "For many, this is a familiar story, and one that’s easy to <span class=\"w\" data-m=\"自分を（役に）当てはめる\">cast yourself in</span>.",
+     "gram": "For many, <span class=\"sl\">/</span> this is a familiar story, <span class=\"sl\">/</span> and <span class=\"ante\" data-a=\"a2\"><span class=\"g\">one<sup>10</sup></span></span> <span class=\"b1 rel\" data-a=\"a2\"><span class=\"b1\">〈</span></span>that’s easy to cast yourself in<span class=\"b1\">〉</span>.",
+     "ja": "多くの人にとってなじみのある話で、自分を当てはめやすい話でもある。",
+     "voc": [
+      [
+       "cast yourself in",
+       "自分を（役に）当てはめる",
+       "ˈkæst jərˌsɛlf ɪn"
+      ]
+     ],
+     "notes": [
+      {
+       "no": 10,
+       "title": "one（同じ名詞の代用）＋ 前置詞が残る形",
+       "expl": "one は a story の代わり。〈that’s easy to cast yourself in〉は cast yourself in the story（その話に自分を当てはめる）の the story が前に出て、in が後ろに残った形。",
+       "pattern": "a 名詞, and one that's easy to do ... 前置詞",
+       "example": "It’s a good hotel, and one that’s easy to get to."
+      }
+     ],
+     "len": 76
+    },
+    {
+     "body": "But how many people are truly night owls or early birds?",
+     "gram": "But how many people are truly night owls or early birds?",
+     "ja": "でも、本当に夜型や朝型の人はどれくらいいるのだろう？",
+     "voc": [],
+     "notes": [],
+     "len": 56
+    },
+    {
+     "body": "And are our natural sleep schedules <span class=\"w\" data-m=\"あらかじめ決まっている\">predetermined</span> at birth, or can we change them?",
+     "gram": "And are our natural sleep schedules predetermined at birth, <span class=\"sl\">/</span> or can we change them?",
+     "ja": "そして、私たちの生まれつきの睡眠リズムは生まれたときに決まっているのか、それとも変えられるのだろうか？",
+     "voc": [
+      [
+       "predetermined",
+       "あらかじめ決まっている",
+       "ˌpriːdɪˈtɜːrmɪnd"
+      ]
+     ],
+     "notes": [],
+     "len": 82
+    }
+   ]
+  },
+  {
+   "t": 58,
+   "sents": [
+    {
+     "body": "The truth is there’s a lot of space between these <span class=\"w\" data-m=\"両極端\">extremes</span>, and most people fall somewhere in the middle.",
+     "gram": "<span class=\"g\">The truth is<sup>11</sup></span> <span class=\"b3\">［</span>there’s a lot of space between these extremes, <span class=\"sl\">/</span> and most people fall somewhere in the middle<span class=\"b3\">］</span>.",
+     "ja": "実は、この両極端の間にはかなりの幅があって、ほとんどの人はその中間のどこかに当てはまる。",
+     "voc": [
+      [
+       "extremes",
+       "両極端",
+       "ɪkˈstriːmz"
+      ]
+     ],
+     "notes": [
+      {
+       "no": 11,
+       "title": "The truth is (that) S V",
+       "expl": "「実は〜だ」。相手の思い込みを正すときの前置き。The truth is の後ろに that が省略された名詞節が続く。",
+       "pattern": "The truth is (that) S V",
+       "example": "The truth is I’m not a morning person."
+      }
+     ],
+     "len": 105
+    },
+    {
+     "body": "These behaviors are determined by our <span class=\"w\" data-m=\"概日（がいじつ）の・体内時計の\">circadian</span> system— which is <span class=\"w\" data-m=\"固定される・拠点とする\">anchored</span> by a pair of nerve cell <span class=\"w\" data-m=\"かたまり・集まり\">clusters</span> located in the <span class=\"w\" data-m=\"視床下部の前部\">anterior hypothalamus</span>.",
+     "gram": "These behaviors are determined by <span class=\"ante\" data-a=\"a3\">our circadian system</span>— <span class=\"sl\">/</span> <span class=\"b1 rel\" data-a=\"a3\"><span class=\"b1\">〈</span></span><span class=\"g\">which is anchored<sup>12</sup></span> by a pair of nerve cell clusters <span class=\"sl\">/</span> <span class=\"g\">located in<sup>13</sup></span> the anterior hypothalamus<span class=\"b1\">〉</span>.",
+     "ja": "こうした行動は概日システム（体内時計の仕組み）によって決まっていて、その中心は視床下部の前部にある一対の神経細胞のかたまりだ。",
+     "voc": [
+      [
+       "circadian",
+       "概日（がいじつ）の・体内時計の",
+       "sɜːrˈkeɪdiən"
+      ],
+      [
+       "anchored",
+       "固定される・拠点とする",
+       "ˈæŋkərd"
+      ],
+      [
+       "clusters",
+       "かたまり・集まり",
+       "ˈklʌstərz"
+      ],
+      [
+       "anterior hypothalamus",
+       "視床下部の前部",
+       "ænˈtɪriər ˌhaɪpoʊˈθæləməs"
+      ]
+     ],
+     "notes": [
+      {
+       "no": 12,
+       "title": "非制限用法の — which",
+       "expl": "ダッシュやカンマの後の which は、前の名詞（our circadian system）に補足説明を付け足す。「そしてそれは〜」と前から読めばいい。",
+       "pattern": "名詞— which V ...",
+       "example": "We stayed at a ryokan, which was built in 1920."
+      },
+      {
+       "no": 13,
+       "title": "過去分詞の後置修飾",
+       "expl": "located in ...（〜に位置する）が直前の clusters を後ろから説明している（which are located in の省略）。",
+       "pattern": "名詞 ＋ 過去分詞 ...",
+       "example": "The hotel located near the station is always full."
+      }
+     ],
+     "len": 144
+    },
+    {
+     "body": "These nerve cells respond to light <span class=\"w\" data-m=\"（光などに）さらされること\">exposure</span> coming in through your eyes to track the day-night cycle that <span class=\"w\" data-m=\"決定づける・支配する\">dictates</span> your body’s internal clock, or <span class=\"w\" data-m=\"概日リズム・体内時計\">circadian rhythm</span>.",
+     "gram": "These nerve cells respond to light exposure <span class=\"sl\">/</span> <span class=\"g\">coming in<sup>14</sup></span> through your eyes <span class=\"sl\">/</span> <span class=\"g\">to track<sup>15</sup></span> <span class=\"ante\" data-a=\"a4\">the day-night cycle</span> <span class=\"sl\">/</span> <span class=\"b1 rel\" data-a=\"a4\"><span class=\"b1\">〈</span></span>that dictates your body’s internal clock, <span class=\"sl\">/</span> <span class=\"g\">or circadian rhythm<sup>16</sup></span><span class=\"b1\">〉</span>.",
+     "ja": "この神経細胞は、目から入ってくる光に反応して昼と夜のサイクルをとらえていて、そのサイクルが体内時計、つまり概日リズムを決めている。",
+     "voc": [
+      [
+       "exposure",
+       "（光などに）さらされること",
+       "ɪkˈspoʊʒər"
+      ],
+      [
+       "dictates",
+       "決定づける・支配する",
+       "ˈdɪkteɪts"
+      ],
+      [
+       "circadian rhythm",
+       "概日リズム・体内時計",
+       "sɜːrˌkeɪdiən ˈrɪðəm"
+      ]
+     ],
+     "notes": [
+      {
+       "no": 14,
+       "title": "現在分詞の後置修飾",
+       "expl": "coming in through your eyes（目から入ってくる）が直前の light exposure を説明している。",
+       "pattern": "名詞 ＋ -ing ...",
+       "example": "Guests arriving late can check in online."
+      },
+      {
+       "no": 15,
+       "title": "目的の不定詞 to do",
+       "expl": "「〜するために」。to track（追うために）、to tell（知らせるために）、to teach（教えるために）が前の動作の目的を表している。",
+       "pattern": "S V ..., to do ＝ 〜するために",
+       "example": "I went outside to get some sunlight."
+      },
+      {
+       "no": 16,
+       "title": "言い換えの or",
+       "expl": "your body’s internal clock, or circadian rhythm は「体内時計、つまり概日リズム」。ここの or は「または」ではなく言い換え。",
+       "pattern": "A, or B ＝ A、つまりB",
+       "example": "the front desk, or reception"
+      }
+     ],
+     "len": 163
+    },
+    {
+     "body": "That steady rhythm helps determine the body’s flow of hormones, with the broader circadian system acting like a <span class=\"w\" data-m=\"指揮者\">conductor</span> that keeps your <span class=\"w\" data-m=\"臓器\">organs</span> functioning <span class=\"w\" data-m=\"〜とタイミングを合わせて\">in time with</span> one another.",
+     "gram": "That steady rhythm <span class=\"g\">helps determine<sup>17</sup></span> the body’s flow of hormones, <span class=\"sl\">/</span> <span class=\"g\">with the broader circadian system acting<sup>18</sup></span> like <span class=\"ante\" data-a=\"a5\">a conductor</span> <span class=\"sl\">/</span> <span class=\"b1 rel\" data-a=\"a5\"><span class=\"b1\">〈</span></span>that <span class=\"g\">keeps your organs functioning<sup>19</sup></span> in time with one another<span class=\"b1\">〉</span>.",
+     "ja": "その一定のリズムがホルモンの流れを決めるのを助けていて、より大きな概日システムは、臓器どうしが足並みをそろえて働くように保つ指揮者のような役割をしている。",
+     "voc": [
+      [
+       "conductor",
+       "指揮者",
+       "kənˈdʌktər"
+      ],
+      [
+       "organs",
+       "臓器",
+       "ˈɔːrɡənz"
+      ],
+      [
+       "in time with",
+       "〜とタイミングを合わせて",
+       "ɪn ˈtaɪm wɪð"
+      ]
+     ],
+     "notes": [
+      {
+       "no": 17,
+       "title": "help ＋ 動詞の原形",
+       "expl": "help determine は help to determine の to が省略された形。「〜するのを助ける」。",
+       "pattern": "help (to) do ＝ 〜するのに役立つ",
+       "example": "Sunlight helps reset your body clock."
+      },
+      {
+       "no": 18,
+       "title": "付帯状況の with",
+       "expl": "with ＋ 名詞 ＋ -ing で「〜が…している状態で」。with the broader circadian system acting like a conductor は「より大きな概日システムが指揮者のように働きながら」。",
+       "pattern": "with O -ing ＝ Oが〜している状態で",
+       "example": "He listened with his eyes closed."
+      },
+      {
+       "no": 19,
+       "title": "keep O -ing",
+       "expl": "「Oが〜し続けるようにする」。keeps your organs functioning は「臓器が働き続けるようにする」。",
+       "pattern": "keep O -ing ＝ Oに〜させ続ける",
+       "example": "Sorry to keep you waiting."
+      }
+     ],
+     "len": 182
+    },
+    {
+     "body": "And a major part of that performance is managing the body’s <span class=\"w\" data-m=\"移り変わり・切り替え\">transitions</span> between being awake and being asleep.",
+     "gram": "And a major part of that performance <span class=\"sl\">/</span> <span class=\"g\">is managing<sup>20</sup></span> the body’s transitions <span class=\"sl\">/</span> between being awake and being asleep.",
+     "ja": "そして、その演奏の大事な部分が、起きている状態と眠っている状態の切り替えを管理することだ。",
+     "voc": [
+      [
+       "transitions",
+       "移り変わり・切り替え",
+       "trænˈzɪʃənz"
+      ]
+     ],
+     "notes": [
+      {
+       "no": 20,
+       "title": "be ＋ 動名詞（補語）",
+       "expl": "is managing は進行形ではなく「管理することだ」。主語 a major part of that performance の中身を説明する補語になっている。",
+       "pattern": "S is -ing ＝ Sは〜することだ",
+       "example": "My job is managing hotel bookings."
+      }
+     ],
+     "len": 109
+    }
+   ]
+  },
+  {
+   "t": 101,
+   "sents": [
+    {
+     "body": "Now, your circadian system can&#x27;t just decide its bedtime and <span class=\"w\" data-m=\"（あなたを）眠らせる・気絶させる\">knock you out</span>.",
+     "gram": "Now, <span class=\"sl\">/</span> your circadian system <span class=\"g\">can&#x27;t just<sup>21</sup></span> decide its bedtime <span class=\"sl\">/</span> and knock you out.",
+     "ja": "ただし、概日システムが勝手に就寝時刻を決めて、あなたを眠らせてしまうわけではない。",
+     "voc": [
+      [
+       "knock you out",
+       "（あなたを）眠らせる・気絶させる",
+       "ˌnɑːk ju ˈaʊt"
+      ]
+     ],
+     "notes": [
+      {
+       "no": 21,
+       "title": "can't just do",
+       "expl": "「ただ〜するだけ（という勝手なこと）はできない」。just が付くことで「好きなように一方的に」というニュアンスになる。",
+       "pattern": "can't just do",
+       "example": "You can't just cancel the reservation."
+      }
+     ],
+     "len": 75
+    },
+    {
+     "body": "However, by tracking how much light you typically get and when in your waking hours you usually get it, the system can make predictions about when you’re likely to need sleep and prepare your body <span class=\"w\" data-m=\"それに応じて\">accordingly</span>.",
+     "gram": "However, <span class=\"sl\">/</span> <span class=\"g\">by tracking<sup>22</sup></span> <span class=\"b3\">［</span><span class=\"g\">how much light<sup>23</sup></span> you typically get<span class=\"b3\">］</span> <span class=\"sl\">/</span> and <span class=\"b3\">［</span>when in your waking hours you usually get it<span class=\"b3\">］</span>, <span class=\"sl\">/</span> the system can make predictions about <span class=\"b3\">［</span>when you’re likely to need sleep<span class=\"b3\">］</span> <span class=\"sl\">/</span> and prepare your body accordingly.",
+     "ja": "でも、ふだんどれくらいの光を浴びているか、起きている時間のいつ浴びているかを追うことで、いつ睡眠が必要になりそうかを予測し、それに合わせて体を準備することはできる。",
+     "voc": [
+      [
+       "accordingly",
+       "それに応じて",
+       "əˈkɔːrdɪŋli"
+      ]
+     ],
+     "notes": [
+      {
+       "no": 22,
+       "title": "手段の by -ing",
+       "expl": "「〜することによって」。by tracking（追うことで）、by sticking to（守り続けることで）と、方法を表している。",
+       "pattern": "by -ing ＝ 〜することによって",
+       "example": "You can save money by booking early."
+      },
+      {
+       "no": 23,
+       "title": "how much ＋ 名詞 の間接疑問",
+       "expl": "how much light you typically get（どれくらいの光を浴びているか）が名詞のかたまりで、tracking の目的語。続く when in your waking hours ... も同じく名詞節。",
+       "pattern": "how much 名詞 S V ＝ どれくらいの〜を…するか",
+       "example": "I don’t know how much money I need."
+      }
+     ],
+     "len": 209
+    },
+    {
+     "body": "For example, if you <span class=\"w\" data-m=\"一貫して・毎日決まって\">consistently</span> go to sleep around 10 pm, your circadian system will start producing <span class=\"w\" data-m=\"眠気を誘う\">sleep-inducing</span> <span class=\"w\" data-m=\"メラトニン（睡眠ホルモン）\">melatonin</span> around two hours before then to tell your body it’s time for bed.",
+     "gram": "For example, <span class=\"sl\">/</span> <span class=\"b2\">（</span>if you consistently go to sleep around 10 pm<span class=\"b2\">）</span>, <span class=\"sl\">/</span> your circadian system will <span class=\"g\">start producing<sup>24</sup></span> sleep-inducing melatonin <span class=\"sl\">/</span> around two hours before then <span class=\"sl\">/</span> <span class=\"g\">to tell<sup>15</sup></span> your body <span class=\"b3\">［</span>it’s time for bed<span class=\"b3\">］</span>.",
+     "ja": "たとえば毎晩10時ごろに寝ていると、概日システムはその約2時間前から眠気を誘うメラトニンを出し始めて、体に寝る時間だと知らせる。",
+     "voc": [
+      [
+       "consistently",
+       "一貫して・毎日決まって",
+       "kənˈsɪstəntli"
+      ],
+      [
+       "sleep-inducing",
+       "眠気を誘う",
+       "ˈsliːp ɪnˌduːsɪŋ"
+      ],
+      [
+       "melatonin",
+       "メラトニン（睡眠ホルモン）",
+       "ˌmɛləˈtoʊnɪn"
+      ]
+     ],
+     "notes": [
+      {
+       "no": 24,
+       "title": "start -ing",
+       "expl": "「〜し始める」。start to do とほぼ同じ意味で使える。",
+       "pattern": "start -ing ＝ 〜し始める",
+       "example": "The hotel started offering late checkout."
+      }
+     ],
+     "len": 192
+    }
+   ]
+  },
+  {
+   "t": 130,
+   "sents": [
+    {
+     "body": "So if this rhythm is <span class=\"w\" data-m=\"形づくられる\">molded</span> by our sleep habits, can we change it just by <span class=\"w\" data-m=\"〜を守り続ける\">sticking to</span> a strict schedule?",
+     "gram": "So <span class=\"b2\">（</span>if this rhythm is molded by our sleep habits<span class=\"b2\">）</span>, <span class=\"sl\">/</span> can we change it <span class=\"sl\">/</span> just <span class=\"g\">by sticking to<sup>22</sup></span> a strict schedule?",
+     "ja": "では、このリズムが睡眠習慣で形づくられるなら、厳しいスケジュールを守り続けるだけで変えられるのだろうか？",
+     "voc": [
+      [
+       "molded",
+       "形づくられる",
+       "ˈmoʊldɪd"
+      ],
+      [
+       "sticking to",
+       "〜を守り続ける",
+       "ˈstɪkɪŋ tuː"
+      ]
+     ],
+     "notes": [],
+     "len": 104
+    },
+    {
+     "body": "<span class=\"w\" data-m=\"ある程度は\">To a degree</span>.",
+     "gram": "<span class=\"g\">To a degree<sup>25</sup></span>.",
+     "ja": "ある程度は。",
+     "voc": [
+      [
+       "To a degree",
+       "ある程度は",
+       "tu ə dɪˈɡriː"
+      ]
+     ],
+     "notes": [
+      {
+       "no": 25,
+       "title": "To a degree",
+       "expl": "「ある程度は」。完全に Yes とは言えないときの答え方。To some degree / To some extent も同じ意味。",
+       "pattern": "To a degree. ＝ ある程度は",
+       "example": "Is it true? — To a degree."
+      }
+     ],
+     "len": 12
+    },
+    {
+     "body": "Everyone’s bodies are unique, so even two people with the same sleep schedule might have different experiences based on their circadian system’s <span class=\"w\" data-m=\"ホルモンの\">hormonal</span> <span class=\"w\" data-m=\"クセ・特有の性質\">quirks</span>.",
+     "gram": "Everyone’s bodies are unique, <span class=\"sl\">/</span> so even two people with the same sleep schedule <span class=\"sl\">/</span> might have different experiences <span class=\"sl\">/</span> <span class=\"g\">based on<sup>26</sup></span> their circadian system’s hormonal quirks.",
+     "ja": "体は一人ひとり違うので、同じ睡眠スケジュールの2人でも、体内時計のホルモンのクセによって感じ方が違うことがある。",
+     "voc": [
+      [
+       "hormonal",
+       "ホルモンの",
+       "hɔːrˈmoʊnəl"
+      ],
+      [
+       "quirks",
+       "クセ・特有の性質",
+       "kwɜːrks"
+      ]
+     ],
+     "notes": [
+      {
+       "no": 26,
+       "title": "based on",
+       "expl": "「〜に基づいて」。過去分詞から来た表現で、前の内容（感じ方が違う）の理由・根拠を示す。",
+       "pattern": "based on A ＝ Aに基づいて",
+       "example": "Prices change based on demand."
+      }
+     ],
+     "len": 161
+    },
+    {
+     "body": "For example, where early birds generally <span class=\"w\" data-m=\"〜であふれる\">flood with</span> <span class=\"w\" data-m=\"コルチゾール（目覚めに関わるホルモン）\">cortisol</span> just before waking up, night owls often have their cortisol <span class=\"w\" data-m=\"ピークになる\">peak</span> roughly 30 minutes after getting up.",
+     "gram": "For example, <span class=\"sl\">/</span> <span class=\"b2\">（</span><span class=\"g\">where<sup>27</sup></span> early birds generally flood with cortisol <span class=\"sl\">/</span> just before waking up<span class=\"b2\">）</span>, <span class=\"sl\">/</span> night owls often <span class=\"g\">have their cortisol peak<sup>28</sup></span> <span class=\"sl\">/</span> roughly 30 minutes after getting up.",
+     "ja": "たとえば、朝型の人はたいてい起きる直前にコルチゾールが一気に出るのに対し、夜型の人は起きてから30分ほどでコルチゾールがピークになることが多い。",
+     "voc": [
+      [
+       "flood with",
+       "〜であふれる",
+       "ˈflʌd wɪð"
+      ],
+      [
+       "cortisol",
+       "コルチゾール（目覚めに関わるホルモン）",
+       "ˈkɔːrtɪsɔːl"
+      ],
+      [
+       "peak",
+       "ピークになる",
+       "piːk"
+      ]
+     ],
+     "notes": [
+      {
+       "no": 27,
+       "title": "対比の where",
+       "expl": "このwhereは場所ではなく「〜であるのに対して」（whereasに近い）。朝型と夜型のコルチゾールの出方を対比している。",
+       "pattern": "Where S V, S V ＝ 〜なのに対して",
+       "example": "Where some guests want quiet, others want a lively bar."
+      },
+      {
+       "no": 28,
+       "title": "have O do（Oが〜する）",
+       "expl": "have their cortisol peak は「コルチゾールがピークになる」。have ＋ O ＋ 動詞の原形で、主語に起きることを表している。",
+       "pattern": "have O do ＝ Oが〜する（状態になる）",
+       "example": "Most guests have their breakfast delivered."
+      }
+     ],
+     "len": 162
+    },
+    {
+     "body": "Hormonal differences like these determine how you experience your circadian rhythm.",
+     "gram": "Hormonal differences like these <span class=\"sl\">/</span> determine <span class=\"b3\">［</span><span class=\"g\">how you experience<sup>29</sup></span> your circadian rhythm<span class=\"b3\">］</span>.",
+     "ja": "こうしたホルモンの違いが、概日リズムの感じ方を決めている。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 29,
+       "title": "how S V の名詞節",
+       "expl": "how you experience your circadian rhythm（概日リズムをどう体験するか）が名詞のかたまりで、determine の目的語。",
+       "pattern": "how S V ＝ どのように〜するか",
+       "example": "Reviews show how guests feel about the hotel."
+      }
+     ],
+     "len": 83
+    },
+    {
+     "body": "And while these factors can shift with age, you’re unlikely to <span class=\"w\" data-m=\"成長して〜から抜け出す\">grow out of</span> your body’s preferred sleep schedule.",
+     "gram": "And <span class=\"b2\">（</span><span class=\"g\">while<sup>30</sup></span> these factors can shift with age<span class=\"b2\">）</span>, <span class=\"sl\">/</span> you’re <span class=\"g\">unlikely to grow out of<sup>31</sup></span> your body’s preferred sleep schedule.",
+     "ja": "そして、こうした要因は年齢とともに変わることもあるけれど、体が好む睡眠スケジュールから成長して抜け出すことはまずない。",
+     "voc": [
+      [
+       "grow out of",
+       "成長して〜から抜け出す",
+       "ˌɡroʊ ˈaʊt əv"
+      ]
+     ],
+     "notes": [
+      {
+       "no": 30,
+       "title": "対比の while",
+       "expl": "このwhileは「〜している間」ではなく「〜だけれども」。年齢で変わることはあっても、という譲歩を表している。",
+       "pattern": "While S V, S V ＝ 〜だけれど",
+       "example": "While the room was small, it was very clean."
+      },
+      {
+       "no": 31,
+       "title": "be unlikely to do",
+       "expl": "「〜しそうにない」。be likely to do の反対。you’re unlikely to grow out of ... は「〜から抜け出すことはまずない」。",
+       "pattern": "be unlikely to do",
+       "example": "It’s unlikely to rain tomorrow."
+      }
+     ],
+     "len": 112
+    }
+   ]
+  },
+  {
+   "t": 168,
+   "sents": [
+    {
+     "body": "<span class=\"w\" data-m=\"そうは言っても\">That said</span>, you can <span class=\"w\" data-m=\"身につける・育てる\">cultivate</span> habits to help or <span class=\"w\" data-m=\"妨げる\">hinder</span> your circadian rhythm.",
+     "gram": "<span class=\"g\">That said<sup>32</sup></span>, <span class=\"sl\">/</span> you can cultivate habits <span class=\"sl\">/</span> to help or hinder your circadian rhythm.",
+     "ja": "とはいえ、概日リズムを助けたり妨げたりする習慣を身につけることはできる。",
+     "voc": [
+      [
+       "That said",
+       "そうは言っても",
+       "ˈðæt ˌsɛd"
+      ],
+      [
+       "cultivate",
+       "身につける・育てる",
+       "ˈkʌltɪˌveɪt"
+      ],
+      [
+       "hinder",
+       "妨げる",
+       "ˈhɪndər"
+      ]
+     ],
+     "notes": [
+      {
+       "no": 32,
+       "title": "That said",
+       "expl": "「そうは言っても」。前の内容を認めたうえで、反対方向の話に切り替えるときの決まり文句。会議やプレゼンでも使える。",
+       "pattern": "That said, S V",
+       "example": "The plan is risky. That said, it could work."
+      }
+     ],
+     "len": 76
+    },
+    {
+     "body": "Keeping consistent sleeping hours helps your body <span class=\"w\" data-m=\"正確に\">accurately</span> predict when to send out hormones, making it easier to stick to your schedule.",
+     "gram": "<span class=\"g\">Keeping consistent sleeping hours<sup>33</sup></span> <span class=\"sl\">/</span> helps your body accurately predict <span class=\"sl\">/</span> <span class=\"b3\">［</span><span class=\"g\">when to send out<sup>34</sup></span> hormones<span class=\"b3\">］</span>, <span class=\"sl\">/</span> <span class=\"g\">making it easier to stick to<sup>35</sup></span> your schedule.",
+     "ja": "寝る時間を一定に保つと、体がいつホルモンを出せばいいかを正確に予測しやすくなり、スケジュールも守りやすくなる。",
+     "voc": [
+      [
+       "accurately",
+       "正確に",
+       "ˈækjərətli"
+      ]
+     ],
+     "notes": [
+      {
+       "no": 33,
+       "title": "動名詞のかたまりが主語",
+       "expl": "Keeping consistent sleeping hours（寝る時間を一定に保つこと）、Getting sufficient contrast ...（十分な差をつけること）が主語。長い主語の後の動詞（helps / is）を見失わないこと。",
+       "pattern": "-ing ... V",
+       "example": "Getting enough sleep is important."
+      },
+      {
+       "no": 34,
+       "title": "疑問詞 ＋ to do",
+       "expl": "when to send out は「いつ出すべきか」。when to be active は「いつ活動すべきか」。疑問詞＋to不定詞で名詞のかたまりになる。",
+       "pattern": "when to do ＝ いつ〜すべきか",
+       "example": "I don’t know when to leave."
+      },
+      {
+       "no": 35,
+       "title": "結果の分詞構文 ＋ make it 比較級 to do",
+       "expl": ", making it easier to stick to ... は「その結果、守りやすくなる」。it は形式目的語で、to stick to 以下を指す。",
+       "pattern": "S V ..., making it easier to do",
+       "example": "The app tracks your sleep, making it easier to improve."
+      }
+     ],
+     "len": 139
+    },
+    {
+     "body": "<span class=\"w\" data-m=\"逆に\">Conversely</span>, research in <span class=\"w\" data-m=\"睡眠不足の\">sleep deprived</span> college students has found their <span class=\"w\" data-m=\"予測できない・不規則な\">unpredictable</span> sleeping habits weaken their entire circadian system.",
+     "gram": "Conversely, <span class=\"sl\">/</span> research in sleep deprived college students <span class=\"sl\">/</span> <span class=\"g\">has found<sup>36</sup></span> <span class=\"b3\">［</span>their unpredictable sleeping habits <span class=\"sl\">/</span> weaken their entire circadian system<span class=\"b3\">］</span>.",
+     "ja": "逆に、睡眠不足の大学生を対象にした研究では、不規則な睡眠習慣が概日システム全体を弱めることが分かっている。",
+     "voc": [
+      [
+       "Conversely",
+       "逆に",
+       "kənˈvɜːrsli"
+      ],
+      [
+       "sleep deprived",
+       "睡眠不足の",
+       "ˈsliːp dɪˌpraɪvd"
+      ],
+      [
+       "unpredictable",
+       "予測できない・不規則な",
+       "ˌʌnprɪˈdɪktəbəl"
+      ]
+     ],
+     "notes": [
+      {
+       "no": 36,
+       "title": "find (that) S V",
+       "expl": "研究結果を伝える定番。has found の後ろに that が省略された名詞節が続く。主語は research ... students までの長いかたまり。",
+       "pattern": "Research has found (that) S V",
+       "example": "Research has found that sunlight improves mood."
+      }
+     ],
+     "len": 139
+    },
+    {
+     "body": "<span class=\"w\" data-m=\"損なわれた・弱った\">Compromised</span> circadian rhythms are less effective at <span class=\"w\" data-m=\"調整する\">coordinating</span> organ functioning and can <span class=\"w\" data-m=\"招く・被る\">incur</span> health risks like <span class=\"w\" data-m=\"代謝異常\">metabolic disorders</span> and <span class=\"w\" data-m=\"弱い・傷つきやすい\">vulnerable</span> <span class=\"w\" data-m=\"免疫系\">immune systems</span>.",
+     "gram": "Compromised circadian rhythms <span class=\"sl\">/</span> <span class=\"g\">are less effective at coordinating<sup>37</sup></span> organ functioning <span class=\"sl\">/</span> and can incur health risks <span class=\"sl\">/</span> like metabolic disorders and vulnerable immune systems.",
+     "ja": "乱れた概日リズムは臓器の働きをうまく調整できなくなり、代謝異常や免疫力の低下といった健康リスクを招くことがある。",
+     "voc": [
+      [
+       "Compromised",
+       "損なわれた・弱った",
+       "ˈkɑːmprəˌmaɪzd"
+      ],
+      [
+       "coordinating",
+       "調整する",
+       "koʊˈɔːrdɪˌneɪtɪŋ"
+      ],
+      [
+       "incur",
+       "招く・被る",
+       "ɪnˈkɜːr"
+      ],
+      [
+       "metabolic disorders",
+       "代謝異常",
+       "ˌmɛtəˈbɑːlɪk dɪsˈɔːrdərz"
+      ],
+      [
+       "vulnerable",
+       "弱い・傷つきやすい",
+       "ˈvʌlnərəbəl"
+      ],
+      [
+       "immune systems",
+       "免疫系",
+       "ɪˈmjuːn ˌsɪstəmz"
+      ]
+     ],
+     "notes": [
+      {
+       "no": 37,
+       "title": "be effective at -ing",
+       "expl": "「〜するのが得意だ・効果的だ」。less effective at coordinating は「調整するのがうまくいかない」。",
+       "pattern": "be effective at -ing",
+       "example": "The new system is effective at reducing errors."
+      }
+     ],
+     "len": 165
+    },
+    {
+     "body": "But perhaps just as important as <span class=\"w\" data-m=\"睡眠衛生（よく眠るための習慣）\">sleep hygiene</span> is light hygiene.",
+     "gram": "But perhaps <span class=\"g\">just as important as sleep hygiene is light hygiene<sup>38</sup></span>.",
+     "ja": "でも、睡眠の習慣と同じくらい大事なのは、おそらく光の習慣だ。",
+     "voc": [
+      [
+       "sleep hygiene",
+       "睡眠衛生（よく眠るための習慣）",
+       "ˈsliːp ˌhaɪdʒiːn"
+      ]
+     ],
+     "notes": [
+      {
+       "no": 38,
+       "title": "倒置（C ＋ V ＋ S）",
+       "expl": "普通の語順なら Light hygiene is perhaps just as important as sleep hygiene。補語（just as important as sleep hygiene）を前に出して、主語 light hygiene を最後に置き、強調している。",
+       "pattern": "C ＋ is ＋ S（倒置）",
+       "example": "Just as important as price is location."
+      }
+     ],
+     "len": 64
+    },
+    {
+     "body": "Getting <span class=\"w\" data-m=\"十分な\">sufficient</span> contrast between bright daylight and <span class=\"w\" data-m=\"より薄暗い\">dimmer</span> nighttime light is essential for <span class=\"w\" data-m=\"同期させる・合わせる\">synchronizing</span> your circadian rhythm, and nothing <span class=\"w\" data-m=\"作り出す・確立する\">establishes</span> this contrast better than sunlight.",
+     "gram": "<span class=\"g\">Getting sufficient contrast<sup>33</sup></span> between bright daylight and dimmer nighttime light <span class=\"sl\">/</span> is essential for synchronizing your circadian rhythm, <span class=\"sl\">/</span> and <span class=\"g\">nothing establishes this contrast better than<sup>39</sup></span> sunlight.",
+     "ja": "明るい昼の光と暗めの夜の光の差を十分につけることが体内時計を合わせるのに欠かせなくて、その差を一番うまく作れるのは日光だ。",
+     "voc": [
+      [
+       "sufficient",
+       "十分な",
+       "səˈfɪʃənt"
+      ],
+      [
+       "dimmer",
+       "より薄暗い",
+       "ˈdɪmər"
+      ],
+      [
+       "synchronizing",
+       "同期させる・合わせる",
+       "ˈsɪŋkrəˌnaɪzɪŋ"
+      ],
+      [
+       "establishes",
+       "作り出す・確立する",
+       "ɪˈstæblɪʃɪz"
+      ]
+     ],
+     "notes": [
+      {
+       "no": 39,
+       "title": "nothing ... better than ～（最上級の意味）",
+       "expl": "nothing establishes this contrast better than sunlight は「日光ほどうまくこの差を作れるものはない」＝「日光が一番」。",
+       "pattern": "Nothing V better than A ＝ Aが一番〜する",
+       "example": "Nothing beats a hot bath after a long day."
+      }
+     ],
+     "len": 192
+    },
+    {
+     "body": "Even on <span class=\"w\" data-m=\"曇った\">overcast</span> days, sunlight is much brighter than standard indoor lighting.",
+     "gram": "Even on overcast days, <span class=\"sl\">/</span> sunlight is <span class=\"g\">much brighter than<sup>40</sup></span> standard indoor lighting.",
+     "ja": "曇りの日でも、日光はふつうの室内の照明よりずっと明るい。",
+     "voc": [
+      [
+       "overcast",
+       "曇った",
+       "ˌoʊvərˈkæst"
+      ]
+     ],
+     "notes": [
+      {
+       "no": 40,
+       "title": "比較級を強める much",
+       "expl": "much brighter than ... で「…よりずっと明るい」。very は比較級には使えないので much / far / a lot を使う。",
+       "pattern": "much 比較級 than A",
+       "example": "This room is much bigger than the last one."
+      }
+     ],
+     "len": 79
+    },
+    {
+     "body": "So if you&#x27;re typically awake during the day, try getting outside as soon as possible to teach your body when to be active and <span class=\"w\" data-m=\"頭がさえた・注意深い\">alert</span>.",
+     "gram": "So <span class=\"b2\">（</span>if you&#x27;re typically awake during the day<span class=\"b2\">）</span>, <span class=\"sl\">/</span> <span class=\"g\">try getting outside<sup>41</sup></span> <span class=\"g\">as soon as possible<sup>42</sup></span> <span class=\"sl\">/</span> <span class=\"g\">to teach<sup>15</sup></span> your body <span class=\"b3\">［</span><span class=\"g\">when to be<sup>34</sup></span> active and alert<span class=\"b3\">］</span>.",
+     "ja": "だから、ふだん昼間に起きているなら、できるだけ早く外に出て、いつ活動して頭をさえさせればいいかを体に教えよう。",
+     "voc": [
+      [
+       "alert",
+       "頭がさえた・注意深い",
+       "əˈlɜːrt"
+      ]
+     ],
+     "notes": [
+      {
+       "no": 41,
+       "title": "try -ing",
+       "expl": "「試しに〜してみる」。try to do（〜しようと努力する）との違いに注意。",
+       "pattern": "try -ing ＝ 試しに〜してみる",
+       "example": "Try going to bed 30 minutes earlier."
+      },
+      {
+       "no": 42,
+       "title": "as soon as possible",
+       "expl": "「できるだけ早く」。ビジネスメールでは ASAP と略されることも多い。",
+       "pattern": "as soon as possible",
+       "example": "Please reply as soon as possible."
+      }
+     ],
+     "len": 132
+    }
+   ]
+  },
+  {
+   "t": 231,
+   "sents": [
+    {
+     "body": "It’s difficult to maintain a sleep schedule that <span class=\"w\" data-m=\"〜に逆らう\">pushes against</span> your body’s preferences.",
+     "gram": "<span class=\"g\">It’s difficult to maintain<sup>43</sup></span> <span class=\"ante\" data-a=\"a6\">a sleep schedule</span> <span class=\"sl\">/</span> <span class=\"b1 rel\" data-a=\"a6\"><span class=\"b1\">〈</span></span>that pushes against your body’s preferences<span class=\"b1\">〉</span>.",
+     "ja": "体の好みに逆らう睡眠スケジュールを続けるのは難しい。",
+     "voc": [
+      [
+       "pushes against",
+       "〜に逆らう",
+       "ˈpʊʃɪz əˌɡɛnst"
+      ]
+     ],
+     "notes": [
+      {
+       "no": 43,
+       "title": "形式主語 It ... to do",
+       "expl": "It は仮の主語で、本当の主語は to do 以下。It’s difficult to maintain ...（〜を続けるのは難しい）、it’s important to remember ...（〜を覚えておくことが大切だ）。",
+       "pattern": "It is 形容詞 to do",
+       "example": "It’s important to sleep at the same time every day."
+      }
+     ],
+     "len": 88
+    },
+    {
+     "body": "And even if you succeed for months, it only takes one bad night to send your circadian system back to <span class=\"w\" data-m=\"元の状態・基準\">baseline</span>.",
+     "gram": "And <span class=\"b2\">（</span><span class=\"g\">even if<sup>44</sup></span> you succeed for months<span class=\"b2\">）</span>, <span class=\"sl\">/</span> <span class=\"g\">it only takes one bad night to send<sup>45</sup></span> your circadian system <span class=\"sl\">/</span> back to baseline.",
+     "ja": "たとえ何か月もうまくいっても、たった一晩の不調で体内時計は元に戻ってしまう。",
+     "voc": [
+      [
+       "baseline",
+       "元の状態・基準",
+       "ˈbeɪsˌlaɪn"
+      ]
+     ],
+     "notes": [
+      {
+       "no": 44,
+       "title": "even if",
+       "expl": "「たとえ〜でも」。実際にそうなるかは分からない仮定に使う。even though（実際に〜だけれど）との違いに注意。",
+       "pattern": "Even if S V, S V",
+       "example": "Even if it rains, we’ll go."
+      },
+      {
+       "no": 45,
+       "title": "It only takes A to do",
+       "expl": "「Aだけで〜してしまう」。たった一晩の不調で元に戻ってしまう、という意外さを表している。",
+       "pattern": "It (only) takes A to do",
+       "example": "It only takes one bad review to hurt a hotel."
+      }
+     ],
+     "len": 111
+    },
+    {
+     "body": "But whether you’re an early bird, night owl, or somewhere in between, it’s important to remember that <span class=\"w\" data-m=\"〜さえすれば\">as long as</span> you’re consistent, there’s no wrong time to wake up or go to sleep.",
+     "gram": "But <span class=\"b2\">（</span><span class=\"g\">whether<sup>46</sup></span> you’re an early bird, night owl, <span class=\"sl\">/</span> or somewhere in between<span class=\"b2\">）</span>, <span class=\"sl\">/</span> <span class=\"g\">it’s important to remember<sup>43</sup></span> <span class=\"b3\">［</span>that <span class=\"b2\">（</span><span class=\"g\">as long as<sup>47</sup></span> you’re consistent<span class=\"b2\">）</span>, <span class=\"sl\">/</span> there’s no wrong time to wake up or go to sleep<span class=\"b3\">］</span>.",
+     "ja": "でも、朝型でも夜型でもその間でも、一貫してさえいれば、起きる時間や寝る時間に「間違い」はないということを覚えておこう。",
+     "voc": [
+      [
+       "as long as",
+       "〜さえすれば",
+       "æz ˈlɔːŋ æz"
+      ]
+     ],
+     "notes": [
+      {
+       "no": 46,
+       "title": "whether A or B（譲歩）",
+       "expl": "「AであろうとBであろうと」。副詞節として、どの場合でも後の内容が当てはまることを表す。",
+       "pattern": "Whether S V A or B, S V",
+       "example": "Whether you’re a student or not, you can join."
+      },
+      {
+       "no": 47,
+       "title": "as long as",
+       "expl": "「〜さえすれば・〜する限り」。条件を表す。ここでは that 節の中に入っていて、「一貫している限り」。",
+       "pattern": "as long as S V",
+       "example": "You can stay as long as you like."
+      }
+     ],
+     "len": 180
+    },
+    {
+     "body": "What matters most is getting enough rest for <span class=\"w\" data-m=\"これからの1日・翌日\">the day ahead</span>.",
+     "gram": "<span class=\"b3\">［</span><span class=\"g\">What matters most<sup>48</sup></span><span class=\"b3\">］</span> <span class=\"sl\">/</span> is getting enough rest for the day ahead.",
+     "ja": "いちばん大切なのは、次の1日に向けて十分に休むことだ。",
+     "voc": [
+      [
+       "the day ahead",
+       "これからの1日・翌日",
+       "ðə ˈdeɪ əˌhɛd"
+      ]
+     ],
+     "notes": [
+      {
+       "no": 48,
+       "title": "What S V が主語",
+       "expl": "What matters most（いちばん大切なこと）が主語で、is getting ...（〜を得ることだ）が続く。会話やプレゼンで結論を言うときに使いやすい型。",
+       "pattern": "What matters most is -ing / 名詞",
+       "example": "What matters most is the guest experience."
+      }
+     ],
+     "len": 59
+    }
+   ]
+  }
+ ]
+}
