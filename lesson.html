@@ -317,7 +317,7 @@ fetch('lessons/'+SLUG+'.json?'+Date.now()).then(r=>r.json()).then(d=>{
   document.querySelectorAll('.tabs button[role=tab]').forEach(x=>x.setAttribute('aria-selected',x.dataset.v===view));
   document.title=L.title+' | Shadowing Room';
   $('#ttl').textContent=L.title;
-  $('#meta').innerHTML=`${esc(L.source)} ・ <a href="${esc(L.ted)}" target="_blank" rel="noopener">TEDで見る</a>`;
+  $('#meta').innerHTML=`${esc(L.source)} ・ <a href="${esc(L.ted)}" target="_blank" rel="noopener">${esc(L.linkLabel||'TEDで見る')}</a>`;
   $('#prog').innerHTML=L.paras.map(p=>`<li data-t="${p.t}"></li>`).join('');
   $('#prog').onclick=e=>{const li=e.target.closest('li');if(li)seek(+li.dataset.t);};
   applyView();render();

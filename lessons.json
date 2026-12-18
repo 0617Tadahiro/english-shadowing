@@ -1,5 +1,5 @@
 {
- "current": "can-you-change-your-sleep-schedule",
+ "current": "why-are-we-all-so-stressed",
  "lessons": [
   {
    "slug": "is-it-normal-to-talk-to-yourself",
@@ -30,6 +30,16 @@
    "added": "2026-12-17",
    "words": 65,
    "sents": 35
+  },
+  {
+   "slug": "why-are-we-all-so-stressed",
+   "title": "Why are we all so stressed?",
+   "source": "BBC 6 Minute English",
+   "minutes": 6,
+   "id": "QdE63sYqwd8",
+   "added": "2026-12-18",
+   "words": 30,
+   "sents": 75
   }
  ]
 }

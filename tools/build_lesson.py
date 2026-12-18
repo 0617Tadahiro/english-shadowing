@@ -23,6 +23,7 @@ def main(slug):
     for t,sents in zip(S.TIMES,S.PARAS):
         out=[]
         for s in sents:
+            s.setdefault('gram',plain_body(s['body']))
             pb,pg=plain_body(s['body']).strip(),plain_gram(s['gram']).strip()
             pg=re.sub(r"\s+"," ",pg); pb=re.sub(r"\s+"," ",pb)
             if pb!=pg: sys.exit(f"TEXT MISMATCH\n body: {pb}\n gram: {pg}")
@@ -46,7 +47,7 @@ def main(slug):
             notes=[dict(no=num[k],title=S.NOTES[k][0],expl=S.NOTES[k][1],pattern=S.NOTES[k][2],example=S.NOTES[k][3]) for k in newk]
             out.append(dict(body=bh,gram=g,ja=s['ja'],voc=voc,notes=notes,len=len(pb)))
         paras.append(dict(t=t,sents=out))
-    L=dict(id=S.YOUTUBE,title=S.TITLE,source=S.SOURCE,duration=S.DURATION,ted=S.TED,slug=slug,added=S.ADDED,minutes=S.MINUTES,paras=paras)
+    L=dict(id=S.YOUTUBE,title=S.TITLE,source=S.SOURCE,duration=S.DURATION,ted=S.TED,linkLabel=getattr(S,'LINK_LABEL','TEDで見る'),slug=slug,added=S.ADDED,minutes=S.MINUTES,paras=paras)
     (ROOT/'lessons'/f'{slug}.json').write_text(json.dumps(L,ensure_ascii=False,indent=1))
     idxp=ROOT/'lessons.json'; idx=json.loads(idxp.read_text())
     words=sum(len(s['voc']) for p in paras for s in p['sents'])

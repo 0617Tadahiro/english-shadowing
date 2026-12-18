@@ -1,0 +1,1206 @@
+{
+ "id": "QdE63sYqwd8",
+ "title": "Why are we all so stressed?",
+ "source": "BBC 6 Minute English",
+ "duration": 365,
+ "ted": "https://bbc.in/4tXMZIC",
+ "linkLabel": "BBCのページ",
+ "slug": "why-are-we-all-so-stressed",
+ "added": "2026-12-18",
+ "minutes": 6,
+ "paras": [
+  {
+   "t": 8,
+   "sents": [
+    {
+     "body": "Hello.",
+     "gram": "Hello.",
+     "ja": "こんにちは。",
+     "voc": [],
+     "notes": [],
+     "len": 6
+    },
+    {
+     "body": "This is 6 minute English from BBC Learning English.",
+     "gram": "This is 6 minute English from BBC Learning English.",
+     "ja": "BBCラーニング・イングリッシュの「6ミニット・イングリッシュ」です。",
+     "voc": [],
+     "notes": [],
+     "len": 51
+    },
+    {
+     "body": "I&#x27;m Neil.",
+     "gram": "I&#x27;m Neil.",
+     "ja": "ニールです。",
+     "voc": [],
+     "notes": [],
+     "len": 9
+    },
+    {
+     "body": "And I&#x27;m Becca.",
+     "gram": "And I&#x27;m Becca.",
+     "ja": "ベッカです。",
+     "voc": [],
+     "notes": [],
+     "len": 14
+    },
+    {
+     "body": "Worrying about work or exams, War and climate change in the news?",
+     "gram": "<span class=\"g\">Worrying about<sup>1</sup></span> work or exams, <span class=\"sl\">/</span> War and climate change in the news?",
+     "ja": "仕事や試験の心配、ニュースで流れる戦争や気候変動のこと？",
+     "voc": [],
+     "notes": [
+      {
+       "no": 1,
+       "title": "-ing で始まる問いかけ",
+       "expl": "Worrying about ...? は Are you worrying about ...? の省略。番組の冒頭で「〜が心配？」と軽く投げかける話し言葉。",
+       "pattern": "-ing ...? ＝ 〜してる？",
+       "example": "Feeling tired today?"
+      }
+     ],
+     "len": 65
+    },
+    {
+     "body": "It&#x27;s <span class=\"w\" data-m=\"〜なのも不思議ではない\">no wonder</span> that modern life is stressful.",
+     "gram": "<span class=\"g\">It&#x27;s no wonder<sup>2</sup></span> <span class=\"b3\">［</span>that modern life is stressful<span class=\"b3\">］</span>.",
+     "ja": "現代の生活がストレスだらけなのも無理はない。",
+     "voc": [
+      [
+       "no wonder",
+       "〜なのも不思議ではない",
+       "ˌnoʊ ˈwʌndər"
+      ]
+     ],
+     "notes": [
+      {
+       "no": 2,
+       "title": "It's no wonder (that) S V",
+       "expl": "「〜なのも不思議ではない・無理もない」。理由が明らかなときに使う。会話では No wonder だけでもよく使う。",
+       "pattern": "It's no wonder (that) S V",
+       "example": "It's no wonder you're tired — you worked all weekend."
+      }
+     ],
+     "len": 45
+    },
+    {
+     "body": "What makes you stress, Neil?",
+     "gram": "<span class=\"g\">What makes you stress<sup>3</sup></span>, Neil?",
+     "ja": "ニール、あなたは何がストレスになる？",
+     "voc": [],
+     "notes": [
+      {
+       "no": 3,
+       "title": "使役の make ＋ O ＋ 動詞の原形",
+       "expl": "What makes you stress? は「何があなたにストレスを感じさせるか」。make O do で「Oに〜させる」。makes me stressed out のように make O ＋形容詞（〜の状態にする）も同じ仲間。",
+       "pattern": "make O do / make O 形容詞",
+       "example": "What makes you happy?"
+      }
+     ],
+     "len": 28
+    },
+    {
+     "body": "Oh, good question.",
+     "gram": "Oh, good question.",
+     "ja": "おお、いい質問だね。",
+     "voc": [],
+     "notes": [],
+     "len": 18
+    },
+    {
+     "body": "I think not having enough time to do something, that really makes me <span class=\"w\" data-m=\"ストレスでまいった状態の\">stressed out</span>.",
+     "gram": "I think <span class=\"b3\">［</span><span class=\"g\">not having enough time to do something<sup>4</sup></span>, <span class=\"sl\">/</span> that really makes me stressed out<span class=\"b3\">］</span>.",
+     "ja": "何かをするのに時間が足りないこと、それが本当にストレスになるかな。",
+     "voc": [
+      [
+       "stressed out",
+       "ストレスでまいった状態の",
+       "ˌstrɛst ˈaʊt"
+      ]
+     ],
+     "notes": [
+      {
+       "no": 4,
+       "title": "話題を先に出して that で受ける",
+       "expl": "not having enough time to do something（時間が足りないこと）を先に言ってから、that で受け直して主語にしている。会話で長い主語を言いやすくする言い方。",
+       "pattern": "［話題］, that V ...",
+       "example": "Waking up early, that's the hardest part."
+      }
+     ],
+     "len": 82
+    },
+    {
+     "body": "How about you?",
+     "gram": "How about you?",
+     "ja": "あなたは？",
+     "voc": [],
+     "notes": [],
+     "len": 14
+    },
+    {
+     "body": "Um, when I&#x27;m trying to do something that I&#x27;ve never tried before and I&#x27;m not very good at it, that makes me feel really stressed.",
+     "gram": "Um, <span class=\"sl\">/</span> <span class=\"b2\">（</span>when I&#x27;m trying to do <span class=\"ante\" data-a=\"a1\">something</span> <span class=\"b1 rel\" data-a=\"a1\"><span class=\"b1\">〈</span></span>that I&#x27;ve never tried before<span class=\"b1\">〉</span> <span class=\"sl\">/</span> and I&#x27;m not very good at it<span class=\"b2\">）</span>, <span class=\"sl\">/</span> that makes me feel really stressed.",
+     "ja": "うーん、やったことがなくて、あまり得意じゃないことをやろうとしているときは、すごくストレスを感じる。",
+     "voc": [],
+     "notes": [],
+     "len": 129
+    },
+    {
+     "body": "I find that stressful too.",
+     "gram": "I <span class=\"g\">find that stressful<sup>5</sup></span> too.",
+     "ja": "それは僕もストレスだな。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 5,
+       "title": "find O C",
+       "expl": "「OをCだと感じる」。find that stressful で「それをストレスに感じる」。",
+       "pattern": "find O 形容詞 ＝ Oを〜と感じる",
+       "example": "I find this book interesting."
+      }
+     ],
+     "len": 26
+    },
+    {
+     "body": "And how do you <span class=\"w\" data-m=\"〜に対処する\">cope with</span> stressful situations, Neil?",
+     "gram": "And how do you cope with stressful situations, Neil?",
+     "ja": "それで、ストレスのかかる状況にはどう対処してるの、ニール？",
+     "voc": [
+      [
+       "cope with",
+       "〜に対処する",
+       "ˈkoʊp wɪð"
+      ]
+     ],
+     "notes": [],
+     "len": 52
+    },
+    {
+     "body": "Well, I try to slow down, uh, pause, take a breath and think &#x27;at some point, probably later today, everything will be okay again.&#x27;",
+     "gram": "Well, <span class=\"sl\">/</span> I try to slow down, <span class=\"sl\">/</span> uh, <span class=\"sl\">/</span> pause, <span class=\"sl\">/</span> take a breath <span class=\"sl\">/</span> and think <span class=\"sl\">/</span> &#x27;at some point, <span class=\"sl\">/</span> probably later today, <span class=\"sl\">/</span> everything will be okay again.&#x27;",
+     "ja": "そうだね、ペースを落として、ちょっと止まって、深呼吸して、「どこかで、たぶん今日のうちには、また全部うまくいく」って考えるようにしてる。",
+     "voc": [],
+     "notes": [],
+     "len": 130
+    },
+    {
+     "body": "How about you?",
+     "gram": "How about you?",
+     "ja": "あなたは？",
+     "voc": [],
+     "notes": [],
+     "len": 14
+    },
+    {
+     "body": "Yeah, same.",
+     "gram": "Yeah, same.",
+     "ja": "うん、私も同じ。",
+     "voc": [],
+     "notes": [],
+     "len": 11
+    },
+    {
+     "body": "But in my mind, I&#x27;m telling myself that &#x27;I will be better at what I&#x27;m doing. I just need to practice more.&#x27;",
+     "gram": "But in my mind, <span class=\"sl\">/</span> I&#x27;m telling myself that <span class=\"sl\">/</span> &#x27;I will be better at <span class=\"b3\">［</span><span class=\"g\">what I&#x27;m doing<sup>6</sup></span><span class=\"b3\">］</span>. <span class=\"sl\">/</span> I just need to practice more.&#x27;",
+     "ja": "でも心の中では「今やっていることはもっとうまくなる。もっと練習すればいいだけ」って自分に言い聞かせてる。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 6,
+       "title": "what S V（〜すること）",
+       "expl": "what I'm doing は「私がやっていること」。be better at の目的語になっている名詞のかたまり。",
+       "pattern": "what S V ＝ Sが〜すること",
+       "example": "Focus on what you can control."
+      }
+     ],
+     "len": 107
+    },
+    {
+     "body": "Hmm.",
+     "gram": "Hmm.",
+     "ja": "うーん。",
+     "voc": [],
+     "notes": [],
+     "len": 4
+    }
+   ]
+  },
+  {
+   "t": 65,
+   "sents": [
+    {
+     "body": "Many young people who feel stressed about the modern world use the word <span class=\"w\" data-m=\"（圧倒されて）手に負えない感覚\">overwhelm</span> to describe their feelings.",
+     "gram": "Many <span class=\"ante\" data-a=\"a2\">young people</span> <span class=\"b1 rel\" data-a=\"a2\"><span class=\"b1\">〈</span></span>who feel stressed about the modern world<span class=\"b1\">〉</span> <span class=\"sl\">/</span> <span class=\"g\">use<sup>7</sup></span> the word overwhelm <span class=\"sl\">/</span> to describe their feelings.",
+     "ja": "現代社会にストレスを感じている若者の多くは、自分の気持ちを表すのに「オーバーウェルム」という言葉を使う。",
+     "voc": [
+      [
+       "overwhelm",
+       "（圧倒されて）手に負えない感覚",
+       "ˌoʊvərˈwɛlm"
+      ]
+     ],
+     "notes": [
+      {
+       "no": 7,
+       "title": "長い主語と動詞",
+       "expl": "主語は Many young people 〈who feel stressed about the modern world〉 まで。動詞は use。who 以下の feel を本当の動詞と間違えないこと。",
+       "pattern": "名詞〈who ...〉 ＋ V",
+       "example": "People who travel a lot use this app."
+      }
+     ],
+     "len": 109
+    },
+    {
+     "body": "And overwhelm was also the topic of a recent BBC World Service programme, What in the World.",
+     "gram": "And overwhelm was also the topic of a recent BBC World Service programme, <span class=\"sl\">/</span> <span class=\"g\">What in the World<sup>8</sup></span>.",
+     "ja": "そしてオーバーウェルムは、BBCワールドサービスの最近の番組「What in the World」のテーマでもあった。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 8,
+       "title": "同格（名詞の言い換え）",
+       "expl": "カンマの後ろの名詞が、前の名詞を言い換えて説明している。a recent ... programme, What in the World（番組名）、burnout, mental or physical exhaustion（燃え尽き、つまり〜）。",
+       "pattern": "A, B（Aの言い換え）",
+       "example": "Our manager, Ms. Sato, will join us."
+      }
+     ],
+     "len": 92
+    },
+    {
+     "body": "Here&#x27;s Iqra Farooq and Claudia Hammond.",
+     "gram": "<span class=\"g\">Here&#x27;s<sup>9</sup></span> Iqra Farooq and Claudia Hammond.",
+     "ja": "イクラ・ファルークさんとクラウディア・ハモンドさんです。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 9,
+       "title": "Here's ＋ 人",
+       "expl": "番組で「〜さんです（どうぞ）」と、次に話す人を紹介する言い方。主語が2人でも口語では Here's がよく使われる。",
+       "pattern": "Here's 人.",
+       "example": "Here's our next guest."
+      }
+     ],
+     "len": 39
+    }
+   ]
+  },
+  {
+   "t": 81,
+   "sents": [
+    {
+     "body": "So overwhelm is an <span class=\"w\" data-m=\"感情の状態\">emotional state</span> where you are struggling with your current situation.",
+     "gram": "So overwhelm is <span class=\"ante\" data-a=\"a3\">an emotional state</span> <span class=\"sl\">/</span> <span class=\"b1 rel\" data-a=\"a3\"><span class=\"b1\">〈</span></span><span class=\"g\">where<sup>10</sup></span> you are struggling with your current situation<span class=\"b1\">〉</span>.",
+     "ja": "オーバーウェルムとは、今の状況にうまく対処できずにもがいている感情の状態のことです。",
+     "voc": [
+      [
+       "emotional state",
+       "感情の状態",
+       "ɪˈmoʊʃənəl ˈsteɪt"
+      ]
+     ],
+     "notes": [
+      {
+       "no": 10,
+       "title": "関係副詞 where（状態・場所）",
+       "expl": "where は場所だけでなく「状態・状況」を説明するのにも使える。an emotional state where ...（〜という感情の状態）、a website where ...（〜できるサイト）。",
+       "pattern": "名詞 where S V",
+       "example": "It's a situation where everyone wins."
+      }
+     ],
+     "len": 88
+    },
+    {
+     "body": "So, you might feel <span class=\"w\" data-m=\"（負担が）いっぱいいっぱいの\">overloaded</span>, you might feel you can&#x27;t cope and that might be a <span class=\"w\" data-m=\"一時的な\">temporary</span> thing hopefully.",
+     "gram": "So, <span class=\"sl\">/</span> you might feel overloaded, <span class=\"sl\">/</span> you might feel <span class=\"b3\">［</span>you can&#x27;t cope<span class=\"b3\">］</span> <span class=\"sl\">/</span> and that might be a temporary thing <span class=\"sl\">/</span> hopefully.",
+     "ja": "いっぱいいっぱいだと感じたり、もう対処できないと感じたりするかもしれませんが、それは一時的なものであってほしいですね。",
+     "voc": [
+      [
+       "overloaded",
+       "（負担が）いっぱいいっぱいの",
+       "ˌoʊvərˈloʊdɪd"
+      ],
+      [
+       "temporary",
+       "一時的な",
+       "ˈtɛmpəˌrɛri"
+      ]
+     ],
+     "notes": [],
+     "len": 107
+    },
+    {
+     "body": "But if it&#x27;s not in the longer term, if that becomes more of a kind of <span class=\"w\" data-m=\"慢性的な\">chronic</span> kind of stress, then that that might lead to <span class=\"w\" data-m=\"燃え尽き症候群\">burnout</span> in the end.",
+     "gram": "But <span class=\"b2\">（</span>if it&#x27;s not <span class=\"sl\">/</span> in the longer term<span class=\"b2\">）</span>, <span class=\"sl\">/</span> <span class=\"b2\">（</span>if that becomes <span class=\"g\">more of a kind of chronic kind of stress<sup>11</sup></span><span class=\"b2\">）</span>, <span class=\"sl\">/</span> then that that might <span class=\"g\">lead to<sup>12</sup></span> burnout <span class=\"sl\">/</span> in the end.",
+     "ja": "でも、もし長期的にそうでなくなり、慢性的なストレスのようになっていくと、最終的には燃え尽きにつながるかもしれません。",
+     "voc": [
+      [
+       "chronic",
+       "慢性的な",
+       "ˈkrɑːnɪk"
+      ],
+      [
+       "burnout",
+       "燃え尽き症候群",
+       "ˈbɜːrnˌaʊt"
+      ]
+     ],
+     "notes": [
+      {
+       "no": 11,
+       "title": "more of a ～",
+       "expl": "「どちらかというと〜に近い」。more of a chronic kind of stress で「むしろ慢性的なストレスのようなもの」。kind of は会話のつなぎ言葉として繰り返されている。",
+       "pattern": "S is more of a 名詞",
+       "example": "He's more of a listener than a talker."
+      },
+      {
+       "no": 12,
+       "title": "lead to A",
+       "expl": "「Aにつながる・Aを引き起こす」。原因と結果を説明する定番表現。",
+       "pattern": "A lead(s) to B",
+       "example": "Too much stress can lead to burnout."
+      }
+     ],
+     "len": 142
+    }
+   ]
+  },
+  {
+   "t": 98,
+   "sents": [
+    {
+     "body": "Feeling overwhelmed and unable to cope with life can become chronic, meaning that it lasts for a long time.",
+     "gram": "<span class=\"g\">Feeling overwhelmed and unable to cope with life<sup>13</sup></span> <span class=\"sl\">/</span> can become chronic, <span class=\"sl\">/</span> <span class=\"g\">meaning that<sup>14</sup></span> it lasts for a long time.",
+     "ja": "圧倒されて生活に対処できないという感覚は、慢性的になることがある。つまり、長く続くということ。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 13,
+       "title": "動名詞のかたまりが主語",
+       "expl": "Feeling overwhelmed and unable to cope with life（圧倒されて生活に対処できないと感じること）が主語で、動詞は can become。",
+       "pattern": "-ing ... ＋ V",
+       "example": "Taking breaks can improve focus."
+      },
+      {
+       "no": 14,
+       "title": "meaning that（つまり〜ということ）",
+       "expl": ", meaning that S V は「それはつまり〜という意味だ」。直前の言葉（chronic）の意味を説明している。",
+       "pattern": "..., meaning (that) S V",
+       "example": "The flight was cancelled, meaning that we had to stay another night."
+      }
+     ],
+     "len": 107
+    },
+    {
+     "body": "Overwhelm can lead to burnout, mental or physical <span class=\"w\" data-m=\"極度の疲労\">exhaustion</span> caused by working too hard.",
+     "gram": "Overwhelm can lead to burnout, <span class=\"sl\">/</span> <span class=\"g\">mental or physical exhaustion<sup>8</sup></span> <span class=\"g\">caused by<sup>15</sup></span> working too hard.",
+     "ja": "オーバーウェルムは燃え尽き、つまり働きすぎによる心や体の極度の疲労につながることがある。",
+     "voc": [
+      [
+       "exhaustion",
+       "極度の疲労",
+       "ɪɡˈzɔːstʃən"
+      ]
+     ],
+     "notes": [
+      {
+       "no": 15,
+       "title": "過去分詞の後置修飾",
+       "expl": "caused by ...（〜によって引き起こされた）、conducted by ...（〜によって行われた）が、直前の名詞を後ろから説明している。",
+       "pattern": "名詞 ＋ 過去分詞 by ...",
+       "example": "a hotel designed by a famous architect"
+      }
+     ],
+     "len": 88
+    },
+    {
+     "body": "So how can we manage the stress in our lives and feel happier and healthier?",
+     "gram": "So how can we manage the stress in our lives and feel happier and healthier?",
+     "ja": "では、どうすれば生活の中のストレスをうまく管理して、もっと幸せで健康に過ごせるのだろう？",
+     "voc": [],
+     "notes": [],
+     "len": 76
+    },
+    {
+     "body": "That&#x27;s what we&#x27;ll be discussing in this episode, <span class=\"w\" data-m=\"〜と一緒に\">along with</span> some useful new words and phrases.",
+     "gram": "<span class=\"g\">That&#x27;s what<sup>16</sup></span> we&#x27;ll be discussing in this episode, <span class=\"sl\">/</span> along with some useful new words and phrases.",
+     "ja": "それが今回のエピソードで話し合うテーマで、役に立つ新しい単語や表現も一緒に紹介します。",
+     "voc": [
+      [
+       "along with",
+       "〜と一緒に",
+       "əˈlɔːŋ wɪð"
+      ]
+     ],
+     "notes": [
+      {
+       "no": 16,
+       "title": "That's what S V",
+       "expl": "「それが〜することだ」。前の内容を受けて「それこそが今回話すことです」と次につなげる。プレゼンでも使いやすい。",
+       "pattern": "That's what S V",
+       "example": "That's what I wanted to say."
+      }
+     ],
+     "len": 94
+    },
+    {
+     "body": "You&#x27;ll find all the vocabulary from this episode on our website bbclearningenglish.com.",
+     "gram": "You&#x27;ll find all the vocabulary from this episode on our website bbclearningenglish.com.",
+     "ja": "今回の語彙はすべて、私たちのウェブサイト bbclearningenglish.com で見られます。",
+     "voc": [],
+     "notes": [],
+     "len": 87
+    },
+    {
+     "body": "But before we start, I have a question for you, Neil.",
+     "gram": "But before we start, I have a question for you, Neil.",
+     "ja": "でも始める前に、ニール、あなたに質問があるの。",
+     "voc": [],
+     "notes": [],
+     "len": 53
+    }
+   ]
+  },
+  {
+   "t": 130,
+   "sents": [
+    {
+     "body": "One simple way of <span class=\"w\" data-m=\"〜と闘う・対抗する\">combating</span> stress is taking time to rest.",
+     "gram": "One simple way of combating stress <span class=\"sl\">/</span> <span class=\"g\">is taking<sup>17</sup></span> time to rest.",
+     "ja": "ストレスと闘うシンプルな方法の1つは、休む時間をとることです。",
+     "voc": [
+      [
+       "combating",
+       "〜と闘う・対抗する",
+       "kəmˈbætɪŋ"
+      ]
+     ],
+     "notes": [
+      {
+       "no": 17,
+       "title": "be ＋ 動名詞（補語）",
+       "expl": "is taking time to rest は進行形ではなく「休む時間をとることだ」。主語（One simple way ...）の中身を説明している。",
+       "pattern": "S is -ing ＝ Sは〜することだ",
+       "example": "My hobby is cooking."
+      }
+     ],
+     "len": 58
+    },
+    {
+     "body": "So, according to research <span class=\"w\" data-m=\"行われた\">conducted</span> by BBC presenter and psychologist Claudia Hammond, which activity is thought to be the most <span class=\"w\" data-m=\"休まる・くつろげる\">restful</span>?",
+     "gram": "So, <span class=\"sl\">/</span> according to research <span class=\"g\">conducted by<sup>15</sup></span> BBC presenter and psychologist Claudia Hammond, <span class=\"sl\">/</span> which activity <span class=\"g\">is thought to be<sup>18</sup></span> the most restful?",
+     "ja": "では、BBCの司会者で心理学者のクラウディア・ハモンドが行った研究によると、最も休まると考えられている活動はどれでしょう？",
+     "voc": [
+      [
+       "conducted",
+       "行われた",
+       "kənˈdʌktɪd"
+      ],
+      [
+       "restful",
+       "休まる・くつろげる",
+       "ˈrɛstfəl"
+      ]
+     ],
+     "notes": [
+      {
+       "no": 18,
+       "title": "be thought (of) to be",
+       "expl": "「〜だと考えられている」。which activity is thought to be the most restful? は「どの活動が一番休まると考えられているか」。後半の is thought of to be は話し言葉での言い方。",
+       "pattern": "S is thought to be C",
+       "example": "Kyoto is thought to be the best city for sightseeing."
+      }
+     ],
+     "len": 136
+    },
+    {
+     "body": "Is it a) reading for pleasure, b) walking in nature, or c) listening to music?",
+     "gram": "Is it a) reading for pleasure, b) walking in nature, or c) listening to music?",
+     "ja": "a) 楽しみのための読書、b) 自然の中の散歩、c) 音楽を聴くこと、のどれ？",
+     "voc": [],
+     "notes": [],
+     "len": 78
+    },
+    {
+     "body": "Well, I think they&#x27;re all quite relaxing, but I&#x27;m going to guess b) walking in nature.",
+     "gram": "Well, <span class=\"sl\">/</span> I think <span class=\"b3\">［</span>they&#x27;re all quite relaxing<span class=\"b3\">］</span>, <span class=\"sl\">/</span> but I&#x27;m <span class=\"g\">going to guess<sup>19</sup></span> b) walking in nature.",
+     "ja": "うーん、どれもかなりリラックスできると思うけど、b) 自然の中の散歩にしておこう。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 19,
+       "title": "be going to（その場で決めたことを言う）",
+       "expl": "I'm going to guess ... で「〜と答えることにする」。クイズや選択でその場で決めたことを言うときにも使える。",
+       "pattern": "I'm going to 動詞",
+       "example": "I'm going to go with the first option."
+      }
+     ],
+     "len": 86
+    },
+    {
+     "body": "I&#x27;m surprised, Neil!",
+     "gram": "I&#x27;m surprised, Neil!",
+     "ja": "意外ね、ニール！",
+     "voc": [],
+     "notes": [],
+     "len": 20
+    },
+    {
+     "body": "I know you love music.",
+     "gram": "I know you love music.",
+     "ja": "音楽が大好きなのに。",
+     "voc": [],
+     "notes": [],
+     "len": 22
+    },
+    {
+     "body": "And we&#x27;ll <span class=\"w\" data-m=\"（答えを）知る・分かる\">find out</span> the answer later.",
+     "gram": "And we&#x27;ll find out the answer later.",
+     "ja": "答えは後で発表します。",
+     "voc": [
+      [
+       "find out",
+       "（答えを）知る・分かる",
+       "ˌfaɪnd ˈaʊt"
+      ]
+     ],
+     "notes": [],
+     "len": 36
+    }
+   ]
+  },
+  {
+   "t": 162,
+   "sents": [
+    {
+     "body": "One of the most stressful things facing many young people is exams.",
+     "gram": "<span class=\"g\">One of the most stressful things<sup>20</sup></span> <span class=\"g\">facing<sup>21</sup></span> many young people <span class=\"sl\">/</span> is exams.",
+     "ja": "多くの若者が直面する最もストレスの大きいものの1つが、試験だ。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 20,
+       "title": "One of the 最上級 ＋ 複数名詞",
+       "expl": "One of the most stressful things（最もストレスの大きいものの1つ）。主語は One なので、動詞は単数の is。",
+       "pattern": "One of the 最上級 複数名詞 is ...",
+       "example": "One of the best hotels in Tokyo is near the station."
+      },
+      {
+       "no": 21,
+       "title": "現在分詞の後置修飾",
+       "expl": "facing many young people（多くの若者が直面している）が直前の things を説明している。",
+       "pattern": "名詞 ＋ -ing ...",
+       "example": "the problems facing the hotel industry"
+      }
+     ],
+     "len": 67
+    },
+    {
+     "body": "Here, Claudia Hammond offers some advice for managing exam stress to BBC World Service&#x27;s What in the World:",
+     "gram": "Here, <span class=\"sl\">/</span> Claudia Hammond offers some advice <span class=\"sl\">/</span> for managing exam stress <span class=\"sl\">/</span> to BBC World Service&#x27;s What in the World:",
+     "ja": "ここでクラウディア・ハモンドが、BBCワールドサービスの「What in the World」で、試験のストレスへの対処法をアドバイスしています。",
+     "voc": [],
+     "notes": [],
+     "len": 107
+    }
+   ]
+  },
+  {
+   "t": 172,
+   "sents": [
+    {
+     "body": "... particularly in the exam itself, if you feel stressed, then just knowing that you well may well perform better while you&#x27;re stressed that this... it <span class=\"w\" data-m=\"頭を集中させる\">concentrates the mind</span>, it sharpens and your <span class=\"w\" data-m=\"緊張・不安\">nerves</span> sharpen your thinking and allow you to really do your best.",
+     "gram": "... particularly in the exam itself, <span class=\"sl\">/</span> <span class=\"b2\">（</span>if you feel stressed<span class=\"b2\">）</span>, <span class=\"sl\">/</span> then <span class=\"g\">just knowing<sup>22</sup></span> <span class=\"b3\">［</span>that you well <span class=\"g\">may well<sup>23</sup></span> perform better <span class=\"sl\">/</span> while you&#x27;re stressed<span class=\"b3\">］</span> <span class=\"sl\">/</span> that this... <span class=\"sl\">/</span> it concentrates the mind, <span class=\"sl\">/</span> it sharpens <span class=\"sl\">/</span> and your nerves sharpen your thinking <span class=\"sl\">/</span> and <span class=\"g\">allow you to really do<sup>24</sup></span> your best.",
+     "ja": "…特に試験の最中に、ストレスを感じたら、ストレスを感じているときのほうがむしろうまくいくかもしれないと知っておくだけでいい。緊張は頭を集中させ、思考を研ぎ澄まし、本当に全力を出させてくれるんです。",
+     "voc": [
+      [
+       "concentrates the mind",
+       "頭を集中させる",
+       "ˈkɑːnsənˌtreɪts ðə ˈmaɪnd"
+      ],
+      [
+       "nerves",
+       "緊張・不安",
+       "nɜːrvz"
+      ]
+     ],
+     "notes": [
+      {
+       "no": 22,
+       "title": "動名詞の主語（話し言葉）",
+       "expl": "just knowing that ...（〜と知っているだけで）が主語のつもりで話し始めているが、途中で言い直していて文としては完結していない。実際の会話らしい崩れ方なので、意味の流れだけつかめばOK。",
+       "pattern": "Just knowing that S V ...",
+       "example": "Just knowing that help is available makes a difference."
+      },
+      {
+       "no": 23,
+       "title": "may well do",
+       "expl": "「たぶん〜するだろう・〜しても不思議ではない」。may より可能性が高いニュアンス。",
+       "pattern": "S may well do",
+       "example": "It may well rain this afternoon."
+      },
+      {
+       "no": 24,
+       "title": "allow O to do",
+       "expl": "「Oが〜できるようにする」。allow you to really do your best で「本当に全力を出せるようにしてくれる」。",
+       "pattern": "allow O to do",
+       "example": "The app allows guests to check in online."
+      }
+     ],
+     "len": 263
+    }
+   ]
+  },
+  {
+   "t": 189,
+   "sents": [
+    {
+     "body": "It&#x27;s normal to feel nerves before an exam.",
+     "gram": "<span class=\"g\">It&#x27;s normal to feel<sup>25</sup></span> nerves before an exam.",
+     "ja": "試験の前に緊張するのは普通のことだ。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 25,
+       "title": "形式主語 It ... to do",
+       "expl": "It は仮の主語で、本当の主語は to do 以下。It's normal to feel nerves（緊張するのは普通だ）、it's okay to be good enough（そこそこで十分でいい）。",
+       "pattern": "It is 形容詞 to do",
+       "example": "It's okay to ask for help."
+      }
+     ],
+     "len": 42
+    },
+    {
+     "body": "Nerves is an <span class=\"w\" data-m=\"くだけた・口語的な\">informal</span> word for worry or <span class=\"w\" data-m=\"不安\">anxiety</span>, but according to Claudia, nerves aren&#x27;t necessarily bad.",
+     "gram": "Nerves is an informal word for worry or anxiety, <span class=\"sl\">/</span> but according to Claudia, <span class=\"sl\">/</span> nerves <span class=\"g\">aren&#x27;t necessarily<sup>26</sup></span> bad.",
+     "ja": "「nerves」は心配や不安を表すくだけた言葉だけど、クラウディアによると、緊張は必ずしも悪いものではない。",
+     "voc": [
+      [
+       "informal",
+       "くだけた・口語的な",
+       "ɪnˈfɔːrməl"
+      ],
+      [
+       "anxiety",
+       "不安",
+       "æŋˈzaɪəti"
+      ]
+     ],
+     "notes": [
+      {
+       "no": 26,
+       "title": "部分否定 not necessarily",
+       "expl": "「必ずしも〜ではない」。全部が悪いわけではない、と言い方をやわらげる。",
+       "pattern": "S is not necessarily C",
+       "example": "Expensive isn't necessarily better."
+      }
+     ],
+     "len": 105
+    },
+    {
+     "body": "Yes, nerves can help concentrate the mind.",
+     "gram": "Yes, <span class=\"sl\">/</span> nerves can <span class=\"g\">help concentrate<sup>27</sup></span> the mind.",
+     "ja": "そう、緊張は頭を集中させる助けになるんだ。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 27,
+       "title": "help ＋ 動詞の原形",
+       "expl": "help concentrate は help to concentrate の to が省略された形。「〜するのを助ける」。",
+       "pattern": "help (to) do",
+       "example": "Music helps me relax."
+      }
+     ],
+     "len": 42
+    },
+    {
+     "body": "The phrase concentrate or <span class=\"w\" data-m=\"頭を冴えさせる\">sharpen the mind</span> means to think more clearly about something like an actor or an athlete feeling nerves before a big performance can help them do their best.",
+     "gram": "The phrase concentrate or sharpen the mind <span class=\"sl\">/</span> means to think more clearly about something <span class=\"sl\">/</span> like <span class=\"b3\">［</span><span class=\"g\">an actor or an athlete feeling nerves before a big performance<sup>28</sup></span><span class=\"b3\">］</span> <span class=\"sl\">/</span> can help them do their best.",
+     "ja": "「concentrate the mind」や「sharpen the mind」は、何かについてもっとはっきり考えるという意味。たとえば俳優やスポーツ選手が大舞台の前に緊張するのは、全力を出す助けになることがある。",
+     "voc": [
+      [
+       "sharpen the mind",
+       "頭を冴えさせる",
+       "ˈʃɑːrpən ðə ˈmaɪnd"
+      ]
+     ],
+     "notes": [
+      {
+       "no": 28,
+       "title": "名詞 ＋ -ing が主語（話し言葉）",
+       "expl": "an actor or an athlete feeling nerves before a big performance（俳優やスポーツ選手が大舞台の前に緊張すること）がひとまとまりの主語で、動詞は can help。like の後ろで話がつながっているので、ダッシュで区切って読むと分かりやすい。",
+       "pattern": "名詞 ＋ -ing ... ＋ V",
+       "example": "Guests leaving reviews can help the hotel improve."
+      }
+     ],
+     "len": 183
+    },
+    {
+     "body": "Claudia recommends other ways to reduce stress as well.",
+     "gram": "Claudia recommends other ways to reduce stress as well.",
+     "ja": "クラウディアは、ストレスを減らすほかの方法も勧めている。",
+     "voc": [],
+     "notes": [],
+     "len": 55
+    },
+    {
+     "body": "These include slowing down and accepting that it&#x27;s okay to be good enough, rather than always trying for perfection.",
+     "gram": "These include <span class=\"sl\">/</span> slowing down <span class=\"sl\">/</span> and accepting <span class=\"b3\">［</span>that <span class=\"g\">it&#x27;s okay to be<sup>25</sup></span> good enough<span class=\"b3\">］</span>, <span class=\"sl\">/</span> <span class=\"g\">rather than<sup>29</sup></span> always trying for perfection.",
+     "ja": "その中には、ペースを落とすことや、いつも完璧を目指すのではなく「そこそこで十分」と受け入れることが含まれる。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 29,
+       "title": "rather than ＋ -ing",
+       "expl": "「〜するのではなく」。前の内容（ペースを落とす・受け入れる）と対比している。",
+       "pattern": "A rather than B",
+       "example": "Walk rather than take the bus."
+      }
+     ],
+     "len": 116
+    },
+    {
+     "body": "Here, she shares more tips with Iqra Farooq of BBC World Service&#x27;s What in the World:",
+     "gram": "Here, she shares more tips with Iqra Farooq of BBC World Service&#x27;s What in the World:",
+     "ja": "ここで彼女は、BBCワールドサービス「What in the World」のイクラ・ファルークに、さらにコツを紹介しています。",
+     "voc": [],
+     "notes": [],
+     "len": 85
+    }
+   ]
+  },
+  {
+   "t": 230,
+   "sents": [
+    {
+     "body": "I guess there&#x27;s no <span class=\"w\" data-m=\"万人向けの・画一的な\">one-size-fits-all</span> as well when it comes to this.",
+     "gram": "I guess <span class=\"b3\">［</span>there&#x27;s no one-size-fits-all as well<span class=\"b3\">］</span> <span class=\"sl\">/</span> <span class=\"g\">when it comes to<sup>30</sup></span> this.",
+     "ja": "これに関しても、万人に効く方法はないんでしょうね。",
+     "voc": [
+      [
+       "one-size-fits-all",
+       "万人向けの・画一的な",
+       "ˌwʌn ˌsaɪz fɪts ˈɔːl"
+      ]
+     ],
+     "notes": [
+      {
+       "no": 30,
+       "title": "when it comes to A",
+       "expl": "「Aのことになると・Aに関しては」。話題を限定するときの定番表現。",
+       "pattern": "When it comes to A, S V",
+       "example": "When it comes to service, this hotel is the best."
+      }
+     ],
+     "len": 67
+    },
+    {
+     "body": "So, if someone&#x27;s listening and thinking, I want some top tips on just feeling overwhelmed generally in my life, what would you say to them?",
+     "gram": "So, <span class=\"sl\">/</span> <span class=\"b2\">（</span>if someone&#x27;s listening and thinking, <span class=\"sl\">/</span> I want some top tips <span class=\"sl\">/</span> on just feeling overwhelmed generally in my life<span class=\"b2\">）</span>, <span class=\"sl\">/</span> <span class=\"g\">what would you say<sup>31</sup></span> to them?",
+     "ja": "では、もし聞いている誰かが「生活全般でとにかく圧倒されている気がする、そのための一番のコツを知りたい」と思っていたら、何と言いますか？",
+     "voc": [],
+     "notes": [
+      {
+       "no": 31,
+       "title": "What would you say to ～?",
+       "expl": "「〜に何と言いますか？」。インタビューで専門家に助言を求めるときの決まった聞き方。",
+       "pattern": "What would you say to 人?",
+       "example": "What would you say to someone starting a new job?"
+      }
+     ],
+     "len": 139
+    },
+    {
+     "body": "So, first I would say accept that your <span class=\"w\" data-m=\"やることリスト\">to-do-list</span> is never going to end, it&#x27;s always going to be there.",
+     "gram": "So, <span class=\"sl\">/</span> first I would say <span class=\"sl\">/</span> accept <span class=\"b3\">［</span>that your to-do-list is <span class=\"g\">never going to end<sup>32</sup></span><span class=\"b3\">］</span>, <span class=\"sl\">/</span> it&#x27;s always going to be there.",
+     "ja": "まず言いたいのは、やることリストは決して終わらない、いつもそこにあるものだと受け入れることです。",
+     "voc": [
+      [
+       "to-do-list",
+       "やることリスト",
+       "təˈduː ˌlɪst"
+      ]
+     ],
+     "notes": [
+      {
+       "no": 32,
+       "title": "be never going to do",
+       "expl": "「決して〜しない（と言い切れる）」。未来について強く言い切る言い方。",
+       "pattern": "S is never going to do",
+       "example": "This problem is never going to go away."
+      }
+     ],
+     "len": 103
+    },
+    {
+     "body": "So, even I know that might sound <span class=\"w\" data-m=\"敗北主義的な・あきらめ気味の\">defeatist</span>, but even if you get to the end of it today, tomorrow there will be something else on it.",
+     "gram": "So, <span class=\"sl\">/</span> even <span class=\"b3\">［</span>I know <span class=\"b3\">［</span>that might sound defeatist<span class=\"b3\">］</span><span class=\"b3\">］</span>, <span class=\"sl\">/</span> but <span class=\"b2\">（</span><span class=\"g\">even if<sup>33</sup></span> you get to the end of it today<span class=\"b2\">）</span>, <span class=\"sl\">/</span> tomorrow there will be something else on it.",
+     "ja": "あきらめっぽく聞こえるかもしれないけれど、たとえ今日リストを最後まで終えても、明日にはまた何か別のことが載っているものです。",
+     "voc": [
+      [
+       "defeatist",
+       "敗北主義的な・あきらめ気味の",
+       "dɪˈfiːtɪst"
+      ]
+     ],
+     "notes": [
+      {
+       "no": 33,
+       "title": "even if",
+       "expl": "「たとえ〜しても」。仮定の話に使う。",
+       "pattern": "Even if S V, S V",
+       "example": "Even if you finish today, there will be more tomorrow."
+      }
+     ],
+     "len": 132
+    },
+    {
+     "body": "And that&#x27;s just life, and that is just signs of a busy life.",
+     "gram": "And <span class=\"g\">that&#x27;s just life<sup>34</sup></span>, <span class=\"sl\">/</span> and that is just signs of a busy life.",
+     "ja": "それが人生というもので、忙しい生活のしるしにすぎないんです。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 34,
+       "title": "That's just life",
+       "expl": "「それが人生だ・仕方ないことだ」。どうにもならないことを受け入れるときの決まり文句。",
+       "pattern": "That's just life.",
+       "example": "Some days are busy — that's just life."
+      }
+     ],
+     "len": 60
+    }
+   ]
+  },
+  {
+   "t": 256,
+   "sents": [
+    {
+     "body": "There are many ways to combat stress, not a one-size-fits-all solution.",
+     "gram": "There are many ways to combat stress, <span class=\"sl\">/</span> <span class=\"g\">not a one-size-fits-all solution<sup>35</sup></span>.",
+     "ja": "ストレスと闘う方法はたくさんあって、万人に効く1つの解決策があるわけではない。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 35,
+       "title": "A, not B",
+       "expl": "「BではなくA」。many ways（たくさんの方法）を強調して、one-size-fits-all solution（万人向けの解決策）ではないと言っている。",
+       "pattern": "A, not B",
+       "example": "It's a guideline, not a rule."
+      }
+     ],
+     "len": 71
+    },
+    {
+     "body": "The phrase one-size-fits-all describes trying to apply the same solution to many different problems.",
+     "gram": "The phrase one-size-fits-all <span class=\"sl\">/</span> describes <span class=\"g\">trying to apply the same solution to<sup>36</sup></span> many different problems.",
+     "ja": "「one-size-fits-all」という表現は、たくさんの異なる問題に同じ解決策を当てはめようとすることを表す。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 36,
+       "title": "apply A to B",
+       "expl": "「AをBに当てはめる・適用する」。the same solution（同じ解決策）を many different problems（さまざまな問題）に当てはめる。",
+       "pattern": "apply A to B",
+       "example": "We can apply the same idea to other hotels."
+      }
+     ],
+     "len": 100
+    },
+    {
+     "body": "Claudia&#x27;s final piece of advice is don&#x27;t worry too much about your to-do-list, the list of all the items you have to do.",
+     "gram": "Claudia&#x27;s final <span class=\"g\">piece of advice<sup>37</sup></span> is <span class=\"sl\">/</span> don&#x27;t worry too much about your to-do-list, <span class=\"sl\">/</span> the list of all <span class=\"ante\" data-a=\"a4\">the items</span> <span class=\"b1 rel\" data-a=\"a4\"><span class=\"b1\">〈</span></span>you have to do<span class=\"b1\">〉</span>.",
+     "ja": "クラウディアの最後のアドバイスは、やることリスト、つまりやらなければいけないことを全部書いたリストを気にしすぎないこと。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 37,
+       "title": "a piece of advice",
+       "expl": "advice は数えられない名詞なので「1つのアドバイス」は a piece of advice。final piece of advice で「最後のアドバイス」。",
+       "pattern": "a piece of advice / information",
+       "example": "Let me give you a piece of advice."
+      }
+     ],
+     "len": 120
+    },
+    {
+     "body": "Why?",
+     "gram": "Why?",
+     "ja": "なぜ？",
+     "voc": [],
+     "notes": [],
+     "len": 4
+    },
+    {
+     "body": "Because it never ends.",
+     "gram": "Because it never ends.",
+     "ja": "それは決して終わらないから。",
+     "voc": [],
+     "notes": [],
+     "len": 22
+    },
+    {
+     "body": "Every day there will be something new to add to the list.",
+     "gram": "Every day <span class=\"sl\">/</span> there will be <span class=\"g\">something new to add<sup>38</sup></span> to the list.",
+     "ja": "毎日、リストに加える新しいことが出てくる。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 38,
+       "title": "something ＋ 形容詞 ＋ to do",
+       "expl": "something new to add で「加えるべき新しい何か」。-thing の後ろに形容詞、その後に to不定詞が続く語順に注意。",
+       "pattern": "something 形容詞 to do",
+       "example": "I need something warm to drink."
+      }
+     ],
+     "len": 57
+    },
+    {
+     "body": "So, why stress?",
+     "gram": "So, <span class=\"sl\">/</span> <span class=\"g\">why stress<sup>39</sup></span>?",
+     "ja": "だったら、なぜストレスを感じる必要がある？",
+     "voc": [],
+     "notes": [
+      {
+       "no": 39,
+       "title": "Why ＋ 動詞の原形?",
+       "expl": "why stress? は「なぜストレスを感じるの？（感じる必要はない）」。Why ＋原形で「わざわざ〜する必要はない」という反語になる。",
+       "pattern": "Why do? ＝ なぜ〜するの？（しなくていい）",
+       "example": "Why wait? Book now."
+      }
+     ],
+     "len": 15
+    },
+    {
+     "body": "Some good advice there, Neil.",
+     "gram": "Some good advice there, Neil.",
+     "ja": "いいアドバイスだね、ニール。",
+     "voc": [],
+     "notes": [],
+     "len": 29
+    },
+    {
+     "body": "I think I&#x27;ll try these techniques next time I feel stressed.",
+     "gram": "I think <span class=\"b3\">［</span>I&#x27;ll try these techniques<span class=\"b3\">］</span> <span class=\"sl\">/</span> <span class=\"b2\">（</span><span class=\"g\">next time<sup>40</sup></span> I feel stressed<span class=\"b2\">）</span>.",
+     "ja": "次にストレスを感じたら、このやり方を試してみようと思う。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 40,
+       "title": "next time S V",
+       "expl": "「次に〜するときは」。next time が接続詞のように働いて、後ろに S V が続く。",
+       "pattern": "next time S V",
+       "example": "Call me next time you're in Tokyo."
+      }
+     ],
+     "len": 60
+    },
+    {
+     "body": "And <span class=\"w\" data-m=\"〜と言えば\">speaking of</span> ways to <span class=\"w\" data-m=\"ストレスを解消する\">de-stress</span> reminds me of my question I asked you earlier.",
+     "gram": "And <span class=\"g\">speaking of ways to de-stress<sup>41</sup></span> <span class=\"sl\">/</span> <span class=\"g\">reminds me of<sup>42</sup></span> <span class=\"ante\" data-a=\"a5\">my question</span> <span class=\"b1 rel\" data-a=\"a5\"><span class=\"b1\">〈</span></span>I asked you earlier<span class=\"b1\">〉</span>.",
+     "ja": "ストレス解消の方法と言えば、さっきあなたにした質問を思い出した。",
+     "voc": [
+      [
+       "speaking of",
+       "〜と言えば",
+       "ˈspiːkɪŋ əv"
+      ],
+      [
+       "de-stress",
+       "ストレスを解消する",
+       "ˌdiːˈstrɛs"
+      ]
+     ],
+     "notes": [
+      {
+       "no": 41,
+       "title": "Speaking of A",
+       "expl": "「Aと言えば」。話題をつなげるときの定番。ここでは speaking of ways to de-stress がそのまま主語のように使われていて、話し言葉らしい形になっている。",
+       "pattern": "Speaking of A, ...",
+       "example": "Speaking of travel, where are you going this winter?"
+      },
+      {
+       "no": 42,
+       "title": "remind A of B",
+       "expl": "「AにBを思い出させる」。reminds me of my question で「私の質問を思い出させる」。後ろの my question (that) I asked you earlier は関係代名詞の省略。",
+       "pattern": "remind 人 of A",
+       "example": "This song reminds me of my trip to London."
+      }
+     ],
+     "len": 80
+    }
+   ]
+  },
+  {
+   "t": 295,
+   "sents": [
+    {
+     "body": "According to research conducted by BBC presenter and psychologist Claudia Hammond, which activity is thought of to be the most restful?",
+     "gram": "According to research <span class=\"g\">conducted by<sup>15</sup></span> BBC presenter and psychologist Claudia Hammond, <span class=\"sl\">/</span> which activity <span class=\"g\">is thought of to be<sup>18</sup></span> the most restful?",
+     "ja": "BBCの司会者で心理学者のクラウディア・ハモンドが行った研究によると、最も休まると考えられている活動はどれか？",
+     "voc": [],
+     "notes": [],
+     "len": 135
+    },
+    {
+     "body": "And you answered b) walking in nature.",
+     "gram": "And you answered b) walking in nature.",
+     "ja": "あなたの答えは b) 自然の中の散歩だった。",
+     "voc": [],
+     "notes": [],
+     "len": 38
+    },
+    {
+     "body": "Unfortunately, Neil, the answer is a) reading.",
+     "gram": "Unfortunately, Neil, the answer is a) reading.",
+     "ja": "残念、ニール、正解は a) 読書でした。",
+     "voc": [],
+     "notes": [],
+     "len": 46
+    },
+    {
+     "body": "Ah well, reading is really relaxing as well.",
+     "gram": "<span class=\"g\">Ah well<sup>43</sup></span>, <span class=\"sl\">/</span> reading is really relaxing as well.",
+     "ja": "まあね、読書も本当にリラックスできるよね。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 43,
+       "title": "Ah well",
+       "expl": "「まあね・まあいいか」。残念なことを軽く受け流すときの相づち。",
+       "pattern": "Ah well, ...",
+       "example": "Ah well, there's always next time."
+      }
+     ],
+     "len": 44
+    }
+   ]
+  },
+  {
+   "t": 313,
+   "sents": [
+    {
+     "body": "OK, let&#x27;s <span class=\"w\" data-m=\"おさらいする\">recap</span> the vocabulary from this episode, beginning with the <span class=\"w\" data-m=\"形容詞\">adjective</span> chronic, which means continuing for a long time.",
+     "gram": "OK, <span class=\"sl\">/</span> let&#x27;s recap the vocabulary from this episode, <span class=\"sl\">/</span> <span class=\"g\">beginning with<sup>44</sup></span> <span class=\"ante\" data-a=\"a6\">the adjective chronic</span>, <span class=\"sl\">/</span> <span class=\"b1 rel\" data-a=\"a6\"><span class=\"b1\">〈</span></span><span class=\"g\">which means<sup>45</sup></span> continuing for a long time<span class=\"b1\">〉</span>.",
+     "ja": "では、今回の語彙をおさらいしましょう。まずは形容詞の「chronic」、長く続くという意味です。",
+     "voc": [
+      [
+       "recap",
+       "おさらいする",
+       "ˈriːˌkæp"
+      ],
+      [
+       "adjective",
+       "形容詞",
+       "ˈædʒɪktɪv"
+      ]
+     ],
+     "notes": [
+      {
+       "no": 44,
+       "title": "beginning with A",
+       "expl": "「Aから始めて」。並べて紹介するときの最初の1つを示す。",
+       "pattern": "..., beginning with A",
+       "example": "Let's review the plan, beginning with the budget."
+      },
+      {
+       "no": 45,
+       "title": "非制限用法の , which",
+       "expl": "カンマ＋which で、前の名詞（the adjective chronic）に意味の説明を付け足している。",
+       "pattern": "名詞, which means ...",
+       "example": "We use the word 'ryokan', which means a Japanese inn."
+      }
+     ],
+     "len": 127
+    },
+    {
+     "body": "Burnout is a feeling of physical or mental exhaustion caused by working too hard.",
+     "gram": "Burnout is a feeling of physical or mental exhaustion <span class=\"sl\">/</span> <span class=\"g\">caused by<sup>15</sup></span> working too hard.",
+     "ja": "「burnout」は、働きすぎによる体や心の極度の疲労感のこと。",
+     "voc": [],
+     "notes": [],
+     "len": 81
+    },
+    {
+     "body": "If you say that a difficult situation sharpens or concentrates someone&#x27;s mind, you mean that it makes them think clearly.",
+     "gram": "<span class=\"b2\">（</span>If you say <span class=\"b3\">［</span>that a difficult situation sharpens or concentrates someone&#x27;s mind<span class=\"b3\">］</span><span class=\"b2\">）</span>, <span class=\"sl\">/</span> you mean <span class=\"b3\">［</span>that it <span class=\"g\">makes them think<sup>3</sup></span> clearly<span class=\"b3\">］</span>.",
+     "ja": "難しい状況が誰かの頭を「sharpen」「concentrate」すると言えば、それによってその人がはっきり考えられるようになるという意味。",
+     "voc": [],
+     "notes": [],
+     "len": 121
+    },
+    {
+     "body": "Nerves are an informal word for worry or anxiety.",
+     "gram": "Nerves are an informal word for worry or anxiety.",
+     "ja": "「nerves」は心配や不安を表すくだけた言葉。",
+     "voc": [],
+     "notes": [],
+     "len": 49
+    },
+    {
+     "body": "A one-size-fits-all <span class=\"w\" data-m=\"やり方・取り組み方\">approach</span> tries to apply the same solution to all problems, rather than solving them <span class=\"w\" data-m=\"個別に\">individually</span>.",
+     "gram": "A one-size-fits-all approach <span class=\"sl\">/</span> <span class=\"g\">tries to apply the same solution to<sup>36</sup></span> all problems, <span class=\"sl\">/</span> <span class=\"g\">rather than<sup>29</sup></span> solving them individually.",
+     "ja": "「one-size-fits-all」なやり方とは、問題を一つひとつ解決するのではなく、すべての問題に同じ解決策を当てはめようとすること。",
+     "voc": [
+      [
+       "approach",
+       "やり方・取り組み方",
+       "əˈproʊtʃ"
+      ],
+      [
+       "individually",
+       "個別に",
+       "ˌɪndɪˈvɪdʒuəli"
+      ]
+     ],
+     "notes": [],
+     "len": 117
+    },
+    {
+     "body": "And finally, a to-do-list is a list of all the tasks you have to do.",
+     "gram": "And finally, <span class=\"sl\">/</span> a to-do-list is a list of all <span class=\"ante\" data-a=\"a7\">the tasks</span> <span class=\"b1 rel\" data-a=\"a7\"><span class=\"b1\">〈</span></span>you have to do<span class=\"b1\">〉</span>.",
+     "ja": "最後に、「to-do-list」はやらなければいけないことを全部書いたリスト。",
+     "voc": [],
+     "notes": [],
+     "len": 68
+    },
+    {
+     "body": "Of course, another way to beat stress is doing something you love, and if that&#x27;s improving your English, then why not visit our website bbclearningenglish.com where you&#x27;ll find <span class=\"w\" data-m=\"もっとたくさん\">loads more</span> activities for doing just that.",
+     "gram": "Of course, <span class=\"sl\">/</span> another way to beat stress <span class=\"g\">is doing<sup>17</sup></span> <span class=\"ante\" data-a=\"a8\">something</span> <span class=\"b1 rel\" data-a=\"a8\"><span class=\"b1\">〈</span></span>you love<span class=\"b1\">〉</span>, <span class=\"sl\">/</span> and <span class=\"b2\">（</span>if that&#x27;s improving your English<span class=\"b2\">）</span>, <span class=\"sl\">/</span> then <span class=\"g\">why not visit<sup>46</sup></span> <span class=\"ante\" data-a=\"a9\">our website bbclearningenglish.com</span> <span class=\"sl\">/</span> <span class=\"b1 rel\" data-a=\"a9\"><span class=\"b1\">〈</span></span><span class=\"g\">where<sup>10</sup></span> you&#x27;ll find loads more activities for doing just that<span class=\"b1\">〉</span>.",
+     "ja": "もちろん、ストレスに打ち勝つもう1つの方法は大好きなことをすることで、それが英語の上達なら、私たちのウェブサイト bbclearningenglish.com をのぞいてみて。そのための学習がもっとたくさんあります。",
+     "voc": [
+      [
+       "loads more",
+       "もっとたくさん",
+       "ˈloʊdz ˈmɔːr"
+      ]
+     ],
+     "notes": [
+      {
+       "no": 46,
+       "title": "Why not ＋ 動詞の原形?",
+       "expl": "「〜してみたらどう？」。提案・勧誘の言い方。why stress? と同じ形だけど、こちらは前向きな提案。",
+       "pattern": "Why not do?",
+       "example": "Why not try the local restaurant?"
+      }
+     ],
+     "len": 219
+    },
+    {
+     "body": "See you again next time, but for now it&#x27;s goodbye.",
+     "gram": "See you again next time, but for now it&#x27;s goodbye.",
+     "ja": "また次回お会いしましょう。今回はここでさようなら。",
+     "voc": [],
+     "notes": [],
+     "len": 50
+    },
+    {
+     "body": "Bye.",
+     "gram": "Bye.",
+     "ja": "バイバイ。",
+     "voc": [],
+     "notes": [],
+     "len": 4
+    }
+   ]
+  }
+ ]
+}
