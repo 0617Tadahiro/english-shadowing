@@ -98,6 +98,8 @@ body{background:var(--bg);color:var(--ink);font:15px/1.6 "Noto Sans JP",system-u
 .spd output{font:600 13px system-ui;font-variant-numeric:tabular-nums;width:48px;text-align:right}
 .err{padding:20px;color:var(--sub)}
 .ctl .play{min-width:84px;font-weight:700}
+.ctl .rs{white-space:nowrap}
+@media(max-width:959px){.ctl .play{min-width:0}.ctl button{padding:0 4px;white-space:nowrap;font-size:12px}}
 .back{display:inline-block;font-size:13px;color:var(--sub);text-decoration:none;margin-bottom:4px}
 .donebox{padding:28px 0 0;text-align:center}
 .donebox button{font:inherit;font-weight:700;font-size:15px;height:50px;padding:0 24px;border-radius:25px;border:1.5px solid var(--ink);background:var(--bg);color:var(--ink);cursor:pointer;width:100%;max-width:420px}
@@ -138,8 +140,9 @@ sup.cn{color:var(--acc);font-size:11px;margin-left:1px}
     <div class="vid"><div id="player"></div><div class="tap" id="tap" hidden></div></div>
     <div class="ctl">
       <label class="spd"><span class="lbl">速度</span><input type="range" id="rate" min="0.5" max="1.5" step="0.05" value="1"><output id="rateOut">1.00×</output></label>
+      <button id="restart" class="rs" aria-label="最初から">⏮ 最初</button>
       <button id="playBtn" class="play" aria-pressed="false">▶ 再生</button>
-      <span class="grp"><button id="back3" aria-label="3秒戻る">↺ 3秒</button><button id="fwd3" aria-label="3秒進む">3秒 ↻</button></span>
+      <span class="grp"><button id="back3" aria-label="3秒戻る">↺3秒</button><button id="fwd3" aria-label="3秒進む">3秒↻</button></span>
       <button id="hideja" aria-pressed="false">訳を消す</button>
     </div>
     <div class="prog">段落<ol id="prog"></ol></div>
@@ -288,6 +291,7 @@ $('#vsw').onclick=()=>{vocOn=!vocOn;$('#vsw').setAttribute('aria-pressed',vocOn)
 const skip=d=>{if(!player||!player.getCurrentTime)return;player.seekTo(Math.max(0,player.getCurrentTime()+d),true);};
 $('#playBtn').onclick=()=>{if(!player||!player.getPlayerState)return;const st=player.getPlayerState();st===1||st===3?player.pauseVideo():player.playVideo();};
 $('#tap').onclick=()=>$('#playBtn').click();
+$('#restart').onclick=()=>{if(!player||!player.seekTo)return;player.seekTo(0,true);player.playVideo();};
 $('#back3').onclick=()=>skip(-3);$('#fwd3').onclick=()=>skip(3);
 $('#hideja').onclick=e=>{const on=document.body.classList.toggle('hideja');e.currentTarget.setAttribute('aria-pressed',on);e.currentTarget.textContent=on?'訳を表示':'訳を消す';requestAnimationFrame(()=>view==='g'?drawArrows():layoutNotes());};
 const stickyStage=()=>innerWidth<960&&!document.body.classList.contains('novid');
