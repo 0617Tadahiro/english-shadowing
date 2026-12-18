@@ -109,7 +109,8 @@ button{font:inherit;color:inherit}
 .prg li{flex:1;height:5px;border-radius:3px;background:var(--seg);overflow:hidden}
 .prg li i{display:block;height:100%;width:0;background:var(--acc)}
 .prg .lab{display:none;justify-content:space-between;font-size:11.5px;color:var(--sub);font-variant-numeric:tabular-nums}
-.chip,.popbox h3 output{font-family:system-ui,-apple-system,"Segoe UI",sans-serif}
+.spdIn{display:none}
+.chip,.popbox h3 output,.spdIn output{font-family:system-ui,-apple-system,"Segoe UI",sans-serif}
 .chip{grid-area:spd;border:1.5px solid var(--acc);color:var(--accink);background:var(--chip);font-weight:700;font-size:12.5px;border-radius:999px;padding:2px 10px;cursor:pointer;font-variant-numeric:tabular-nums}
 @media(min-width:960px){
   .bar{padding:0 32px;height:var(--barH);display:flex;gap:26px}
@@ -119,7 +120,13 @@ button{font:inherit;color:inherit}
   .btns{gap:8px}.b{width:46px;height:46px}.b.play{width:60px;height:50px}
   .prg{flex:1}.prg li{height:9px;border-radius:4px}.prg ol{gap:4px;padding:4px 0}
   .prg .lab{display:flex;margin-top:3px}
-  .chip{font-size:13px;padding:4px 12px}
+  .chip{display:none}
+  .btns{align-items:center}
+  .spdIn{display:flex;align-items:center;gap:8px;margin-left:10px;font-size:12px;color:var(--sub);white-space:nowrap}
+  .spdIn input{width:130px;-webkit-appearance:none;appearance:none;height:6px;border-radius:3px;background:linear-gradient(to right,var(--acc) var(--p,50%),var(--line) var(--p,50%));cursor:pointer}
+  .spdIn input::-webkit-slider-thumb{-webkit-appearance:none;width:20px;height:20px;border-radius:50%;background:var(--bg);border:2px solid var(--acc);box-shadow:0 1px 3px rgba(0,0,0,.2)}
+  .spdIn input::-moz-range-thumb{width:18px;height:18px;border-radius:50%;background:var(--bg);border:2px solid var(--acc)}
+  .spdIn output{font-weight:700;font-size:13.5px;color:var(--accink);width:46px}
   .bar .kb{display:flex;width:40px;height:40px;border:0;background:none;color:var(--sub);cursor:pointer;align-items:center;justify-content:center;border-radius:8px}
   .bar .kb:hover{background:var(--line)}
   .bar .kb svg{width:24px;height:24px;fill:none;stroke:currentColor;stroke-width:1.5}
@@ -136,6 +143,7 @@ button{font:inherit;color:inherit}
 .popbox .pre{display:flex;gap:6px;margin-top:12px;flex-wrap:wrap}
 .popbox .pre button{border:1px solid var(--line);background:var(--bg);border-radius:999px;padding:3px 11px;font-size:12.5px;cursor:pointer;font-variant-numeric:tabular-nums}
 .popbox .pre button.on{background:var(--acc);border-color:var(--acc);color:#fff}
+.flash{position:fixed;z-index:40;left:50%;top:40%;transform:translate(-50%,-50%);background:rgba(20,24,32,.82);color:#fff;font:700 28px system-ui,sans-serif;padding:12px 22px;border-radius:14px;pointer-events:none;transition:opacity .25s;font-variant-numeric:tabular-nums}
 .keys{font-size:12.5px;line-height:2.1;color:var(--sub)}.keys b{color:var(--ink)}
 kbd{border:1px solid var(--line);border-bottom-width:2px;border-radius:4px;padding:0 5px;font:11px ui-monospace,monospace;background:var(--panel);color:var(--ink);margin-right:2px}
 </style>
@@ -159,17 +167,19 @@ kbd{border:1px solid var(--line);border-bottom-width:2px;border-radius:4px;paddi
   <div class="info"><b id="bTtl"></b><span id="bMeta"></span></div>
   <div class="btns">
     <button class="b" id="restart" aria-label="最初から" title="最初から（0）"><svg viewBox="0 0 24 24"><path d="M6 5h2v14H6zM9.5 12 19 5.5v13z"/></svg></button>
-    <button class="b" id="prevP" aria-label="前の段落" title="前の段落（↑）"><svg viewBox="0 0 24 24"><path d="M11.5 12 20 6v12zM3 12l8.5-6v12z"/></svg></button>
+    <button class="b" id="prevP" aria-label="前の段落" title="前の段落（Shift+←）"><svg viewBox="0 0 24 24"><path d="M11.5 12 20 6v12zM3 12l8.5-6v12z"/></svg></button>
     <button class="b" id="back3" aria-label="3秒戻る" title="3秒戻る（←）">↺3</button>
     <button class="b play" id="playBtn" aria-label="再生" title="再生／停止（Space）"><svg viewBox="0 0 24 24"><path d="M7 4.5v15L19.5 12z"/></svg></button>
     <button class="b" id="fwd3" aria-label="3秒進む" title="3秒進む（→）">3↻</button>
-    <button class="b" id="nextP" aria-label="次の段落" title="次の段落（↓）"><svg viewBox="0 0 24 24"><path d="M12.5 12 4 18V6zM21 12l-8.5 6V6z"/></svg></button>
+    <button class="b" id="nextP" aria-label="次の段落" title="次の段落（Shift+→）"><svg viewBox="0 0 24 24"><path d="M12.5 12 4 18V6zM21 12l-8.5 6V6z"/></svg></button>
+    <label class="spdIn" title="再生速度（↑↓ で ±0.05）"><span>速度</span><input type="range" id="rate2" min="0.5" max="1.5" step="0.05" value="1" aria-label="再生速度"><output id="rate2Out">1.00×</output></label>
   </div>
   <div class="prg"><ol id="prog"></ol><div class="lab"><span id="pLab"></span><span id="tLab"></span></div></div>
   <button class="chip" id="chip" aria-label="再生速度">1.00×</button>
   <button class="kb" id="kbBtn" aria-label="キーボード操作" title="キーボード操作"><svg viewBox="0 0 24 24"><rect x="2.5" y="6" width="19" height="12" rx="2"/><path d="M6 9.5h1M9 9.5h1M12 9.5h1M15 9.5h1M18 9.5h1M6 12h1M9 12h1M12 12h1M15 12h1M18 12h1M8 14.8h8"/></svg></button>
 </footer>
 
+<div class="flash" id="flash" hidden></div>
 <div class="popbox" id="spdPop" hidden>
   <h3>再生速度<output id="rateOut">1.00×</output></h3>
   <input type="range" id="rate" min="0.5" max="1.5" step="0.05" value="1" aria-label="再生速度">
@@ -178,7 +188,7 @@ kbd{border:1px solid var(--line);border-bottom-width:2px;border-radius:4px;paddi
 </div>
 <div class="popbox" id="kbPop" hidden>
   <h3>キーボード操作</h3>
-  <div class="keys"><kbd>Space</kbd> 再生／停止<br><kbd>←</kbd><kbd>→</kbd> 3秒戻る／進む<br><kbd>↑</kbd><kbd>↓</kbd> 前／次の段落<br><kbd>0</kbd> 最初から<br><kbd>[</kbd><kbd>]</kbd> 速度 −／＋0.05</div>
+  <div class="keys"><kbd>Space</kbd> 再生／停止<br><kbd>←</kbd><kbd>→</kbd> 3秒戻る／進む<br><kbd>Shift</kbd>+<kbd>←</kbd><kbd>→</kbd> 前／次の段落<br><kbd>↑</kbd><kbd>↓</kbd> 速度 ＋／−0.05<br><kbd>0</kbd> 最初から</div>
 </div>
 
 <script src="https://www.youtube.com/iframe_api"></script>
@@ -308,9 +318,11 @@ $('#back3').onclick=()=>skip(-3);$('#fwd3').onclick=()=>skip(3);
 /* speed */
 const rate=$('#rate'),PRE=[0.75,0.85,0.9,1,1.1];
 $('#pre').innerHTML=PRE.map(v=>`<button data-v="${v}">${({1:"1.0"})[v]||v}</button>`).join('');
-const showRate=()=>{const v=(+rate.value).toFixed(2);$('#rateOut').textContent=v+'×';$('#chip').textContent=v+'×';rate.style.setProperty('--p',(rate.value-rate.min)/(rate.max-rate.min)*100+'%');document.querySelectorAll('#pre button').forEach(b=>b.classList.toggle('on',Math.abs(b.dataset.v-rate.value)<.001));};
+const rate2=$('#rate2');
+const showRate=()=>{const v=(+rate.value).toFixed(2);rate2.value=rate.value;$('#rate2Out').textContent=v+'×';rate2.style.setProperty('--p',(rate.value-rate.min)/(rate.max-rate.min)*100+'%');$('#rateOut').textContent=v+'×';$('#chip').textContent=v+'×';rate.style.setProperty('--p',(rate.value-rate.min)/(rate.max-rate.min)*100+'%');document.querySelectorAll('#pre button').forEach(b=>b.classList.toggle('on',Math.abs(b.dataset.v-rate.value)<.001));};
 const applyRate=v=>{v=Math.min(1.5,Math.max(.5,Math.round(v*20)/20));rate.value=v;showRate();LS.set('rate',v);if(player&&player.setPlaybackRate)player.setPlaybackRate(v);};
-rate.addEventListener('input',showRate);rate.addEventListener('change',()=>applyRate(+rate.value));
+rate.addEventListener('input',showRate);
+rate2.addEventListener('input',()=>{rate.value=rate2.value;showRate();});rate2.addEventListener('change',()=>applyRate(+rate2.value));rate.addEventListener('change',()=>applyRate(+rate.value));
 $('#pre').onclick=e=>{const b=e.target.closest('button');if(b)applyRate(+b.dataset.v);};
 {const r=+LS.get('rate');if(r>=.5&&r<=1.5)rate.value=r;showRate();}
 
@@ -345,9 +357,12 @@ function tick(){
 }
 
 /* keyboard */
+let flT;const flash=()=>{const f=$('#flash');f.textContent=(+rate.value).toFixed(2)+'×';f.hidden=false;f.style.opacity=1;clearTimeout(flT);flT=setTimeout(()=>{f.style.opacity=0;setTimeout(()=>f.hidden=true,250)},700);};
 addEventListener('keydown',e=>{
   if(e.metaKey||e.ctrlKey||e.altKey||/INPUT|TEXTAREA|SELECT/.test(e.target.tagName))return;
-  const k=e.key,act={ArrowLeft:()=>skip(-3),',':()=>skip(-3),'<':()=>skip(-3),ArrowRight:()=>skip(3),'.':()=>skip(3),'>':()=>skip(3),ArrowUp:prevPara,ArrowDown:nextPara,' ':()=>$('#playBtn').click(),k:()=>$('#playBtn').click(),'0':()=>seek(0),Home:()=>seek(0),'[':()=>applyRate(+rate.value-.05),']':()=>applyRate(+rate.value+.05),Escape:closeBoxes}[k];
+  const k=e.key;
+  if(e.shiftKey&&(k==='ArrowLeft'||k==='ArrowRight')){e.preventDefault();(k==='ArrowLeft'?prevPara:nextPara)();return;}
+  const act={ArrowLeft:()=>skip(-3),',':()=>skip(-3),'<':()=>skip(-3),ArrowRight:()=>skip(3),'.':()=>skip(3),'>':()=>skip(3),ArrowUp:()=>{applyRate(+rate.value+.05);flash();},ArrowDown:()=>{applyRate(+rate.value-.05);flash();},' ':()=>$('#playBtn').click(),k:()=>$('#playBtn').click(),'0':()=>seek(0),Home:()=>seek(0),'[':()=>{applyRate(+rate.value-.05);flash();},']':()=>{applyRate(+rate.value+.05);flash();},Escape:closeBoxes}[k];
   if(act){e.preventDefault();act();}
 });
 
