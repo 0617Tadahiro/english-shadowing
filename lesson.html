@@ -48,7 +48,7 @@ body{background:var(--bg);color:var(--ink);font:15px/1.6 "Noto Sans JP",system-u
 .para{position:relative;padding:18px 0 6px;border-bottom:1px solid var(--line)}
 .ts{position:absolute;z-index:1;top:4px;left:0;font:600 11px/1 system-ui;color:var(--sub);background:none;border:0;padding:0;cursor:pointer}
 .sent{position:relative;padding:6px 10px 8px;margin:0 -10px;border-radius:8px;cursor:pointer;transition:background .25s}
-.sent.now{background:var(--now)}
+.sent.now{background:none}
 .en{font:400 18px/1.7 Literata,Georgia,serif;margin:0;padding-top:12px}
 .sent+.sent .en{padding-top:0}
 .ja{font-size:13px;color:var(--sub);margin:3px 0 0;padding-left:2px}
@@ -154,13 +154,13 @@ sup.cn{color:var(--acc);font-size:11px;margin-left:1px}
     <div id="text"></div>
   </main>
 </div>
-<button class="follow" id="follow" hidden>現在位置に戻る</button>
+
 <script src="https://www.youtube.com/iframe_api"></script>
 <script>
 {
 const $=s=>document.querySelector(s);
 let vocOn=true;try{vocOn=localStorage.getItem('voc')!=='0'}catch(_){}
-let started=false,tickN=0;
+let lastPi=-1,started=false,tickN=0;
 const capsOff=()=>{if(!player)return;try{player.setOption('captions','track',{});}catch(_){}try{player.unloadModule('captions');}catch(_){}try{player.unloadModule('cc');}catch(_){}};
 let capOff=false,L=null,player=null,view='b',follow=true,followTimer=0,starts=[],nowIdx=-1;
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
@@ -187,7 +187,6 @@ function render(){
     return `<div class="sent" data-i="${i}"><p class="en">${s.gram}</p><p class="ja">${esc(s.ja)}</p>${voc?`<p class="gvoc"><span class="vl">語句</span>${voc}</p>`:''}${notes}</div>`;
   }).join('')+(view==='b'?'</div>':'')+`</div>`).join('');
   if(view==='g')requestAnimationFrame(drawArrows);else requestAnimationFrame(layoutNotes);
-  if(nowIdx>=0)mark(nowIdx,false);
 }
 function closePop(){document.querySelectorAll('.pop').forEach(e=>e.remove());document.querySelectorAll('.w.act').forEach(e=>e.classList.remove('act'));}
 function layoutNotes(){
@@ -260,19 +259,19 @@ function tick(){
   if(started&&!(tickN=(tickN+1)%20))capsOff();
   const t=player.getCurrentTime();
   let i=0;while(i+1<starts.length&&starts[i+1].t<=t)i++;
-  if(i!==nowIdx){nowIdx=i;mark(i);}
+  const pi=starts[i].pi;if(pi!==lastPi){lastPi=pi;document.querySelectorAll('#prog li').forEach((li,k)=>li.classList.toggle('on',k<=pi));}
 }
 function seek(t){if(player&&player.seekTo){player.seekTo(t,true);player.playVideo();}}
 function pauseFollow(){follow=false;$('#follow').hidden=false;}
-$('#follow').onclick=()=>{follow=true;$('#follow').hidden=true;if(nowIdx>=0)mark(nowIdx);};
-['wheel','touchmove'].forEach(ev=>addEventListener(ev,()=>{if(player&&player.getPlayerState&&player.getPlayerState()===1)pauseFollow();},{passive:true}));
+
+
 $('#text').addEventListener('click',e=>{
   const w=view==='b'&&e.target.closest('.w');if(w){e.stopPropagation();if(!$('#text').classList.contains('side')){w.classList.contains('act')?closePop():showPop(w);}return;}
   if(e.target.closest('.pop'))return;
   closePop();
   if(e.target.closest('.note'))return;
   const ts=e.target.closest('.ts');if(ts){seek(+ts.dataset.t);return;}
-  const s=view!=='g'&&e.target.closest('.sent');if(s){const i=+s.dataset.i;seek(starts[i].t);nowIdx=i;follow=true;$('#follow').hidden=true;mark(i);}
+
 });
 document.querySelectorAll('.tabs button[role=tab]').forEach(b=>b.onclick=()=>{
   view=b.dataset.v;document.querySelectorAll('.tabs button[role=tab]').forEach(x=>x.setAttribute('aria-selected',x===b));applyView();render();
