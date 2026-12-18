@@ -28,6 +28,7 @@ body{background:var(--bg);color:var(--ink);font:15px/1.6 "Noto Sans JP",system-u
 .meta a{color:inherit}
 .vid{position:relative;aspect-ratio:16/9;background:#000;border-radius:10px;overflow:hidden}
 .vid>div,.vid iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.vid .tap{z-index:2;background:transparent;cursor:pointer;-webkit-tap-highlight-color:transparent}
 .ctl{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px;align-items:center}
 .ctl button{font:inherit;font-size:13px;height:34px;padding:0 12px;border-radius:17px;border:1px solid var(--line);background:var(--panel);color:var(--ink);cursor:pointer}
 .ctl button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
@@ -134,7 +135,7 @@ sup.cn{color:var(--acc);font-size:11px;margin-left:1px}
     <a class="back" href="./">← 題材一覧</a>
     <h1 class="ttl" id="ttl">読み込み中…</h1>
     <p class="meta" id="meta"></p>
-    <div class="vid"><div id="player"></div></div>
+    <div class="vid"><div id="player"></div><div class="tap" id="tap" hidden></div></div>
     <div class="ctl">
       <label class="spd"><span class="lbl">速度</span><input type="range" id="rate" min="0.5" max="1.5" step="0.05" value="1"><output id="rateOut">1.00×</output></label>
       <button id="playBtn" class="play" aria-pressed="false">▶ 再生</button>
@@ -159,6 +160,8 @@ sup.cn{color:var(--acc);font-size:11px;margin-left:1px}
 {
 const $=s=>document.querySelector(s);
 let vocOn=true;try{vocOn=localStorage.getItem('voc')!=='0'}catch(_){}
+let started=false,tickN=0;
+const capsOff=()=>{if(!player)return;try{player.setOption('captions','track',{});}catch(_){}try{player.unloadModule('captions');}catch(_){}try{player.unloadModule('cc');}catch(_){}};
 let capOff=false,L=null,player=null,view='b',follow=true,followTimer=0,starts=[],nowIdx=-1;
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const fmt=t=>`${String(Math.floor(t/60)).padStart(2,'0')}:${String(Math.floor(t%60)).padStart(2,'0')}`;
@@ -254,6 +257,7 @@ function mark(i,scroll=true){
 }
 function tick(){
   if(!player||!player.getCurrentTime)return;
+  if(started&&!(tickN=(tickN+1)%20))capsOff();
   const t=player.getCurrentTime();
   let i=0;while(i+1<starts.length&&starts[i+1].t<=t)i++;
   if(i!==nowIdx){nowIdx=i;mark(i);}
@@ -284,6 +288,7 @@ $('#vsw').setAttribute('aria-pressed',vocOn);
 $('#vsw').onclick=()=>{vocOn=!vocOn;$('#vsw').setAttribute('aria-pressed',vocOn);try{localStorage.setItem('voc',vocOn?'1':'0')}catch(_){};render();};
 const skip=d=>{if(!player||!player.getCurrentTime)return;player.seekTo(Math.max(0,player.getCurrentTime()+d),true);};
 $('#playBtn').onclick=()=>{if(!player||!player.getPlayerState)return;const st=player.getPlayerState();st===1||st===3?player.pauseVideo():player.playVideo();};
+$('#tap').onclick=()=>$('#playBtn').click();
 $('#back3').onclick=()=>skip(-3);$('#fwd3').onclick=()=>skip(3);
 $('#hideja').onclick=e=>{const on=document.body.classList.toggle('hideja');e.currentTarget.setAttribute('aria-pressed',on);e.currentTarget.textContent=on?'訳を表示':'訳を消す';requestAnimationFrame(()=>view==='g'?drawArrows():layoutNotes());};
 const stickyStage=()=>innerWidth<960&&!document.body.classList.contains('novid');
@@ -305,7 +310,7 @@ fetch('lessons/'+SLUG+'.json?'+Date.now()).then(r=>r.json()).then(d=>{
   $('#prog').innerHTML=L.paras.map(p=>`<li data-t="${p.t}"></li>`).join('');
   $('#prog').onclick=e=>{const li=e.target.closest('li');if(li)seek(+li.dataset.t);};
   applyView();render();
-  const mk=()=>{player=new YT.Player('player',{videoId:L.id,playerVars:{playsinline:1,rel:0,modestbranding:1,cc_load_policy:0,controls:0,iv_load_policy:3,disablekb:1},events:{onReady:()=>setInterval(tick,250),onStateChange:e=>{const pb=$('#playBtn');if(pb){const on=e.data===1||e.data===3;pb.textContent=on?'❚❚ 停止':'▶ 再生';pb.setAttribute('aria-pressed',on);}if(e.data===1&&!capOff){try{player.unloadModule('captions');player.unloadModule('cc');}catch(_){}capOff=true;}}}});};
+  const mk=()=>{player=new YT.Player('player',{videoId:L.id,playerVars:{playsinline:1,rel:0,modestbranding:1,cc_load_policy:0,cc_lang_pref:'en',hl:'en',controls:0,iv_load_policy:3,disablekb:1,fs:0},events:{onReady:()=>setInterval(tick,250),onStateChange:e=>{const pb=$('#playBtn');if(pb){const on=e.data===1||e.data===3;pb.textContent=on?'❚❚ 停止':'▶ 再生';pb.setAttribute('aria-pressed',on);}if(e.data===1){capsOff();started=true;$('#tap').hidden=false;}},onApiChange:()=>capsOff()}});};
   if(window.YT&&YT.Player)mk();else window.onYouTubeIframeAPIReady=mk;
 }).catch(()=>{$('#text').innerHTML='<p class="err">教材データを読み込めませんでした。</p>';});
 }
