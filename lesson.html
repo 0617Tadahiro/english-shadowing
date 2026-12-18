@@ -20,7 +20,7 @@
 html,body{margin:0}
 body{background:var(--bg);color:var(--ink);font:15px/1.6 "Noto Sans JP",system-ui,sans-serif;overflow-x:clip}
 .app{display:grid;grid-template-columns:minmax(0,1fr);max-width:1760px;margin:0 auto}
-@media(min-width:960px){.app{grid-template-columns:minmax(360px,34%) minmax(0,1fr);gap:0}}
+@media(min-width:960px){.app{grid-template-columns:minmax(380px,42%) minmax(0,1fr);gap:0}}
 .stage{position:sticky;top:0;z-index:5;background:var(--bg);padding:max(12px,env(safe-area-inset-top,0px)) max(16px,env(safe-area-inset-right,0px)) 10px max(16px,env(safe-area-inset-left,0px));border-bottom:1px solid var(--line)}
 @media(min-width:960px){.stage{height:100vh;border-bottom:0;border-right:1px solid var(--line);padding:28px 28px 20px;display:flex;flex-direction:column}}
 .ttl{font:600 clamp(20px,2.4vw,28px)/1.15 Literata,Georgia,serif;letter-spacing:-.01em;margin:0 0 2px}
@@ -54,8 +54,21 @@ body{background:var(--bg);color:var(--ink);font:15px/1.6 "Noto Sans JP",system-u
 .hideja .ja{display:none}
 .w{border-bottom:1.5px solid var(--acc);color:var(--accink)}
 .bview .body{position:relative}
-@media(min-width:1180px){.bview .body{padding-right:0}.bview .vocline{display:none}.mnote{position:absolute;right:0;width:200px;font-size:12px;line-height:1.35;padding-left:8px;border-left:2px solid var(--acc)}.mnote b{display:block;font:600 12.5px Literata,serif;color:var(--accink)}.lead{position:absolute;inset:0;pointer-events:none;overflow:visible}}
-@media(max-width:1179px){.mnote,.lead{display:none}}
+.bview .body{position:relative}
+.side .body{padding-right:212px}
+.mnote{position:absolute;right:0;width:196px;font-size:12px;line-height:1.35;padding-left:9px;border-left:2px solid var(--acc)}
+.mnote b{display:block;font:600 13.5px Literata,Georgia,serif;color:var(--voc)}
+.mnote .ipa,.pop .ipa{font-size:11px;color:var(--sub)}
+.lead{position:absolute;inset:0;pointer-events:none;overflow:visible}
+.bview .w{cursor:pointer}
+.pop{position:absolute;z-index:3;background:var(--bg);border:1px solid var(--line);box-shadow:0 6px 20px rgba(0,0,0,.15);border-radius:12px;padding:10px 12px;width:240px;font-size:13px;cursor:auto}
+.pop b{display:block;font:600 16px Literata,Georgia,serif;color:var(--voc)}
+.w.act{background:var(--now)}
+.vsw{margin-left:auto;display:flex;align-items:center;gap:8px;font:inherit;font-size:13px;font-weight:700;border:0;background:none;color:var(--ink);cursor:pointer;padding:4px 2px}
+.vsw i{width:40px;height:24px;border-radius:12px;background:#cfd3da;position:relative;transition:background .15s}
+.vsw i:after{content:"";position:absolute;left:3px;top:3px;width:18px;height:18px;border-radius:50%;background:#fff;transition:left .15s}
+.vsw[aria-pressed=true] i{background:var(--acc)}.vsw[aria-pressed=true] i:after{left:19px}
+.novid .vsw{display:none}
 .vocline{font-size:12.5px;color:var(--sub);margin-top:4px;line-height:1.7}
 .vocline .vl,.gview .vl{font-size:10.5px;color:var(--voc);border:1px solid var(--voc);border-radius:3px;padding:0 4px;margin-right:6px}
 .vw{font:600 13px Literata,serif;color:var(--voc)}
@@ -134,7 +147,7 @@ sup.cn{color:var(--acc);font-size:11px;margin-left:1px}
     <div class="tabs" role="tablist">
       <button role="tab" aria-selected="true" data-v="b">本文</button>
       <button role="tab" aria-selected="false" data-v="g">文法</button>
-      <button role="tab" aria-selected="false" data-v="w">単語</button>
+      <button class="vsw" id="vsw" aria-pressed="true"><span>単語</span><i></i></button>
       <span class="legend"><b class="b3">［ ］</b>名詞節 <b class="b1">〈 〉</b>関係詞節 <b class="b2">（ ）</b>副詞節 <b class="sl">/</b>意味の塊</span>
     </div>
     <div id="text"></div>
@@ -145,6 +158,7 @@ sup.cn{color:var(--acc);font-size:11px;margin-left:1px}
 <script>
 {
 const $=s=>document.querySelector(s);
+let vocOn=true;try{vocOn=localStorage.getItem('voc')!=='0'}catch(_){}
 let capOff=false,L=null,player=null,view='b',follow=true,followTimer=0,starts=[],nowIdx=-1;
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const fmt=t=>`${String(Math.floor(t/60)).padStart(2,'0')}:${String(Math.floor(t%60)).padStart(2,'0')}`;
@@ -159,47 +173,51 @@ function computeStarts(){
 }
 function render(){
   const T=$('#text');
-  if(view==='w')return renderWords(T);
   T.className=view==='b'?'bview':'gview';
   $('#reader').classList.toggle('gview',view==='g');
   let k=0;
   T.innerHTML=L.paras.map((p,pi)=>`<div class="para" data-p="${pi}">${view==='b'?'<div class="body">':''}`+p.sents.map(s=>{
     const i=k++;
     const voc=s.voc.length?s.voc.map(([w,m])=>`<span class="vw">${esc(w)}</span> ${esc(m)}`).join('　'):'';
-    if(view==='b') return `<div class="sent" data-i="${i}"><p class="en">${s.body.replace(/<span class="w"[^>]*>(.*?)<\/span>/g,'$1')}</p><p class="ja">${esc(s.ja)}</p></div>`;
+    if(view==='b'){let j=0;const en=s.body.replace(/<span class="w"[^>]*>(.*?)<\/span>/g,(m,x)=>{const v=s.voc[j++];return vocOn&&v?`<span class="w" data-w="${esc(v[0])}" data-m="${esc(v[1])}" data-ipa="${esc(v[2]||'')}">${x}</span>`:x;});return `<div class="sent" data-i="${i}"><p class="en">${en}</p><p class="ja">${esc(s.ja)}</p></div>`;}
     const notes=s.notes.map(n=>`<div class="note"><div class="nt"><span class="no">${n.no}</span>${n.title}</div><p>${n.expl}</p><div class="row"><span class="lb">型</span><span>${n.pattern}</span></div><div class="row"><span class="lb">例</span><span class="ex">${n.example}</span></div></div>`).join('');
     return `<div class="sent" data-i="${i}"><p class="en">${s.gram}</p><p class="ja">${esc(s.ja)}</p>${voc?`<p class="gvoc"><span class="vl">語句</span>${voc}</p>`:''}${notes}</div>`;
   }).join('')+(view==='b'?'</div>':'')+`</div>`).join('');
-  if(view==='g')requestAnimationFrame(drawArrows);
+  if(view==='g')requestAnimationFrame(drawArrows);else requestAnimationFrame(layoutNotes);
   if(nowIdx>=0)mark(nowIdx,false);
 }
-function renderWords(T){
-  T.className='wview';$('#reader').classList.remove('gview');
-  const C='①②③④⑤⑥⑦⑧⑨';let k=0,n=0;const cards=[];
-  L.paras.forEach(p=>p.sents.forEach(s=>{const i=k++;if(!s.voc.length)return;n+=s.voc.length;
-    let j=0;const en=s.body.replace(/<span class="w" data-m="[^"]*">(.*?)<\/span>/g,(m,x)=>`<span class="u">${x}</span><sup class="cn">${C[j++]||''}</sup>`);
-    cards.push(`<div class="wcard" data-i="${i}"><p class="en">${en}</p><table class="wt">${s.voc.map(([w,m,ipa],q)=>`<tr><td class="cn">${C[q]||''}</td><td class="wv"><b>${esc(w)}</b>${ipa?`<span class="ipa">/${esc(ipa)}/</span>`:''}</td><td class="wm">${esc(m)}</td></tr>`).join('')}</table></div>`);}));
-  T.innerHTML=`<p class="wcount">${cards.length}文・${n}語 ・ タップするとその文から再生</p>`+cards.join('');
-}
-function layoutNotes(){return;
-  if(view!=='b'||innerWidth<1180)return;
-  document.querySelectorAll('.bview .body').forEach(b=>{
-    b.querySelectorAll('.mnote,.lead').forEach(e=>e.remove());
-    const br=b.getBoundingClientRect();let last=-99;
+function closePop(){document.querySelectorAll('.pop').forEach(e=>e.remove());document.querySelectorAll('.w.act').forEach(e=>e.classList.remove('act'));}
+function layoutNotes(){
+  const T=$('#text');closePop();
+  T.querySelectorAll('.mnote,.lead').forEach(e=>e.remove());T.querySelectorAll('.sent').forEach(e=>e.style.paddingBottom='');
+  const side=view==='b'&&vocOn&&T.clientWidth>=640;T.classList.toggle('side',side);
+  if(!side)return;
+  T.querySelectorAll('.body').forEach(b=>{
     const svg=document.createElementNS('http://www.w3.org/2000/svg','svg');svg.setAttribute('class','lead');b.appendChild(svg);
-    b.querySelectorAll('.w').forEach(w=>{
-      const rs=w.getClientRects(),r=rs[rs.length-1];
-      const wy=r.bottom-br.top+1,wx=r.right-br.left+1;
-      const n=document.createElement('div');n.className='mnote';
-      n.innerHTML=`<b>${esc(w.textContent)}</b>${esc(w.dataset.m)}`;b.appendChild(n);
-      const top=Math.max(wy-14,last+4);n.style.top=top+'px';last=top+n.offsetHeight;
-      const nx=br.width-208,edge=br.width-226;
-      const pl=document.createElementNS('http://www.w3.org/2000/svg','polyline');
-      pl.setAttribute('points',`${wx},${wy} ${Math.max(edge,wx+4)},${wy} ${nx},${top+8}`);
-      pl.setAttribute('fill','none');pl.setAttribute('stroke','#d97706');pl.setAttribute('stroke-width','.8');pl.setAttribute('stroke-dasharray','3 2.5');pl.setAttribute('stroke-opacity','.6');
-      svg.appendChild(pl);
+    let last=-99;
+    b.querySelectorAll('.sent').forEach(sn=>{
+      const br=b.getBoundingClientRect();
+      sn.querySelectorAll('.w').forEach(w=>{
+        const r=[...w.getClientRects()].pop();const wy=r.bottom-br.top+1,wx=r.right-br.left+1;
+        const n=document.createElement('div');n.className='mnote';
+        n.innerHTML=`<b>${esc(w.dataset.w)}</b>${w.dataset.ipa?`<span class="ipa">/${esc(w.dataset.ipa)}/</span><br>`:''}${esc(w.dataset.m)}`;b.appendChild(n);
+        const top=Math.max(wy-16,last+6);n.style.top=top+'px';last=top+n.offsetHeight;
+        const nx=br.width-205,edge=br.width-214;
+        const pl=document.createElementNS('http://www.w3.org/2000/svg','polyline');
+        pl.setAttribute('points',`${wx},${wy} ${Math.max(edge,wx+4)},${wy} ${nx},${top+9}`);
+        pl.setAttribute('fill','none');pl.setAttribute('stroke','#d97706');pl.setAttribute('stroke-width','.8');pl.setAttribute('stroke-dasharray','3 2.5');pl.setAttribute('stroke-opacity','.7');
+        svg.appendChild(pl);
+      });
+      const sb=sn.getBoundingClientRect().bottom-b.getBoundingClientRect().top;
+      if(last>sb)sn.style.paddingBottom=(8+last-sb)+'px';
     });
   });
+}
+function showPop(w){
+  closePop();const b=w.closest('.body');const br=b.getBoundingClientRect(),r=[...w.getClientRects()].pop();
+  w.classList.add('act');const p=document.createElement('div');p.className='pop';
+  p.innerHTML=`<b>${esc(w.dataset.w)}</b>${w.dataset.ipa?`<span class="ipa">/${esc(w.dataset.ipa)}/</span>`:''}<div>${esc(w.dataset.m)}</div>`;
+  b.appendChild(p);p.style.left=Math.min(Math.max(0,r.left-br.left-10),br.width-p.offsetWidth)+'px';p.style.top=(r.bottom-br.top+8)+'px';
 }
 function drawArrows(){
   document.querySelectorAll('.gview .en').forEach(p=>{
@@ -223,7 +241,6 @@ function drawArrows(){
   });
 }
 function mark(i,scroll=true){
-  if(view==='w'){document.querySelectorAll('#prog li').forEach((li,pi)=>li.classList.toggle('on',pi<=starts[i].pi));return;}
   document.querySelectorAll('.sent.now').forEach(e=>e.classList.remove('now'));
   const el=document.querySelector(`.sent[data-i="${i}"]`);if(!el)return;
   el.classList.add('now');
@@ -246,13 +263,15 @@ function pauseFollow(){follow=false;$('#follow').hidden=false;}
 $('#follow').onclick=()=>{follow=true;$('#follow').hidden=true;if(nowIdx>=0)mark(nowIdx);};
 ['wheel','touchmove'].forEach(ev=>addEventListener(ev,()=>{if(player&&player.getPlayerState&&player.getPlayerState()===1)pauseFollow();},{passive:true}));
 $('#text').addEventListener('click',e=>{
+  const w=view==='b'&&e.target.closest('.w');if(w){e.stopPropagation();if(!$('#text').classList.contains('side')){w.classList.contains('act')?closePop():showPop(w);}return;}
+  if(e.target.closest('.pop'))return;
+  closePop();
   if(e.target.closest('.note'))return;
-  const wr=e.target.closest('.wcard');if(wr){const i=+wr.dataset.i;seek(starts[i].t);nowIdx=i;return;}
   const ts=e.target.closest('.ts');if(ts){seek(+ts.dataset.t);return;}
   const s=view!=='g'&&e.target.closest('.sent');if(s){const i=+s.dataset.i;seek(starts[i].t);nowIdx=i;follow=true;$('#follow').hidden=true;mark(i);}
 });
-document.querySelectorAll('.tabs button').forEach(b=>b.onclick=()=>{
-  view=b.dataset.v;document.querySelectorAll('.tabs button').forEach(x=>x.setAttribute('aria-selected',x===b));applyView();render();
+document.querySelectorAll('.tabs button[role=tab]').forEach(b=>b.onclick=()=>{
+  view=b.dataset.v;document.querySelectorAll('.tabs button[role=tab]').forEach(x=>x.setAttribute('aria-selected',x===b));applyView();render();
   const top=$('#reader').getBoundingClientRect().top+scrollY-(stickyStage()?$('#stage').offsetHeight:0);if(scrollY>top)scrollTo({top});
   try{localStorage.setItem('view',view)}catch(_){}
 });
@@ -261,22 +280,25 @@ const showRate=()=>{rateOut.textContent=(+rate.value).toFixed(2)+'×';const pct=
 rate.addEventListener('input',showRate);
 rate.addEventListener('change',()=>{if(!player||!player.setPlaybackRate)return;player.setPlaybackRate(+rate.value);setTimeout(()=>{const a=player.getPlaybackRate&&player.getPlaybackRate();if(a&&Math.abs(a-rate.value)>.001){rate.value=a;showRate();}},400);});
 showRate();
+$('#vsw').setAttribute('aria-pressed',vocOn);
+$('#vsw').onclick=()=>{vocOn=!vocOn;$('#vsw').setAttribute('aria-pressed',vocOn);try{localStorage.setItem('voc',vocOn?'1':'0')}catch(_){};render();};
 const skip=d=>{if(!player||!player.getCurrentTime)return;player.seekTo(Math.max(0,player.getCurrentTime()+d),true);};
 $('#playBtn').onclick=()=>{if(!player||!player.getPlayerState)return;const st=player.getPlayerState();st===1||st===3?player.pauseVideo():player.playVideo();};
 $('#back3').onclick=()=>skip(-3);$('#fwd3').onclick=()=>skip(3);
-$('#hideja').onclick=e=>{const on=document.body.classList.toggle('hideja');e.currentTarget.setAttribute('aria-pressed',on);e.currentTarget.textContent=on?'訳を表示':'訳を消す';requestAnimationFrame(()=>view==='g'&&drawArrows());};
+$('#hideja').onclick=e=>{const on=document.body.classList.toggle('hideja');e.currentTarget.setAttribute('aria-pressed',on);e.currentTarget.textContent=on?'訳を表示':'訳を消す';requestAnimationFrame(()=>view==='g'?drawArrows():layoutNotes());};
 const stickyStage=()=>innerWidth<960&&!document.body.classList.contains('novid');
 const setStageH=()=>document.documentElement.style.setProperty('--stageH',stickyStage()?$('#stage').offsetHeight+'px':'0px');
 const applyView=()=>{const nv=view==='g';if(nv&&player&&player.pauseVideo&&player.getPlayerState&&player.getPlayerState()===1)player.pauseVideo();document.body.classList.toggle('novid',nv);setStageH();};
-let rz;addEventListener('resize',()=>{clearTimeout(rz);rz=setTimeout(()=>{setStageH();view==='g'&&drawArrows();},150)});
-document.fonts&&document.fonts.ready.then(()=>view==='g'&&drawArrows());
+let rz;addEventListener('resize',()=>{clearTimeout(rz);rz=setTimeout(()=>{setStageH();view==='g'?drawArrows():layoutNotes();},150)});
+document.fonts&&document.fonts.ready.then(()=>view==='g'?drawArrows():layoutNotes());
 
 const SLUG=new URLSearchParams(location.search).get('l');
 if(!SLUG){location.replace('./');}
 fetch('lessons/'+SLUG+'.json?'+Date.now()).then(r=>r.json()).then(d=>{
   L=d;computeStarts();
   try{view=localStorage.getItem('view')||'b'}catch(_){}
-  document.querySelectorAll('.tabs button').forEach(x=>x.setAttribute('aria-selected',x.dataset.v===view));
+  if(view==='w')view='b';
+  document.querySelectorAll('.tabs button[role=tab]').forEach(x=>x.setAttribute('aria-selected',x.dataset.v===view));
   document.title=L.title+' | Shadowing Room';
   $('#ttl').textContent=L.title;
   $('#meta').innerHTML=`${esc(L.source)} ・ <a href="${esc(L.ted)}" target="_blank" rel="noopener">TEDで見る</a>`;
