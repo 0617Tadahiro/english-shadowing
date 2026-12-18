@@ -1,5 +1,5 @@
 {
- "current": "why-are-we-all-so-stressed",
+ "current": "the-future-of-food",
  "lessons": [
   {
    "slug": "is-it-normal-to-talk-to-yourself",
@@ -40,6 +40,16 @@
    "added": "2026-12-18",
    "words": 30,
    "sents": 75
+  },
+  {
+   "slug": "the-future-of-food",
+   "title": "The future of food",
+   "source": "BBC 6 Minute English",
+   "minutes": 6,
+   "id": "YjwHsdFZPxE",
+   "added": "2026-12-18",
+   "words": 41,
+   "sents": 61
   }
  ]
 }

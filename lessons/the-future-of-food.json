@@ -1,0 +1,1088 @@
+{
+ "id": "YjwHsdFZPxE",
+ "title": "The future of food",
+ "source": "BBC 6 Minute English",
+ "duration": 368,
+ "ted": "https://bbc.in/4sv8nEc",
+ "linkLabel": "BBCのページ",
+ "slug": "the-future-of-food",
+ "added": "2026-12-18",
+ "minutes": 6,
+ "paras": [
+  {
+   "t": 7,
+   "sents": [
+    {
+     "body": "Hello, this is 6 Minute English from BBC Learning English.",
+     "gram": "Hello, this is 6 Minute English from BBC Learning English.",
+     "ja": "こんにちは、BBCラーニング・イングリッシュの「6ミニット・イングリッシュ」です。",
+     "voc": [],
+     "notes": [],
+     "len": 58
+    },
+    {
+     "body": "I&#x27;m Neil.",
+     "gram": "I&#x27;m Neil.",
+     "ja": "ニールです。",
+     "voc": [],
+     "notes": [],
+     "len": 9
+    },
+    {
+     "body": "And I&#x27;m Pippa.",
+     "gram": "And I&#x27;m Pippa.",
+     "ja": "ピッパです。",
+     "voc": [],
+     "notes": [],
+     "len": 14
+    },
+    {
+     "body": "Many of us don&#x27;t <span class=\"w\" data-m=\"〜をよく考える・気にかける\">think twice about</span> where the food in our kitchen comes from.",
+     "gram": "Many of us <span class=\"g\">don&#x27;t think twice about<sup>1</sup></span> <span class=\"b3\">［</span><span class=\"g\">where the food in our kitchen comes from<sup>2</sup></span><span class=\"b3\">］</span>.",
+     "ja": "私たちの多くは、台所にある食べ物がどこから来ているのか、あまり気にかけていない。",
+     "voc": [
+      [
+       "think twice about",
+       "〜をよく考える・気にかける",
+       "ˌθɪŋk ˈtwaɪs əˌbaʊt"
+      ]
+     ],
+     "notes": [
+      {
+       "no": 1,
+       "title": "not think twice about A",
+       "expl": "「Aについてあまり考えない・気にかけない」。think twice は「よく考える・ためらう」。否定にすると「深く考えずに当たり前だと思っている」というニュアンス。",
+       "pattern": "don't think twice about A",
+       "example": "Most guests don't think twice about where the towels are washed."
+      },
+      {
+       "no": 2,
+       "title": "where S V の名詞節",
+       "expl": "where the food in our kitchen comes from（台所の食べ物がどこから来るか）が名詞のかたまりで、about の目的語。疑問文の語順にしないことに注意。",
+       "pattern": "where S V ＝ Sがどこで／どこから〜するか",
+       "example": "I don't know where this coffee comes from."
+      }
+     ],
+     "len": 76
+    },
+    {
+     "body": "One trip to the supermarket and we can buy anything we want, whether that&#x27;s fruit grown in South America, tomatoes from Spain or rice flown in from Asia.",
+     "gram": "<span class=\"g\">One trip to the supermarket and<sup>3</sup></span> we can buy <span class=\"ante\" data-a=\"a1\">anything</span> <span class=\"b1 rel\" data-a=\"a1\"><span class=\"b1\">〈</span></span>we want<span class=\"b1\">〉</span>, <span class=\"sl\">/</span> <span class=\"b2\">（</span><span class=\"g\">whether that&#x27;s<sup>4</sup></span> fruit <span class=\"g\">grown in<sup>5</sup></span> South America, <span class=\"sl\">/</span> tomatoes from Spain <span class=\"sl\">/</span> or rice <span class=\"g\">flown in<sup>5</sup></span> from Asia<span class=\"b2\">）</span>.",
+     "ja": "スーパーに1回行けば、南米で育った果物でも、スペインのトマトでも、アジアから空輸されたお米でも、欲しいものは何でも買える。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 3,
+       "title": "名詞 ＋ and ＋ S V（条件の意味）",
+       "expl": "One trip to the supermarket and we can buy ... は「スーパーに1回行けば〜できる」。命令文 ＋ and と同じように、名詞句 ＋ and で条件を表す話し言葉。",
+       "pattern": "名詞, and S V ＝ 〜すれば…",
+       "example": "One more step and you're there."
+      },
+      {
+       "no": 4,
+       "title": "whether A or B（それがAであれBであれ）",
+       "expl": "whether that's A, B or C で「それがAでもBでもCでも」。直前の anything we want の中身を例として並べている。",
+       "pattern": "whether it's A or B",
+       "example": "We welcome all guests, whether they're families or business travelers."
+      },
+      {
+       "no": 5,
+       "title": "過去分詞の後置修飾",
+       "expl": "grown in ...（〜で育った）、flown in ...（空輸された）、caused by ...（〜によって引き起こされた）、used to drive ...、taken off ... が、直前の名詞を後ろから説明している。",
+       "pattern": "名詞 ＋ 過去分詞 ...",
+       "example": "vegetables grown in Japan"
+      }
+     ],
+     "len": 153
+    },
+    {
+     "body": "Do you know where the food you buy comes from, Neil?",
+     "gram": "Do you know <span class=\"b3\">［</span>where <span class=\"ante\" data-a=\"a2\">the food</span> <span class=\"b1 rel\" data-a=\"a2\"><span class=\"b1\">〈</span></span>you buy<span class=\"b1\">〉</span> comes from<span class=\"b3\">］</span>, Neil?",
+     "ja": "ニール、あなたは自分が買う食べ物がどこから来ているか知ってる？",
+     "voc": [],
+     "notes": [],
+     "len": 52
+    },
+    {
+     "body": "I try to <span class=\"w\" data-m=\"注意を払う\">pay attention</span> and buy stuff that&#x27;s <span class=\"w\" data-m=\"地元で生産された\">locally produced</span>, but actually, sometimes I don&#x27;t really look.",
+     "gram": "I try to pay attention <span class=\"sl\">/</span> and buy <span class=\"ante\" data-a=\"a3\">stuff</span> <span class=\"b1 rel\" data-a=\"a3\"><span class=\"b1\">〈</span></span>that&#x27;s locally produced<span class=\"b1\">〉</span>, <span class=\"sl\">/</span> but actually, <span class=\"sl\">/</span> sometimes I don&#x27;t really look.",
+     "ja": "地元産のものを買うように気をつけてはいるけど、実はときどきちゃんと見てないこともある。",
+     "voc": [
+      [
+       "pay attention",
+       "注意を払う",
+       "ˌpeɪ əˈtɛnʃən"
+      ],
+      [
+       "locally produced",
+       "地元で生産された",
+       "ˌloʊkəli prəˈduːst"
+      ]
+     ],
+     "notes": [],
+     "len": 106
+    },
+    {
+     "body": "How about you?",
+     "gram": "How about you?",
+     "ja": "あなたは？",
+     "voc": [],
+     "notes": [],
+     "len": 14
+    },
+    {
+     "body": "I actually have a calendar on my kitchen wall, which tells me which fruits and vegetables are grown at what times of year.",
+     "gram": "I actually have <span class=\"ante\" data-a=\"a4\">a calendar</span> on my kitchen wall, <span class=\"sl\">/</span> <span class=\"b1 rel\" data-a=\"a4\"><span class=\"b1\">〈</span></span><span class=\"g\">which tells me<sup>6</sup></span> <span class=\"b3\">［</span><span class=\"g\">which fruits and vegetables are grown at what times of year<sup>7</sup></span><span class=\"b3\">］</span><span class=\"b1\">〉</span>.",
+     "ja": "実は台所の壁にカレンダーがあって、どの果物や野菜が1年のいつ頃とれるのかが分かるようになってるの。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 6,
+       "title": "非制限用法の , which",
+       "expl": "カンマ＋which で前の名詞（a calendar）に補足説明を付けている。「そのカレンダーは〜を教えてくれる」。",
+       "pattern": "名詞, which V ...",
+       "example": "We use a booking system, which sends reminders to guests."
+      },
+      {
+       "no": 7,
+       "title": "which ＋ 名詞 ／ what ＋ 名詞 の間接疑問",
+       "expl": "which fruits and vegetables are grown at what times of year で「どの果物や野菜が1年のどの時期にとれるか」。tells me の目的語になる名詞のかたまり。疑問詞が2つ入っている。",
+       "pattern": "which 名詞 V at what 名詞",
+       "example": "The app shows which rooms are free on what dates."
+      }
+     ],
+     "len": 122
+    }
+   ]
+  },
+  {
+   "t": 46,
+   "sents": [
+    {
+     "body": "The reality is that the supply of fresh food to the UK is <span class=\"w\" data-m=\"もろい・壊れやすい\">fragile</span>.",
+     "gram": "<span class=\"g\">The reality is<sup>8</sup></span> <span class=\"b3\">［</span>that the supply of fresh food to the UK is fragile<span class=\"b3\">］</span>.",
+     "ja": "実際のところ、イギリスへの生鮮食品の供給はもろい。",
+     "voc": [
+      [
+       "fragile",
+       "もろい・壊れやすい",
+       "ˈfrædʒəl"
+      ]
+     ],
+     "notes": [
+      {
+       "no": 8,
+       "title": "The reality is that S V",
+       "expl": "「実際のところ〜だ」。理想や思い込みと現実を対比するときの前置き。The truth is that ... と同じ使い方。",
+       "pattern": "The reality is (that) S V",
+       "example": "The reality is that hotels need more staff."
+      }
+     ],
+     "len": 66
+    },
+    {
+     "body": "The UK imports around 40% of its food, and this <span class=\"w\" data-m=\"供給網・サプライチェーン\">supply chain</span> can easily be <span class=\"w\" data-m=\"混乱させられる・寸断される\">disrupted</span> by wars, <span class=\"w\" data-m=\"不足\">shortages</span> and, increasingly, by climate change.",
+     "gram": "The UK imports around 40% of its food, <span class=\"sl\">/</span> and this supply chain <span class=\"g\">can easily be disrupted by<sup>9</sup></span> wars, shortages <span class=\"sl\">/</span> and, increasingly, <span class=\"sl\">/</span> by climate change.",
+     "ja": "イギリスは食料の約4割を輸入していて、この供給網は戦争や物不足、そしてますます気候変動によって簡単に寸断されてしまう。",
+     "voc": [
+      [
+       "supply chain",
+       "供給網・サプライチェーン",
+       "səˈplaɪ ˌtʃeɪn"
+      ],
+      [
+       "disrupted",
+       "混乱させられる・寸断される",
+       "dɪsˈrʌptɪd"
+      ],
+      [
+       "shortages",
+       "不足",
+       "ˈʃɔːrtɪdʒɪz"
+      ]
+     ],
+     "notes": [
+      {
+       "no": 9,
+       "title": "助動詞 ＋ 受け身",
+       "expl": "can easily be disrupted by ...（〜によって簡単に寸断されうる）、is put in its place（その場所に置かれる）。can be ＋ 過去分詞で「〜されうる」。",
+       "pattern": "can be 過去分詞 by A",
+       "example": "Flights can be delayed by bad weather."
+      }
+     ],
+     "len": 141
+    },
+    {
+     "body": "In fact, the UK government&#x27;s Department for Environment, Food and Rural Affairs recently reported on the importance of <span class=\"w\" data-m=\"食料安全保障\">food security</span> – the term for having a <span class=\"w\" data-m=\"信頼できる・安定した\">reliable</span> enough supply of <span class=\"w\" data-m=\"手頃な価格の\">affordable</span>, healthy food to feed everyone.",
+     "gram": "In fact, <span class=\"sl\">/</span> the UK government&#x27;s Department for Environment, Food and Rural Affairs <span class=\"sl\">/</span> recently reported on the importance of food security <span class=\"sl\">/</span> – <span class=\"g\">the term<sup>10</sup></span> for having <span class=\"g\">a reliable enough supply<sup>11</sup></span> of affordable, healthy food <span class=\"sl\">/</span> to feed everyone.",
+     "ja": "実際、イギリス政府の環境・食料・農村地域省は最近、食料安全保障の重要性について報告した。食料安全保障とは、全員を養えるだけの手頃で健康的な食料を、十分に安定して確保できていることを指す言葉だ。",
+     "voc": [
+      [
+       "food security",
+       "食料安全保障",
+       "ˈfuːd sɪˌkjʊrəti"
+      ],
+      [
+       "reliable",
+       "信頼できる・安定した",
+       "rɪˈlaɪəbəl"
+      ],
+      [
+       "affordable",
+       "手頃な価格の",
+       "əˈfɔːrdəbəl"
+      ]
+     ],
+     "notes": [
+      {
+       "no": 10,
+       "title": "ダッシュで言い換える同格",
+       "expl": "– the term for ... は直前の food security の言い換え・定義。「食料安全保障、つまり〜を指す言葉」。",
+       "pattern": "A – B（Aの説明）",
+       "example": "Our biggest market – China – is growing fast."
+      },
+      {
+       "no": 11,
+       "title": "形容詞 ＋ enough ＋ 名詞 ＋ to do",
+       "expl": "a reliable enough supply ... to feed everyone で「全員を養えるだけ十分に安定した供給」。enough は形容詞の後ろに置く。",
+       "pattern": "形容詞 enough (名詞) to do",
+       "example": "The room is big enough to fit four people."
+      }
+     ],
+     "len": 225
+    },
+    {
+     "body": "In this episode, we&#x27;ll be investigating the issues affecting food production in the UK.",
+     "gram": "In this episode, <span class=\"sl\">/</span> <span class=\"g\">we&#x27;ll be investigating<sup>12</sup></span> the issues <span class=\"sl\">/</span> <span class=\"g\">affecting<sup>13</sup></span> food production in the UK.",
+     "ja": "今回のエピソードでは、イギリスの食料生産に影響している問題を調べていきます。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 12,
+       "title": "未来進行形 will be -ing",
+       "expl": "we'll be investigating は「（この番組の中で）調べていくことになる」。予定された流れを説明するときに使う。",
+       "pattern": "S will be -ing",
+       "example": "We'll be serving breakfast until 10."
+      },
+      {
+       "no": 13,
+       "title": "現在分詞の後置修飾",
+       "expl": "the issues affecting food production（食料生産に影響している問題）、an idiom meaning ...（〜という意味の慣用句）。-ing のかたまりが直前の名詞を説明している。",
+       "pattern": "名詞 ＋ -ing ...",
+       "example": "factors affecting hotel prices"
+      }
+     ],
+     "len": 87
+    },
+    {
+     "body": "As usual, we&#x27;ll learn some useful new vocabulary, and remember – there&#x27;s a quiz, worksheet and transcript of this episode on our website, bbclearningenglish.com.",
+     "gram": "As usual, we&#x27;ll learn some useful new vocabulary, and remember – there&#x27;s a quiz, worksheet and transcript of this episode on our website, bbclearningenglish.com.",
+     "ja": "いつものように役立つ新しい語彙も学びます。それから、このエピソードのクイズ、ワークシート、スクリプトは私たちのサイト bbclearningenglish.com にありますよ。",
+     "voc": [],
+     "notes": [],
+     "len": 161
+    }
+   ]
+  },
+  {
+   "t": 92,
+   "sents": [
+    {
+     "body": "But first, of course, Pippa, I have a quiz question for you.",
+     "gram": "But first, of course, Pippa, I have a quiz question for you.",
+     "ja": "でもまずは、もちろんピッパ、君にクイズを出すよ。",
+     "voc": [],
+     "notes": [],
+     "len": 60
+    },
+    {
+     "body": "I mentioned that Britain imports 40% of its food from other producers, mostly in Europe.",
+     "gram": "I mentioned that Britain imports 40% of its food from other producers, mostly in Europe.",
+     "ja": "イギリスは食料の4割をほかの生産国、主にヨーロッパから輸入していると言ったよね。",
+     "voc": [],
+     "notes": [],
+     "len": 88
+    },
+    {
+     "body": "But which European country does the UK import the most food from?",
+     "gram": "But <span class=\"g\">which European country<sup>14</sup></span> does the UK import the most food <span class=\"g\">from<sup>14</sup></span>?",
+     "ja": "では、イギリスが最も多く食料を輸入しているヨーロッパの国はどこでしょう？",
+     "voc": [],
+     "notes": [
+      {
+       "no": 14,
+       "title": "前置詞が後ろに残る疑問文",
+       "expl": "Which country does the UK import food from? は from which country の from が文末に残った形。会話ではこちらが自然。",
+       "pattern": "Which 名詞 ... 前置詞?",
+       "example": "Which hotel are you staying at?"
+      }
+     ],
+     "len": 65
+    },
+    {
+     "body": "Is it: a) France, b) the Netherlands, or c) Ireland?",
+     "gram": "Is it: a) France, b) the Netherlands, or c) Ireland?",
+     "ja": "a) フランス、b) オランダ、c) アイルランドのどれ？",
+     "voc": [],
+     "notes": [],
+     "len": 52
+    },
+    {
+     "body": "Hmm.",
+     "gram": "Hmm.",
+     "ja": "うーん。",
+     "voc": [],
+     "notes": [],
+     "len": 4
+    },
+    {
+     "body": "I&#x27;ve seen the Netherlands on a lot of food <span class=\"w\" data-m=\"包装・パッケージ\">packaging</span> in the UK, so I&#x27;m going to say b) the Netherlands.",
+     "gram": "<span class=\"g\">I&#x27;ve seen<sup>15</sup></span> the Netherlands on a lot of food packaging in the UK, <span class=\"sl\">/</span> so I&#x27;m going to say b) the Netherlands.",
+     "ja": "イギリスの食品のパッケージでオランダってよく見かけるから、b) オランダにしておくわ。",
+     "voc": [
+      [
+       "packaging",
+       "包装・パッケージ",
+       "ˈpækɪdʒɪŋ"
+      ]
+     ],
+     "notes": [
+      {
+       "no": 15,
+       "title": "現在完了（経験）",
+       "expl": "I've seen ... は「（これまでに）〜を見たことがある」。経験を根拠にして答えを選んでいる。",
+       "pattern": "I've 過去分詞 ...",
+       "example": "I've stayed at this hotel before."
+      }
+     ],
+     "len": 103
+    },
+    {
+     "body": "OK.",
+     "gram": "OK.",
+     "ja": "オッケー。",
+     "voc": [],
+     "notes": [],
+     "len": 3
+    },
+    {
+     "body": "Well, we&#x27;ll find out if you&#x27;re right later in the programme.",
+     "gram": "Well, <span class=\"sl\">/</span> we&#x27;ll find out <span class=\"b3\">［</span><span class=\"g\">if you&#x27;re right<sup>16</sup></span><span class=\"b3\">］</span> <span class=\"sl\">/</span> later in the programme.",
+     "ja": "正解かどうかは、番組の後半で分かるよ。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 16,
+       "title": "if S V（〜かどうか）",
+       "expl": "find out if you're right で「あなたが正しいかどうかを知る」。この if は「もし」ではなく whether と同じ「〜かどうか」。",
+       "pattern": "find out / know if S V",
+       "example": "Let me check if the room is ready."
+      }
+     ],
+     "len": 60
+    }
+   ]
+  },
+  {
+   "t": 123,
+   "sents": [
+    {
+     "body": "According to the UK government&#x27;s recent report, there are many issues affecting Britain&#x27;s food supply: <span class=\"w\" data-m=\"地政学的な\">geopolitical</span> conflicts like those in Ukraine and Iran, <span class=\"w\" data-m=\"干ばつ\">droughts</span> and water shortages, loss of <span class=\"w\" data-m=\"生物多様性\">biodiversity</span> caused by climate change... the list <span class=\"w\" data-m=\"延々と続く\">goes on and on</span>.",
+     "gram": "According to the UK government&#x27;s recent report, <span class=\"sl\">/</span> there are many issues <span class=\"g\">affecting<sup>13</sup></span> Britain&#x27;s food supply: <span class=\"sl\">/</span> geopolitical conflicts like <span class=\"g\">those<sup>17</sup></span> in Ukraine and Iran, <span class=\"sl\">/</span> droughts and water shortages, <span class=\"sl\">/</span> loss of biodiversity <span class=\"g\">caused by<sup>5</sup></span> climate change... <span class=\"sl\">/</span> the list goes on and on.",
+     "ja": "イギリス政府の最近の報告によると、イギリスの食料供給に影響する問題はたくさんある。ウクライナやイランのような地政学的な紛争、干ばつや水不足、気候変動による生物多様性の損失…と挙げればきりがない。",
+     "voc": [
+      [
+       "geopolitical",
+       "地政学的な",
+       "ˌdʒiːoʊpəˈlɪtɪkəl"
+      ],
+      [
+       "droughts",
+       "干ばつ",
+       "draʊts"
+      ],
+      [
+       "biodiversity",
+       "生物多様性",
+       "ˌbaɪoʊdaɪˈvɜːrsəti"
+      ],
+      [
+       "goes on and on",
+       "延々と続く",
+       "ˌɡoʊz ˈɑːn ən ˈɑːn"
+      ]
+     ],
+     "notes": [
+      {
+       "no": 17,
+       "title": "前の名詞をくり返す those",
+       "expl": "conflicts like those in Ukraine and Iran の those は conflicts のくり返しを避けている。「ウクライナやイランのそれら（紛争）のような」。",
+       "pattern": "名詞 like those in A",
+       "example": "Prices like those in Tokyo are rare."
+      }
+     ],
+     "len": 261
+    },
+    {
+     "body": "Here, climate reporter Mark Poynting discusses the report&#x27;s conclusions with BBC Radio 4&#x27;s The Food Programme.",
+     "gram": "Here, climate reporter Mark Poynting discusses the report&#x27;s conclusions with BBC Radio 4&#x27;s The Food Programme.",
+     "ja": "ここで、気候担当記者のマーク・ポインティングが、BBCラジオ4の「ザ・フード・プログラム」でこの報告の結論について話しています。",
+     "voc": [],
+     "notes": [],
+     "len": 110
+    }
+   ]
+  },
+  {
+   "t": 147,
+   "sents": [
+    {
+     "body": "And it really <span class=\"w\" data-m=\"〜を活用する・〜に基づく\">draws on</span> scientific research to <span class=\"w\" data-m=\"〜を考え出す\">come up with</span> what it calls a reasonable <span class=\"w\" data-m=\"最悪のシナリオ\">worst-case scenario</span> for how biodiversity loss could affect UK security.",
+     "gram": "And it really draws on scientific research <span class=\"sl\">/</span> to come up with <span class=\"b3\">［</span><span class=\"g\">what it calls<sup>18</sup></span> a reasonable worst-case scenario<span class=\"b3\">］</span> <span class=\"sl\">/</span> for <span class=\"b3\">［</span>how biodiversity loss could affect UK security<span class=\"b3\">］</span>.",
+     "ja": "この報告は科学的な研究をもとに、生物多様性の損失がイギリスの安全保障にどう影響しうるかについて、「妥当な最悪のシナリオ」と呼ぶものを導き出しています。",
+     "voc": [
+      [
+       "draws on",
+       "〜を活用する・〜に基づく",
+       "ˈdrɔːz ɑːn"
+      ],
+      [
+       "come up with",
+       "〜を考え出す",
+       "ˌkʌm ˈʌp wɪð"
+      ],
+      [
+       "worst-case scenario",
+       "最悪のシナリオ",
+       "ˌwɜːrst keɪs səˈnærioʊ"
+      ]
+     ],
+     "notes": [
+      {
+       "no": 18,
+       "title": "what S call ～（Sが～と呼ぶもの）",
+       "expl": "what it calls a reasonable worst-case scenario で「報告が『妥当な最悪のシナリオ』と呼ぶもの」。専門用語や独自の呼び方を紹介するときに使う。",
+       "pattern": "what S call(s) A",
+       "example": "This is what we call omotenashi."
+      }
+     ],
+     "len": 157
+    },
+    {
+     "body": "And its conclusions are really quite <span class=\"w\" data-m=\"厳しい・はっきりした\">stark</span>.",
+     "gram": "And its conclusions are really quite stark.",
+     "ja": "そしてその結論は、本当にかなり厳しいものです。",
+     "voc": [
+      [
+       "stark",
+       "厳しい・はっきりした",
+       "stɑːrk"
+      ]
+     ],
+     "notes": [],
+     "len": 43
+    },
+    {
+     "body": "The first line of the report says: Global ecosystem <span class=\"w\" data-m=\"劣化\">degradation</span> and collapse threatens the UK&#x27;s national security.",
+     "gram": "The first line of the report says: <span class=\"sl\">/</span> <span class=\"g\">Global ecosystem degradation and collapse threatens<sup>19</sup></span> the UK&#x27;s national security.",
+     "ja": "報告の最初の一文はこうです。「世界の生態系の劣化と崩壊が、イギリスの国家安全保障を脅かしている」。",
+     "voc": [
+      [
+       "degradation",
+       "劣化",
+       "ˌdɛɡrəˈdeɪʃən"
+      ]
+     ],
+     "notes": [
+      {
+       "no": 19,
+       "title": "主語が2つでも単数扱い",
+       "expl": "Global ecosystem degradation and collapse（劣化と崩壊）を1つの現象として扱っていて、動詞は threatens（単数）。見出しや報告書に多い書き方。",
+       "pattern": "A and B（1つのまとまり）＋ 単数動詞",
+       "example": "Bread and butter is my usual breakfast."
+      }
+     ],
+     "len": 114
+    }
+   ]
+  },
+  {
+   "t": 169,
+   "sents": [
+    {
+     "body": "The report describes a worst-case scenario where Britain <span class=\"w\" data-m=\"〜を使い果たす・切らす\">runs out of</span> food.",
+     "gram": "The report describes <span class=\"ante\" data-a=\"a5\">a worst-case scenario</span> <span class=\"sl\">/</span> <span class=\"b1 rel\" data-a=\"a5\"><span class=\"b1\">〈</span></span><span class=\"g\">where<sup>20</sup></span> Britain runs out of food<span class=\"b1\">〉</span>.",
+     "ja": "報告は、イギリスの食料が尽きてしまうという最悪のシナリオを描いている。",
+     "voc": [
+      [
+       "runs out of",
+       "〜を使い果たす・切らす",
+       "ˌrʌnz ˈaʊt əv"
+      ]
+     ],
+     "notes": [
+      {
+       "no": 20,
+       "title": "関係副詞 where（状況）",
+       "expl": "a worst-case scenario where ...（〜という最悪のシナリオ）、the situation where ...（〜という状況）。場所だけでなく、状況や場面を説明するのにも使う。",
+       "pattern": "名詞 where S V",
+       "example": "a situation where everyone benefits"
+      }
+     ],
+     "len": 74
+    },
+    {
+     "body": "A worst-case scenario is the worst possible thing that could happen in a particular situation.",
+     "gram": "A worst-case scenario is <span class=\"g\">the worst possible thing<sup>21</sup></span> <span class=\"sl\">/</span> <span class=\"b1\">〈</span>that could happen in a particular situation<span class=\"b1\">〉</span>.",
+     "ja": "「worst-case scenario」とは、ある状況で起こりうる最悪のことだ。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 21,
+       "title": "最上級 ＋ possible",
+       "expl": "the worst possible thing で「考えうる最悪のこと」。possible を最上級の後ろに置いて意味を強める。",
+       "pattern": "the 最上級 possible 名詞",
+       "example": "We offer the best possible service."
+      }
+     ],
+     "len": 94
+    },
+    {
+     "body": "Mark says the report&#x27;s conclusions are stark – an adjective which in this case means obvious or <span class=\"w\" data-m=\"深刻な・厳しい\">severe</span>.",
+     "gram": "Mark says <span class=\"b3\">［</span>the report&#x27;s conclusions are stark<span class=\"b3\">］</span> <span class=\"sl\">/</span> – <span class=\"ante\" data-a=\"a6\">an adjective</span> <span class=\"b1 rel\" data-a=\"a6\"><span class=\"b1\">〈</span></span>which in this case means obvious or severe<span class=\"b1\">〉</span>.",
+     "ja": "マークは、報告の結論が「stark」だと言っている。これはこの場合、明白な、あるいは深刻なという意味の形容詞だ。",
+     "voc": [
+      [
+       "severe",
+       "深刻な・厳しい",
+       "səˈvɪr"
+      ]
+     ],
+     "notes": [],
+     "len": 103
+    },
+    {
+     "body": "Another problem with food security <span class=\"w\" data-m=\"〜に関係する\">relates to</span> climate change.",
+     "gram": "Another problem with food security relates to climate change.",
+     "ja": "食料安全保障のもう1つの問題は、気候変動に関係している。",
+     "voc": [
+      [
+       "relates to",
+       "〜に関係する",
+       "rɪˈleɪts tuː"
+      ]
+     ],
+     "notes": [],
+     "len": 61
+    },
+    {
+     "body": "Carbon <span class=\"w\" data-m=\"排出（量）\">emissions</span> from food production <span class=\"w\" data-m=\"〜を占める・構成する\">make up</span> around a third of all <span class=\"w\" data-m=\"温室効果ガス\">greenhouse gases</span>, from the diesel used to drive tractors, to <span class=\"w\" data-m=\"肥料\">fertilisers</span>, to cows and sheep producing <span class=\"w\" data-m=\"メタン\">methane</span>.",
+     "gram": "Carbon emissions from food production <span class=\"sl\">/</span> make up <span class=\"g\">around a third of<sup>22</sup></span> all greenhouse gases, <span class=\"sl\">/</span> <span class=\"g\">from<sup>23</sup></span> the diesel <span class=\"g\">used to drive<sup>5</sup></span> tractors, <span class=\"sl\">/</span> <span class=\"g\">to<sup>23</sup></span> fertilisers, <span class=\"sl\">/</span> to <span class=\"g\">cows and sheep producing<sup>24</sup></span> methane.",
+     "ja": "食料生産から出る炭素の排出は、温室効果ガス全体の約3分の1を占める。トラクターを動かすディーゼル燃料から、肥料、そしてメタンを出す牛や羊までが含まれる。",
+     "voc": [
+      [
+       "emissions",
+       "排出（量）",
+       "ɪˈmɪʃənz"
+      ],
+      [
+       "make up",
+       "〜を占める・構成する",
+       "ˌmeɪk ˈʌp"
+      ],
+      [
+       "greenhouse gases",
+       "温室効果ガス",
+       "ˈɡriːnhaʊs ˌɡæsɪz"
+      ],
+      [
+       "fertilisers",
+       "肥料",
+       "ˈfɜːrtəˌlaɪzərz"
+      ],
+      [
+       "methane",
+       "メタン",
+       "ˈmɛθeɪn"
+      ]
+     ],
+     "notes": [
+      {
+       "no": 22,
+       "title": "分数の言い方",
+       "expl": "a third of A は「Aの3分の1」。two thirds なら3分の2、a quarter なら4分の1。around で「約」。",
+       "pattern": "around a third of A",
+       "example": "About a third of our guests come from abroad."
+      },
+      {
+       "no": 23,
+       "title": "from A to B to C（範囲を並べる）",
+       "expl": "from the diesel ..., to fertilisers, to cows and sheep ... で「ディーゼル燃料から、肥料、牛や羊まで」。from ... to ... をつなげて幅広い例を挙げている。",
+       "pattern": "from A to B to C",
+       "example": "We handle everything from booking to check-in to checkout."
+      },
+      {
+       "no": 24,
+       "title": "名詞 ＋ -ing（〜が…すること）",
+       "expl": "cows and sheep producing methane は「メタンを出している牛や羊」。to の後ろの名詞を -ing が説明している。",
+       "pattern": "名詞 ＋ -ing ...",
+       "example": "guests arriving late"
+      }
+     ],
+     "len": 178
+    },
+    {
+     "body": "Emma Pinchbeck is the <span class=\"w\" data-m=\"最高経営責任者・トップ\">chief executive</span> of the UK&#x27;s Climate Change Committee.",
+     "gram": "Emma Pinchbeck is the chief executive of the UK&#x27;s Climate Change Committee.",
+     "ja": "エマ・ピンチベックは、イギリスの気候変動委員会のトップだ。",
+     "voc": [
+      [
+       "chief executive",
+       "最高経営責任者・トップ",
+       "ˌtʃiːf ɪɡˈzɛkjətɪv"
+      ]
+     ],
+     "notes": [],
+     "len": 75
+    },
+    {
+     "body": "She spoke about this problem with BBC Radio 4&#x27;s The Food Programme.",
+     "gram": "She spoke about this problem with BBC Radio 4&#x27;s The Food Programme.",
+     "ja": "彼女はこの問題について、BBCラジオ4の「ザ・フード・プログラム」で話した。",
+     "voc": [],
+     "notes": [],
+     "len": 67
+    }
+   ]
+  },
+  {
+   "t": 213,
+   "sents": [
+    {
+     "body": "The biggest <span class=\"w\" data-m=\"大きな部分・かたまり\">chunk</span> of emissions from agriculture comes from simply having <span class=\"w\" data-m=\"家畜\">livestock</span> on the land.",
+     "gram": "The biggest chunk of emissions from agriculture <span class=\"sl\">/</span> comes from <span class=\"g\">simply having livestock on the land<sup>25</sup></span>.",
+     "ja": "農業からの排出の最も大きな部分は、単純に土地で家畜を飼っていることから来ています。",
+     "voc": [
+      [
+       "chunk",
+       "大きな部分・かたまり",
+       "tʃʌŋk"
+      ],
+      [
+       "livestock",
+       "家畜",
+       "ˈlaɪvˌstɑːk"
+      ]
+     ],
+     "notes": [
+      {
+       "no": 25,
+       "title": "前置詞 ＋ 動名詞",
+       "expl": "comes from simply having livestock on the land で「単に土地で家畜を飼っていることから来ている」。前置詞 from の後ろは動名詞。",
+       "pattern": "come from -ing",
+       "example": "Most complaints come from waiting too long."
+      }
+     ],
+     "len": 95
+    },
+    {
+     "body": "That&#x27;s the bit of the puzzle that we need to think about <span class=\"w\" data-m=\"今後は\">going forward</span>.",
+     "gram": "That&#x27;s <span class=\"ante\" data-a=\"a7\">the bit of the puzzle</span> <span class=\"sl\">/</span> <span class=\"b1 rel\" data-a=\"a7\"><span class=\"b1\">〈</span></span>that we need to think about<span class=\"b1\">〉</span> <span class=\"sl\">/</span> going forward.",
+     "ja": "それが、今後私たちが考えなければならないパズルのピースなんです。",
+     "voc": [
+      [
+       "going forward",
+       "今後は",
+       "ˌɡoʊɪŋ ˈfɔːrwərd"
+      ]
+     ],
+     "notes": [],
+     "len": 71
+    },
+    {
+     "body": "And in the way that we&#x27;ve thought about it, for every cow or sheep we take off the land, we put on something else.",
+     "gram": "And in <span class=\"ante\" data-a=\"a8\">the way</span> <span class=\"b1 rel\" data-a=\"a8\"><span class=\"b1\">〈</span></span>that we&#x27;ve thought about it<span class=\"b1\">〉</span>, <span class=\"sl\">/</span> <span class=\"g\">for every<sup>26</sup></span> <span class=\"ante\" data-a=\"a9\">cow or sheep</span> <span class=\"b1 rel\" data-a=\"a9\"><span class=\"b1\">〈</span></span>we take off the land<span class=\"b1\">〉</span>, <span class=\"sl\">/</span> we put on something else.",
+     "ja": "そして私たちの考え方では、土地から牛や羊を1頭減らすごとに、何か別のものをそこに置きます。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 26,
+       "title": "for every A（Aごとに）",
+       "expl": "for every cow or sheep we take off the land で「土地から牛や羊を1頭減らすごとに」。比率や交換を表す。",
+       "pattern": "for every A, S V",
+       "example": "For every night you stay, you earn points."
+      }
+     ],
+     "len": 114
+    },
+    {
+     "body": "And what that does overall is it makes farmers and landowners part of the solution to climate change, not the problem.",
+     "gram": "And <span class=\"b3\">［</span><span class=\"g\">what that does overall<sup>27</sup></span><span class=\"b3\">］</span> is <span class=\"sl\">/</span> it <span class=\"g\">makes farmers and landowners part of the solution<sup>28</sup></span> to climate change, <span class=\"sl\">/</span> not the problem.",
+     "ja": "そうすることで全体として、農家や地主は気候変動の問題ではなく、解決策の一部になるんです。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 27,
+       "title": "What S does is (that) S V",
+       "expl": "what that does overall is it makes ... で「それが全体としてすることは〜だ」＝「そうすることで全体として〜になる」。話し言葉では is の後ろに that を入れずにそのまま文を続けることが多い。",
+       "pattern": "What it does is (that) S V",
+       "example": "What this app does is it saves you time."
+      },
+      {
+       "no": 28,
+       "title": "make O C（OをCにする）",
+       "expl": "makes farmers and landowners part of the solution（農家や地主を解決策の一部にする）、has made you hungry（あなたを空腹にした→もっと知りたくさせた）。",
+       "pattern": "make O 名詞／形容詞",
+       "example": "The view makes the room special."
+      }
+     ],
+     "len": 118
+    }
+   ]
+  },
+  {
+   "t": 234,
+   "sents": [
+    {
+     "body": "Livestock – that&#x27;s farm animals such as <span class=\"w\" data-m=\"牛（集合的に）\">cattle</span>, sheep and pigs – <span class=\"w\" data-m=\"一因となる・寄与する\">contribute</span> most of the carbon emissions from agriculture.",
+     "gram": "Livestock <span class=\"sl\">/</span> <span class=\"g\">– that&#x27;s farm animals such as cattle, sheep and pigs –<sup>29</sup></span> <span class=\"sl\">/</span> contribute most of the carbon emissions from agriculture.",
+     "ja": "家畜、つまり牛や羊や豚などの農場の動物が、農業からの炭素排出の大部分を占めている。",
+     "voc": [
+      [
+       "cattle",
+       "牛（集合的に）",
+       "ˈkætəl"
+      ],
+      [
+       "contribute",
+       "一因となる・寄与する",
+       "kənˈtrɪbjuːt"
+      ]
+     ],
+     "notes": [
+      {
+       "no": 29,
+       "title": "ダッシュで挟んだ説明の挿入",
+       "expl": "Livestock の後ろに – that's farm animals such as ... – で説明を差し込んでいる。挿入を外すと Livestock contribute most of ... で、主語と動詞がつながる。",
+       "pattern": "S – 説明 – V",
+       "example": "Our hotel – the one near the station – is full."
+      }
+     ],
+     "len": 122
+    },
+    {
+     "body": "Moving towards a <span class=\"w\" data-m=\"持続可能な\">sustainable</span> food supply involves reducing the amount of meat and dairy we eat <span class=\"w\" data-m=\"〜を優先して・〜の方を選んで\">in favour of</span> non-animal protein such as beans and <span class=\"w\" data-m=\"レンズ豆\">lentils</span>.",
+     "gram": "<span class=\"g\">Moving towards a sustainable food supply<sup>30</sup></span> <span class=\"sl\">/</span> involves reducing <span class=\"ante\" data-a=\"a10\">the amount of meat and dairy</span> <span class=\"b1 rel\" data-a=\"a10\"><span class=\"b1\">〈</span></span>we eat<span class=\"b1\">〉</span> <span class=\"sl\">/</span> in favour of non-animal protein <span class=\"sl\">/</span> such as beans and lentils.",
+     "ja": "持続可能な食料供給へ向かうには、私たちが食べる肉や乳製品の量を減らして、豆やレンズ豆のような動物性ではないたんぱく質に切り替えていくことが必要だ。",
+     "voc": [
+      [
+       "sustainable",
+       "持続可能な",
+       "səˈsteɪnəbəl"
+      ],
+      [
+       "in favour of",
+       "〜を優先して・〜の方を選んで",
+       "ɪn ˈfeɪvər əv"
+      ],
+      [
+       "lentils",
+       "レンズ豆",
+       "ˈlɛntəlz"
+      ]
+     ],
+     "notes": [
+      {
+       "no": 30,
+       "title": "動名詞のかたまりが主語",
+       "expl": "Moving towards a sustainable food supply（持続可能な食料供給へ向かうこと）、Encouraging farmers and consumers to move away from meat（農家や消費者に肉から離れるよう促すこと）が主語。",
+       "pattern": "-ing ... ＋ V",
+       "example": "Reducing food waste is a priority."
+      }
+     ],
+     "len": 153
+    },
+    {
+     "body": "Encouraging farmers and consumers to move away from meat is a piece of the puzzle, according to Emma.",
+     "gram": "<span class=\"g\">Encouraging farmers and consumers to move away from meat<sup>30</sup></span> <span class=\"sl\">/</span> is a piece of the puzzle, <span class=\"sl\">/</span> according to Emma.",
+     "ja": "エマによれば、農家や消費者に肉から離れるよう促すことが、パズルのピースの1つだ。",
+     "voc": [],
+     "notes": [],
+     "len": 101
+    },
+    {
+     "body": "A <span class=\"w\" data-m=\"パズルのピース・解決策の一部\">piece of the puzzle</span> means a part of the solution to a problem – in this case, the twin problems of food security and climate change.",
+     "gram": "A piece of the puzzle means a part of the solution to a problem – in this case, the twin problems of food security and climate change.",
+     "ja": "「a piece of the puzzle」は問題の解決策の一部という意味。この場合は、食料安全保障と気候変動という2つの問題のことだ。",
+     "voc": [
+      [
+       "piece of the puzzle",
+       "パズルのピース・解決策の一部",
+       "ˈpiːs əv ðə ˈpʌzəl"
+      ]
+     ],
+     "notes": [],
+     "len": 134
+    },
+    {
+     "body": "Emma says it&#x27;s important to think again about how farmland is used.",
+     "gram": "Emma says <span class=\"b3\">［</span><span class=\"g\">it&#x27;s important to think again about<sup>31</sup></span> <span class=\"b3\">［</span>how farmland is used<span class=\"b3\">］</span><span class=\"b3\">］</span>.",
+     "ja": "エマは、農地の使い方を考え直すことが大切だと言う。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 31,
+       "title": "形式主語 It ... to do",
+       "expl": "it's important to think again about ... で「〜を考え直すことが大切だ」。It は仮の主語で、to 以下が本当の主語。",
+       "pattern": "It is 形容詞 to do",
+       "example": "It's important to listen to guests."
+      }
+     ],
+     "len": 67
+    },
+    {
+     "body": "For every cow or sheep taken off the land, something else, such as a fruit tree or vegetable crop, is put in its place.",
+     "gram": "<span class=\"g\">For every<sup>26</sup></span> cow or sheep <span class=\"g\">taken off<sup>5</sup></span> the land, <span class=\"sl\">/</span> something else, <span class=\"sl\">/</span> such as a fruit tree or vegetable crop, <span class=\"sl\">/</span> <span class=\"g\">is put<sup>9</sup></span> in its place.",
+     "ja": "土地から牛や羊を1頭減らすごとに、代わりに果樹や野菜など別のものを植える。",
+     "voc": [],
+     "notes": [],
+     "len": 119
+    },
+    {
+     "body": "That way, farmers become part of the solution, not the problem – an <span class=\"w\" data-m=\"慣用句\">idiom</span> meaning that if you are not actively trying to fix a problem, you are helping it continue.",
+     "gram": "<span class=\"g\">That way<sup>32</sup></span>, <span class=\"sl\">/</span> farmers become part of the solution, <span class=\"sl\">/</span> not the problem <span class=\"sl\">/</span> – an idiom <span class=\"g\">meaning<sup>13</sup></span> <span class=\"b3\">［</span>that <span class=\"b2\">（</span>if you are not actively trying to fix a problem<span class=\"b2\">）</span>, <span class=\"sl\">/</span> you are <span class=\"g\">helping it continue<sup>33</sup></span><span class=\"b3\">］</span>.",
+     "ja": "そうすれば、農家は問題ではなく解決策の一部になれる。これは、積極的に問題を解決しようとしていないなら、その問題が続くのを助けていることになる、という意味の慣用句だ。",
+     "voc": [
+      [
+       "idiom",
+       "慣用句",
+       "ˈɪdiəm"
+      ]
+     ],
+     "notes": [
+      {
+       "no": 32,
+       "title": "That way（そうすれば）",
+       "expl": "「そうすることで・そうすれば」。前に言った方法の結果を説明するときの言い方。",
+       "pattern": "That way, S V",
+       "example": "Book early. That way, you'll get a better price."
+      },
+      {
+       "no": 33,
+       "title": "help O ＋ 動詞の原形",
+       "expl": "helping it continue で「それが続くのを助けている」。help O do で「Oが〜するのを助ける」。",
+       "pattern": "help O do",
+       "example": "This helps guests relax."
+      }
+     ],
+     "len": 164
+    }
+   ]
+  },
+  {
+   "t": 287,
+   "sents": [
+    {
+     "body": "Lots of ideas to <span class=\"w\" data-m=\"じっくり考える\">chew over</span> there, Neil.",
+     "gram": "<span class=\"g\">Lots of ideas to chew over<sup>34</sup></span> there, Neil.",
+     "ja": "じっくり考えたくなる話がたくさんあったわね、ニール。",
+     "voc": [
+      [
+       "chew over",
+       "じっくり考える",
+       "ˌtʃuː ˈoʊvər"
+      ]
+     ],
+     "notes": [
+      {
+       "no": 34,
+       "title": "Lots of ＋ 名詞 ＋ to do",
+       "expl": "Lots of ideas to chew over で「じっくり考えるべきアイデアがたくさん」。主語と動詞（There are）を省いた会話の言い方。to chew over が ideas を説明している。",
+       "pattern": "Lots of 名詞 to do",
+       "example": "Lots of things to see in Kyoto."
+      }
+     ],
+     "len": 39
+    },
+    {
+     "body": "But now, isn&#x27;t it time you revealed the answer to your question?",
+     "gram": "But now, <span class=\"sl\">/</span> <span class=\"g\">isn&#x27;t it time you revealed<sup>35</sup></span> the answer to your question?",
+     "ja": "でもそろそろ、クイズの答えを発表する時間じゃない？",
+     "voc": [],
+     "notes": [
+      {
+       "no": 35,
+       "title": "It's time S 過去形",
+       "expl": "isn't it time you revealed ...? で「そろそろ〜を明かす時間じゃない？」。It's time の後ろの文は過去形にして「もう〜してもいい頃だ」という催促を表す。",
+       "pattern": "It's time S 過去形",
+       "example": "It's time we went home."
+      }
+     ],
+     "len": 64
+    },
+    {
+     "body": "My question was: Which European country does the UK import the most food from?",
+     "gram": "My question was: Which European country does the UK import the most food from?",
+     "ja": "質問はこうだった。イギリスが最も多く食料を輸入しているヨーロッパの国はどこか？",
+     "voc": [],
+     "notes": [],
+     "len": 78
+    },
+    {
+     "body": "And you said b) the Netherlands... and you were absolutely correct, Pippa.",
+     "gram": "And you said b) the Netherlands... and you were absolutely correct, Pippa.",
+     "ja": "君の答えは b) オランダ…そして大正解だよ、ピッパ。",
+     "voc": [],
+     "notes": [],
+     "len": 74
+    },
+    {
+     "body": "It is the Netherlands.",
+     "gram": "It is the Netherlands.",
+     "ja": "答えはオランダです。",
+     "voc": [],
+     "notes": [],
+     "len": 22
+    },
+    {
+     "body": "The UK imports £7.6 billion worth of imports, especially vegetables and dairy.",
+     "gram": "The UK imports <span class=\"g\">£7.6 billion worth of<sup>36</sup></span> imports, <span class=\"sl\">/</span> especially vegetables and dairy.",
+     "ja": "イギリスは76億ポンド分を輸入していて、特に野菜と乳製品が多い。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 36,
+       "title": "金額 ＋ worth of A",
+       "expl": "£7.6 billion worth of imports で「76億ポンド分の輸入品」。worth of で「〜相当の・〜分の」。",
+       "pattern": "金額 worth of 名詞",
+       "example": "We sold 1 million yen worth of tickets."
+      }
+     ],
+     "len": 78
+    }
+   ]
+  },
+  {
+   "t": 313,
+   "sents": [
+    {
+     "body": "OK.",
+     "gram": "OK.",
+     "ja": "オッケー。",
+     "voc": [],
+     "notes": [],
+     "len": 3
+    },
+    {
+     "body": "Let&#x27;s <span class=\"w\" data-m=\"おさらいする\">recap</span> the vocabulary we&#x27;ve learned, starting with food security – the situation where a country has a reliable enough supply of food to feed its population.",
+     "gram": "Let&#x27;s recap <span class=\"ante\" data-a=\"a11\">the vocabulary</span> <span class=\"b1 rel\" data-a=\"a11\"><span class=\"b1\">〈</span></span>we&#x27;ve learned<span class=\"b1\">〉</span>, <span class=\"sl\">/</span> <span class=\"g\">starting with<sup>37</sup></span> food security <span class=\"sl\">/</span> – <span class=\"ante\" data-a=\"a12\">the situation</span> <span class=\"b1 rel\" data-a=\"a12\"><span class=\"b1\">〈</span></span><span class=\"g\">where<sup>20</sup></span> a country has <span class=\"g\">a reliable enough supply<sup>11</sup></span> of food <span class=\"sl\">/</span> to feed its population<span class=\"b1\">〉</span>.",
+     "ja": "では、学んだ語彙をおさらいしましょう。まずは「food security」、国が人口を養えるだけの食料を十分に安定して確保できている状態のこと。",
+     "voc": [
+      [
+       "recap",
+       "おさらいする",
+       "ˈriːˌkæp"
+      ]
+     ],
+     "notes": [
+      {
+       "no": 37,
+       "title": "starting with A",
+       "expl": "「Aから始めて」。並べて紹介する最初の1つを示す。",
+       "pattern": "..., starting with A",
+       "example": "Let's go through the list, starting with the budget."
+      }
+     ],
+     "len": 162
+    },
+    {
+     "body": "The worst-case scenario is the worst possible thing that could happen in a particular situation.",
+     "gram": "The worst-case scenario is the worst possible thing <span class=\"sl\">/</span> <span class=\"b1\">〈</span>that could happen in a particular situation<span class=\"b1\">〉</span>.",
+     "ja": "「worst-case scenario」は、ある状況で起こりうる最悪のこと。",
+     "voc": [],
+     "notes": [],
+     "len": 96
+    },
+    {
+     "body": "The adjective stark has several meanings, including obvious and severe.",
+     "gram": "The adjective stark has several meanings, including obvious and severe.",
+     "ja": "形容詞の「stark」にはいくつか意味があって、明白な、深刻な、などがある。",
+     "voc": [],
+     "notes": [],
+     "len": 71
+    },
+    {
+     "body": "Livestock are animals and birds that are kept on a farm, such as cows, sheep or chickens.",
+     "gram": "Livestock are <span class=\"ante\" data-a=\"a13\">animals and birds</span> <span class=\"b1 rel\" data-a=\"a13\"><span class=\"b1\">〈</span></span>that are kept on a farm<span class=\"b1\">〉</span>, <span class=\"sl\">/</span> such as cows, sheep or chickens.",
+     "ja": "「livestock」は、牛や羊、鶏のように農場で飼われている動物や鳥のこと。",
+     "voc": [],
+     "notes": [],
+     "len": 89
+    },
+    {
+     "body": "The phrase a piece of the puzzle means a part of the solution to a problem.",
+     "gram": "The phrase a piece of the puzzle means a part of the solution to a problem.",
+     "ja": "「a piece of the puzzle」という表現は、問題の解決策の一部という意味。",
+     "voc": [],
+     "notes": [],
+     "len": 75
+    },
+    {
+     "body": "And finally, the idiom be part of the solution, not the problem means that if you are not actively trying to fix a problem, you are helping it continue.",
+     "gram": "And finally, <span class=\"sl\">/</span> <span class=\"g\">the idiom be part of the solution, not the problem<sup>38</sup></span> <span class=\"sl\">/</span> means <span class=\"b3\">［</span>that <span class=\"b2\">（</span>if you are not actively trying to fix a problem<span class=\"b2\">）</span>, <span class=\"sl\">/</span> you are helping it continue<span class=\"b3\">］</span>.",
+     "ja": "最後に、「be part of the solution, not the problem」という慣用句は、積極的に問題を解決しようとしていないなら、その問題が続くのを助けていることになる、という意味。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 38,
+       "title": "長い主語（表現そのものが主語）",
+       "expl": "the idiom be part of the solution, not the problem が丸ごと主語で、動詞は means。引用された表現の中の be や not を、文の動詞と間違えないように。",
+       "pattern": "the idiom ［表現］ means ...",
+       "example": "The phrase 'see you later' means goodbye."
+      }
+     ],
+     "len": 152
+    },
+    {
+     "body": "Once again, our six minutes are up, but if this topic has made you hungry for more, why not check out our food topic page on our website, bbclearningenglish.com?",
+     "gram": "Once again, <span class=\"sl\">/</span> <span class=\"g\">our six minutes are up<sup>39</sup></span>, <span class=\"sl\">/</span> but <span class=\"b2\">（</span>if this topic <span class=\"g\">has made you hungry<sup>28</sup></span> for more<span class=\"b2\">）</span>, <span class=\"sl\">/</span> <span class=\"g\">why not check out<sup>40</sup></span> our food topic page <span class=\"sl\">/</span> on our website, bbclearningenglish.com?",
+     "ja": "今回も6分が経ちました。このテーマでもっと知りたくなったら、私たちのサイト bbclearningenglish.com の「食」のトピックページをのぞいてみてください。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 39,
+       "title": "S is up（時間が終わる）",
+       "expl": "our six minutes are up は「6分が終わった」。time's up（時間切れ）と同じ up。",
+       "pattern": "time is up",
+       "example": "Your time is up — please hand in your paper."
+      },
+      {
+       "no": 40,
+       "title": "Why not ＋ 動詞の原形?",
+       "expl": "「〜してみたらどう？」。気軽な提案・勧誘の言い方。",
+       "pattern": "Why not do?",
+       "example": "Why not try the local food?"
+      }
+     ],
+     "len": 161
+    },
+    {
+     "body": "Bye for now!",
+     "gram": "Bye for now!",
+     "ja": "ではまた！",
+     "voc": [],
+     "notes": [],
+     "len": 12
+    },
+    {
+     "body": "Goodbye!",
+     "gram": "Goodbye!",
+     "ja": "さようなら！",
+     "voc": [],
+     "notes": [],
+     "len": 8
+    }
+   ]
+  }
+ ]
+}
