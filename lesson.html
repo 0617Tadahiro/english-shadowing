@@ -142,7 +142,7 @@ sup.cn{color:var(--acc);font-size:11px;margin-left:1px}
       <label class="spd"><span class="lbl">速度</span><input type="range" id="rate" min="0.5" max="1.5" step="0.05" value="1"><output id="rateOut">1.00×</output></label>
       <button id="restart" class="rs" aria-label="最初から">⏮ 最初</button>
       <button id="playBtn" class="play" aria-pressed="false">▶ 再生</button>
-      <span class="grp"><button id="back3" aria-label="3秒戻る">↺3秒</button><button id="fwd3" aria-label="3秒進む">3秒↻</button></span>
+      <span class="grp"><button id="back3" aria-label="3秒戻る" title="3秒戻る（← または <）">↺3秒</button><button id="fwd3" aria-label="3秒進む" title="3秒進む（→ または >）">3秒↻</button></span>
       <button id="hideja" aria-pressed="false">訳を消す</button>
     </div>
     <div class="prog">段落<ol id="prog"></ol></div>
@@ -292,7 +292,15 @@ const skip=d=>{if(!player||!player.getCurrentTime)return;player.seekTo(Math.max(
 $('#playBtn').onclick=()=>{if(!player||!player.getPlayerState)return;const st=player.getPlayerState();st===1||st===3?player.pauseVideo():player.playVideo();};
 $('#tap').onclick=()=>$('#playBtn').click();
 $('#restart').onclick=()=>{if(!player||!player.seekTo)return;player.seekTo(0,true);player.playVideo();};
-$('#back3').onclick=()=>skip(-3);$('#fwd3').onclick=()=>skip(3);
+$('#back3').onclick=()=>skip(-3);
+addEventListener('keydown',e=>{
+  if(e.metaKey||e.ctrlKey||e.altKey||/INPUT|TEXTAREA|SELECT/.test(e.target.tagName))return;
+  const k=e.key;
+  if(k==='ArrowLeft'||k==='<'||k===','){e.preventDefault();skip(-3);}
+  else if(k==='ArrowRight'||k==='>'||k==='.'){e.preventDefault();skip(3);}
+  else if(k===' '||k==='k'){e.preventDefault();$('#playBtn').click();}
+  else if(k==='0'||k==='Home'){e.preventDefault();$('#restart').click();}
+});$('#fwd3').onclick=()=>skip(3);
 $('#hideja').onclick=e=>{const on=document.body.classList.toggle('hideja');e.currentTarget.setAttribute('aria-pressed',on);e.currentTarget.textContent=on?'訳を表示':'訳を消す';requestAnimationFrame(()=>view==='g'?drawArrows():layoutNotes());};
 const stickyStage=()=>innerWidth<960&&!document.body.classList.contains('novid');
 const setStageH=()=>document.documentElement.style.setProperty('--stageH',stickyStage()?$('#stage').offsetHeight+'px':'0px');
