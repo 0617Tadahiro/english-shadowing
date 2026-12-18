@@ -65,11 +65,13 @@ body{background:var(--bg);color:var(--ink);font:15px/1.6 "Noto Sans JP",system-u
 .pop{position:absolute;z-index:3;background:var(--bg);border:1px solid var(--line);box-shadow:0 6px 20px rgba(0,0,0,.15);border-radius:12px;padding:10px 12px;width:240px;font-size:13px;cursor:auto}
 .pop b{display:block;font:600 16px Literata,Georgia,serif;color:var(--voc)}
 .w.act{background:var(--now)}
-.vsw{margin-left:auto;display:flex;align-items:center;gap:8px;font:inherit;font-size:13px;font-weight:700;border:0;background:none;color:var(--ink);cursor:pointer;padding:4px 2px}
+.side .gvoc{display:none}
+::highlight(voc){background-color:rgba(217,119,6,.16);color:inherit}
+.vsw{margin-right:14px;display:flex;align-items:center;gap:8px;font:inherit;font-size:13px;font-weight:700;border:0;background:none;color:var(--ink);cursor:pointer;padding:4px 2px}
 .vsw i{width:40px;height:24px;border-radius:12px;background:#cfd3da;position:relative;transition:background .15s}
 .vsw i:after{content:"";position:absolute;left:3px;top:3px;width:18px;height:18px;border-radius:50%;background:#fff;transition:left .15s}
 .vsw[aria-pressed=true] i{background:var(--acc)}.vsw[aria-pressed=true] i:after{left:19px}
-.novid .vsw{display:none}
+
 .vocline{font-size:12.5px;color:var(--sub);margin-top:4px;line-height:1.7}
 .vocline .vl,.gview .vl{font-size:10.5px;color:var(--voc);border:1px solid var(--voc);border-radius:3px;padding:0 4px;margin-right:6px}
 .vw{font:600 13px Literata,serif;color:var(--voc)}
@@ -149,8 +151,7 @@ sup.cn{color:var(--acc);font-size:11px;margin-left:1px}
   </section>
   <main class="reader" id="reader">
     <div class="tabs" role="tablist">
-      <button role="tab" aria-selected="true" data-v="b">本文</button>
-      <button role="tab" aria-selected="false" data-v="g">文法</button>
+      <button class="vsw" id="gsw" aria-pressed="false"><span>文法</span><i></i></button>
       <button class="vsw" id="vsw" aria-pressed="true"><span>単語</span><i></i></button>
       <span class="legend"><b class="b3">［ ］</b>名詞節 <b class="b1">〈 〉</b>関係詞節 <b class="b2">（ ）</b>副詞節 <b class="sl">/</b>意味の塊</span>
     </div>
@@ -162,8 +163,8 @@ sup.cn{color:var(--acc);font-size:11px;margin-left:1px}
 <script>
 {
 const $=s=>document.querySelector(s);
-let vocOn=true;try{vocOn=localStorage.getItem('voc')!=='0'}catch(_){}
-let lastPi=-1,started=false,tickN=0;
+let vocOn=true,gramOn=false;try{vocOn=localStorage.getItem('voc')!=='0';gramOn=localStorage.getItem('gram')==='1'}catch(_){}
+let SENTS=[],lastPi=-1,started=false,tickN=0;
 const capsOff=()=>{if(!player)return;try{player.setOption('captions','track',{});}catch(_){}try{player.unloadModule('captions');}catch(_){}try{player.unloadModule('cc');}catch(_){}};
 let capOff=false,L=null,player=null,view='b',follow=true,followTimer=0,starts=[],nowIdx=-1;
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
@@ -179,33 +180,48 @@ function computeStarts(){
 }
 function render(){
   const T=$('#text');
-  T.className=view==='b'?'bview':'gview';
-  $('#reader').classList.toggle('gview',view==='g');
-  let k=0;
-  T.innerHTML=L.paras.map((p,pi)=>`<div class="para" data-p="${pi}">${view==='b'?'<div class="body">':''}`+p.sents.map(s=>{
+  T.className='bview'+(gramOn?' gview':'');
+  $('#reader').classList.toggle('gview',gramOn);
+  let k=0;SENTS=L.paras.flatMap(p=>p.sents);
+  T.innerHTML=L.paras.map((p,pi)=>`<div class="para" data-p="${pi}"><div class="body">`+p.sents.map(s=>{
     const i=k++;
     const voc=s.voc.length?s.voc.map(([w,m])=>`<span class="vw">${esc(w)}</span> ${esc(m)}`).join('　'):'';
-    if(view==='b'){let j=0;const en=s.body.replace(/<span class="w"[^>]*>(.*?)<\/span>/g,(m,x)=>{const v=s.voc[j++];return vocOn&&v?`<span class="w" data-w="${esc(v[0])}" data-m="${esc(v[1])}" data-ipa="${esc(v[2]||'')}">${x}</span>`:x;});return `<div class="sent" data-i="${i}"><p class="en">${en}</p><p class="ja">${esc(s.ja)}</p></div>`;}
+    if(!gramOn){let j=0;const en=s.body.replace(/<span class="w"[^>]*>(.*?)<\/span>/g,(m,x)=>{const v=s.voc[j++];return vocOn&&v?`<span class="w" data-w="${esc(v[0])}" data-m="${esc(v[1])}" data-ipa="${esc(v[2]||'')}">${x}</span>`:x;});return `<div class="sent" data-i="${i}"><p class="en">${en}</p><p class="ja">${esc(s.ja)}</p></div>`;}
     const notes=s.notes.map(n=>`<div class="note"><div class="nt"><span class="no">${n.no}</span>${n.title}</div><p>${n.expl}</p><div class="row"><span class="lb">型</span><span>${n.pattern}</span></div><div class="row"><span class="lb">例</span><span class="ex">${n.example}</span></div></div>`).join('');
-    return `<div class="sent" data-i="${i}"><p class="en">${s.gram}</p><p class="ja">${esc(s.ja)}</p>${voc?`<p class="gvoc"><span class="vl">語句</span>${voc}</p>`:''}${notes}</div>`;
-  }).join('')+(view==='b'?'</div>':'')+`</div>`).join('');
-  if(view==='g')requestAnimationFrame(drawArrows);else requestAnimationFrame(layoutNotes);
+    return `<div class="sent" data-i="${i}"><p class="en">${s.gram}</p><p class="ja">${esc(s.ja)}</p>${voc&&vocOn?`<p class="gvoc"><span class="vl">語句</span>${voc}</p>`:''}${notes}</div>`;
+  }).join('')+'</div></div>').join('');
+  requestAnimationFrame(relayout);
 }
 function closePop(){document.querySelectorAll('.pop').forEach(e=>e.remove());document.querySelectorAll('.w.act').forEach(e=>e.classList.remove('act'));}
+function relayout(){if(gramOn)drawArrows();layoutNotes();}
+function vocRanges(en,phrases){
+  const map=[];let txt='';const skip=n=>n.parentElement&&n.parentElement.closest('sup,.sl,.b1,.b2,.b3,svg');
+  const tw=document.createTreeWalker(en,NodeFilter.SHOW_TEXT);let n;
+  while(n=tw.nextNode()){if(skip(n))continue;const v=n.nodeValue;for(let i=0;i<v.length;i++){const c=/\s/.test(v[i])?' ':v[i];if(c===' '&&(txt===''||txt.endsWith(' ')))continue;txt+=c;map.push([n,i]);}}
+  const lower=txt.toLowerCase();let from=0;const out=[];
+  phrases.forEach(ph=>{const q=ph[0].toLowerCase().replace(/\s+/g,' ');const at=lower.indexOf(q,from);if(at<0)return;from=at+q.length;
+    const r=document.createRange();const a=map[at],b=map[at+q.length-1];r.setStart(a[0],a[1]);r.setEnd(b[0],b[1]+1);out.push({r,v:ph});});
+  return out;
+}
 function layoutNotes(){
   const T=$('#text');closePop();
   T.querySelectorAll('.mnote,.lead').forEach(e=>e.remove());T.querySelectorAll('.sent').forEach(e=>e.style.paddingBottom='');
-  const side=view==='b'&&vocOn&&T.clientWidth>=640;T.classList.toggle('side',side);
+  try{CSS.highlights&&CSS.highlights.delete('voc');}catch(_){}
+  const side=vocOn&&T.clientWidth>=640;T.classList.toggle('side',side);
   if(!side)return;
+  const hl=[];
   T.querySelectorAll('.body').forEach(b=>{
     const svg=document.createElementNS('http://www.w3.org/2000/svg','svg');svg.setAttribute('class','lead');b.appendChild(svg);
     let last=-99;
     b.querySelectorAll('.sent').forEach(sn=>{
       const br=b.getBoundingClientRect();
-      sn.querySelectorAll('.w').forEach(w=>{
-        const r=[...w.getClientRects()].pop();const wy=r.bottom-br.top+1,wx=r.right-br.left+1;
+      let items;
+      if(gramOn){const s=SENTS[+sn.dataset.i];items=vocRanges(sn.querySelector('.en'),s?s.voc:[]).map(({r,v})=>{hl.push(r);return{rects:[...r.getClientRects()],w:v[0],m:v[1],ipa:v[2]};});}
+      else items=[...sn.querySelectorAll('.w')].map(w=>({rects:[...w.getClientRects()],w:w.dataset.w,m:w.dataset.m,ipa:w.dataset.ipa}));
+      items.forEach(it=>{
+        const r=it.rects.pop();if(!r)return;const wy=r.bottom-br.top+1,wx=r.right-br.left+1;
         const n=document.createElement('div');n.className='mnote';
-        n.innerHTML=`<b>${esc(w.dataset.w)}</b>${w.dataset.ipa?`<span class="ipa">/${esc(w.dataset.ipa)}/</span><br>`:''}${esc(w.dataset.m)}`;b.appendChild(n);
+        n.innerHTML=`<b>${esc(it.w)}</b>${it.ipa?`<span class="ipa">/${esc(it.ipa)}/</span><br>`:''}${esc(it.m)}`;b.appendChild(n);
         const top=Math.max(wy-16,last+6);n.style.top=top+'px';last=top+n.offsetHeight;
         const nx=br.width-205,edge=br.width-214;
         const pl=document.createElementNS('http://www.w3.org/2000/svg','polyline');
@@ -217,6 +233,7 @@ function layoutNotes(){
       if(last>sb)sn.style.paddingBottom=(8+last-sb)+'px';
     });
   });
+  try{if(hl.length&&window.Highlight&&CSS.highlights)CSS.highlights.set('voc',new Highlight(...hl));}catch(_){}
 }
 function showPop(w){
   closePop();const b=w.closest('.body');const br=b.getBoundingClientRect(),r=[...w.getClientRects()].pop();
@@ -269,7 +286,7 @@ function pauseFollow(){follow=false;$('#follow').hidden=false;}
 
 
 $('#text').addEventListener('click',e=>{
-  const w=view==='b'&&e.target.closest('.w');if(w){e.stopPropagation();if(!$('#text').classList.contains('side')){w.classList.contains('act')?closePop():showPop(w);}return;}
+  const w=!gramOn&&e.target.closest('.w');if(w){e.stopPropagation();if(!$('#text').classList.contains('side')){w.classList.contains('act')?closePop():showPop(w);}return;}
   if(e.target.closest('.pop'))return;
   closePop();
   if(e.target.closest('.note'))return;
@@ -286,8 +303,10 @@ const showRate=()=>{rateOut.textContent=(+rate.value).toFixed(2)+'×';const pct=
 rate.addEventListener('input',showRate);
 rate.addEventListener('change',()=>{if(!player||!player.setPlaybackRate)return;player.setPlaybackRate(+rate.value);setTimeout(()=>{const a=player.getPlaybackRate&&player.getPlaybackRate();if(a&&Math.abs(a-rate.value)>.001){rate.value=a;showRate();}},400);});
 showRate();
-$('#vsw').setAttribute('aria-pressed',vocOn);
-$('#vsw').onclick=()=>{vocOn=!vocOn;$('#vsw').setAttribute('aria-pressed',vocOn);try{localStorage.setItem('voc',vocOn?'1':'0')}catch(_){};render();};
+$('#vsw').setAttribute('aria-pressed',vocOn);$('#gsw').setAttribute('aria-pressed',gramOn);
+$('#gsw').onclick=()=>{gramOn=!gramOn;$('#gsw').setAttribute('aria-pressed',gramOn);try{localStorage.setItem('gram',gramOn?'1':'0')}catch(_){};render();};
+$('#vsw').onclick=()=>{vocOn=!vocOn;$('#vsw').setAttribute('aria-pressed',vocOn);$('#gsw').setAttribute('aria-pressed',gramOn);
+$('#gsw').onclick=()=>{gramOn=!gramOn;$('#gsw').setAttribute('aria-pressed',gramOn);try{localStorage.setItem('gram',gramOn?'1':'0')}catch(_){};render();};try{localStorage.setItem('voc',vocOn?'1':'0')}catch(_){};render();};
 const skip=d=>{if(!player||!player.getCurrentTime)return;player.seekTo(Math.max(0,player.getCurrentTime()+d),true);};
 $('#playBtn').onclick=()=>{if(!player||!player.getPlayerState)return;const st=player.getPlayerState();st===1||st===3?player.pauseVideo():player.playVideo();};
 $('#tap').onclick=()=>$('#playBtn').click();
@@ -301,12 +320,12 @@ addEventListener('keydown',e=>{
   else if(k===' '||k==='k'){e.preventDefault();$('#playBtn').click();}
   else if(k==='0'||k==='Home'){e.preventDefault();$('#restart').click();}
 });$('#fwd3').onclick=()=>skip(3);
-$('#hideja').onclick=e=>{const on=document.body.classList.toggle('hideja');e.currentTarget.setAttribute('aria-pressed',on);e.currentTarget.textContent=on?'訳を表示':'訳を消す';requestAnimationFrame(()=>view==='g'?drawArrows():layoutNotes());};
+$('#hideja').onclick=e=>{const on=document.body.classList.toggle('hideja');e.currentTarget.setAttribute('aria-pressed',on);e.currentTarget.textContent=on?'訳を表示':'訳を消す';requestAnimationFrame(relayout);};
 const stickyStage=()=>innerWidth<960&&!document.body.classList.contains('novid');
 const setStageH=()=>document.documentElement.style.setProperty('--stageH',stickyStage()?$('#stage').offsetHeight+'px':'0px');
-const applyView=()=>{const nv=view==='g';if(nv&&player&&player.pauseVideo&&player.getPlayerState&&player.getPlayerState()===1)player.pauseVideo();document.body.classList.toggle('novid',nv);setStageH();};
-let rz;addEventListener('resize',()=>{clearTimeout(rz);rz=setTimeout(()=>{setStageH();view==='g'?drawArrows():layoutNotes();},150)});
-document.fonts&&document.fonts.ready.then(()=>view==='g'?drawArrows():layoutNotes());
+const applyView=()=>{const nv=false;if(nv&&player&&player.pauseVideo&&player.getPlayerState&&player.getPlayerState()===1)player.pauseVideo();document.body.classList.toggle('novid',nv);setStageH();};
+let rz;addEventListener('resize',()=>{clearTimeout(rz);rz=setTimeout(()=>{setStageH();relayout();},150)});
+document.fonts&&document.fonts.ready.then(()=>relayout());
 
 const SLUG=new URLSearchParams(location.search).get('l');
 if(!SLUG){location.replace('./');}
