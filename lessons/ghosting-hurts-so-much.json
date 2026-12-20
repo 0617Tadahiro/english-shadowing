@@ -1,0 +1,1122 @@
+{
+ "id": "f2FlKi3GNvQ",
+ "title": "Ghosting hurts so much!",
+ "source": "BBC 6 Minute English",
+ "duration": 374,
+ "ted": "https://bbc.in/4j5sjfe",
+ "linkLabel": "BBCのページ",
+ "slug": "ghosting-hurts-so-much",
+ "added": "2026-12-20",
+ "minutes": 6,
+ "paras": [
+  {
+   "t": 0,
+   "sents": [
+    {
+     "body": "Hi Phil.",
+     "gram": "Hi Phil.",
+     "ja": "こんにちは、フィル。",
+     "voc": [],
+     "notes": [],
+     "len": 8
+    },
+    {
+     "body": "Hi Becca.",
+     "gram": "Hi Becca.",
+     "ja": "やあ、ベッカ。",
+     "voc": [],
+     "notes": [],
+     "len": 9
+    },
+    {
+     "body": "Phil, I have a question for you.",
+     "gram": "Phil, I have a question for you.",
+     "ja": "フィル、質問があるんだけど。",
+     "voc": [],
+     "notes": [],
+     "len": 32
+    },
+    {
+     "body": "Have you ever ignored someone&#x27;s message?",
+     "gram": "<span class=\"g\">Have you ever ignored<sup>1</sup></span> someone&#x27;s message?",
+     "ja": "人からのメッセージを無視したことってある？",
+     "voc": [],
+     "notes": [
+      {
+       "no": 1,
+       "title": "Have you ever 過去分詞?（経験）",
+       "expl": "「今までに〜したことある？」。現在完了で経験をたずねる。",
+       "pattern": "Have you ever 過去分詞?",
+       "example": "Have you ever stayed at a ryokan?"
+      }
+     ],
+     "len": 40
+    },
+    {
+     "body": "OK.",
+     "gram": "OK.",
+     "ja": "うーん。",
+     "voc": [],
+     "notes": [],
+     "len": 3
+    },
+    {
+     "body": "<span class=\"w\" data-m=\"うっかり\">Accidentally</span>, probably loads of times, but <span class=\"w\" data-m=\"わざと\">deliberately</span>... I don&#x27;t think so.",
+     "gram": "Accidentally, <span class=\"sl\">/</span> probably <span class=\"g\">loads of times<sup>2</sup></span>, <span class=\"sl\">/</span> but deliberately... <span class=\"sl\">/</span> I don&#x27;t think so.",
+     "ja": "うっかりなら、たぶん何度もあるけど、わざとは…ないと思う。",
+     "voc": [
+      [
+       "Accidentally",
+       "うっかり",
+       "ˌæksɪˈdɛntəli"
+      ],
+      [
+       "deliberately",
+       "わざと",
+       "dɪˈlɪbərətli"
+      ]
+     ],
+     "notes": [
+      {
+       "no": 2,
+       "title": "loads of A（たくさんのA）",
+       "expl": "lots of のくだけた言い方で、特にイギリスでよく使う。loads of times で「何度も」。",
+       "pattern": "loads of 名詞",
+       "example": "We have loads of time."
+      }
+     ],
+     "len": 76
+    },
+    {
+     "body": "I can&#x27;t remember.",
+     "gram": "I can&#x27;t remember.",
+     "ja": "覚えてないな。",
+     "voc": [],
+     "notes": [],
+     "len": 17
+    },
+    {
+     "body": "What about you?",
+     "gram": "What about you?",
+     "ja": "君は？",
+     "voc": [],
+     "notes": [],
+     "len": 15
+    },
+    {
+     "body": "I might have ignored someone&#x27;s message before.",
+     "gram": "I <span class=\"g\">might have ignored<sup>3</sup></span> someone&#x27;s message before.",
+     "ja": "私は前に誰かのメッセージを無視したことがあるかもしれない。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 3,
+       "title": "might have 過去分詞（〜したかもしれない）",
+       "expl": "過去のことについて「〜したかもしれない」と控えめに推測する。",
+       "pattern": "S might have 過去分詞",
+       "example": "I might have left my phone in the taxi."
+      }
+     ],
+     "len": 46
+    },
+    {
+     "body": "Well, ignoring someone and stopping communication without telling them or explaining why is called <span class=\"w\" data-m=\"ゴースティング（突然連絡を絶つこと）\">ghosting</span>.",
+     "gram": "Well, <span class=\"sl\">/</span> <span class=\"g\">ignoring someone and stopping communication <span class=\"sl\">/</span> without telling them or explaining why<sup>4</sup></span> <span class=\"sl\">/</span> <span class=\"g\">is called ghosting<sup>5</sup></span>.",
+     "ja": "理由を言わずに人を無視して、連絡を絶つことを「ゴースティング」と言う。",
+     "voc": [
+      [
+       "ghosting",
+       "ゴースティング（突然連絡を絶つこと）",
+       "ˈɡoʊstɪŋ"
+      ]
+     ],
+     "notes": [
+      {
+       "no": 4,
+       "title": "長い動名詞の主語",
+       "expl": "ignoring someone and stopping communication without telling them or explaining why までが主語で、動詞は is called。主語が長くても動詞を見つければ読める。",
+       "pattern": "-ing and -ing ... is called A",
+       "example": "Booking a room and not showing up is called a no-show."
+      },
+      {
+       "no": 5,
+       "title": "be called A（Aと呼ばれる）",
+       "expl": "is called ghosting で「ゴースティングと呼ばれる」。",
+       "pattern": "S is called A",
+       "example": "This dish is called oyakodon."
+      }
+     ],
+     "len": 108
+    },
+    {
+     "body": "In the modern world, it feels like ghosting is happening more often.",
+     "gram": "In the modern world, <span class=\"sl\">/</span> <span class=\"g\">it feels like<sup>6</sup></span> ghosting is happening more often.",
+     "ja": "現代では、ゴースティングが前より増えているように感じる。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 6,
+       "title": "feel like ...（〜のように感じる）",
+       "expl": "it feels like S V で「〜のように感じる」。can feel like the safer option は「より安全な選択肢のように感じられる」。",
+       "pattern": "It feels like S V / feel like 名詞",
+       "example": "It feels like spring today."
+      }
+     ],
+     "len": 68
+    },
+    {
+     "body": "It&#x27;s particularly common on dating apps and in relationships, but you can be ghosted by your friends too.",
+     "gram": "It&#x27;s particularly common on dating apps and in relationships, <span class=\"sl\">/</span> but you <span class=\"g\">can be ghosted by<sup>7</sup></span> your friends too.",
+     "ja": "特にマッチングアプリや恋愛関係でよくあるけど、友達からゴースティングされることもある。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 7,
+       "title": "助動詞 ＋ 受け身",
+       "expl": "can be ghosted by your friends で「友達からゴースティングされうる」。ghost は動詞としても使える。",
+       "pattern": "can be 過去分詞 by A",
+       "example": "You can be charged a fee."
+      }
+     ],
+     "len": 105
+    },
+    {
+     "body": "And it hurts.",
+     "gram": "And it hurts.",
+     "ja": "そしてそれは心が痛む。",
+     "voc": [],
+     "notes": [],
+     "len": 13
+    },
+    {
+     "body": "Today on 6 Minute English, we&#x27;re talking about why someone might ghost you, and asking the question, Is ignoring someone ever OK?",
+     "gram": "Today on 6 Minute English, <span class=\"sl\">/</span> we&#x27;re talking about <span class=\"b3\">［</span>why someone might ghost you<span class=\"b3\">］</span>, <span class=\"sl\">/</span> and asking the question, <span class=\"sl\">/</span> Is ignoring someone <span class=\"g\">ever OK<sup>8</sup></span>?",
+     "ja": "今日の6ミニット・イングリッシュでは、人がなぜゴースティングするのかについて話し、「人を無視するのが許されることはあるのか？」を考えます。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 8,
+       "title": "疑問文の ever（そもそも・いつか）",
+       "expl": "Is ignoring someone ever OK? で「人を無視するのが許されることはそもそもあるのか？」。ever が「どんな場合でも」の意味を足している。",
+       "pattern": "Is it ever 形容詞 to do?",
+       "example": "Is it ever OK to lie?"
+      }
+     ],
+     "len": 129
+    }
+   ]
+  },
+  {
+   "t": 53,
+   "sents": [
+    {
+     "body": "Right.",
+     "gram": "Right.",
+     "ja": "じゃあ。",
+     "voc": [],
+     "notes": [],
+     "len": 6
+    },
+    {
+     "body": "As always, we&#x27;ll start with a quiz question.",
+     "gram": "As always, we&#x27;ll start with a quiz question.",
+     "ja": "いつものようにクイズから始めよう。",
+     "voc": [],
+     "notes": [],
+     "len": 44
+    },
+    {
+     "body": "According to a survey of a thousand people by the Thriving Centre of Psychology, when is the most common time to be ghosted when you&#x27;re dating someone or want to date someone?",
+     "gram": "According to a survey of a thousand people <span class=\"sl\">/</span> by the Thriving Centre of Psychology, <span class=\"sl\">/</span> when is the most common time <span class=\"g\">to be ghosted<sup>9</sup></span> <span class=\"sl\">/</span> <span class=\"b2\">（</span>when you&#x27;re dating someone or want to date someone<span class=\"b2\">）</span>?",
+     "ja": "スライビング心理学センターが1000人に行った調査によると、誰かとデートしているときや、デートしたいと思っているとき、ゴースティングされるのが一番多いのはいつでしょう？",
+     "voc": [],
+     "notes": [
+      {
+       "no": 9,
+       "title": "名詞 ＋ to be 過去分詞",
+       "expl": "the most common time to be ghosted で「ゴースティングされる一番よくある時期」。to 以下が time を説明している。",
+       "pattern": "the time to be 過去分詞",
+       "example": "the best time to be seen"
+      }
+     ],
+     "len": 175
+    },
+    {
+     "body": "Is it: a) before the first date, b) after the first one or two dates, or c) after dating for a couple of months?",
+     "gram": "Is it: <span class=\"sl\">/</span> a) before the first date, <span class=\"sl\">/</span> b) after the first one or two dates, <span class=\"sl\">/</span> or c) after dating for <span class=\"g\">a couple of months<sup>10</sup></span>?",
+     "ja": "a) 最初のデートの前、b) 1〜2回デートした後、c) 2〜3か月付き合った後、のどれ？",
+     "voc": [],
+     "notes": [
+      {
+       "no": 10,
+       "title": "a couple of A（2〜3のA）",
+       "expl": "厳密な「2」ではなく「2つか3つ・いくつか」くらいの意味で使うことが多い。",
+       "pattern": "a couple of 名詞",
+       "example": "I'll be back in a couple of days."
+      }
+     ],
+     "len": 112
+    },
+    {
+     "body": "I&#x27;m going to say it&#x27;s b) after one or two dates.",
+     "gram": "I&#x27;m going to say it&#x27;s b) after one or two dates.",
+     "ja": "b) の1〜2回デートした後にするよ。",
+     "voc": [],
+     "notes": [],
+     "len": 48
+    },
+    {
+     "body": "Alright, Phil, we&#x27;ll find out the answer later in the programme.",
+     "gram": "Alright, Phil, we&#x27;ll find out the answer later in the programme.",
+     "ja": "オッケー、フィル、答えは番組の後半で分かるよ。",
+     "voc": [],
+     "notes": [],
+     "len": 64
+    }
+   ]
+  },
+  {
+   "t": 83,
+   "sents": [
+    {
+     "body": "Now, anyone who&#x27;s been ghosted before will know what it feels like, but why does it hurt so much?",
+     "gram": "Now, <span class=\"sl\">/</span> <span class=\"ante\" data-a=\"a1\">anyone</span> <span class=\"b1 rel\" data-a=\"a1\"><span class=\"b1\">〈</span></span>who&#x27;s been ghosted before<span class=\"b1\">〉</span> <span class=\"sl\">/</span> <span class=\"g\">will know<sup>11</sup></span> <span class=\"b3\">［</span><span class=\"g\">what it feels like<sup>12</sup></span><span class=\"b3\">］</span>, <span class=\"sl\">/</span> but why does it hurt so much?",
+     "ja": "ゴースティングされたことがある人ならどんな気持ちか分かると思うけど、なぜそんなに傷つくんだろう？",
+     "voc": [],
+     "notes": [
+      {
+       "no": 11,
+       "title": "will（当然〜だろう）",
+       "expl": "anyone who's been ghosted before will know ... で「ゴースティングされたことがある人なら〜を知っているだろう」。現在の推量を表す will。",
+       "pattern": "S will know / understand ...",
+       "example": "Anyone who works in hotels will know this."
+      },
+      {
+       "no": 12,
+       "title": "what it feels like",
+       "expl": "「それがどんな感じか」。like は「〜のような」。",
+       "pattern": "what it feels / looks like",
+       "example": "I know what it feels like."
+      }
+     ],
+     "len": 97
+    },
+    {
+     "body": "Well, when someone ghosts you, it can feel confusing and uncertain.",
+     "gram": "Well, <span class=\"sl\">/</span> <span class=\"b2\">（</span>when someone ghosts you<span class=\"b2\">）</span>, <span class=\"sl\">/</span> it can feel <span class=\"g\">confusing<sup>13</sup></span> and uncertain.",
+     "ja": "誰かにゴースティングされると、わけが分からず、先が見えない気持ちになることがある。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 13,
+       "title": "-ing の形容詞（〜させるような）",
+       "expl": "confusing は「（人を）混乱させるような」。confused（混乱した）と区別する。",
+       "pattern": "It is confusing. / I am confused.",
+       "example": "The sign is confusing."
+      }
+     ],
+     "len": 67
+    },
+    {
+     "body": "Researchers believe that because in this situation, there&#x27;s no big argument or disagreement – the person just stops replying and people often aren&#x27;t sure whether they&#x27;ll ever get a response.",
+     "gram": "Researchers believe that <span class=\"sl\">/</span> <span class=\"b2\">（</span>because in this situation, there&#x27;s no big argument or disagreement<span class=\"b2\">）</span> <span class=\"sl\">/</span> – the person just <span class=\"g\">stops replying<sup>14</sup></span> <span class=\"sl\">/</span> and people often aren&#x27;t sure <span class=\"b3\">［</span><span class=\"g\">whether<sup>15</sup></span> they&#x27;ll ever get a response<span class=\"b3\">］</span>.",
+     "ja": "研究者たちは、この状況では大げんかや意見の対立があるわけではなく、相手がただ返信をやめるだけなので、返事が来るのかどうか分からなくなることが多いからだと考えている。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 14,
+       "title": "stop -ing（〜するのをやめる）",
+       "expl": "stops replying で「返信するのをやめる」。stop to do（〜するために立ち止まる）とは意味が違う。",
+       "pattern": "stop -ing",
+       "example": "He stopped smoking."
+      },
+      {
+       "no": 15,
+       "title": "whether S V（〜かどうか）",
+       "expl": "aren't sure whether they'll ever get a response で「返事が来るかどうか分からない」。",
+       "pattern": "not sure whether S V",
+       "example": "I'm not sure whether he's coming."
+      }
+     ],
+     "len": 190
+    },
+    {
+     "body": "BBC Radio 4 programme All in the Mind has been investigating the psychology of ghosting.",
+     "gram": "BBC Radio 4 programme All in the Mind <span class=\"sl\">/</span> <span class=\"g\">has been investigating<sup>16</sup></span> the psychology of ghosting.",
+     "ja": "BBCラジオ4の番組「オール・イン・ザ・マインド」では、ゴースティングの心理を調べてきた。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 16,
+       "title": "現在完了進行形",
+       "expl": "has been investigating で「（ある時から今まで）ずっと調べてきている」。",
+       "pattern": "have / has been -ing",
+       "example": "We've been looking for a new manager."
+      }
+     ],
+     "len": 88
+    },
+    {
+     "body": "Listener Steph shared her experience of being ghosted.",
+     "gram": "Listener Steph shared her experience of <span class=\"g\">being ghosted<sup>17</sup></span>.",
+     "ja": "リスナーのステフが、ゴースティングされた経験を話してくれた。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 17,
+       "title": "being 過去分詞（〜されること）",
+       "expl": "being ghosted で「ゴースティングされること」、being directly rejected で「はっきり拒絶されること」。前置詞のあとの受け身の動名詞。",
+       "pattern": "of / from being 過去分詞",
+       "example": "I'm tired of being asked the same question."
+      }
+     ],
+     "len": 54
+    }
+   ]
+  },
+  {
+   "t": 120,
+   "sents": [
+    {
+     "body": "A couple I knew well and helped me settle into a new country suddenly stopped talking to me.",
+     "gram": "<span class=\"ante\" data-a=\"a2\">A couple</span> <span class=\"b1 rel\" data-a=\"a2\"><span class=\"b1\">〈</span></span>I knew well <span class=\"sl\">/</span> and helped me <span class=\"g\">settle into<sup>18</sup></span> a new country<span class=\"b1\">〉</span> <span class=\"sl\">/</span> <span class=\"g\">suddenly stopped<sup>19</sup></span> talking to me.",
+     "ja": "よく知っていて、私が新しい国になじむのを助けてくれた夫婦が、突然私と話さなくなったんです。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 18,
+       "title": "settle into A（Aになじむ）",
+       "expl": "新しい場所や環境に慣れて落ち着くこと。help O settle into A で「OがAになじむのを助ける」。",
+       "pattern": "settle into A",
+       "example": "It took me a month to settle into my new job."
+      },
+      {
+       "no": 19,
+       "title": "関係詞で長くなった主語",
+       "expl": "A couple I knew well and helped me settle into a new country（よく知っていて、私が新しい国になじむのを助けてくれた夫婦）までが主語で、文の動詞は stopped。",
+       "pattern": "S 〈S V ...〉 V",
+       "example": "The guest I met yesterday came back."
+      }
+     ],
+     "len": 92
+    },
+    {
+     "body": "I thought I was in a safe space, so the sudden ghosting for me was <span class=\"w\" data-m=\"ひどい・恐ろしい\">horrendous</span>.",
+     "gram": "I thought I was in a safe space, so the sudden ghosting for me was horrendous.",
+     "ja": "安心できる関係だと思っていたので、突然のゴースティングは本当につらかったです。",
+     "voc": [
+      [
+       "horrendous",
+       "ひどい・恐ろしい",
+       "həˈrɛndəs"
+      ]
+     ],
+     "notes": [],
+     "len": 78
+    },
+    {
+     "body": "I felt shamed, <span class=\"w\" data-m=\"無防備な・さらされた\">exposed</span> and generally a bit <span class=\"w\" data-m=\"最悪な・ひどい（イギリス英語）\">rubbish</span>.",
+     "gram": "I felt shamed, exposed and generally a bit rubbish.",
+     "ja": "恥をかかされたような、無防備になったような、なんだか全体的に最悪な気分でした。",
+     "voc": [
+      [
+       "exposed",
+       "無防備な・さらされた",
+       "ɪkˈspoʊzd"
+      ],
+      [
+       "rubbish",
+       "最悪な・ひどい（イギリス英語）",
+       "ˈrʌbɪʃ"
+      ]
+     ],
+     "notes": [],
+     "len": 51
+    },
+    {
+     "body": "I&#x27;ve <span class=\"w\" data-m=\"〜のせいだと考える\">put it down to</span> life happening that way sometimes, but it&#x27;s very strange that after all that time, this particular situation <span class=\"w\" data-m=\"（記憶に）残る\">sticks with</span> me.",
+     "gram": "I&#x27;ve put it down to <span class=\"g\">life happening that way<sup>20</sup></span> sometimes, <span class=\"sl\">/</span> but <span class=\"g\">it&#x27;s very strange that<sup>21</sup></span> <span class=\"b2\">（</span>after all that time<span class=\"b2\">）</span>, <span class=\"sl\">/</span> this particular situation sticks with me.",
+     "ja": "人生にはそういうこともあるんだと思うようにしていますが、あれだけ時間がたったのに、この出来事がずっと心に残っているのはとても不思議です。",
+     "voc": [
+      [
+       "put it down to",
+       "〜のせいだと考える",
+       "ˌpʊt ɪt ˈdaʊn tuː"
+      ],
+      [
+       "sticks with",
+       "（記憶に）残る",
+       "ˈstɪks wɪð"
+      ]
+     ],
+     "notes": [
+      {
+       "no": 20,
+       "title": "前置詞 ＋ 名詞 ＋ -ing",
+       "expl": "put it down to life happening that way で「人生がそういうふうに起こるせいだと考える」。happening の意味上の主語が life。",
+       "pattern": "前置詞 名詞 -ing",
+       "example": "I'm worried about him being late."
+      },
+      {
+       "no": 21,
+       "title": "It is 形容詞 that S V",
+       "expl": "it's very strange that ... で「〜なのはとても不思議だ」。it は that 以下を指す。",
+       "pattern": "It's 形容詞 that S V",
+       "example": "It's strange that he hasn't called."
+      }
+     ],
+     "len": 144
+    }
+   ]
+  },
+  {
+   "t": 140,
+   "sents": [
+    {
+     "body": "Steph says that when she was ghosted, she felt exposed, meaning she felt unprotected or <span class=\"w\" data-m=\"傷つきやすい・弱い立場の\">vulnerable</span>.",
+     "gram": "Steph says <span class=\"b3\">［</span>that <span class=\"b2\">（</span>when she was ghosted<span class=\"b2\">）</span>, <span class=\"sl\">/</span> she felt exposed<span class=\"b3\">］</span>, <span class=\"sl\">/</span> <span class=\"g\">meaning<sup>22</sup></span> <span class=\"b3\">［</span>she felt unprotected or vulnerable<span class=\"b3\">］</span>.",
+     "ja": "ステフは、ゴースティングされたとき「exposed」、つまり守られていない、傷つきやすい気持ちになったと言っている。",
+     "voc": [
+      [
+       "vulnerable",
+       "傷つきやすい・弱い立場の",
+       "ˈvʌlnərəbəl"
+      ]
+     ],
+     "notes": [
+      {
+       "no": 22,
+       "title": "..., meaning S V（つまり〜ということ）",
+       "expl": "前の内容を言い換えるときの形。",
+       "pattern": "..., meaning S V",
+       "example": "The flight was cancelled, meaning we had to stay another night."
+      }
+     ],
+     "len": 99
+    },
+    {
+     "body": "Steph never got any answers about the couple&#x27;s behaviour.",
+     "gram": "Steph never got any answers about the couple&#x27;s behaviour.",
+     "ja": "ステフは、その夫婦の行動について何の答えも得られなかった。",
+     "voc": [],
+     "notes": [],
+     "len": 57
+    },
+    {
+     "body": "She&#x27;s put it down to life happening that way.",
+     "gram": "She&#x27;s put it down to life happening that way.",
+     "ja": "彼女は、人生にはそういうこともあるのだと考えるようにしている。",
+     "voc": [],
+     "notes": [],
+     "len": 45
+    },
+    {
+     "body": "&#x27;Putting something down to&#x27; is an expression that means to think something is caused or explained by a particular thing.",
+     "gram": "&#x27;Putting something down to&#x27; is <span class=\"ante\" data-a=\"a3\">an expression</span> <span class=\"b1 rel\" data-a=\"a3\"><span class=\"b1\">〈</span></span>that means to think <span class=\"b3\">［</span>something <span class=\"g\">is caused or explained by<sup>23</sup></span> a particular thing<span class=\"b3\">］</span><span class=\"b1\">〉</span>.",
+     "ja": "「put something down to」は、何かがある特定のことによって引き起こされた、または説明できると考える、という意味の表現。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 23,
+       "title": "受け身の並列",
+       "expl": "is caused or explained by ... で「〜によって引き起こされる、または説明される」。2つの過去分詞が by を共有している。",
+       "pattern": "be 過去分詞 or 過去分詞 by A",
+       "example": "It was designed and built by local people."
+      }
+     ],
+     "len": 120
+    },
+    {
+     "body": "Even though Steph is describing something that happened a long time ago, she says the situation still sticks with her, meaning she remembers it well and it still upsets her.",
+     "gram": "<span class=\"b2\">（</span><span class=\"g\">Even though<sup>24</sup></span> Steph is describing <span class=\"ante\" data-a=\"a4\">something</span> <span class=\"b1 rel\" data-a=\"a4\"><span class=\"b1\">〈</span></span>that happened a long time ago<span class=\"b1\">〉</span><span class=\"b2\">）</span>, <span class=\"sl\">/</span> she says <span class=\"b3\">［</span>the situation still sticks with her<span class=\"b3\">］</span>, <span class=\"sl\">/</span> meaning <span class=\"b3\">［</span>she remembers it well <span class=\"sl\">/</span> and it still upsets her<span class=\"b3\">］</span>.",
+     "ja": "ステフはずっと前の出来事を話しているのに、それがまだ心に残っていると言う。つまり、よく覚えていて、今でも心が乱れるということだ。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 24,
+       "title": "even though S V（〜なのに）",
+       "expl": "事実を認めたうえで「それなのに」。",
+       "pattern": "Even though S V, S V",
+       "example": "Even though it was late, she called me."
+      }
+     ],
+     "len": 173
+    }
+   ]
+  },
+  {
+   "t": 174,
+   "sents": [
+    {
+     "body": "So, Becca, if we all agree that being ghosted feels pretty rubbish, why do people still do it?",
+     "gram": "So, Becca, <span class=\"sl\">/</span> <span class=\"b2\">（</span>if we all agree <span class=\"b3\">［</span>that <span class=\"g\">being ghosted<sup>25</sup></span> feels pretty rubbish<span class=\"b3\">］</span><span class=\"b2\">）</span>, <span class=\"sl\">/</span> why do people still do it?",
+     "ja": "ベッカ、ゴースティングされるのは最悪な気分だってみんな思ってるなら、なぜ人はそれでもするんだろう？",
+     "voc": [],
+     "notes": [
+      {
+       "no": 25,
+       "title": "動名詞のかたまりが主語・目的語",
+       "expl": "being ghosted（ゴースティングされること）、saying nothing at all（何も言わないこと）、keeping that distance and ghosting them（距離を置いてゴースティングすること）が、それぞれ文の主語になっている。",
+       "pattern": "-ing ... V",
+       "example": "Saying no is hard."
+      }
+     ],
+     "len": 94
+    },
+    {
+     "body": "Well, there are a few reasons that researchers have discovered.",
+     "gram": "Well, <span class=\"sl\">/</span> there are <span class=\"ante\" data-a=\"a5\">a few reasons</span> <span class=\"b1 rel\" data-a=\"a5\"><span class=\"b1\">〈</span></span>that researchers have discovered<span class=\"b1\">〉</span>.",
+     "ja": "研究者たちが見つけた理由がいくつかあるの。",
+     "voc": [],
+     "notes": [],
+     "len": 63
+    },
+    {
+     "body": "Sometimes ghosting is seen as acceptable or normal behaviour.",
+     "gram": "Sometimes ghosting <span class=\"g\">is seen as<sup>26</sup></span> acceptable or normal behaviour.",
+     "ja": "ゴースティングが許される、普通の行動だと見なされることがある。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 26,
+       "title": "be seen as A（Aと見なされる）",
+       "expl": "see A as B（AをBと見なす）の受け身。is seen as acceptable で「許されることと見なされている」。",
+       "pattern": "S is seen as A",
+       "example": "Tipping is seen as rude in Japan."
+      }
+     ],
+     "len": 61
+    },
+    {
+     "body": "For example, on dating apps, people might feel that ghosting someone is common or usual.",
+     "gram": "For example, on dating apps, people might feel that ghosting someone is common or usual.",
+     "ja": "たとえばマッチングアプリでは、相手をゴースティングするのはよくある、普通のことだと感じる人もいるかもしれない。",
+     "voc": [],
+     "notes": [],
+     "len": 88
+    },
+    {
+     "body": "Another reason is that people often don&#x27;t know what to say, and so sometimes saying nothing at all is an easier option.",
+     "gram": "Another reason is <span class=\"b3\">［</span>that people often don&#x27;t know <span class=\"g\">what to say<sup>27</sup></span><span class=\"b3\">］</span>, <span class=\"sl\">/</span> and so sometimes <span class=\"g\">saying nothing at all<sup>25</sup></span> is an easier option.",
+     "ja": "もう1つの理由は、何を言えばいいか分からないことが多いので、何も言わないほうが楽な選択肢になることだ。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 27,
+       "title": "what to do（何を〜すべきか）",
+       "expl": "don't know what to say で「何を言えばいいか分からない」。",
+       "pattern": "know what to do",
+       "example": "I didn't know what to do."
+      }
+     ],
+     "len": 119
+    },
+    {
+     "body": "And ghosting is also a way to avoid argument or <span class=\"w\" data-m=\"衝突・もめごと\">conflict</span>.",
+     "gram": "And ghosting is also <span class=\"g\">a way to avoid<sup>28</sup></span> argument or conflict.",
+     "ja": "それにゴースティングは、口論や衝突を避ける方法でもある。",
+     "voc": [
+      [
+       "conflict",
+       "衝突・もめごと",
+       "ˈkɑːnflɪkt"
+      ]
+     ],
+     "notes": [
+      {
+       "no": 28,
+       "title": "a way to do（〜する方法）",
+       "expl": "a way to avoid argument or conflict で「口論や衝突を避ける方法」。",
+       "pattern": "a way to do",
+       "example": "It's a good way to relax."
+      }
+     ],
+     "len": 57
+    },
+    {
+     "body": "Researcher Gili Freedman explained more to BBC Radio 4 programme All in the Mind.",
+     "gram": "Researcher Gili Freedman explained more to BBC Radio 4 programme All in the Mind.",
+     "ja": "研究者のギリ・フリードマンが、BBCラジオ4の「オール・イン・ザ・マインド」でさらに説明している。",
+     "voc": [],
+     "notes": [],
+     "len": 81
+    }
+   ]
+  },
+  {
+   "t": 218,
+   "sents": [
+    {
+     "body": "We&#x27;ve done some work looking at this idea that ghosting is safer.",
+     "gram": "We&#x27;ve done some work <span class=\"g\">looking at<sup>29</sup></span> this idea <span class=\"g\">that ghosting is safer<sup>30</sup></span>.",
+     "ja": "私たちは、ゴースティングのほうが安全だという考えを調べる研究をしてきました。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 29,
+       "title": "現在分詞の後置修飾",
+       "expl": "some work looking at ... で「〜を調べる研究」。looking at ... が work を説明している。",
+       "pattern": "名詞 ＋ -ing",
+       "example": "a report looking at guest reviews"
+      },
+      {
+       "no": 30,
+       "title": "同格の that（〜という）",
+       "expl": "this idea that ghosting is safer で「ゴースティングのほうが安全だという考え」。that 以下が idea の中身を表す。関係代名詞の that と違い、後ろは完全な文。",
+       "pattern": "the idea / fact that S V",
+       "example": "the fact that prices are rising"
+      }
+     ],
+     "len": 65
+    },
+    {
+     "body": "So, if you&#x27;re concerned about a conflict with someone, you&#x27;re concerned they&#x27;re going to <span class=\"w\" data-m=\"（突然）激しく攻撃する・当たり散らす\">lash out</span> at you emotionally or physically,",
+     "gram": "So, <span class=\"sl\">/</span> <span class=\"b2\">（</span>if you&#x27;re <span class=\"g\">concerned about<sup>31</sup></span> a conflict with someone<span class=\"b2\">）</span>, <span class=\"sl\">/</span> you&#x27;re concerned <span class=\"b3\">［</span>they&#x27;re going to lash out at you emotionally or physically<span class=\"b3\">］</span>,",
+     "ja": "誰かと衝突するのが心配で、相手が感情的にも身体的にも攻撃してくるのではと不安なら、",
+     "voc": [
+      [
+       "lash out",
+       "（突然）激しく攻撃する・当たり散らす",
+       "ˌlæʃ ˈaʊt"
+      ]
+     ],
+     "notes": [
+      {
+       "no": 31,
+       "title": "be concerned about A / that S V",
+       "expl": "「Aを心配している」。you're concerned they're going to ... のように that を省いて文を続けることもできる。",
+       "pattern": "be concerned about A",
+       "example": "I'm concerned about the cost."
+      }
+     ],
+     "len": 131
+    },
+    {
+     "body": "then keeping that distance and ghosting them can feel like the safer option because you&#x27;re not putting yourself directly in their path.",
+     "gram": "then <span class=\"g\">keeping that distance and ghosting them<sup>25</sup></span> <span class=\"sl\">/</span> can <span class=\"g\">feel like<sup>6</sup></span> the safer option <span class=\"sl\">/</span> <span class=\"b2\">（</span>because you&#x27;re not <span class=\"g\">putting yourself directly in their path<sup>32</sup></span><span class=\"b2\">）</span>.",
+     "ja": "距離を置いてゴースティングするほうが安全な選択肢に感じられるんです。相手と直接向き合わずにすむからです。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 32,
+       "title": "put oneself in someone's path",
+       "expl": "「相手の進路に立つ」から「相手と直接向き合う・立ちはだかる」。番組で語彙として紹介されている。",
+       "pattern": "put yourself in someone's path",
+       "example": "Don't put yourself in his path."
+      }
+     ],
+     "len": 135
+    }
+   ]
+  },
+  {
+   "t": 237,
+   "sents": [
+    {
+     "body": "Gili says people might decide to ghost someone if they&#x27;re afraid that person might lash out,",
+     "gram": "Gili says <span class=\"b3\">［</span>people might decide to ghost someone <span class=\"sl\">/</span> <span class=\"b2\">（</span>if they&#x27;re afraid <span class=\"b3\">［</span>that person might lash out<span class=\"b3\">］</span><span class=\"b2\">）</span><span class=\"b3\">］</span>,",
+     "ja": "ギリは、相手が攻撃してくるのではと怖いとき、人はゴースティングすることを選ぶかもしれないと言っている。",
+     "voc": [],
+     "notes": [],
+     "len": 92
+    },
+    {
+     "body": "and if someone lashes out, they react violently, either physically or by saying <span class=\"w\" data-m=\"意地悪な・ひどい\">nasty</span> things.",
+     "gram": "and <span class=\"b2\">（</span>if someone lashes out<span class=\"b2\">）</span>, <span class=\"sl\">/</span> they react violently, <span class=\"sl\">/</span> <span class=\"g\">either physically or by saying<sup>33</sup></span> nasty things.",
+     "ja": "「lash out」とは、身体的に、あるいはひどいことを言って、激しく反応すること。",
+     "voc": [
+      [
+       "nasty",
+       "意地悪な・ひどい",
+       "ˈnæsti"
+      ]
+     ],
+     "notes": [
+      {
+       "no": 33,
+       "title": "either A or B（AかBのどちらか）",
+       "expl": "either physically or by saying nasty things で「身体的にか、ひどいことを言うことでか」。",
+       "pattern": "either A or B",
+       "example": "You can pay either by card or in cash."
+      }
+     ],
+     "len": 93
+    },
+    {
+     "body": "Right.",
+     "gram": "Right.",
+     "ja": "なるほど。",
+     "voc": [],
+     "notes": [],
+     "len": 6
+    },
+    {
+     "body": "If someone is likely to lash out, then ghosting might feel safer than telling them you don&#x27;t want to speak anymore and putting yourself in their path.",
+     "gram": "<span class=\"b2\">（</span>If someone <span class=\"g\">is likely to lash out<sup>34</sup></span><span class=\"b2\">）</span>, <span class=\"sl\">/</span> then ghosting might feel safer <span class=\"sl\">/</span> <span class=\"g\">than telling them<sup>35</sup></span> <span class=\"b3\">［</span>you don&#x27;t want to speak anymore<span class=\"b3\">］</span> <span class=\"sl\">/</span> and putting yourself in their path.",
+     "ja": "相手が攻撃してきそうなら、もう話したくないと伝えて相手と向き合うより、ゴースティングするほうが安全に感じるかもしれない。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 34,
+       "title": "be likely to do（〜しそうだ）",
+       "expl": "is likely to lash out で「攻撃してきそうだ」。",
+       "pattern": "S is likely to do",
+       "example": "It's likely to rain."
+      },
+      {
+       "no": 35,
+       "title": "比較の than ＋ -ing",
+       "expl": "safer than telling them ... and putting yourself in their path で「〜と伝えて相手と向き合うより安全」。比べる対象が -ing の形になっている。",
+       "pattern": "比較級 than -ing",
+       "example": "Walking is better than taking a taxi."
+      }
+     ],
+     "len": 150
+    },
+    {
+     "body": "&#x27;Putting yourself in someone&#x27;s path&#x27; means <span class=\"w\" data-m=\"立ち向かう・面と向かう\">confronting</span> them.",
+     "gram": "&#x27;Putting yourself in someone&#x27;s path&#x27; means confronting them.",
+     "ja": "「put yourself in someone's path」は、相手と面と向かうという意味。",
+     "voc": [
+      [
+       "confronting",
+       "立ち向かう・面と向かう",
+       "kənˈfrʌntɪŋ"
+      ]
+     ],
+     "notes": [],
+     "len": 60
+    },
+    {
+     "body": "So, Becca, I can see why people might choose to ghost someone.",
+     "gram": "So, Becca, <span class=\"sl\">/</span> <span class=\"g\">I can see<sup>36</sup></span> <span class=\"b3\">［</span>why people might choose to ghost someone<span class=\"b3\">］</span>.",
+     "ja": "ベッカ、人がゴースティングを選ぶ理由は分かる気がするよ。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 36,
+       "title": "I can see why ...（〜な理由は分かる）",
+       "expl": "see は「見る」から「分かる・理解する」。相手の考えに一定の理解を示す言い方。",
+       "pattern": "I can see why S V",
+       "example": "I can see why guests like this place."
+      }
+     ],
+     "len": 62
+    }
+   ]
+  },
+  {
+   "t": 271,
+   "sents": [
+    {
+     "body": "Does this mean that ghosting is OK?",
+     "gram": "Does this mean that ghosting is OK?",
+     "ja": "じゃあ、ゴースティングしてもいいってこと？",
+     "voc": [],
+     "notes": [],
+     "len": 35
+    },
+    {
+     "body": "No, that&#x27;s not what it means, Phil.",
+     "gram": "No, <span class=\"sl\">/</span> that&#x27;s not <span class=\"b3\">［</span><span class=\"g\">what it means<sup>37</sup></span><span class=\"b3\">］</span>, Phil.",
+     "ja": "ううん、そういうことじゃないの、フィル。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 37,
+       "title": "that's not what it means",
+       "expl": "「そういう意味ではない」。what it means（それが意味すること）が名詞節。",
+       "pattern": "That's not what I mean.",
+       "example": "Sorry, that's not what I meant."
+      }
+     ],
+     "len": 35
+    },
+    {
+     "body": "Gili explains that the uncertainty of ghosting is actually more upsetting than rejection.",
+     "gram": "Gili explains <span class=\"b3\">［</span>that the uncertainty of ghosting is actually <span class=\"g\">more upsetting than<sup>38</sup></span> rejection<span class=\"b3\">］</span>.",
+     "ja": "ギリは、ゴースティングの不確かさは、はっきり拒絶されるより実はつらいと説明している。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 38,
+       "title": "more 形容詞 than A",
+       "expl": "more upsetting than rejection で「拒絶よりもつらい」。upsetting は「（人を）動揺させるような」。",
+       "pattern": "more 形容詞 than A",
+       "example": "It's more expensive than I thought."
+      }
+     ],
+     "len": 89
+    },
+    {
+     "body": "<span class=\"w\" data-m=\"拒絶\">Rejection</span> does feel bad, but it might be better in the long term.",
+     "gram": "Rejection <span class=\"g\">does feel<sup>39</sup></span> bad, <span class=\"sl\">/</span> but it might be better <span class=\"g\">in the long term<sup>40</sup></span>.",
+     "ja": "拒絶は確かにつらいけど、長い目で見ればそのほうがいいかもしれない。",
+     "voc": [
+      [
+       "Rejection",
+       "拒絶",
+       "rɪˈdʒɛkʃən"
+      ]
+     ],
+     "notes": [
+      {
+       "no": 39,
+       "title": "強調の do / does",
+       "expl": "Rejection does feel bad で「拒絶は確かにつらい」。認めたうえで but を続ける流れでよく使う。",
+       "pattern": "S does / do 動詞の原形, but ...",
+       "example": "It does take time, but it's worth it."
+      },
+      {
+       "no": 40,
+       "title": "in the long term（長い目で見れば）",
+       "expl": "反対は in the short term（短期的には）。",
+       "pattern": "in the long term",
+       "example": "It will save money in the long term."
+      }
+     ],
+     "len": 65
+    },
+    {
+     "body": "Let&#x27;s hear again from Gili.",
+     "gram": "Let&#x27;s hear again from Gili.",
+     "ja": "もう一度ギリの話を聞いてみよう。",
+     "voc": [],
+     "notes": [],
+     "len": 27
+    },
+    {
+     "body": "It seems like people recover more quickly from being directly rejected than from being ghosted.",
+     "gram": "<span class=\"g\">It seems like<sup>41</sup></span> people recover more quickly <span class=\"sl\">/</span> from <span class=\"g\">being directly rejected<sup>17</sup></span> <span class=\"sl\">/</span> than from being ghosted.",
+     "ja": "人は、ゴースティングされるより、はっきり拒絶されたほうが早く立ち直るようです。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 41,
+       "title": "It seems like S V（〜のようだ）",
+       "expl": "断定を避けて「〜のようだ」と言う。研究結果を紹介するときにもよく使う。",
+       "pattern": "It seems like S V",
+       "example": "It seems like he's busy."
+      }
+     ],
+     "len": 95
+    },
+    {
+     "body": "So, like, the effects of ghosting seem to <span class=\"w\" data-m=\"長引く・なかなか消えない\">linger</span>.",
+     "gram": "So, like, <span class=\"sl\">/</span> the effects of ghosting <span class=\"g\">seem to linger<sup>42</sup></span>.",
+     "ja": "つまり、ゴースティングの影響はなかなか消えないようなんです。",
+     "voc": [
+      [
+       "linger",
+       "長引く・なかなか消えない",
+       "ˈlɪŋɡər"
+      ]
+     ],
+     "notes": [
+      {
+       "no": 42,
+       "title": "seem to do（〜するようだ）",
+       "expl": "seem to linger で「長引くようだ」。",
+       "pattern": "S seem(s) to do",
+       "example": "She seems to know everyone."
+      }
+     ],
+     "len": 49
+    }
+   ]
+  },
+  {
+   "t": 298,
+   "sents": [
+    {
+     "body": "Right, Phil, I think it&#x27;s time we answer this week&#x27;s question.",
+     "gram": "Right, Phil, <span class=\"sl\">/</span> I think <span class=\"b3\">［</span><span class=\"g\">it&#x27;s time we answer<sup>43</sup></span> this week&#x27;s question<span class=\"b3\">］</span>.",
+     "ja": "さてフィル、そろそろ今週の質問の答えの時間ね。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 43,
+       "title": "It's time S 動詞",
+       "expl": "it's time we answer ... で「そろそろ〜に答える時間だ」。ふつうは It's time we answered（過去形）だが、会話では現在形も聞かれる。",
+       "pattern": "It's time S V",
+       "example": "It's time we left."
+      }
+     ],
+     "len": 62
+    },
+    {
+     "body": "And I asked you, according to a survey by the Thriving Centre of Psychology, when are people most likely to experience ghosting?",
+     "gram": "And I asked you, <span class=\"sl\">/</span> according to a survey by the Thriving Centre of Psychology, <span class=\"sl\">/</span> when are people <span class=\"g\">most likely to experience<sup>44</sup></span> ghosting?",
+     "ja": "スライビング心理学センターの調査によると、人がゴースティングを経験しやすいのはいつか、と聞いたよね。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 44,
+       "title": "be most likely to do（最も〜しやすい）",
+       "expl": "when are people most likely to experience ghosting? で「人が最もゴースティングを経験しやすいのはいつか」。",
+       "pattern": "S is most likely to do",
+       "example": "Guests are most likely to complain about noise."
+      }
+     ],
+     "len": 128
+    },
+    {
+     "body": "Yeah.",
+     "gram": "Yeah.",
+     "ja": "うん。",
+     "voc": [],
+     "notes": [],
+     "len": 5
+    },
+    {
+     "body": "And I said this is definitely something that happens after the first one or two dates, right?",
+     "gram": "And I said this is definitely something that happens after the first one or two dates, right?",
+     "ja": "僕は、絶対に1〜2回デートした後に起こることだって答えたよね？",
+     "voc": [],
+     "notes": [],
+     "len": 93
+    },
+    {
+     "body": "Wrong!",
+     "gram": "Wrong!",
+     "ja": "はずれ！",
+     "voc": [],
+     "notes": [],
+     "len": 6
+    },
+    {
+     "body": "Actually, 25% of people have experienced ghosting before the first date has even begun.",
+     "gram": "Actually, <span class=\"sl\">/</span> 25% of people have experienced ghosting <span class=\"sl\">/</span> <span class=\"b2\">（</span>before the first date <span class=\"g\">has even begun<sup>45</sup></span><span class=\"b2\">）</span>.",
+     "ja": "実は、25%の人が最初のデートが始まる前からゴースティングを経験しているの。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 45,
+       "title": "強調の even（〜さえ）",
+       "expl": "before the first date has even begun で「最初のデートが始まる前でさえ」。even が「そんなに早く」という驚きを足している。",
+       "pattern": "before S has even 過去分詞",
+       "example": "He left before the meeting had even started."
+      }
+     ],
+     "len": 87
+    }
+   ]
+  },
+  {
+   "t": 323,
+   "sents": [
+    {
+     "body": "OK.",
+     "gram": "OK.",
+     "ja": "オッケー。",
+     "voc": [],
+     "notes": [],
+     "len": 3
+    },
+    {
+     "body": "Let&#x27;s recap the vocabulary we learned in this programme, starting with &#x27;ghosting&#x27;, which means ignoring someone without explaining why.",
+     "gram": "Let&#x27;s recap <span class=\"ante\" data-a=\"a6\">the vocabulary</span> <span class=\"b1 rel\" data-a=\"a6\"><span class=\"b1\">〈</span></span>we learned in this programme<span class=\"b1\">〉</span>, <span class=\"sl\">/</span> <span class=\"g\">starting with<sup>46</sup></span> &#x27;ghosting&#x27;, <span class=\"sl\">/</span> <span class=\"b1\">〈</span><span class=\"g\">which<sup>47</sup></span> means ignoring someone without explaining why<span class=\"b1\">〉</span>.",
+     "ja": "では、この番組で学んだ語彙をおさらいしましょう。まずは「ghosting」、理由を説明せずに人を無視すること。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 46,
+       "title": "starting with A",
+       "expl": "「Aから始めて」。並べて紹介する最初の1つ。",
+       "pattern": "..., starting with A",
+       "example": "Let's begin, starting with the budget."
+      },
+      {
+       "no": 47,
+       "title": "非制限用法の , which",
+       "expl": "カンマ＋which で 'ghosting' の意味を説明している。",
+       "pattern": "名詞, which V ...",
+       "example": "We use Zoom, which is easy."
+      }
+     ],
+     "len": 135
+    },
+    {
+     "body": "If someone feels exposed, they feel unprotected and vulnerable.",
+     "gram": "If someone feels exposed, they feel unprotected and vulnerable.",
+     "ja": "人が「exposed」だと感じるのは、守られていない、傷つきやすいと感じるということ。",
+     "voc": [],
+     "notes": [],
+     "len": 63
+    },
+    {
+     "body": "The expression &#x27;put something down to&#x27; means to think something is caused or explained by a particular thing.",
+     "gram": "The expression &#x27;put something down to&#x27; means to think something is caused or explained by a particular thing.",
+     "ja": "「put something down to」という表現は、何かがある特定のことによって引き起こされた、または説明できると考えるという意味。",
+     "voc": [],
+     "notes": [],
+     "len": 109
+    },
+    {
+     "body": "If something sticks with you, you remember it and still have emotions about it.",
+     "gram": "If something sticks with you, you remember it and still have emotions about it.",
+     "ja": "何かが「stick with you」するのは、それを覚えていて、今もそれについて気持ちが動くということ。",
+     "voc": [],
+     "notes": [],
+     "len": 79
+    },
+    {
+     "body": "&#x27;To lash out&#x27; is to react with anger.",
+     "gram": "&#x27;To lash out&#x27; is to react with anger.",
+     "ja": "「lash out」は、怒って激しく反応すること。",
+     "voc": [],
+     "notes": [],
+     "len": 37
+    },
+    {
+     "body": "And &#x27;in someone&#x27;s path&#x27; means confront them.",
+     "gram": "And &#x27;in someone&#x27;s path&#x27; means confront them.",
+     "ja": "そして「in someone's path」は、相手と面と向かうという意味。",
+     "voc": [],
+     "notes": [],
+     "len": 44
+    },
+    {
+     "body": "Once again our six minutes are up.",
+     "gram": "Once again <span class=\"sl\">/</span> <span class=\"g\">our six minutes are up<sup>48</sup></span>.",
+     "ja": "今回も6分が経ちました。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 48,
+       "title": "S is up（時間が終わる）",
+       "expl": "our six minutes are up で「6分が終わった」。",
+       "pattern": "time is up",
+       "example": "Time's up!"
+      }
+     ],
+     "len": 34
+    },
+    {
+     "body": "Test what you&#x27;ve learnt with the worksheet on our website, bbclearningenglish.com.",
+     "gram": "Test what you&#x27;ve learnt with the worksheet on our website, bbclearningenglish.com.",
+     "ja": "私たちのサイト bbclearningenglish.com のワークシートで、学んだことを確かめてみてください。",
+     "voc": [],
+     "notes": [],
+     "len": 82
+    },
+    {
+     "body": "Thanks for joining us and goodbye.",
+     "gram": "Thanks for joining us and goodbye.",
+     "ja": "ご視聴ありがとうございました。さようなら。",
+     "voc": [],
+     "notes": [],
+     "len": 34
+    },
+    {
+     "body": "Bye!",
+     "gram": "Bye!",
+     "ja": "バイバイ！",
+     "voc": [],
+     "notes": [],
+     "len": 4
+    }
+   ]
+  }
+ ]
+}

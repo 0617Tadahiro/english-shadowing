@@ -1,0 +1,1129 @@
+{
+ "id": "oeoQU26Lx0A",
+ "title": "Is it OK to disagree?",
+ "source": "BBC 6 Minute English",
+ "duration": 376,
+ "ted": "https://bbc.in/4johBiv",
+ "linkLabel": "BBCのページ",
+ "slug": "is-it-ok-to-disagree",
+ "added": "2026-12-20",
+ "minutes": 6,
+ "paras": [
+  {
+   "t": 7,
+   "sents": [
+    {
+     "body": "Hello, this is 6 Minute English from BBC Learning English.",
+     "gram": "Hello, this is 6 Minute English from BBC Learning English.",
+     "ja": "こんにちは、BBCラーニング・イングリッシュの「6ミニット・イングリッシュ」です。",
+     "voc": [],
+     "notes": [],
+     "len": 58
+    },
+    {
+     "body": "I&#x27;m Neil.",
+     "gram": "I&#x27;m Neil.",
+     "ja": "ニールです。",
+     "voc": [],
+     "notes": [],
+     "len": 9
+    },
+    {
+     "body": "And I&#x27;m Beth.",
+     "gram": "And I&#x27;m Beth.",
+     "ja": "ベスです。",
+     "voc": [],
+     "notes": [],
+     "len": 13
+    },
+    {
+     "body": "Neil, when you&#x27;re chatting with friends, do you usually have the same or different opinion on things going on in the world?",
+     "gram": "Neil, <span class=\"sl\">/</span> <span class=\"b2\">（</span>when you&#x27;re chatting with friends<span class=\"b2\">）</span>, <span class=\"sl\">/</span> do you usually have the same or different opinion <span class=\"sl\">/</span> on things <span class=\"g\">going on in the world<sup>1</sup></span>?",
+     "ja": "ニール、友達とおしゃべりするとき、世の中の出来事について同じ意見のことが多い？それとも違う意見？",
+     "voc": [],
+     "notes": [
+      {
+       "no": 1,
+       "title": "現在分詞の後置修飾",
+       "expl": "things going on in the world で「世の中で起きていること」。go on は「起こる」。",
+       "pattern": "名詞 ＋ -ing",
+       "example": "What's going on?"
+      }
+     ],
+     "len": 123
+    },
+    {
+     "body": "Ooh... well, that&#x27;s interesting.",
+     "gram": "Ooh... well, that&#x27;s interesting.",
+     "ja": "おっと…面白い質問だね。",
+     "voc": [],
+     "notes": [],
+     "len": 32
+    },
+    {
+     "body": "I think I probably have quite similar opinions and that&#x27;s, kind of, why we&#x27;re friends.",
+     "gram": "I think <span class=\"b3\">［</span>I probably have quite similar opinions<span class=\"b3\">］</span> <span class=\"sl\">/</span> and <span class=\"g\">that&#x27;s, kind of, why<sup>2</sup></span> we&#x27;re friends.",
+     "ja": "たぶん、けっこう似た意見を持ってると思う。それがまあ、友達でいる理由かな。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 2,
+       "title": "That's why S V（だから〜なのだ）",
+       "expl": "that's why we're friends で「それが友達でいる理由だ」。間の kind of は「まあ・ちょっと」とぼかす話し言葉。",
+       "pattern": "That's why S V",
+       "example": "That's why I chose this hotel."
+      }
+     ],
+     "len": 86
+    },
+    {
+     "body": "Ah!",
+     "gram": "Ah!",
+     "ja": "なるほど！",
+     "voc": [],
+     "notes": [],
+     "len": 3
+    },
+    {
+     "body": "Well, we might like to believe that we&#x27;re accepting and <span class=\"w\" data-m=\"寛容な\">tolerant</span> of others&#x27; beliefs, but for many people it can be difficult to communicate with people who have very different opinions to our own.",
+     "gram": "Well, <span class=\"sl\">/</span> we <span class=\"g\">might like to believe<sup>3</sup></span> <span class=\"b3\">［</span>that we&#x27;re accepting and <span class=\"g\">tolerant of<sup>4</sup></span> others&#x27; beliefs<span class=\"b3\">］</span>, <span class=\"sl\">/</span> but for many people <span class=\"sl\">/</span> <span class=\"g\">it can be difficult to communicate with<sup>5</sup></span> <span class=\"ante\" data-a=\"a1\">people</span> <span class=\"b1 rel\" data-a=\"a1\"><span class=\"b1\">〈</span></span>who have very different opinions <span class=\"g\">to our own<sup>6</sup></span><span class=\"b1\">〉</span>.",
+     "ja": "私たちは他人の考えを受け入れていて寛容だと思いたいかもしれないけど、多くの人にとって、自分とまったく違う意見を持つ人とコミュニケーションを取るのは難しいことがある。",
+     "voc": [
+      [
+       "tolerant",
+       "寛容な",
+       "ˈtɑːlərənt"
+      ]
+     ],
+     "notes": [
+      {
+       "no": 3,
+       "title": "might like to do（〜したいと思うかもしれない）",
+       "expl": "we might like to believe ... で「〜だと思いたいかもしれない」。現実はそうではないかも、という含みがある。",
+       "pattern": "S might like to do",
+       "example": "You might like to try this."
+      },
+      {
+       "no": 4,
+       "title": "be tolerant of A（Aに寛容だ）",
+       "expl": "tolerant of others' beliefs で「他人の信念に寛容だ」。",
+       "pattern": "be tolerant of A",
+       "example": "Be tolerant of other cultures."
+      },
+      {
+       "no": 5,
+       "title": "形式主語 It ... to do",
+       "expl": "it can be difficult to communicate with ... で「〜とコミュニケーションを取るのは難しいことがある」。",
+       "pattern": "It can be 形容詞 to do",
+       "example": "It can be hard to say sorry."
+      },
+      {
+       "no": 6,
+       "title": "different to A（Aと違う）",
+       "expl": "very different opinions to our own で「私たち自身のものとまったく違う意見」。イギリス英語では different from だけでなく different to もよく使う。",
+       "pattern": "different to / from A",
+       "example": "Our system is different to theirs."
+      }
+     ],
+     "len": 196
+    },
+    {
+     "body": "And this lack of acceptance could be increasing with our use of social media.",
+     "gram": "And this lack of acceptance <span class=\"g\">could be increasing<sup>7</sup></span> with our use of social media.",
+     "ja": "そしてこの受け入れる姿勢の欠如は、SNSの利用とともに強まっているかもしれない。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 7,
+       "title": "could be -ing（〜しているかもしれない）",
+       "expl": "could be increasing で「（今）増えているかもしれない」。進行中のことを推測している。",
+       "pattern": "S could be -ing",
+       "example": "He could be sleeping."
+      }
+     ],
+     "len": 77
+    },
+    {
+     "body": "For example, <span class=\"w\" data-m=\"アルゴリズム\">algorithms</span> tend to show us what we already like and agree with.",
+     "gram": "For example, <span class=\"sl\">/</span> algorithms <span class=\"g\">tend to show<sup>8</sup></span> us <span class=\"b3\">［</span>what we already like and <span class=\"g\">agree with<sup>9</sup></span><span class=\"b3\">］</span>.",
+     "ja": "たとえば、アルゴリズムは私たちがすでに好きなものや賛成しているものを見せる傾向がある。",
+     "voc": [
+      [
+       "algorithms",
+       "アルゴリズム",
+       "ˈælɡərɪðəmz"
+      ]
+     ],
+     "notes": [
+      {
+       "no": 8,
+       "title": "tend to do（〜する傾向がある）",
+       "expl": "algorithms tend to show us ... で「アルゴリズムは〜を見せる傾向がある」。",
+       "pattern": "S tend(s) to do",
+       "example": "Prices tend to rise in summer."
+      },
+      {
+       "no": 9,
+       "title": "前置詞で終わる節",
+       "expl": "what we already like and agree with、people that we might disagree with は、agree with A / disagree with A の A が前に出た形。前置詞 with が最後に残る。",
+       "pattern": "名詞 S V 前置詞",
+       "example": "the person I work with"
+      }
+     ],
+     "len": 76
+    }
+   ]
+  },
+  {
+   "t": 53,
+   "sents": [
+    {
+     "body": "Of course, we can&#x27;t always agree with everyone else.",
+     "gram": "Of course, <span class=\"sl\">/</span> we <span class=\"g\">can&#x27;t always agree<sup>10</sup></span> with everyone else.",
+     "ja": "もちろん、いつもほかの全員と意見が合うわけではない。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 10,
+       "title": "not always（いつも〜とは限らない）",
+       "expl": "can't always agree で「いつも意見が合うとは限らない」。部分否定。",
+       "pattern": "not always",
+       "example": "The customer is not always right."
+      }
+     ],
+     "len": 52
+    },
+    {
+     "body": "We all have personal opinions and beliefs on topics like religion and politics.",
+     "gram": "We all have personal opinions and beliefs on topics like religion and politics.",
+     "ja": "誰でも、宗教や政治などのテーマについて個人的な意見や信念を持っている。",
+     "voc": [],
+     "notes": [],
+     "len": 79
+    },
+    {
+     "body": "But some worry that it&#x27;s becoming more and more common to react with violence when they disagree, than to solve disagreements together peacefully.",
+     "gram": "But some worry <span class=\"b3\">［</span>that <span class=\"g\">it&#x27;s becoming more and more common to react<sup>11</sup></span> with violence <span class=\"b2\">（</span>when they disagree<span class=\"b2\">）</span>, <span class=\"sl\">/</span> than to solve disagreements together peacefully<span class=\"b3\">］</span>.",
+     "ja": "でも、意見が合わないときに、一緒に平和的に解決するよりも、暴力で反応することがますます増えているのではと心配する人もいる。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 11,
+       "title": "比較級 and 比較級 ＋ to do",
+       "expl": "it's becoming more and more common to react ... than to solve ... で「〜するほうが…するより、ますます普通になっている」。it は to react ... を指す。",
+       "pattern": "It's becoming more and more 形容詞 to do",
+       "example": "It's becoming more and more expensive to travel."
+      }
+     ],
+     "len": 146
+    },
+    {
+     "body": "So, are we becoming a more <span class=\"w\" data-m=\"分断された\">divided</span> society?",
+     "gram": "So, are we becoming a more divided society?",
+     "ja": "では、私たちはより分断された社会になりつつあるのだろうか？",
+     "voc": [
+      [
+       "divided",
+       "分断された",
+       "dɪˈvaɪdɪd"
+      ]
+     ],
+     "notes": [],
+     "len": 43
+    },
+    {
+     "body": "Divided means in disagreement with and separated from others – to not be together.",
+     "gram": "Divided means <span class=\"g\">in disagreement with and separated from others<sup>12</sup></span> <span class=\"sl\">/</span> – <span class=\"g\">to not be together<sup>13</sup></span>.",
+     "ja": "「divided」とは、ほかの人と意見が合わず、離れてしまっていること。つまり一緒ではない状態だ。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 12,
+       "title": "前置詞を共有する並列",
+       "expl": "in disagreement with and separated from others は「ほかの人と意見が合わず、ほかの人から離れて」。with と from の両方の目的語が others になっている。",
+       "pattern": "A with and B from 名詞",
+       "example": "I'm interested in and excited about the project."
+      },
+      {
+       "no": 13,
+       "title": "to not do（〜しないこと）",
+       "expl": "to not be together で「一緒にいないこと」。正式には not to do の語順だが、会話では to not do もよく使われる。",
+       "pattern": "to not do / not to do",
+       "example": "Try to not be late."
+      }
+     ],
+     "len": 82
+    },
+    {
+     "body": "And how can we be more accepting and open to the opinions of others?",
+     "gram": "And how can we be more accepting and <span class=\"g\">open to<sup>14</sup></span> the opinions of others?",
+     "ja": "そして、どうすればほかの人の意見をもっと受け入れ、心を開けるのだろう？",
+     "voc": [],
+     "notes": [
+      {
+       "no": 14,
+       "title": "be open to A（Aに心を開いている・受け入れる）",
+       "expl": "open to the opinions of others で「ほかの人の意見を受け入れる」。",
+       "pattern": "be open to A",
+       "example": "I'm open to suggestions."
+      }
+     ],
+     "len": 68
+    },
+    {
+     "body": "That&#x27;s what we&#x27;ll be discussing in this programme and, as usual, we&#x27;ll be learning some useful new words and phrases.",
+     "gram": "That&#x27;s <span class=\"b3\">［</span>what <span class=\"g\">we&#x27;ll be discussing<sup>15</sup></span> in this programme<span class=\"b3\">］</span> <span class=\"sl\">/</span> and, as usual, <span class=\"sl\">/</span> we&#x27;ll be learning some useful new words and phrases.",
+     "ja": "それが今回の番組で話し合うことです。いつものように、役立つ新しい単語やフレーズも学びます。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 15,
+       "title": "未来進行形 will be -ing",
+       "expl": "what we'll be discussing で「（この番組で）話し合っていくこと」。",
+       "pattern": "S will be -ing",
+       "example": "We'll be checking in at three."
+      }
+     ],
+     "len": 117
+    },
+    {
+     "body": "Remember, you can find all the vocabulary from this programme on our website, bbclearningenglish.com.",
+     "gram": "Remember, you can find all the vocabulary from this programme on our website, bbclearningenglish.com.",
+     "ja": "この番組の語彙はすべて、私たちのサイト bbclearningenglish.com で見られますよ。",
+     "voc": [],
+     "notes": [],
+     "len": 101
+    }
+   ]
+  },
+  {
+   "t": 97,
+   "sents": [
+    {
+     "body": "But first I have a question for you, Beth.",
+     "gram": "But first I have a question for you, Beth.",
+     "ja": "でもまずは、ベスに質問があるんだ。",
+     "voc": [],
+     "notes": [],
+     "len": 42
+    },
+    {
+     "body": "According to a recent Ipsos poll, what percentage of the British population believes society is divided?",
+     "gram": "According to a recent Ipsos poll, <span class=\"sl\">/</span> <span class=\"g\">what percentage of the British population believes<sup>16</sup></span> <span class=\"b3\">［</span>society is divided<span class=\"b3\">］</span>?",
+     "ja": "最近のイプソスの世論調査によると、イギリスの人口の何パーセントが社会は分断されていると考えているでしょう？",
+     "voc": [],
+     "notes": [
+      {
+       "no": 16,
+       "title": "What percentage of A ＋ 単数動詞",
+       "expl": "what percentage of the British population believes ... で「イギリスの人口の何パーセントが〜と考えているか」。population（集合名詞）に合わせて動詞は believes。",
+       "pattern": "What percentage of A V?",
+       "example": "What percentage of guests return?"
+      }
+     ],
+     "len": 104
+    },
+    {
+     "body": "Is it: a) 20%, b) 50%, or c) 80%?",
+     "gram": "Is it: a) 20%, b) 50%, or c) 80%?",
+     "ja": "a) 20%、b) 50%、c) 80%のどれ？",
+     "voc": [],
+     "notes": [],
+     "len": 33
+    },
+    {
+     "body": "Ooh... I&#x27;m going to say 50%.",
+     "gram": "Ooh... I&#x27;m going to say 50%.",
+     "ja": "うーん…50%にするわ。",
+     "voc": [],
+     "notes": [],
+     "len": 28
+    },
+    {
+     "body": "Well, we&#x27;ll find out the answer later in the programme.",
+     "gram": "Well, we&#x27;ll find out the answer later in the programme.",
+     "ja": "答えは番組の後半で分かります。",
+     "voc": [],
+     "notes": [],
+     "len": 55
+    }
+   ]
+  },
+  {
+   "t": 120,
+   "sents": [
+    {
+     "body": "Paul Dolan, professor of behavioural science at the London School of Economics, thinks we should learn how to control our emotions and be open to discussions when we disagree.",
+     "gram": "Paul Dolan, <span class=\"sl\">/</span> <span class=\"g\">professor of behavioural science at the London School of Economics<sup>17</sup></span>, <span class=\"sl\">/</span> thinks <span class=\"b3\">［</span>we should learn <span class=\"g\">how to control our emotions<sup>18</sup></span> <span class=\"sl\">/</span> and be open to discussions <span class=\"b2\">（</span>when we disagree<span class=\"b2\">）</span><span class=\"b3\">］</span>.",
+     "ja": "ロンドン・スクール・オブ・エコノミクスの行動科学の教授ポール・ドーランは、意見が合わないときこそ感情をコントロールして、話し合いに心を開く方法を学ぶべきだと考えている。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 17,
+       "title": "カンマで挟んだ同格",
+       "expl": "Paul Dolan, professor of ..., thinks ... の真ん中は肩書きの説明。主語は Paul Dolan、動詞は thinks。",
+       "pattern": "S, 肩書き, V",
+       "example": "Ms Kato, our GM, will join us."
+      },
+      {
+       "no": 18,
+       "title": "how to do（〜する方法）",
+       "expl": "learn how to control our emotions で「感情をコントロールする方法を学ぶ」。",
+       "pattern": "learn how to do",
+       "example": "I learned how to cook."
+      }
+     ],
+     "len": 175
+    },
+    {
+     "body": "Here, he explains more about how to do this on BBC World Service programme All in the Mind:",
+     "gram": "Here, he explains more about how to do this on BBC World Service programme All in the Mind:",
+     "ja": "ここで彼が、BBCワールドサービスの番組「オール・イン・ザ・マインド」で、その方法を詳しく説明しています。",
+     "voc": [],
+     "notes": [],
+     "len": 91
+    },
+    {
+     "body": "Generally, we&#x27;re going to be making better decisions, and more respectfully, if we calm down.",
+     "gram": "Generally, <span class=\"sl\">/</span> <span class=\"g\">we&#x27;re going to be making<sup>19</sup></span> better decisions, <span class=\"sl\">/</span> and more respectfully, <span class=\"sl\">/</span> <span class=\"b2\">（</span>if we calm down<span class=\"b2\">）</span>.",
+     "ja": "一般的に、落ち着けば、より良い判断を、より相手を尊重しながらできるようになります。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 19,
+       "title": "be going to be -ing",
+       "expl": "we're going to be making better decisions で「（落ち着けば）より良い判断をしていくことになる」。if 節と一緒に結果を述べている。",
+       "pattern": "S is going to be -ing",
+       "example": "We're going to be working late."
+      }
+     ],
+     "len": 93
+    },
+    {
+     "body": "It takes 15 minutes when you&#x27;re proper <span class=\"w\" data-m=\"（感情が）高ぶった\">aroused</span> for the <span class=\"w\" data-m=\"扁桃体\">amygdala</span> to calm down, but within a few seconds it can start calming down, right?",
+     "gram": "<span class=\"g\">It takes 15 minutes<sup>20</sup></span> <span class=\"b2\">（</span>when you&#x27;re <span class=\"g\">proper aroused<sup>21</sup></span><span class=\"b2\">）</span> <span class=\"sl\">/</span> <span class=\"g\">for the amygdala to calm down<sup>20</sup></span>, <span class=\"sl\">/</span> but within a few seconds <span class=\"sl\">/</span> it can <span class=\"g\">start calming down<sup>22</sup></span>, right?",
+     "ja": "すごく感情が高ぶっているとき、扁桃体が落ち着くまでには15分かかりますが、数秒のうちに落ち着き始めることはできるんです。",
+     "voc": [
+      [
+       "aroused",
+       "（感情が）高ぶった",
+       "əˈraʊzd"
+      ],
+      [
+       "amygdala",
+       "扁桃体",
+       "əˈmɪɡdələ"
+      ]
+     ],
+     "notes": [
+      {
+       "no": 20,
+       "title": "It takes 時間 for A to do",
+       "expl": "「Aが〜するのに（時間）かかる」。It takes 15 minutes ... for the amygdala to calm down で「扁桃体が落ち着くのに15分かかる」。間に when 節が挟まっている。",
+       "pattern": "It takes 時間 for A to do",
+       "example": "It takes ten minutes for the bus to come."
+      },
+      {
+       "no": 21,
+       "title": "話し言葉の proper（すごく）",
+       "expl": "proper aroused は「すごく興奮して」。イギリスのくだけた話し言葉で、proper を副詞のように「本当に・すごく」の意味で使っている。",
+       "pattern": "proper ＋ 形容詞（くだけた言い方）",
+       "example": "It was proper good."
+      },
+      {
+       "no": 22,
+       "title": "start -ing（〜し始める）",
+       "expl": "start calming down で「落ち着き始める」。start feeling calmer も同じ形。",
+       "pattern": "start -ing / to do",
+       "example": "I started learning English last year."
+      }
+     ],
+     "len": 136
+    },
+    {
+     "body": "You take a deep breath and you start feeling calmer.",
+     "gram": "You take a deep breath and you start feeling calmer.",
+     "ja": "深呼吸をすれば、落ち着いてくるのを感じ始めます。",
+     "voc": [],
+     "notes": [],
+     "len": 52
+    },
+    {
+     "body": "It&#x27;s not to say that always being calm is good.",
+     "gram": "<span class=\"g\">It&#x27;s not to say<sup>23</sup></span> <span class=\"b3\">［</span>that <span class=\"g\">always being calm<sup>24</sup></span> is good<span class=\"b3\">］</span>.",
+     "ja": "だからといって、いつも落ち着いているのが良いというわけではありません。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 23,
+       "title": "It's not to say that ...（だからといって〜というわけではない）",
+       "expl": "前に言ったことが誤解されないよう補足する言い方。",
+       "pattern": "That's not to say (that) S V",
+       "example": "That's not to say it's easy."
+      },
+      {
+       "no": 24,
+       "title": "動名詞が主語",
+       "expl": "always being calm（いつも落ち着いていること）が that 節の主語、is good が動詞。",
+       "pattern": "-ing ... is ...",
+       "example": "Being on time is important."
+      }
+     ],
+     "len": 47
+    },
+    {
+     "body": "Anger can be <span class=\"w\" data-m=\"やる気を起こさせる\">motivational</span> and positive emotions actually can be very good for us.",
+     "gram": "Anger can be motivational and positive emotions actually can be very good for us.",
+     "ja": "怒りはやる気につながることもあるし、前向きな感情は実際とても良いものになりえます。",
+     "voc": [
+      [
+       "motivational",
+       "やる気を起こさせる",
+       "ˌmoʊtɪˈveɪʃənəl"
+      ]
+     ],
+     "notes": [],
+     "len": 81
+    },
+    {
+     "body": "Generally, people make better decisions and are more <span class=\"w\" data-m=\"人を引きつける・感じのいい\">engaging</span> and more open when they&#x27;re happier, but much of the time it will be just a case of calming down to try and take some of the heat out of the environment.",
+     "gram": "Generally, <span class=\"sl\">/</span> people make better decisions and are more engaging and more open <span class=\"sl\">/</span> <span class=\"b2\">（</span>when they&#x27;re happier<span class=\"b2\">）</span>, <span class=\"sl\">/</span> but much of the time <span class=\"sl\">/</span> it will be just <span class=\"g\">a case of calming down<sup>25</sup></span> <span class=\"sl\">/</span> to <span class=\"g\">try and take<sup>26</sup></span> <span class=\"g\">some of the heat out of<sup>27</sup></span> the environment.",
+     "ja": "一般的に、人は幸せなときのほうが良い判断ができて、感じがよく、心も開いています。でもたいていの場合は、ただ落ち着いて、その場の熱を少し冷まそうとすることが大切なんです。",
+     "voc": [
+      [
+       "engaging",
+       "人を引きつける・感じのいい",
+       "ɪnˈɡeɪdʒɪŋ"
+      ]
+     ],
+     "notes": [
+      {
+       "no": 25,
+       "title": "a case of -ing（〜することだ・〜という話だ）",
+       "expl": "it will be just a case of calming down で「ただ落ち着けばいいということになる」。",
+       "pattern": "It's a case of -ing",
+       "example": "It's just a case of practising more."
+      },
+      {
+       "no": 26,
+       "title": "try and do（〜しようとする）",
+       "expl": "try to do のくだけた言い方で、特にイギリス英語でよく使う。",
+       "pattern": "try and do",
+       "example": "Try and relax."
+      },
+      {
+       "no": 27,
+       "title": "take the heat out of A",
+       "expl": "「Aの熱を取る」から「Aの緊張・怒りを和らげる」。some of が付いて「少し冷ます」。",
+       "pattern": "take the heat out of A",
+       "example": "A joke can take the heat out of an argument."
+      }
+     ],
+     "len": 214
+    }
+   ]
+  },
+  {
+   "t": 168,
+   "sents": [
+    {
+     "body": "Paul thinks we should take time to calm down when we feel aroused, which here means to feel anger or strong disagreement.",
+     "gram": "Paul thinks <span class=\"b3\">［</span>we should <span class=\"g\">take time to calm down<sup>28</sup></span> <span class=\"b2\">（</span>when we feel aroused<span class=\"b2\">）</span><span class=\"b3\">］</span>, <span class=\"sl\">/</span> <span class=\"b1\">〈</span><span class=\"g\">which<sup>29</sup></span> here means to feel anger or strong disagreement<span class=\"b1\">〉</span>.",
+     "ja": "ポールは、「aroused」を感じたときは落ち着く時間を取るべきだと考えている。ここで「aroused」は、怒りや強い反対の気持ちを感じることを意味する。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 28,
+       "title": "take time to do（時間をかけて〜する）",
+       "expl": "take time to calm down で「落ち着くための時間を取る」。",
+       "pattern": "take time to do",
+       "example": "Take time to think about it."
+      },
+      {
+       "no": 29,
+       "title": "非制限用法の , which",
+       "expl": "カンマ＋which で前の語の意味を説明している。",
+       "pattern": "語, which means ...",
+       "example": "We use 'GM', which means general manager."
+      }
+     ],
+     "len": 121
+    },
+    {
+     "body": "He said it takes 15 minutes for the amygdala, the part of the brain that experiences emotions, to calm down when we&#x27;re aroused.",
+     "gram": "He said <span class=\"b3\">［</span>it takes 15 minutes <span class=\"sl\">/</span> for the amygdala, <span class=\"sl\">/</span> <span class=\"g\">the part of the brain that experiences emotions<sup>30</sup></span>, <span class=\"sl\">/</span> to calm down <span class=\"b2\">（</span>when we&#x27;re aroused<span class=\"b2\">）</span><span class=\"b3\">］</span>.",
+     "ja": "彼は、感情が高ぶったとき、感情を感じる脳の部分である扁桃体が落ち着くまでに15分かかると言った。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 30,
+       "title": "同格の挿入",
+       "expl": "the amygdala, the part of the brain that experiences emotions, で「感情を感じる脳の部分である扁桃体」。for the amygdala ... to calm down の間に説明が挟まっている。",
+       "pattern": "A, 説明, ...",
+       "example": "Kyoto, the old capital, is busy."
+      }
+     ],
+     "len": 127
+    },
+    {
+     "body": "While anger can be motivational – make us more <span class=\"w\" data-m=\"意志の固い・断固とした\">determined</span> and <span class=\"w\" data-m=\"熱心な\">enthusiastic</span> – Paul says people can speak more openly when they&#x27;re happier, when heat is taken out of the environment.",
+     "gram": "<span class=\"b2\">（</span><span class=\"g\">While<sup>31</sup></span> anger can be motivational <span class=\"sl\">/</span> – make us more determined and enthusiastic<span class=\"b2\">）</span> – <span class=\"sl\">/</span> Paul says <span class=\"b3\">［</span>people can speak more openly <span class=\"b2\">（</span>when they&#x27;re happier<span class=\"b2\">）</span>, <span class=\"sl\">/</span> <span class=\"b2\">（</span>when heat <span class=\"g\">is taken out of<sup>32</sup></span> the environment<span class=\"b2\">）</span><span class=\"b3\">］</span>.",
+     "ja": "怒りはやる気、つまり意志を固め熱心にさせるものにもなりうるけど、ポールは、人は幸せなとき、つまりその場の熱が冷めたときのほうが率直に話せると言っている。",
+     "voc": [
+      [
+       "determined",
+       "意志の固い・断固とした",
+       "dɪˈtɜːrmɪnd"
+      ],
+      [
+       "enthusiastic",
+       "熱心な",
+       "ɪnˌθuːziˈæstɪk"
+      ]
+     ],
+     "notes": [
+      {
+       "no": 31,
+       "title": "while（〜ではあるが）",
+       "expl": "While anger can be motivational, ... で「怒りはやる気につながることもあるが」。対比・譲歩の while。",
+       "pattern": "While S V, S V",
+       "example": "While I like it, it's too expensive."
+      },
+      {
+       "no": 32,
+       "title": "受け身 ＋ 前置詞",
+       "expl": "heat is taken out of the environment で「その場から熱が取り除かれる」。take the heat out of A の受け身。",
+       "pattern": "S is taken out of A",
+       "example": "The bins are taken out every morning."
+      }
+     ],
+     "len": 180
+    },
+    {
+     "body": "Heat in this context means an <span class=\"w\" data-m=\"強烈な\">intense</span> feeling like anger.",
+     "gram": "Heat <span class=\"g\">in this context<sup>33</sup></span> means an intense feeling like anger.",
+     "ja": "この文脈での「heat」は、怒りのような強い感情を意味する。",
+     "voc": [
+      [
+       "intense",
+       "強烈な",
+       "ɪnˈtɛns"
+      ]
+     ],
+     "notes": [
+      {
+       "no": 33,
+       "title": "in this context（この文脈では）",
+       "expl": "言葉がその場面で持つ意味を説明するときの言い方。",
+       "pattern": "In this context, A means B",
+       "example": "In this context, 'room' means space."
+      }
+     ],
+     "len": 57
+    }
+   ]
+  },
+  {
+   "t": 202,
+   "sents": [
+    {
+     "body": "Now, one recent dating experiment looked into what people say they want in an ideal partner according to their dating profile.",
+     "gram": "Now, <span class=\"sl\">/</span> one recent dating experiment <span class=\"g\">looked into<sup>34</sup></span> <span class=\"b3\">［</span>what people say they want in an ideal partner<span class=\"b3\">］</span> <span class=\"sl\">/</span> according to their dating profile.",
+     "ja": "さて、最近のある出会いに関する実験で、人がマッチングのプロフィールで理想の相手に求めるものとして何を挙げているかが調べられた。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 34,
+       "title": "look into A（Aを調べる）",
+       "expl": "looked into what people say ... で「人が何を言っているかを調べた」。",
+       "pattern": "look into A",
+       "example": "We'll look into the problem."
+      }
+     ],
+     "len": 126
+    },
+    {
+     "body": "Researchers found that many single people included details on things like what they want their partner to look like, their height, the political party they vote for, but many also say they want a partner who is open-minded and tolerant of different views.",
+     "gram": "Researchers found <span class=\"b3\">［</span>that many single people included details on things like <span class=\"b3\">［</span><span class=\"g\">what they want their partner to look like<sup>35</sup></span><span class=\"b3\">］</span>, <span class=\"sl\">/</span> their height, <span class=\"sl\">/</span> <span class=\"ante\" data-a=\"a2\">the political party</span> <span class=\"b1 rel\" data-a=\"a2\"><span class=\"b1\">〈</span></span>they vote for<span class=\"b1\">〉</span><span class=\"b3\">］</span>, <span class=\"sl\">/</span> but many also say <span class=\"b3\">［</span>they want <span class=\"ante\" data-a=\"a3\">a partner</span> <span class=\"b1 rel\" data-a=\"a3\"><span class=\"b1\">〈</span></span>who is open-minded and tolerant of different views<span class=\"b1\">〉</span><span class=\"b3\">］</span>.",
+     "ja": "研究者たちによると、多くの独身者は、相手の見た目や身長、支持政党などについての希望を書いていたが、同時に、心が広くて違う意見にも寛容な相手がいいと書いている人も多かった。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 35,
+       "title": "want O to do",
+       "expl": "what they want their partner to look like で「相手にどんな見た目であってほしいか」。want O to look like A の A が what になっている。",
+       "pattern": "want O to do",
+       "example": "I want you to meet my boss."
+      }
+     ],
+     "len": 255
+    },
+    {
+     "body": "If you are <span class=\"w\" data-m=\"心の広い・柔軟な\">open-minded</span>, you&#x27;re willing to listen to and consider new ideas.",
+     "gram": "<span class=\"b2\">（</span>If you are open-minded<span class=\"b2\">）</span>, <span class=\"sl\">/</span> you&#x27;re <span class=\"g\">willing to listen to and consider<sup>36</sup></span> new ideas.",
+     "ja": "「open-minded」とは、新しい考えに進んで耳を傾け、検討しようとすること。",
+     "voc": [
+      [
+       "open-minded",
+       "心の広い・柔軟な",
+       "ˌoʊpən ˈmaɪndɪd"
+      ]
+     ],
+     "notes": [
+      {
+       "no": 36,
+       "title": "be willing to do（進んで〜する）",
+       "expl": "willing to listen to and consider new ideas で「新しい考えに進んで耳を傾け、検討する」。listen to と consider が new ideas を共有している。",
+       "pattern": "be willing to do",
+       "example": "I'm willing to help."
+      }
+     ],
+     "len": 75
+    },
+    {
+     "body": "However, the researchers concluded that while people want a partner to be open-minded and tolerant, they don&#x27;t want to be very open-minded themselves.",
+     "gram": "However, <span class=\"sl\">/</span> the researchers concluded <span class=\"b3\">［</span>that <span class=\"b2\">（</span>while people <span class=\"g\">want a partner to be<sup>37</sup></span> open-minded and tolerant<span class=\"b2\">）</span>, <span class=\"sl\">/</span> they don&#x27;t want to be very open-minded <span class=\"g\">themselves<sup>38</sup></span><span class=\"b3\">］</span>.",
+     "ja": "しかし研究者たちは、人は相手には心が広く寛容であってほしいと思う一方で、自分自身はあまり心を広く持ちたくないのだと結論づけた。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 37,
+       "title": "want O to be C",
+       "expl": "want a partner to be open-minded で「相手に心が広くあってほしい」。",
+       "pattern": "want O to be 形容詞",
+       "example": "I want the room to be quiet."
+      },
+      {
+       "no": 38,
+       "title": "強調の再帰代名詞",
+       "expl": "they don't want to be very open-minded themselves の themselves は「自分自身は」と強調している。",
+       "pattern": "S V ... themselves",
+       "example": "They did it themselves."
+      }
+     ],
+     "len": 150
+    }
+   ]
+  },
+  {
+   "t": 242,
+   "sents": [
+    {
+     "body": "So, how can we be more open to getting to know people that we might disagree with?",
+     "gram": "So, <span class=\"sl\">/</span> how can we be more <span class=\"g\">open to getting to know<sup>39</sup></span> <span class=\"ante\" data-a=\"a4\">people</span> <span class=\"b1 rel\" data-a=\"a4\"><span class=\"b1\">〈</span></span>that we might <span class=\"g\">disagree with<sup>9</sup></span><span class=\"b1\">〉</span>?",
+     "ja": "では、どうすれば、意見が合わないかもしれない人と知り合うことに、もっと前向きになれるのだろう？",
+     "voc": [],
+     "notes": [
+      {
+       "no": 39,
+       "title": "be open to -ing",
+       "expl": "be open to getting to know ... で「〜と知り合うことに前向きだ」。to は前置詞なので後ろは -ing。get to know は「知り合う」。",
+       "pattern": "be open to -ing",
+       "example": "I'm open to working abroad."
+      }
+     ],
+     "len": 82
+    },
+    {
+     "body": "Here&#x27;s Paul Dolan again, talking to presenter Claudia Hammond of BBC World Service&#x27;s All in the Mind.",
+     "gram": "<span class=\"g\">Here&#x27;s Paul Dolan again, talking to<sup>40</sup></span> presenter Claudia Hammond <span class=\"sl\">/</span> of BBC World Service&#x27;s All in the Mind.",
+     "ja": "ここでもう一度ポール・ドーランが、BBCワールドサービスの「オール・イン・ザ・マインド」の司会者クラウディア・ハモンドと話しています。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 40,
+       "title": "Here's A again, -ing",
+       "expl": "「ここで再び A が〜しています」。音声クリップを紹介する定番の言い方。",
+       "pattern": "Here's A, -ing ...",
+       "example": "Here's our reporter, talking to a guest."
+      }
+     ],
+     "len": 101
+    },
+    {
+     "body": "So, I guess one very obvious answer is to get offline.",
+     "gram": "So, <span class=\"sl\">/</span> I guess <span class=\"b3\">［</span>one very obvious answer <span class=\"g\">is to get<sup>41</sup></span> offline<span class=\"b3\">］</span>.",
+     "ja": "とても分かりやすい答えの1つは、オフラインになることだと思います。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 41,
+       "title": "S is to do（〜することだ）",
+       "expl": "one very obvious answer is to get offline で「とても分かりやすい答えの1つはオフラインになることだ」。",
+       "pattern": "The answer is to do",
+       "example": "The best way is to ask."
+      }
+     ],
+     "len": 54
+    },
+    {
+     "body": "I mean, to actually just get out more and meet people because it&#x27;s what political scientists think is the <span class=\"w\" data-m=\"特効薬・万能の解決策\">silver bullet</span>.",
+     "gram": "I mean, <span class=\"sl\">/</span> to actually just get out more and meet people <span class=\"sl\">/</span> <span class=\"b2\">（</span>because it&#x27;s <span class=\"b3\">［</span><span class=\"g\">what political scientists think is<sup>42</sup></span> the silver bullet<span class=\"b3\">］</span><span class=\"b2\">）</span>.",
+     "ja": "つまり、もっと外に出て人に会うということです。政治学者たちは、それが特効薬だと考えているんです。",
+     "voc": [
+      [
+       "silver bullet",
+       "特効薬・万能の解決策",
+       "ˌsɪlvər ˈbʊlɪt"
+      ]
+     ],
+     "notes": [
+      {
+       "no": 42,
+       "title": "what S think is A（Sが A だと思うもの）",
+       "expl": "what political scientists think is the silver bullet で「政治学者たちが特効薬だと考えているもの」。what の後ろに political scientists think が挟まっている。",
+       "pattern": "what S think is 名詞",
+       "example": "This is what I think is the best option."
+      }
+     ],
+     "len": 120
+    },
+    {
+     "body": "You know, the more you&#x27;re around people that are different, the more you realise that actually they&#x27;re not that different, and you become more tolerant and open-minded.",
+     "gram": "You know, <span class=\"sl\">/</span> <span class=\"g\">the more<sup>43</sup></span> you&#x27;re around <span class=\"ante\" data-a=\"a5\">people</span> <span class=\"b1 rel\" data-a=\"a5\"><span class=\"b1\">〈</span></span>that are different<span class=\"b1\">〉</span>, <span class=\"sl\">/</span> <span class=\"g\">the more<sup>43</sup></span> you realise <span class=\"b3\">［</span>that actually they&#x27;re <span class=\"g\">not that different<sup>44</sup></span><span class=\"b3\">］</span>, <span class=\"sl\">/</span> and you become more tolerant and open-minded.",
+     "ja": "自分と違う人の周りにいればいるほど、実はそんなに違わないと気づいて、より寛容に、心が広くなるんです。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 43,
+       "title": "the 比較級 ..., the 比較級 ...",
+       "expl": "the more you're around ..., the more you realise ... で「〜の周りにいればいるほど、ますます…と気づく」。",
+       "pattern": "The more S V, the more S V",
+       "example": "The more you practise, the better you get."
+      },
+      {
+       "no": 44,
+       "title": "not that ＋ 形容詞（それほど〜ではない）",
+       "expl": "not that different で「それほど違わない」。",
+       "pattern": "not that 形容詞",
+       "example": "It's not that cold."
+      }
+     ],
+     "len": 168
+    },
+    {
+     "body": "So, being around people that are different – I think that&#x27;s probably the way that we&#x27;re going to tackle that problem.",
+     "gram": "So, <span class=\"sl\">/</span> <span class=\"g\">being around <span class=\"ante\" data-a=\"a6\">people</span> <span class=\"b1 rel\" data-a=\"a6\"><span class=\"b1\">〈</span></span>that are different<span class=\"b1\">〉</span> – I think that&#x27;s<sup>45</sup></span> probably <span class=\"ante\" data-a=\"a7\">the way</span> <span class=\"b1 rel\" data-a=\"a7\"><span class=\"b1\">〈</span></span>that we&#x27;re going to <span class=\"g\">tackle<sup>46</sup></span> that problem<span class=\"b1\">〉</span>.",
+     "ja": "だから、自分と違う人の周りにいること。それがおそらく、その問題に取り組む方法だと思います。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 45,
+       "title": "話題を先に出して that で受ける",
+       "expl": "being around people that are different – I think that's ... は、話題（違う人の周りにいること）を先に言ってから that で受け直す話し言葉の語順。",
+       "pattern": "話題 – that's ...",
+       "example": "Good sleep – that's the key."
+      },
+      {
+       "no": 46,
+       "title": "tackle A（Aに取り組む）",
+       "expl": "問題などに本気で取り組むこと。",
+       "pattern": "tackle a problem",
+       "example": "We need to tackle staff shortages."
+      }
+     ],
+     "len": 117
+    }
+   ]
+  },
+  {
+   "t": 274,
+   "sents": [
+    {
+     "body": "Paul says political scientists think the silver bullet is to get offline and meet people.",
+     "gram": "Paul says political scientists think the silver bullet is to get offline and meet people.",
+     "ja": "ポールは、政治学者たちは特効薬はオフラインになって人と会うことだと考えていると言っている。",
+     "voc": [],
+     "notes": [],
+     "len": 89
+    },
+    {
+     "body": "A silver bullet means a simple solution to a complicated problem.",
+     "gram": "A silver bullet means <span class=\"g\">a simple solution to<sup>47</sup></span> a complicated problem.",
+     "ja": "「silver bullet」とは、複雑な問題に対するシンプルな解決策のこと。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 47,
+       "title": "a solution to A",
+       "expl": "「Aの解決策」。前置詞は for ではなく to を使うことが多い。",
+       "pattern": "a solution to A",
+       "example": "There's no easy solution to this."
+      }
+     ],
+     "len": 65
+    },
+    {
+     "body": "By meeting people who have different opinions and beliefs to you, the more you&#x27;ll realise they&#x27;re not that different to you at all.",
+     "gram": "<span class=\"g\">By meeting<sup>48</sup></span> <span class=\"ante\" data-a=\"a8\">people</span> <span class=\"b1 rel\" data-a=\"a8\"><span class=\"b1\">〈</span></span>who have different opinions and beliefs to you<span class=\"b1\">〉</span>, <span class=\"sl\">/</span> the more you&#x27;ll realise <span class=\"b3\">［</span>they&#x27;re not that different to you <span class=\"g\">at all<sup>49</sup></span><span class=\"b3\">］</span>.",
+     "ja": "自分と違う意見や信念を持つ人と会うことで、相手が自分とまったく違わないということに、ますます気づくようになる。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 48,
+       "title": "by -ing（〜することによって）",
+       "expl": "By meeting people ... で「〜な人に会うことによって」。手段を表す。",
+       "pattern": "By -ing, S V",
+       "example": "By booking early, you can save money."
+      },
+      {
+       "no": 49,
+       "title": "not ... at all（まったく〜ない）",
+       "expl": "not that different to you at all で「あなたとまったく違わない」。否定を強める。",
+       "pattern": "not ... at all",
+       "example": "I'm not tired at all."
+      }
+     ],
+     "len": 131
+    },
+    {
+     "body": "And that could make you more accepting and lead to a society that is less divided.",
+     "gram": "And that could <span class=\"g\">make you more accepting<sup>50</sup></span> <span class=\"sl\">/</span> and <span class=\"g\">lead to<sup>51</sup></span> <span class=\"ante\" data-a=\"a9\">a society</span> <span class=\"b1 rel\" data-a=\"a9\"><span class=\"b1\">〈</span></span>that is less divided<span class=\"b1\">〉</span>.",
+     "ja": "そしてそれが、あなたをより寛容にし、分断の少ない社会につながるかもしれない。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 50,
+       "title": "make O C（OをCにする）",
+       "expl": "make you more accepting で「あなたをより寛容にする」。",
+       "pattern": "make O 形容詞",
+       "example": "Music makes me happy."
+      },
+      {
+       "no": 51,
+       "title": "lead to A（Aにつながる）",
+       "expl": "lead to a society that is less divided で「分断の少ない社会につながる」。",
+       "pattern": "lead to A",
+       "example": "Good service leads to repeat guests."
+      }
+     ],
+     "len": 82
+    }
+   ]
+  },
+  {
+   "t": 296,
+   "sents": [
+    {
+     "body": "And speaking of divided, isn&#x27;t it time you revealed the answer to your question, Neil?",
+     "gram": "And <span class=\"g\">speaking of divided<sup>52</sup></span>, <span class=\"sl\">/</span> <span class=\"g\">isn&#x27;t it time you revealed<sup>53</sup></span> the answer to your question, Neil?",
+     "ja": "分断と言えば、ニール、そろそろクイズの答えを発表する時間じゃない？",
+     "voc": [],
+     "notes": [
+      {
+       "no": 52,
+       "title": "speaking of A（Aと言えば）",
+       "expl": "直前の話題を受けて次の話題に移るときの言い方。",
+       "pattern": "Speaking of A, ...",
+       "example": "Speaking of food, are you hungry?"
+      },
+      {
+       "no": 53,
+       "title": "It's time S 過去形",
+       "expl": "isn't it time you revealed ...? で「そろそろ〜を明かす時間じゃない？」。It's time の後ろの文は過去形にして「もう〜してもいい頃だ」という催促を表す。",
+       "pattern": "It's time S 過去形",
+       "example": "It's time we went home."
+      }
+     ],
+     "len": 86
+    },
+    {
+     "body": "Yes, I asked: What percentage of the British population believes society is divided, according to a recent poll by the organisation Ipsos?",
+     "gram": "Yes, I asked: What percentage of the British population believes society is divided, according to a recent poll by the organisation Ipsos?",
+     "ja": "そう、「最近の調査会社イプソスの世論調査によると、イギリスの人口の何パーセントが社会は分断されていると考えているか？」と聞いたんだ。",
+     "voc": [],
+     "notes": [],
+     "len": 138
+    },
+    {
+     "body": "I said 50%.",
+     "gram": "I said 50%.",
+     "ja": "私は50%と答えた。",
+     "voc": [],
+     "notes": [],
+     "len": 11
+    },
+    {
+     "body": "Was that correct?",
+     "gram": "Was that correct?",
+     "ja": "合ってた？",
+     "voc": [],
+     "notes": [],
+     "len": 17
+    },
+    {
+     "body": "It was not correct.",
+     "gram": "It was not correct.",
+     "ja": "正解ではありません。",
+     "voc": [],
+     "notes": [],
+     "len": 19
+    },
+    {
+     "body": "It is in fact 80%.",
+     "gram": "It is <span class=\"g\">in fact<sup>54</sup></span> 80%.",
+     "ja": "実は80%なんだ。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 54,
+       "title": "in fact（実は）",
+       "expl": "予想と違う事実を伝えるときの言い方。",
+       "pattern": "In fact, S V",
+       "example": "In fact, it was cheaper than I thought."
+      }
+     ],
+     "len": 18
+    },
+    {
+     "body": "Wow, that&#x27;s a lot!",
+     "gram": "Wow, that&#x27;s a lot!",
+     "ja": "わあ、多いね！",
+     "voc": [],
+     "notes": [],
+     "len": 18
+    }
+   ]
+  },
+  {
+   "t": 319,
+   "sents": [
+    {
+     "body": "OK.",
+     "gram": "OK.",
+     "ja": "オッケー。",
+     "voc": [],
+     "notes": [],
+     "len": 3
+    },
+    {
+     "body": "Let&#x27;s recap the vocabulary we&#x27;ve learned in this programme, starting with divided, which means in disagreement – not together.",
+     "gram": "Let&#x27;s recap <span class=\"ante\" data-a=\"a10\">the vocabulary</span> <span class=\"b1 rel\" data-a=\"a10\"><span class=\"b1\">〈</span></span>we&#x27;ve learned in this programme<span class=\"b1\">〉</span>, <span class=\"sl\">/</span> <span class=\"g\">starting with<sup>55</sup></span> divided, <span class=\"sl\">/</span> <span class=\"b1\">〈</span><span class=\"g\">which<sup>29</sup></span> means in disagreement – not together<span class=\"b1\">〉</span>.",
+     "ja": "では、この番組で学んだ語彙をおさらいしましょう。まずは「divided」、意見が合わず、一緒ではないという意味。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 55,
+       "title": "starting with A",
+       "expl": "「Aから始めて」。",
+       "pattern": "..., starting with A",
+       "example": "Let's start with you."
+      }
+     ],
+     "len": 126
+    },
+    {
+     "body": "Aroused means feel a strong emotion like anger.",
+     "gram": "Aroused means feel a strong emotion like anger.",
+     "ja": "「aroused」は、怒りのような強い感情を感じるという意味。",
+     "voc": [],
+     "notes": [],
+     "len": 47
+    },
+    {
+     "body": "If something is motivational, it makes us determined and enthusiastic.",
+     "gram": "If something is motivational, it makes us determined and enthusiastic.",
+     "ja": "何かが「motivational」だというのは、それが私たちの意志を固め、熱心にさせるということ。",
+     "voc": [],
+     "notes": [],
+     "len": 70
+    },
+    {
+     "body": "Heat means an intense feeling, like anger.",
+     "gram": "Heat means an intense feeling, like anger.",
+     "ja": "「heat」は、怒りのような強い感情のこと。",
+     "voc": [],
+     "notes": [],
+     "len": 42
+    },
+    {
+     "body": "If you are open-minded, you are willing to listen to and consider new ideas.",
+     "gram": "If you are open-minded, you are willing to listen to and consider new ideas.",
+     "ja": "「open-minded」とは、新しい考えに進んで耳を傾け、検討しようとすること。",
+     "voc": [],
+     "notes": [],
+     "len": 76
+    },
+    {
+     "body": "And finally, a silver bullet means a simple solution to a complicated problem.",
+     "gram": "And finally, a silver bullet means a simple solution to a complicated problem.",
+     "ja": "最後に、「silver bullet」は、複雑な問題に対するシンプルな解決策のこと。",
+     "voc": [],
+     "notes": [],
+     "len": 78
+    },
+    {
+     "body": "Once again, our six minutes are up.",
+     "gram": "Once again, <span class=\"sl\">/</span> <span class=\"g\">our six minutes are up<sup>56</sup></span>.",
+     "ja": "今回も6分が経ちました。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 56,
+       "title": "S is up（時間が終わる）",
+       "expl": "our six minutes are up で「6分が終わった」。",
+       "pattern": "time is up",
+       "example": "Time's up!"
+      }
+     ],
+     "len": 35
+    },
+    {
+     "body": "If you&#x27;ve enjoyed this programme, why not try practising the new vocabulary you&#x27;ve learnt with our worksheet?",
+     "gram": "<span class=\"b2\">（</span>If you&#x27;ve enjoyed this programme<span class=\"b2\">）</span>, <span class=\"sl\">/</span> <span class=\"g\">why not try practising<sup>57</sup></span> <span class=\"ante\" data-a=\"a11\">the new vocabulary</span> <span class=\"b1 rel\" data-a=\"a11\"><span class=\"b1\">〈</span></span>you&#x27;ve learnt<span class=\"b1\">〉</span> with our worksheet?",
+     "ja": "この番組を楽しんでもらえたなら、学んだ新しい語彙をワークシートで練習してみませんか？",
+     "voc": [],
+     "notes": [
+      {
+       "no": 57,
+       "title": "Why not do?（〜してみたらどう？）",
+       "expl": "why not try practising ... で「〜を練習してみたらどう？」。気軽な提案の言い方。try -ing は「試しに〜してみる」。",
+       "pattern": "Why not do?",
+       "example": "Why not try the spa?"
+      }
+     ],
+     "len": 109
+    },
+    {
+     "body": "It&#x27;s available to download now from our website, bbclearningenglish.com, and you could also try out the quiz while you&#x27;re there.",
+     "gram": "It&#x27;s <span class=\"g\">available to download<sup>58</sup></span> now from our website, bbclearningenglish.com, <span class=\"sl\">/</span> and you could also <span class=\"g\">try out<sup>59</sup></span> the quiz <span class=\"b2\">（</span>while you&#x27;re there<span class=\"b2\">）</span>.",
+     "ja": "私たちのサイト bbclearningenglish.com から今すぐダウンロードできます。ついでにクイズも試してみてください。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 58,
+       "title": "available to do（〜できる状態にある）",
+       "expl": "available to download で「ダウンロードできる」。",
+       "pattern": "S is available to do",
+       "example": "The room is available to book."
+      },
+      {
+       "no": 59,
+       "title": "try out A（Aを試してみる）",
+       "expl": "try out the quiz で「クイズを試してみる」。",
+       "pattern": "try out A",
+       "example": "I tried out the new app."
+      }
+     ],
+     "len": 128
+    },
+    {
+     "body": "Goodbye for now.",
+     "gram": "Goodbye for now.",
+     "ja": "ではまた。",
+     "voc": [],
+     "notes": [],
+     "len": 16
+    },
+    {
+     "body": "Goodbye!",
+     "gram": "Goodbye!",
+     "ja": "さようなら！",
+     "voc": [],
+     "notes": [],
+     "len": 8
+    }
+   ]
+  }
+ ]
+}

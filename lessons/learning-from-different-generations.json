@@ -1,0 +1,1159 @@
+{
+ "id": "h-NZcQF7jgI",
+ "title": "Learning from different generations",
+ "source": "BBC 6 Minute English",
+ "duration": 382,
+ "ted": "https://bbc.in/4sVoXi1",
+ "linkLabel": "BBCのページ",
+ "slug": "learning-from-different-generations",
+ "added": "2026-12-20",
+ "minutes": 6,
+ "paras": [
+  {
+   "t": 0,
+   "sents": [
+    {
+     "body": "Hi Georgie.",
+     "gram": "Hi Georgie.",
+     "ja": "こんにちは、ジョージー。",
+     "voc": [],
+     "notes": [],
+     "len": 11
+    },
+    {
+     "body": "Hi Phil.",
+     "gram": "Hi Phil.",
+     "ja": "こんにちは、フィル。",
+     "voc": [],
+     "notes": [],
+     "len": 8
+    },
+    {
+     "body": "So, Georgie, do you often spend time with people who are much older than you or much younger than you?",
+     "gram": "So, Georgie, <span class=\"sl\">/</span> do you often <span class=\"g\">spend time with<sup>1</sup></span> <span class=\"ante\" data-a=\"a1\">people</span> <span class=\"b1 rel\" data-a=\"a1\"><span class=\"b1\">〈</span></span>who are <span class=\"g\">much older than you<sup>2</sup></span> or much younger than you<span class=\"b1\">〉</span>?",
+     "ja": "ジョージー、自分よりずっと年上の人や、ずっと年下の人と過ごすことってよくある？",
+     "voc": [],
+     "notes": [
+      {
+       "no": 1,
+       "title": "spend time with A",
+       "expl": "「Aと時間を過ごす」。spend time -ing（〜して時間を過ごす）の形もよく使う。",
+       "pattern": "spend time with A",
+       "example": "I spend a lot of time with my family."
+      },
+      {
+       "no": 2,
+       "title": "much ＋ 比較級（ずっと〜）",
+       "expl": "much older than you で「あなたよりずっと年上」。比較級を強めるのは very ではなく much。",
+       "pattern": "much 比較級 than A",
+       "example": "This room is much bigger."
+      }
+     ],
+     "len": 102
+    },
+    {
+     "body": "I do, actually, because I&#x27;m in a <span class=\"w\" data-m=\"合唱団\">choir</span>, so there&#x27;s quite a wide range of ages – lots of older people, lots of younger people.",
+     "gram": "I do, actually, <span class=\"sl\">/</span> <span class=\"b2\">（</span>because I&#x27;m in a choir<span class=\"b2\">）</span>, <span class=\"sl\">/</span> so there&#x27;s <span class=\"g\">quite a wide range of ages<sup>3</sup></span> <span class=\"sl\">/</span> – lots of older people, lots of younger people.",
+     "ja": "実はよくあるの。合唱団に入っているから、年齢層がかなり幅広くて、年上の人も年下の人もたくさんいるのよ。",
+     "voc": [
+      [
+       "choir",
+       "合唱団",
+       "ˈkwaɪər"
+      ]
+     ],
+     "notes": [
+      {
+       "no": 3,
+       "title": "a wide range of A（幅広いA）",
+       "expl": "quite a wide range of ages で「かなり幅広い年齢層」。quite は a の前に置く。",
+       "pattern": "a wide range of 名詞",
+       "example": "We offer a wide range of rooms."
+      }
+     ],
+     "len": 125
+    },
+    {
+     "body": "We can call an age group of people a <span class=\"w\" data-m=\"世代\">generation</span>.",
+     "gram": "We can <span class=\"g\">call an age group of people a generation<sup>4</sup></span>.",
+     "ja": "同じ年齢層の人たちのことを「世代」と呼ぶ。",
+     "voc": [
+      [
+       "generation",
+       "世代",
+       "ˌdʒɛnəˈreɪʃən"
+      ]
+     ],
+     "notes": [
+      {
+       "no": 4,
+       "title": "call O C（OをCと呼ぶ）",
+       "expl": "call an age group of people a generation で「同じ年齢層の人たちを世代と呼ぶ」。",
+       "pattern": "call O 名詞",
+       "example": "We call this room the library."
+      }
+     ],
+     "len": 48
+    },
+    {
+     "body": "And you might feel that it&#x27;s difficult to understand or agree with people from a different generation.",
+     "gram": "And you might feel <span class=\"b3\">［</span>that <span class=\"g\">it&#x27;s difficult to understand or agree with<sup>5</sup></span> people from a different generation<span class=\"b3\">］</span>.",
+     "ja": "違う世代の人を理解したり、同じ意見を持ったりするのは難しいと感じるかもしれない。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 5,
+       "title": "形式主語 It ... to do",
+       "expl": "it's difficult to understand or agree with ... で「〜を理解したり同意したりするのは難しい」。",
+       "pattern": "It's 形容詞 to do",
+       "example": "It's hard to say no."
+      }
+     ],
+     "len": 102
+    },
+    {
+     "body": "Today on 6 Minute English, we&#x27;re going to be finding out about a project that is gathering together the oldest people – that&#x27;s those that are <span class=\"w\" data-m=\"退職した・引退した\">retired</span> – with the youngest, and that&#x27;s children who attend <span class=\"w\" data-m=\"保育園\">nursery</span>.",
+     "gram": "Today on 6 Minute English, <span class=\"sl\">/</span> <span class=\"g\">we&#x27;re going to be finding out<sup>6</sup></span> about <span class=\"ante\" data-a=\"a2\">a project</span> <span class=\"b1 rel\" data-a=\"a2\"><span class=\"b1\">〈</span></span>that is <span class=\"g\">gathering together the oldest people<sup>7</sup></span> <span class=\"sl\">/</span> – that&#x27;s <span class=\"g\">those that are retired<sup>8</sup></span> – <span class=\"sl\">/</span> with the youngest<span class=\"b1\">〉</span>, <span class=\"sl\">/</span> and that&#x27;s <span class=\"ante\" data-a=\"a3\">children</span> <span class=\"b1 rel\" data-a=\"a3\"><span class=\"b1\">〈</span></span>who attend nursery<span class=\"b1\">〉</span>.",
+     "ja": "今日の6ミニット・イングリッシュでは、最年長の人たち、つまり退職した人たちと、最年少の人たち、つまり保育園に通う子どもたちを一緒に集めるプロジェクトについて見ていきます。",
+     "voc": [
+      [
+       "retired",
+       "退職した・引退した",
+       "rɪˈtaɪərd"
+      ],
+      [
+       "nursery",
+       "保育園",
+       "ˈnɜːrsəri"
+      ]
+     ],
+     "notes": [
+      {
+       "no": 6,
+       "title": "be going to be -ing",
+       "expl": "「〜していく予定だ」。番組の流れを紹介する言い方。",
+       "pattern": "S is going to be -ing",
+       "example": "We're going to be looking at prices."
+      },
+      {
+       "no": 7,
+       "title": "gather together A with B",
+       "expl": "「AをBと一緒に集める」。gathering together the oldest people ... with the youngest で「最年長の人たちを最年少の子どもたちと一緒に集める」。間にダッシュで説明が挟まっている。",
+       "pattern": "gather (together) A with B",
+       "example": "The event gathers together students with local businesses."
+      },
+      {
+       "no": 8,
+       "title": "those that / who ...（〜な人たち）",
+       "expl": "those that are retired で「退職した人たち」。those は「人々」の意味。",
+       "pattern": "those who / that V",
+       "example": "those who work at night"
+      }
+     ],
+     "len": 210
+    },
+    {
+     "body": "And we&#x27;ll be asking the question, What can we learn from different generations?",
+     "gram": "And we&#x27;ll be asking the question, What can we learn from different generations?",
+     "ja": "そして「違う世代から何を学べるのか？」を考えます。",
+     "voc": [],
+     "notes": [],
+     "len": 79
+    }
+   ]
+  },
+  {
+   "t": 50,
+   "sents": [
+    {
+     "body": "Let&#x27;s start with our quiz question, Georgie.",
+     "gram": "Let&#x27;s start with our quiz question, Georgie.",
+     "ja": "ジョージー、まずはクイズから始めよう。",
+     "voc": [],
+     "notes": [],
+     "len": 44
+    },
+    {
+     "body": "What generation would someone born in 1982 be in?",
+     "gram": "What generation would someone <span class=\"g\">born in 1982<sup>9</sup></span> be in?",
+     "ja": "1982年生まれの人は、どの世代に入るでしょう？",
+     "voc": [],
+     "notes": [
+      {
+       "no": 9,
+       "title": "過去分詞の後置修飾",
+       "expl": "someone born in 1982 で「1982年に生まれた人」。",
+       "pattern": "名詞 ＋ 過去分詞 ...",
+       "example": "a hotel built in 1920"
+      }
+     ],
+     "len": 49
+    },
+    {
+     "body": "Is it: a) Generation X, b) Millennial, or c) Gen Z.",
+     "gram": "Is it: a) Generation X, b) Millennial, or c) Gen Z.",
+     "ja": "a) X世代、b) ミレニアル世代、c) Z世代のどれ？",
+     "voc": [],
+     "notes": [],
+     "len": 51
+    },
+    {
+     "body": "Phil, I&#x27;m going to go with Generation X.",
+     "gram": "Phil, <span class=\"sl\">/</span> I&#x27;m going to <span class=\"g\">go with<sup>10</sup></span> Generation X.",
+     "ja": "フィル、X世代にするわ。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 10,
+       "title": "go with A（Aにする・Aを選ぶ）",
+       "expl": "選択肢から1つを選ぶときのくだけた言い方。",
+       "pattern": "I'll go with A.",
+       "example": "I'll go with the fish, please."
+      }
+     ],
+     "len": 40
+    },
+    {
+     "body": "OK.",
+     "gram": "OK.",
+     "ja": "オッケー。",
+     "voc": [],
+     "notes": [],
+     "len": 3
+    },
+    {
+     "body": "Well, we will find out the answer at the end of the programme.",
+     "gram": "Well, we will find out the answer at the end of the programme.",
+     "ja": "答えは番組の最後に分かります。",
+     "voc": [],
+     "notes": [],
+     "len": 62
+    }
+   ]
+  },
+  {
+   "t": 74,
+   "sents": [
+    {
+     "body": "OK.",
+     "gram": "OK.",
+     "ja": "オッケー。",
+     "voc": [],
+     "notes": [],
+     "len": 3
+    },
+    {
+     "body": "Phil, so you said we&#x27;re going to look at a project which gets small children interacting with older retired people.",
+     "gram": "Phil, <span class=\"sl\">/</span> so you said <span class=\"b3\">［</span>we&#x27;re going to look at <span class=\"ante\" data-a=\"a4\">a project</span> <span class=\"b1 rel\" data-a=\"a4\"><span class=\"b1\">〈</span></span>which <span class=\"g\">gets small children interacting with<sup>11</sup></span> older retired people<span class=\"b1\">〉</span><span class=\"b3\">］</span>.",
+     "ja": "フィル、小さな子どもたちを退職した高齢者と交流させるプロジェクトを見ていくって言ってたよね。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 11,
+       "title": "get O -ing（Oに〜させる・〜する状態にする）",
+       "expl": "gets small children interacting with ... で「小さな子どもたちを〜と交流させる」。",
+       "pattern": "get O -ing",
+       "example": "The music got everyone dancing."
+      }
+     ],
+     "len": 115
+    },
+    {
+     "body": "So, how does it work?",
+     "gram": "So, how does it work?",
+     "ja": "どういう仕組みなの？",
+     "voc": [],
+     "notes": [],
+     "len": 21
+    },
+    {
+     "body": "Well, in Chester, in the northwest of England, a nursery has opened up in a <span class=\"w\" data-m=\"高齢者向けの住宅地\">retirement village</span>.",
+     "gram": "Well, in Chester, in the northwest of England, a nursery has opened up in a retirement village.",
+     "ja": "イングランド北西部のチェスターで、高齢者向けの住宅地の中に保育園ができたんだ。",
+     "voc": [
+      [
+       "retirement village",
+       "高齢者向けの住宅地",
+       "rɪˈtaɪərmənt ˌvɪlɪdʒ"
+      ]
+     ],
+     "notes": [],
+     "len": 95
+    },
+    {
+     "body": "There&#x27;s the usual nursery staff to look after the children, but the older <span class=\"w\" data-m=\"住民\">residents</span> can join in for activities as well.",
+     "gram": "There&#x27;s the usual nursery staff <span class=\"g\">to look after the children<sup>12</sup></span>, <span class=\"sl\">/</span> but the older residents can <span class=\"g\">join in<sup>13</sup></span> for activities as well.",
+     "ja": "子どもたちの面倒を見るいつもの保育士さんもいるけど、高齢の住民も活動に参加できるんだ。",
+     "voc": [
+      [
+       "residents",
+       "住民",
+       "ˈrɛzɪdənts"
+      ]
+     ],
+     "notes": [
+      {
+       "no": 12,
+       "title": "目的の to do",
+       "expl": "the usual nursery staff to look after the children で「子どもの面倒を見るためのいつものスタッフ」。",
+       "pattern": "名詞 to do",
+       "example": "We need someone to answer the phone."
+      },
+      {
+       "no": 13,
+       "title": "join in（参加する・加わる）",
+       "expl": "すでに行われている活動に加わること。join in for activities で「活動に参加する」。",
+       "pattern": "join in (A)",
+       "example": "Everyone joined in the singing."
+      }
+     ],
+     "len": 119
+    },
+    {
+     "body": "There&#x27;s a library, a cafeteria and a garden for the children and the older people to share, and some of the older people or &#x27;grand-friends&#x27;, as the children call them, lead some of the activities, like dance or <span class=\"w\" data-m=\"工作・手芸\">crafts</span>.",
+     "gram": "There&#x27;s a library, a cafeteria and a garden <span class=\"sl\">/</span> <span class=\"g\">for the children and the older people to share<sup>14</sup></span>, <span class=\"sl\">/</span> and <span class=\"g\">some of the older people or &#x27;grand-friends&#x27;<sup>15</sup></span>, <span class=\"sl\">/</span> <span class=\"b2\">（</span><span class=\"g\">as the children call them<sup>16</sup></span><span class=\"b2\">）</span>, <span class=\"sl\">/</span> lead some of the activities, like dance or crafts.",
+     "ja": "子どもたちと高齢者が一緒に使う図書館やカフェテリア、庭があって、高齢者の何人か、子どもたちが「グランド・フレンド」と呼ぶ人たちは、ダンスや工作などの活動を引っ張っている。",
+     "voc": [
+      [
+       "crafts",
+       "工作・手芸",
+       "kræfts"
+      ]
+     ],
+     "notes": [
+      {
+       "no": 14,
+       "title": "for A to do（Aが〜するための）",
+       "expl": "a garden for the children and the older people to share で「子どもたちと高齢者が一緒に使う庭」。for A が to do の意味上の主語。",
+       "pattern": "名詞 for A to do",
+       "example": "a room for guests to relax in"
+      },
+      {
+       "no": 15,
+       "title": "長い主語と挿入",
+       "expl": "some of the older people or 'grand-friends' が主語、間に as the children call them が挟まり、動詞は lead。",
+       "pattern": "S, (挿入), V",
+       "example": "Our manager, as you know, is away."
+      },
+      {
+       "no": 16,
+       "title": "as S call them（Sが呼ぶように）",
+       "expl": "as the children call them で「子どもたちがそう呼んでいるように」。呼び名を紹介するときの言い方。",
+       "pattern": "A, as S call them,",
+       "example": "'Shinkansen', as we call it,"
+      }
+     ],
+     "len": 218
+    },
+    {
+     "body": "And presenter of BBC World Service podcast People Fixing the World, Myra Anubi, went to visit the special nursery and spoke to some of the participants.",
+     "gram": "And <span class=\"g\">presenter of BBC World Service podcast People Fixing the World, Myra Anubi<sup>17</sup></span>, <span class=\"sl\">/</span> went to visit the special nursery <span class=\"sl\">/</span> and spoke to some of the participants.",
+     "ja": "BBCワールドサービスのポッドキャスト「ピープル・フィクシング・ザ・ワールド」の司会者マイラ・アヌビが、この特別な保育園を訪れて参加者に話を聞いた。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 17,
+       "title": "肩書き ＋ 名前の同格",
+       "expl": "presenter of ... People Fixing the World, Myra Anubi で「〜の司会者であるマイラ・アヌビ」。肩書きのかたまりのあとに名前が来て、そこまでが主語。",
+       "pattern": "肩書き, 名前, V",
+       "example": "The head of the team, Ms Ito, explained the plan."
+      }
+     ],
+     "len": 152
+    }
+   ]
+  },
+  {
+   "t": 123,
+   "sents": [
+    {
+     "body": "Ian was once a fighter pilot, and getting involved in the nursery has helped him fill a <span class=\"w\" data-m=\"心の穴・空白\">void</span>.",
+     "gram": "Ian was once a fighter pilot, <span class=\"sl\">/</span> and <span class=\"g\">getting involved in the nursery<sup>18</sup></span> <span class=\"sl\">/</span> <span class=\"g\">has helped him fill<sup>19</sup></span> a void.",
+     "ja": "イアンはかつて戦闘機のパイロットで、保育園に関わることで心の穴を埋めることができた。",
+     "voc": [
+      [
+       "void",
+       "心の穴・空白",
+       "vɔɪd"
+      ]
+     ],
+     "notes": [
+      {
+       "no": 18,
+       "title": "動名詞が主語",
+       "expl": "getting involved in the nursery（保育園に関わること）が主語。get involved in A で「Aに関わる」。",
+       "pattern": "-ing ... has helped ...",
+       "example": "Getting involved in volunteering has helped me."
+      },
+      {
+       "no": 19,
+       "title": "help O do",
+       "expl": "has helped him fill a void で「彼が心の穴を埋めるのを助けた」。",
+       "pattern": "help O do",
+       "example": "This helped me relax."
+      }
+     ],
+     "len": 93
+    },
+    {
+     "body": "It was after my wife died last year.",
+     "gram": "It was after my wife died last year.",
+     "ja": "去年、妻が亡くなった後のことでした。",
+     "voc": [],
+     "notes": [],
+     "len": 36
+    },
+    {
+     "body": "It seemed I had a big, big hole to fill.",
+     "gram": "It seemed <span class=\"b3\">［</span>I had a big, big hole <span class=\"g\">to fill<sup>20</sup></span><span class=\"b3\">］</span>.",
+     "ja": "大きな、大きな穴を埋めなければならないような気がしていました。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 20,
+       "title": "名詞 ＋ to do（〜すべき）",
+       "expl": "a big, big hole to fill で「埋めるべき大きな穴」。",
+       "pattern": "名詞 to do",
+       "example": "I have a lot of work to do."
+      }
+     ],
+     "len": 40
+    },
+    {
+     "body": "And the people down in the nursery, they phoned me up and said, We were doing <span class=\"w\" data-m=\"これこれ・しかじか\">such and such</span> a thing.",
+     "gram": "And <span class=\"g\">the people down in the nursery, they<sup>21</sup></span> phoned me up and said, <span class=\"sl\">/</span> We were doing such and such a thing.",
+     "ja": "そうしたら保育園の人たちが電話をくれて、「これこれこういうことをしているんです。」と。",
+     "voc": [
+      [
+       "such and such",
+       "これこれ・しかじか",
+       "ˈsʌtʃ ən sʌtʃ"
+      ]
+     ],
+     "notes": [
+      {
+       "no": 21,
+       "title": "主語を先に出して代名詞で受ける",
+       "expl": "the people down in the nursery, they phoned me up ... は、主語を言ってから they で受け直す話し言葉の語順。down は「（向こうの）〜にいる」くらいの軽い意味。",
+       "pattern": "名詞, they V ...",
+       "example": "My boss, she's really kind."
+      }
+     ],
+     "len": 100
+    },
+    {
+     "body": "Why don&#x27;t you come and join us?",
+     "gram": "<span class=\"g\">Why don&#x27;t you come and join us<sup>22</sup></span>?",
+     "ja": "「一緒にやりませんか？」と言ってくれたんです。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 22,
+       "title": "Why don't you do?（〜しませんか？）",
+       "expl": "理由をたずねているのではなく、提案・誘いの言い方。",
+       "pattern": "Why don't you do?",
+       "example": "Why don't you join us for dinner?"
+      }
+     ],
+     "len": 31
+    },
+    {
+     "body": "And that&#x27;s what I&#x27;ve been doing.",
+     "gram": "And that&#x27;s <span class=\"b3\">［</span>what <span class=\"g\">I&#x27;ve been doing<sup>23</sup></span><span class=\"b3\">］</span>.",
+     "ja": "それからずっとそうしています。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 23,
+       "title": "現在完了進行形",
+       "expl": "what I've been doing で「（それから今まで）ずっとしていること」。",
+       "pattern": "have been -ing",
+       "example": "I've been learning English for a year."
+      }
+     ],
+     "len": 32
+    },
+    {
+     "body": "So, yes, and I&#x27;ve enjoyed it.",
+     "gram": "So, yes, and I&#x27;ve enjoyed it.",
+     "ja": "ええ、楽しんでいますよ。",
+     "voc": [],
+     "notes": [],
+     "len": 29
+    },
+    {
+     "body": "And I find it very interesting to see how they develop.",
+     "gram": "And I <span class=\"g\">find it very interesting to see<sup>24</sup></span> <span class=\"b3\">［</span>how they develop<span class=\"b3\">］</span>.",
+     "ja": "子どもたちが成長していく様子を見るのはとても面白いです。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 24,
+       "title": "find it 形容詞 to do",
+       "expl": "find it very interesting to see ... で「〜を見るのがとても面白いと思う」。it は to see ... を指す。",
+       "pattern": "find it 形容詞 to do",
+       "example": "I find it hard to wake up early."
+      }
+     ],
+     "len": 55
+    },
+    {
+     "body": "One of the things I heard from the <span class=\"w\" data-m=\"うわさ（の伝わる経路）\">grapevine</span> is that you help the children make paper planes.",
+     "gram": "<span class=\"g\">One of <span class=\"ante\" data-a=\"a5\">the things</span><sup>25</sup></span> <span class=\"b1 rel\" data-a=\"a5\"><span class=\"b1\">〈</span></span>I heard from the grapevine<span class=\"b1\">〉</span> <span class=\"sl\">/</span> is <span class=\"b3\">［</span>that you help the children make paper planes<span class=\"b3\">］</span>.",
+     "ja": "うわさで聞いたんですが、子どもたちが紙飛行機を作るのを手伝っているそうですね。",
+     "voc": [
+      [
+       "grapevine",
+       "うわさ（の伝わる経路）",
+       "ˈɡreɪpvaɪn"
+      ]
+     ],
+     "notes": [
+      {
+       "no": 25,
+       "title": "One of the ＋ 複数名詞 ＋ is ...",
+       "expl": "One of the things I heard ... is that ... で「聞いたことの1つは〜だ」。主語は One なので動詞は is。",
+       "pattern": "One of the 複数名詞 is ...",
+       "example": "One of the best things about Kyoto is the food."
+      }
+     ],
+     "len": 93
+    },
+    {
+     "body": "That&#x27;s right.",
+     "gram": "That&#x27;s right.",
+     "ja": "その通りです。",
+     "voc": [],
+     "notes": [],
+     "len": 13
+    }
+   ]
+  },
+  {
+   "t": 160,
+   "sents": [
+    {
+     "body": "Myra says that the nursery helped Ian fill a void after his wife sadly died.",
+     "gram": "Myra says that the nursery helped Ian fill a void after his wife sadly died.",
+     "ja": "マイラは、奥さんが亡くなった後、保育園がイアンの心の穴を埋める助けになったと言っている。",
+     "voc": [],
+     "notes": [],
+     "len": 76
+    },
+    {
+     "body": "If you fill a void, you find something to help you feel better after a loss.",
+     "gram": "<span class=\"b2\">（</span>If you fill a void<span class=\"b2\">）</span>, <span class=\"sl\">/</span> you find something <span class=\"g\">to help you feel better<sup>26</sup></span> after a loss.",
+     "ja": "「fill a void」とは、何かを失った後に、気持ちを楽にしてくれるものを見つけること。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 26,
+       "title": "something to do（〜するための何か）",
+       "expl": "something to help you feel better で「気持ちを楽にしてくれる何か」。",
+       "pattern": "something to do",
+       "example": "I need something to eat."
+      }
+     ],
+     "len": 76
+    },
+    {
+     "body": "Ian explains that after his wife died, staff at the nursery would phone him to tell him about the daily activities, which he refers to as such and such.",
+     "gram": "Ian explains <span class=\"b3\">［</span>that <span class=\"b2\">（</span>after his wife died<span class=\"b2\">）</span>, <span class=\"sl\">/</span> staff at the nursery <span class=\"g\">would phone him<sup>27</sup></span> <span class=\"sl\">/</span> to tell him about the daily activities<span class=\"b3\">］</span>, <span class=\"sl\">/</span> <span class=\"b1\">〈</span><span class=\"g\">which<sup>28</sup></span> he <span class=\"g\">refers to as<sup>29</sup></span> such and such<span class=\"b1\">〉</span>.",
+     "ja": "イアンは、奥さんが亡くなった後、保育園のスタッフがよく電話をくれて日々の活動を教えてくれたと説明している。その活動のことを彼は「such and such」と言っている。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 27,
+       "title": "過去の習慣の would",
+       "expl": "would phone him で「（当時）よく電話をくれた」。used to と似ているが、動作の繰り返しに使う。",
+       "pattern": "S would do（昔よく〜した）",
+       "example": "My grandmother would tell us stories."
+      },
+      {
+       "no": 28,
+       "title": "非制限用法の , which",
+       "expl": "カンマ＋which で前の名詞に説明を足している。",
+       "pattern": "名詞, which ...",
+       "example": "the charity, which runs the nursery,"
+      },
+      {
+       "no": 29,
+       "title": "refer to A as B",
+       "expl": "「AをBと呼ぶ・表現する」。which he refers to as such and such で「彼が such and such と呼んでいるもの」。",
+       "pattern": "refer to A as B",
+       "example": "Locals refer to the area as 'the old town'."
+      }
+     ],
+     "len": 152
+    },
+    {
+     "body": "And that&#x27;s an expression that we use to talk about something without giving a specific example.",
+     "gram": "And that&#x27;s <span class=\"ante\" data-a=\"a6\">an expression</span> <span class=\"b1 rel\" data-a=\"a6\"><span class=\"b1\">〈</span></span>that we use <span class=\"sl\">/</span> to talk about something <span class=\"sl\">/</span> <span class=\"g\">without giving<sup>30</sup></span> a specific example<span class=\"b1\">〉</span>.",
+     "ja": "これは、具体的な例を出さずに何かについて話すときに使う表現だ。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 30,
+       "title": "without -ing（〜せずに）",
+       "expl": "without giving a specific example で「具体例を出さずに」。",
+       "pattern": "without -ing",
+       "example": "He left without saying goodbye."
+      }
+     ],
+     "len": 95
+    },
+    {
+     "body": "It sounds like Ian has enjoyed spending time with the children at the nursery, and Myra tells him she&#x27;s heard from the grapevine that he&#x27;s been teaching the children to make paper planes.",
+     "gram": "<span class=\"g\">It sounds like<sup>31</sup></span> Ian has enjoyed spending time with the children at the nursery, <span class=\"sl\">/</span> and Myra tells him <span class=\"b3\">［</span>she&#x27;s heard from the grapevine <span class=\"sl\">/</span> <span class=\"b3\">［</span>that he&#x27;s been teaching the children to make paper planes<span class=\"b3\">］</span><span class=\"b3\">］</span>.",
+     "ja": "イアンは保育園で子どもたちと過ごすのを楽しんでいるようで、マイラは、彼が子どもたちに紙飛行機の作り方を教えているとうわさで聞いたと伝えている。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 31,
+       "title": "sound like ...（〜のようだ・〜みたいだ）",
+       "expl": "It sounds like S V で「〜のようだ」、sounds like a lovely project で「素敵なプロジェクトみたいだ」。聞いた話への感想。",
+       "pattern": "It sounds like S V / sound like 名詞",
+       "example": "That sounds like a great idea."
+      }
+     ],
+     "len": 187
+    },
+    {
+     "body": "Yes, &#x27;hear from the grapevine&#x27; is an expression, meaning that something is a <span class=\"w\" data-m=\"うわさ\">rumour</span>.",
+     "gram": "Yes, <span class=\"sl\">/</span> &#x27;hear from the grapevine&#x27; is an expression, <span class=\"sl\">/</span> <span class=\"g\">meaning<sup>32</sup></span> <span class=\"b3\">［</span>that something is a rumour<span class=\"b3\">］</span>.",
+     "ja": "そう、「hear from the grapevine」は、何かがうわさであるという意味の表現。",
+     "voc": [
+      [
+       "rumour",
+       "うわさ",
+       "ˈruːmər"
+      ]
+     ],
+     "notes": [
+      {
+       "no": 32,
+       "title": "..., meaning (that) S V",
+       "expl": "前の内容を言い換える。",
+       "pattern": "..., meaning S V",
+       "example": "It's a rumour, meaning it may not be true."
+      }
+     ],
+     "len": 84
+    },
+    {
+     "body": "And we also say &#x27;hear on the grapevine&#x27;.",
+     "gram": "And we also say &#x27;hear on the grapevine&#x27;.",
+     "ja": "「hear on the grapevine」とも言う。",
+     "voc": [],
+     "notes": [],
+     "len": 40
+    }
+   ]
+  },
+  {
+   "t": 204,
+   "sents": [
+    {
+     "body": "Well, this nursery sounds like a really lovely project, Phil.",
+     "gram": "Well, <span class=\"sl\">/</span> this nursery <span class=\"g\">sounds like<sup>31</sup></span> a really lovely project, Phil.",
+     "ja": "フィル、この保育園は本当に素敵なプロジェクトみたいね。",
+     "voc": [],
+     "notes": [],
+     "len": 61
+    },
+    {
+     "body": "What is the impact it&#x27;s having on the older and younger people?",
+     "gram": "What is <span class=\"ante\" data-a=\"a7\">the impact</span> <span class=\"b1 rel\" data-a=\"a7\"><span class=\"b1\">〈</span></span>it&#x27;s <span class=\"g\">having on<sup>33</sup></span> the older and younger people<span class=\"b1\">〉</span>?",
+     "ja": "高齢者や子どもたちにはどんな影響があるの？",
+     "voc": [],
+     "notes": [
+      {
+       "no": 33,
+       "title": "have an impact on A",
+       "expl": "the impact it's having on ... で「それが〜に与えている影響」。have an impact on A の an impact が前に出た形。",
+       "pattern": "the impact S is having on A",
+       "example": "the impact tourism is having on the city"
+      }
+     ],
+     "len": 63
+    },
+    {
+     "body": "Well, the charity Ready Generations, which runs the nursery, says it works with universities to study the effects of mixing generations on health and <span class=\"w\" data-m=\"心身の健康・幸福\">wellbeing</span>, and they say they&#x27;ve seen positive results.",
+     "gram": "Well, <span class=\"sl\">/</span> the charity Ready Generations, <span class=\"sl\">/</span> <span class=\"b1\">〈</span><span class=\"g\">which<sup>28</sup></span> runs the nursery<span class=\"b1\">〉</span>, <span class=\"sl\">/</span> says <span class=\"b3\">［</span>it works with universities <span class=\"sl\">/</span> to study <span class=\"g\">the effects of mixing generations on<sup>34</sup></span> health and wellbeing<span class=\"b3\">］</span>, <span class=\"sl\">/</span> and they say <span class=\"b3\">［</span>they&#x27;ve seen positive results<span class=\"b3\">］</span>.",
+     "ja": "保育園を運営している慈善団体レディ・ジェネレーションズは、大学と協力して、世代を混ぜることが健康や幸福に与える影響を研究していて、良い結果が出ていると言っている。",
+     "voc": [
+      [
+       "wellbeing",
+       "心身の健康・幸福",
+       "ˌwɛlˈbiːɪŋ"
+      ]
+     ],
+     "notes": [
+      {
+       "no": 34,
+       "title": "the effects of A on B",
+       "expl": "「AがBに与える影響」。the effects of mixing generations on health and wellbeing で「世代を混ぜることが健康や幸福に与える影響」。",
+       "pattern": "the effect(s) of A on B",
+       "example": "the effects of sleep on memory"
+      }
+     ],
+     "len": 204
+    },
+    {
+     "body": "And there have been studies around the world on projects that encourage different generations to mix, and they found that they can help reduce loneliness, improve how healthy and well people feel, and even <span class=\"w\" data-m=\"高める・伸ばす\">boost</span> learning and creativity.",
+     "gram": "And there have been studies around the world on <span class=\"ante\" data-a=\"a8\">projects</span> <span class=\"b1 rel\" data-a=\"a8\"><span class=\"b1\">〈</span></span>that <span class=\"g\">encourage different generations to mix<sup>35</sup></span><span class=\"b1\">〉</span>, <span class=\"sl\">/</span> and they found <span class=\"b3\">［</span>that they can help reduce loneliness, <span class=\"sl\">/</span> improve <span class=\"b3\">［</span><span class=\"g\">how healthy and well people feel<sup>36</sup></span><span class=\"b3\">］</span>, <span class=\"sl\">/</span> and even boost learning and creativity<span class=\"b3\">］</span>.",
+     "ja": "世界中で、違う世代が交流するよう促すプロジェクトについての研究が行われていて、孤独感を減らしたり、人が感じる心身の健康を高めたり、さらには学びや創造性を伸ばしたりするのに役立つことが分かっている。",
+     "voc": [
+      [
+       "boost",
+       "高める・伸ばす",
+       "buːst"
+      ]
+     ],
+     "notes": [
+      {
+       "no": 35,
+       "title": "encourage O to do",
+       "expl": "「Oに〜するよう促す」。encourage different generations to mix で「違う世代が交流するよう促す」。",
+       "pattern": "encourage O to do",
+       "example": "We encourage guests to try local food."
+      },
+      {
+       "no": 36,
+       "title": "how ＋ 形容詞 ＋ S V（どれほど〜か）",
+       "expl": "how healthy and well people feel、how lively and energetic young children can be は、どちらも名詞節。how の直後に形容詞を置く。",
+       "pattern": "how 形容詞 S V",
+       "example": "You won't believe how big it is."
+      }
+     ],
+     "len": 236
+    }
+   ]
+  },
+  {
+   "t": 240,
+   "sents": [
+    {
+     "body": "People Fixing the World host Myra spoke to Liz Ludden, co-founder of the nursery in Chester, about the differences that she&#x27;s noticed since it opened.",
+     "gram": "People Fixing the World host Myra spoke to Liz Ludden, <span class=\"sl\">/</span> <span class=\"g\">co-founder of the nursery in Chester<sup>37</sup></span>, <span class=\"sl\">/</span> about <span class=\"ante\" data-a=\"a9\">the differences</span> <span class=\"b1 rel\" data-a=\"a9\"><span class=\"b1\">〈</span></span>that she&#x27;s noticed <span class=\"b2\">（</span><span class=\"g\">since it opened<sup>38</sup></span><span class=\"b2\">）</span><span class=\"b1\">〉</span>.",
+     "ja": "「ピープル・フィクシング・ザ・ワールド」の司会者マイラは、チェスターの保育園の共同創設者リズ・ラデンに、開園以来気づいた変化について話を聞いた。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 37,
+       "title": "カンマで肩書きを付け加える",
+       "expl": "Liz Ludden, co-founder of ... で「〜の共同創設者であるリズ・ラデン」。",
+       "pattern": "人名, 肩書き,",
+       "example": "I met Mr Ono, the owner, yesterday."
+      },
+      {
+       "no": 38,
+       "title": "since S V（〜して以来）",
+       "expl": "since it opened で「開園して以来」。前の she's noticed（現在完了）と一緒に使う。",
+       "pattern": "have 過去分詞 since S 過去形",
+       "example": "I've lived here since I was ten."
+      }
+     ],
+     "len": 150
+    },
+    {
+     "body": "And as I realised, these interactions also seem to be breaking down <span class=\"w\" data-m=\"固定観念\">stereotypes</span>.",
+     "gram": "And <span class=\"b2\">（</span>as I realised<span class=\"b2\">）</span>, <span class=\"sl\">/</span> these interactions also <span class=\"g\">seem to be breaking down<sup>39</sup></span> stereotypes.",
+     "ja": "気づいたのですが、こうした交流は固定観念を崩しているようにも思えます。",
+     "voc": [
+      [
+       "stereotypes",
+       "固定観念",
+       "ˈstɛrioʊtaɪps"
+      ]
+     ],
+     "notes": [
+      {
+       "no": 39,
+       "title": "seem to be -ing",
+       "expl": "seem to be breaking down で「崩しつつあるようだ」。進行中のことを控えめに言う。",
+       "pattern": "S seem(s) to be -ing",
+       "example": "Prices seem to be going up."
+      }
+     ],
+     "len": 80
+    },
+    {
+     "body": "Your first thought would be how <span class=\"w\" data-m=\"元気いっぱいの\">lively</span> and energetic young children can be, and what we found is so can older people.",
+     "gram": "Your first thought would be <span class=\"b3\">［</span><span class=\"g\">how lively and energetic young children can be<sup>36</sup></span><span class=\"b3\">］</span>, <span class=\"sl\">/</span> and <span class=\"b3\">［</span>what we found<span class=\"b3\">］</span> is <span class=\"b3\">［</span><span class=\"g\">so can older people<sup>40</sup></span><span class=\"b3\">］</span>.",
+     "ja": "まず思い浮かぶのは、小さな子どもがどれだけ元気でエネルギッシュかということでしょうが、分かったのは高齢者もそうだということなんです。",
+     "voc": [
+      [
+       "lively",
+       "元気いっぱいの",
+       "ˈlaɪvli"
+      ]
+     ],
+     "notes": [
+      {
+       "no": 40,
+       "title": "so ＋ 助動詞 ＋ S（Sもそうだ）",
+       "expl": "so can older people で「高齢者もそうだ（元気になれる）」。前の内容を受けて「〜もそうだ」と言う倒置の形。",
+       "pattern": "so can / do / am S",
+       "example": "\"I'm tired.\" \"So am I.\""
+      }
+     ],
+     "len": 117
+    },
+    {
+     "body": "And so sometimes, you know, it&#x27;s the older people that we&#x27;re saying, Can we just calm this down a little bit?",
+     "gram": "And so sometimes, you know, <span class=\"sl\">/</span> <span class=\"g\">it&#x27;s the older people that<sup>41</sup></span> we&#x27;re saying, <span class=\"sl\">/</span> Can we just calm this down a little bit?",
+     "ja": "だから時々、「もう少し落ち着きましょうか？」と声をかけている相手は、高齢者のほうなんです。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 41,
+       "title": "強調構文 It is A that / who ...",
+       "expl": "it's the older people that we're saying ... や it's often the older people who ... は、the older people を強調する形。「〜なのは（子どもではなく）高齢者のほうだ」。It's often them who ... も同じ。",
+       "pattern": "It's A that / who V",
+       "example": "It's the staff who make this hotel special."
+      }
+     ],
+     "len": 109
+    },
+    {
+     "body": "Myra says the nursery breaks down stereotypes.",
+     "gram": "Myra says the nursery breaks down stereotypes.",
+     "ja": "マイラは、この保育園が固定観念を崩していると言っている。",
+     "voc": [],
+     "notes": [],
+     "len": 46
+    }
+   ]
+  },
+  {
+   "t": 273,
+   "sents": [
+    {
+     "body": "This means it provides evidence that common beliefs about a group of people are not true.",
+     "gram": "This means <span class=\"b3\">［</span>it provides evidence <span class=\"g\">that common beliefs about a group of people are not true<sup>42</sup></span><span class=\"b3\">］</span>.",
+     "ja": "つまり、ある集団についてのよくある思い込みが本当ではないという証拠を示しているということだ。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 42,
+       "title": "同格の that（〜という）",
+       "expl": "evidence that common beliefs ... are not true で「よくある思い込みが本当ではないという証拠」。",
+       "pattern": "evidence / the fact that S V",
+       "example": "There's evidence that it works."
+      }
+     ],
+     "len": 89
+    },
+    {
+     "body": "For example, a stereotype about generations is that younger people are lively, meaning they&#x27;re loud and have lots of energy, whereas older people are not that lively.",
+     "gram": "For example, <span class=\"sl\">/</span> a stereotype about generations is <span class=\"b3\">［</span>that younger people are lively<span class=\"b3\">］</span>, <span class=\"sl\">/</span> meaning they&#x27;re loud and have lots of energy, <span class=\"sl\">/</span> <span class=\"b2\">（</span><span class=\"g\">whereas<sup>43</sup></span> older people are <span class=\"g\">not that lively<sup>44</sup></span><span class=\"b2\">）</span>.",
+     "ja": "たとえば、世代についての固定観念として、若い人は「lively」、つまり騒がしくてエネルギーにあふれているのに対して、高齢者はそれほど元気ではない、というものがある。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 43,
+       "title": "whereas（〜なのに対して）",
+       "expl": "2つのことを対比させる接続詞。",
+       "pattern": "S V, whereas S V",
+       "example": "I'm a morning person, whereas my sister isn't."
+      },
+      {
+       "no": 44,
+       "title": "not that ＋ 形容詞（それほど〜ではない）",
+       "expl": "not that lively で「それほど元気ではない」。この that は「それほど」という副詞。",
+       "pattern": "not that 形容詞",
+       "example": "It's not that far."
+      }
+     ],
+     "len": 166
+    },
+    {
+     "body": "Right.",
+     "gram": "Right.",
+     "ja": "そうだね。",
+     "voc": [],
+     "notes": [],
+     "len": 6
+    },
+    {
+     "body": "But in the nursery, Liz says it&#x27;s often the older people who have lots of energy and are being noisy rather than the children.",
+     "gram": "But in the nursery, <span class=\"sl\">/</span> Liz says <span class=\"b3\">［</span><span class=\"g\">it&#x27;s often the older people who<sup>41</sup></span> have lots of energy <span class=\"sl\">/</span> and <span class=\"g\">are being noisy<sup>45</sup></span> <span class=\"sl\">/</span> <span class=\"g\">rather than<sup>46</sup></span> the children<span class=\"b3\">］</span>.",
+     "ja": "でもこの保育園では、子どもたちよりも高齢者のほうがエネルギーにあふれていて、騒いでいることが多いとリズは言っている。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 45,
+       "title": "be being ＋ 形容詞（一時的にそうふるまう）",
+       "expl": "are being noisy で「（今は）騒いでいる」。いつもの性質ではなく、その時のふるまいを表す。",
+       "pattern": "S is being 形容詞",
+       "example": "You're being very quiet today."
+      },
+      {
+       "no": 46,
+       "title": "A rather than B",
+       "expl": "「BよりもむしろA」。",
+       "pattern": "A rather than B",
+       "example": "I'd like tea rather than coffee."
+      }
+     ],
+     "len": 126
+    },
+    {
+     "body": "The staff even have to tell them to calm down sometimes!",
+     "gram": "The staff even have to tell them to calm down sometimes!",
+     "ja": "スタッフが落ち着くよう声をかけなきゃいけないこともあるくらいだ！",
+     "voc": [],
+     "notes": [],
+     "len": 56
+    },
+    {
+     "body": "So, Georgie, is that something that you found in your choir?",
+     "gram": "So, Georgie, is that something that you found in your choir?",
+     "ja": "ジョージー、合唱団でもそうだった？",
+     "voc": [],
+     "notes": [],
+     "len": 60
+    },
+    {
+     "body": "Actually, yes.",
+     "gram": "Actually, yes.",
+     "ja": "実はそうなの。",
+     "voc": [],
+     "notes": [],
+     "len": 14
+    },
+    {
+     "body": "The older people in my choir are <span class=\"w\" data-m=\"個性の強い人たち\">big characters</span>.",
+     "gram": "The older people in my choir are big characters.",
+     "ja": "合唱団の年上の人たちは、個性の強い人ばかりなの。",
+     "voc": [
+      [
+       "big characters",
+       "個性の強い人たち",
+       "ˌbɪɡ ˈkærəktərz"
+      ]
+     ],
+     "notes": [],
+     "len": 48
+    },
+    {
+     "body": "It&#x27;s often them who are dragging us all to the pub...!",
+     "gram": "<span class=\"g\">It&#x27;s often them who<sup>41</sup></span> are <span class=\"g\">dragging us all to<sup>47</sup></span> the pub...!",
+     "ja": "みんなをパブに引っぱっていくのは、たいてい年上の人たちなのよ…！",
+     "voc": [],
+     "notes": [
+      {
+       "no": 47,
+       "title": "drag O to A（Oを無理やりAに連れていく）",
+       "expl": "dragging us all to the pub で「私たちみんなをパブに引っぱっていく」。冗談めかした言い方。",
+       "pattern": "drag O to A",
+       "example": "My friend dragged me to the gym."
+      }
+     ],
+     "len": 54
+    }
+   ]
+  },
+  {
+   "t": 312,
+   "sents": [
+    {
+     "body": "OK.",
+     "gram": "OK.",
+     "ja": "オッケー。",
+     "voc": [],
+     "notes": [],
+     "len": 3
+    },
+    {
+     "body": "Georgie, I think it&#x27;s time to look at the answer for that question.",
+     "gram": "Georgie, I think it&#x27;s time to look at the answer for that question.",
+     "ja": "ジョージー、そろそろクイズの答えを見る時間だね。",
+     "voc": [],
+     "notes": [],
+     "len": 67
+    },
+    {
+     "body": "I asked if someone was born in 1982, which generation would they be from?",
+     "gram": "I asked <span class=\"b3\">［</span>if someone was born in 1982<span class=\"b3\">］</span>, <span class=\"sl\">/</span> <span class=\"g\">which generation would they be from<sup>48</sup></span>?",
+     "ja": "1982年生まれの人はどの世代になるか、と聞いたよね。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 48,
+       "title": "話し言葉の間接疑問",
+       "expl": "I asked if ..., which generation would they be from? は、書き言葉なら which generation they would be from と平叙文の語順にするところ。会話では疑問文の語順のまま言うこともある。",
+       "pattern": "I asked ..., which A would S be?",
+       "example": "I asked him which room would be better."
+      }
+     ],
+     "len": 73
+    },
+    {
+     "body": "I said Generation X.",
+     "gram": "I said Generation X.",
+     "ja": "私はX世代と答えた。",
+     "voc": [],
+     "notes": [],
+     "len": 20
+    },
+    {
+     "body": "OK.",
+     "gram": "OK.",
+     "ja": "うん。",
+     "voc": [],
+     "notes": [],
+     "len": 3
+    },
+    {
+     "body": "Well, actually, I&#x27;m afraid the answer was b) – they&#x27;re a Millennial, just like you!",
+     "gram": "Well, actually, <span class=\"sl\">/</span> <span class=\"g\">I&#x27;m afraid<sup>49</sup></span> the answer was b) <span class=\"sl\">/</span> – they&#x27;re a Millennial, <span class=\"g\">just like you<sup>50</sup></span>!",
+     "ja": "実は残念ながら、答えは b)。あなたと同じミレニアル世代なんだ！",
+     "voc": [],
+     "notes": [
+      {
+       "no": 49,
+       "title": "I'm afraid ...（残念ながら〜）",
+       "expl": "良くないことを伝えるときの丁寧な前置き。怖がっているわけではない。",
+       "pattern": "I'm afraid S V",
+       "example": "I'm afraid we're fully booked."
+      },
+      {
+       "no": 50,
+       "title": "just like A（Aとまったく同じように）",
+       "expl": "just like you で「あなたとまったく同じ」。",
+       "pattern": "just like A",
+       "example": "She looks just like her mother."
+      }
+     ],
+     "len": 83
+    },
+    {
+     "body": "Ah...!",
+     "gram": "Ah...!",
+     "ja": "あー…！",
+     "voc": [],
+     "notes": [],
+     "len": 6
+    },
+    {
+     "body": "OK.",
+     "gram": "OK.",
+     "ja": "なるほど。",
+     "voc": [],
+     "notes": [],
+     "len": 3
+    }
+   ]
+  },
+  {
+   "t": 333,
+   "sents": [
+    {
+     "body": "Let&#x27;s recap the vocabulary we learned in this programme, starting with &#x27;generation&#x27;, which is a group of people who are of a similar age.",
+     "gram": "Let&#x27;s recap <span class=\"ante\" data-a=\"a10\">the vocabulary</span> <span class=\"b1 rel\" data-a=\"a10\"><span class=\"b1\">〈</span></span>we learned in this programme<span class=\"b1\">〉</span>, <span class=\"sl\">/</span> <span class=\"g\">starting with<sup>51</sup></span> &#x27;generation&#x27;, <span class=\"sl\">/</span> <span class=\"b1\">〈</span><span class=\"g\">which<sup>28</sup></span> is <span class=\"ante\" data-a=\"a11\">a group of people</span> <span class=\"b1 rel\" data-a=\"a11\"><span class=\"b1\">〈</span></span>who <span class=\"g\">are of a similar age<sup>52</sup></span><span class=\"b1\">〉</span><span class=\"b1\">〉</span>.",
+     "ja": "では、この番組で学んだ語彙をおさらいしましょう。まずは「generation」、同じくらいの年齢の人たちの集まりのこと。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 51,
+       "title": "starting with A",
+       "expl": "「Aから始めて」。",
+       "pattern": "..., starting with A",
+       "example": "We'll start with you."
+      },
+      {
+       "no": 52,
+       "title": "be of 名詞（〜の性質をもつ）",
+       "expl": "are of a similar age で「同じくらいの年齢である」。be of the same age / size などとも言う。",
+       "pattern": "be of a similar 名詞",
+       "example": "The rooms are of a similar size."
+      }
+     ],
+     "len": 137
+    },
+    {
+     "body": "&#x27;Fill a void&#x27; means find something to help you feel better after experiencing loss.",
+     "gram": "&#x27;Fill a void&#x27; means find something to help you feel better after experiencing loss.",
+     "ja": "「fill a void」は、何かを失った後に、気持ちを楽にしてくれるものを見つけるという意味。",
+     "voc": [],
+     "notes": [],
+     "len": 83
+    },
+    {
+     "body": "&#x27;Such and such&#x27; is a way to talk about something without giving a specific example.",
+     "gram": "&#x27;Such and such&#x27; is a way to talk about something without giving a specific example.",
+     "ja": "「such and such」は、具体的な例を出さずに何かについて話す言い方。",
+     "voc": [],
+     "notes": [],
+     "len": 83
+    },
+    {
+     "body": "If you hear something on the grapevine, you hear a rumour.",
+     "gram": "If you hear something on the grapevine, you hear a rumour.",
+     "ja": "何かを「hear on the grapevine」するのは、うわさを聞くということ。",
+     "voc": [],
+     "notes": [],
+     "len": 58
+    },
+    {
+     "body": "The expression &#x27;break down stereotypes&#x27; means find evidence that common beliefs about a group of people are untrue.",
+     "gram": "The expression &#x27;break down stereotypes&#x27; means find evidence that common beliefs about a group of people are untrue.",
+     "ja": "「break down stereotypes」という表現は、ある集団についてのよくある思い込みが本当ではないという証拠を見つけるという意味。",
+     "voc": [],
+     "notes": [],
+     "len": 115
+    },
+    {
+     "body": "And &#x27;lively&#x27; means loud and with lots of energy.",
+     "gram": "And &#x27;lively&#x27; means loud and with lots of energy.",
+     "ja": "そして「lively」は、騒がしくてエネルギーにあふれているという意味。",
+     "voc": [],
+     "notes": [],
+     "len": 48
+    },
+    {
+     "body": "Once again, our six minutes are up, but you can test what you&#x27;ve learned with the worksheet on our website.",
+     "gram": "Once again, <span class=\"sl\">/</span> <span class=\"g\">our six minutes are up<sup>53</sup></span>, <span class=\"sl\">/</span> but you can test <span class=\"b3\">［</span>what you&#x27;ve learned<span class=\"b3\">］</span> with the worksheet on our website.",
+     "ja": "今回も6分が経ちました。学んだことは私たちのサイトのワークシートで確かめられます。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 53,
+       "title": "S is up（時間が終わる）",
+       "expl": "our six minutes are up で「6分が終わった」。",
+       "pattern": "time is up",
+       "example": "Time's up!"
+      }
+     ],
+     "len": 107
+    },
+    {
+     "body": "Go to bbclearningenglish.com.",
+     "gram": "Go to bbclearningenglish.com.",
+     "ja": "bbclearningenglish.com へどうぞ。",
+     "voc": [],
+     "notes": [],
+     "len": 29
+    },
+    {
+     "body": "Thanks for joining us and goodbye.",
+     "gram": "Thanks for joining us and goodbye.",
+     "ja": "ご視聴ありがとうございました。さようなら。",
+     "voc": [],
+     "notes": [],
+     "len": 34
+    },
+    {
+     "body": "Goodbye!",
+     "gram": "Goodbye!",
+     "ja": "さようなら！",
+     "voc": [],
+     "notes": [],
+     "len": 8
+    }
+   ]
+  }
+ ]
+}

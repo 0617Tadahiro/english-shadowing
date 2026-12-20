@@ -1,5 +1,5 @@
 {
- "current": "whats-the-key-to-enjoying-winter",
+ "current": "is-it-ok-to-disagree",
  "lessons": [
   {
    "slug": "is-it-normal-to-talk-to-yourself",
@@ -80,6 +80,36 @@
    "added": "2026-12-20",
    "words": 14,
    "sents": 87
+  },
+  {
+   "slug": "ghosting-hurts-so-much",
+   "title": "Ghosting hurts so much!",
+   "source": "BBC 6 Minute English",
+   "minutes": 6,
+   "id": "f2FlKi3GNvQ",
+   "added": "2026-12-20",
+   "words": 15,
+   "sents": 74
+  },
+  {
+   "slug": "learning-from-different-generations",
+   "title": "Learning from different generations",
+   "source": "BBC 6 Minute English",
+   "minutes": 6,
+   "id": "h-NZcQF7jgI",
+   "added": "2026-12-20",
+   "words": 16,
+   "sents": 74
+  },
+  {
+   "slug": "is-it-ok-to-disagree",
+   "title": "Is it OK to disagree?",
+   "source": "BBC 6 Minute English",
+   "minutes": 6,
+   "id": "oeoQU26Lx0A",
+   "added": "2026-12-20",
+   "words": 12,
+   "sents": 68
   }
  ]
 }
