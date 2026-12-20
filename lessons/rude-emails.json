@@ -1,0 +1,1002 @@
+{
+ "id": "vxoPApiNZBU",
+ "title": "Rude emails",
+ "source": "BBC 6 Minute English",
+ "duration": 375,
+ "ted": "https://bbc.in/44AwOX3",
+ "linkLabel": "BBCのページ",
+ "slug": "rude-emails",
+ "added": "2026-12-20",
+ "minutes": 6,
+ "paras": [
+  {
+   "t": 8,
+   "sents": [
+    {
+     "body": "Hello, this is 6 Minute English from BBC Learning English.",
+     "gram": "Hello, this is 6 Minute English from BBC Learning English.",
+     "ja": "こんにちは、BBCラーニング・イングリッシュの「6ミニット・イングリッシュ」です。",
+     "voc": [],
+     "notes": [],
+     "len": 58
+    },
+    {
+     "body": "I&#x27;m Phil.",
+     "gram": "I&#x27;m Phil.",
+     "ja": "フィルです。",
+     "voc": [],
+     "notes": [],
+     "len": 9
+    },
+    {
+     "body": "And I&#x27;m Becca.",
+     "gram": "And I&#x27;m Becca.",
+     "ja": "ベッカです。",
+     "voc": [],
+     "notes": [],
+     "len": 14
+    },
+    {
+     "body": "Sending emails is a big part of modern work, and most people try to write emails politely.",
+     "gram": "<span class=\"g\">Sending emails<sup>1</sup></span> is a big part of modern work, <span class=\"sl\">/</span> and most people try to write emails politely.",
+     "ja": "メールを送ることは今の仕事の大きな部分を占めていて、たいていの人は丁寧にメールを書こうとしている。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 1,
+       "title": "動名詞が主語",
+       "expl": "Sending emails（メールを送ること）が主語、is が動詞。",
+       "pattern": "-ing ... is ...",
+       "example": "Answering guest emails is part of my job."
+      }
+     ],
+     "len": 90
+    },
+    {
+     "body": "Most, but not all!",
+     "gram": "Most, but not all!",
+     "ja": "たいていは、ね。全員じゃない！",
+     "voc": [],
+     "notes": [],
+     "len": 18
+    },
+    {
+     "body": "Recently, BBC Radio 4 programme All in the Mind asked listeners to tell them what they find rude in emails.",
+     "gram": "Recently, <span class=\"sl\">/</span> BBC Radio 4 programme All in the Mind <span class=\"sl\">/</span> <span class=\"g\">asked listeners to tell<sup>2</sup></span> them <span class=\"b3\">［</span>what they <span class=\"g\">find rude<sup>3</sup></span> in emails<span class=\"b3\">］</span>.",
+     "ja": "最近、BBCラジオ4の番組「オール・イン・ザ・マインド」が、メールで失礼だと感じることをリスナーに聞いた。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 2,
+       "title": "ask O to do",
+       "expl": "asked listeners to tell them ... で「リスナーに〜を教えてくれるよう頼んだ」。",
+       "pattern": "ask O to do",
+       "example": "I asked him to call back."
+      },
+      {
+       "no": 3,
+       "title": "find O C（OをCだと感じる）",
+       "expl": "what they find rude で「彼らが失礼だと感じること」。find の目的語が what になって前に出ている。",
+       "pattern": "what S find 形容詞",
+       "example": "What do you find difficult?"
+      }
+     ],
+     "len": 107
+    },
+    {
+     "body": "Here, presenter Claudia Hammond and guest Pete Olusoga discuss what listeners had to say:",
+     "gram": "Here, <span class=\"sl\">/</span> presenter Claudia Hammond and guest Pete Olusoga discuss <span class=\"b3\">［</span><span class=\"g\">what listeners had to say<sup>4</sup></span><span class=\"b3\">］</span>:",
+     "ja": "ここで、司会者のクラウディア・ハモンドとゲストのピート・オルソガが、リスナーの声について話しています。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 4,
+       "title": "what S had to say（Sが言ったこと）",
+       "expl": "「言うべきだったこと」ではなく、単に「〜が言ったこと・言い分」。紹介するときによく使う。",
+       "pattern": "hear what S has to say",
+       "example": "Let's hear what she has to say."
+      }
+     ],
+     "len": 89
+    }
+   ]
+  },
+  {
+   "t": 39,
+   "sents": [
+    {
+     "body": "Rachel in Manchester says what annoys her is people who start their emails with just your name and without a simple greeting like &#x27;hi&#x27;.",
+     "gram": "Rachel in Manchester says <span class=\"b3\">［</span><span class=\"g\">what annoys her<sup>5</sup></span> is <span class=\"ante\" data-a=\"a1\">people</span> <span class=\"b1 rel\" data-a=\"a1\"><span class=\"b1\">〈</span></span>who start their emails with just your name <span class=\"sl\">/</span> and without a simple greeting like &#x27;hi&#x27;<span class=\"b1\">〉</span><span class=\"b3\">］</span>.",
+     "ja": "マンチェスターのレイチェルは、「hi」のような簡単なあいさつもなく、名前だけでメールを始める人にいらっとすると言っています。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 5,
+       "title": "what V が主語（〜なこと）",
+       "expl": "what annoys her（彼女をいらっとさせること）が主語、is が動詞。",
+       "pattern": "What V is ...",
+       "example": "What surprised me was the price."
+      }
+     ],
+     "len": 135
+    },
+    {
+     "body": "She says the unnecessary <span class=\"w\" data-m=\"堅苦しさ・形式ばること\">formality</span> always has the effect of putting her immediately on the defensive.",
+     "gram": "She says <span class=\"b3\">［</span>the unnecessary formality always <span class=\"g\">has the effect of putting<sup>6</sup></span> her immediately <span class=\"g\">on the defensive<sup>7</sup></span><span class=\"b3\">］</span>.",
+     "ja": "その不必要な堅苦しさのせいで、いつもすぐに身構えてしまうそうです。",
+     "voc": [
+      [
+       "formality",
+       "堅苦しさ・形式ばること",
+       "fɔːrˈmæləti"
+      ]
+     ],
+     "notes": [
+      {
+       "no": 6,
+       "title": "have the effect of -ing（〜という効果がある）",
+       "expl": "has the effect of putting her ... on the defensive で「彼女を身構えさせてしまう」。",
+       "pattern": "have the effect of -ing",
+       "example": "Music has the effect of calming guests."
+      },
+      {
+       "no": 7,
+       "title": "put O on the defensive（Oを身構えさせる）",
+       "expl": "相手が脅かされている・責められていると感じて、守りに入るようにすること。番組の語彙。",
+       "pattern": "put O on the defensive",
+       "example": "His question put me on the defensive."
+      }
+     ],
+     "len": 101
+    },
+    {
+     "body": "We&#x27;ve got an <span class=\"w\" data-m=\"匿名の\">anonymous</span> one here, who recently received a single emoji in response to a carefully considered and worded email.",
+     "gram": "<span class=\"g\">We&#x27;ve got<sup>8</sup></span> an anonymous one here, <span class=\"sl\">/</span> <span class=\"b1\">〈</span>who recently received a single emoji <span class=\"sl\">/</span> <span class=\"g\">in response to<sup>9</sup></span> a carefully considered and worded email<span class=\"b1\">〉</span>.",
+     "ja": "こちらは匿名の方からで、よく考えて言葉を選んだメールに、絵文字1つだけの返事が来たそうです。",
+     "voc": [
+      [
+       "anonymous",
+       "匿名の",
+       "əˈnɑːnɪməs"
+      ]
+     ],
+     "notes": [
+      {
+       "no": 8,
+       "title": "We've got A（Aがある）",
+       "expl": "have got は have と同じ意味で、イギリスの会話でよく使う。",
+       "pattern": "We've got A",
+       "example": "We've got a problem."
+      },
+      {
+       "no": 9,
+       "title": "in response to A（Aへの返事として）",
+       "expl": "in response to a carefully considered and worded email で「よく考えて言葉を選んだメールへの返事として」。",
+       "pattern": "in response to A",
+       "example": "We changed the menu in response to feedback."
+      }
+     ],
+     "len": 125
+    }
+   ]
+  },
+  {
+   "t": 58,
+   "sents": [
+    {
+     "body": "One listener doesn&#x27;t like emails which start with just her name because they put her on the defensive.",
+     "gram": "One listener doesn&#x27;t like <span class=\"ante\" data-a=\"a2\">emails</span> <span class=\"b1 rel\" data-a=\"a2\"><span class=\"b1\">〈</span></span>which start with just her name<span class=\"b1\">〉</span> <span class=\"sl\">/</span> <span class=\"b2\">（</span>because they put her on the defensive<span class=\"b2\">）</span>.",
+     "ja": "あるリスナーは、名前だけで始まるメールが好きではない。身構えてしまうからだ。",
+     "voc": [],
+     "notes": [],
+     "len": 102
+    },
+    {
+     "body": "The phrase to put someone on the defensive means to do or say something which makes them feel threatened or unsure.",
+     "gram": "The phrase to put someone on the defensive <span class=\"sl\">/</span> means to do or say <span class=\"ante\" data-a=\"a3\">something</span> <span class=\"b1 rel\" data-a=\"a3\"><span class=\"b1\">〈</span></span>which <span class=\"g\">makes them feel threatened or unsure<sup>10</sup></span><span class=\"b1\">〉</span>.",
+     "ja": "「put someone on the defensive」という表現は、相手が脅かされている、または不安だと感じるようなことをしたり言ったりするという意味。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 10,
+       "title": "make O do（Oに〜させる）",
+       "expl": "makes them feel threatened or unsure で「相手を脅かされている、不安だと感じさせる」。",
+       "pattern": "make O feel 形容詞",
+       "example": "The news made me feel sad."
+      }
+     ],
+     "len": 115
+    },
+    {
+     "body": "Another listener found it rude when their email was answered with a single emoji, and I think that would annoy me too.",
+     "gram": "Another listener <span class=\"g\">found it rude<sup>11</sup></span> <span class=\"b2\">（</span>when their email was answered with a single emoji<span class=\"b2\">）</span>, <span class=\"sl\">/</span> and I think <span class=\"b3\">［</span>that <span class=\"g\">would annoy<sup>12</sup></span> me too<span class=\"b3\">］</span>.",
+     "ja": "別のリスナーは、自分のメールに絵文字1つだけで返事が来たのを失礼だと感じた。私もそれはいらっとすると思う。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 11,
+       "title": "find it 形容詞 when S V",
+       "expl": "found it rude when ... で「〜したときに失礼だと感じた」。it は when 以下を指す。",
+       "pattern": "find it 形容詞 when S V",
+       "example": "I find it annoying when people are late."
+      },
+      {
+       "no": 12,
+       "title": "would（仮定・想像）",
+       "expl": "that would annoy me too で「（もしそうされたら）私もいらっとするだろう」。",
+       "pattern": "That would ...",
+       "example": "That would be nice."
+      }
+     ],
+     "len": 118
+    },
+    {
+     "body": "These emails are examples of people being <span class=\"w\" data-m=\"無礼な・失礼な\">uncivil</span> – an adjective meaning rude or impolite.",
+     "gram": "These emails are examples of <span class=\"g\">people being uncivil<sup>13</sup></span> <span class=\"sl\">/</span> – an adjective <span class=\"g\">meaning<sup>14</sup></span> rude or impolite.",
+     "ja": "これらのメールは「uncivil」な人の例だ。これは失礼な、無作法なという意味の形容詞。",
+     "voc": [
+      [
+       "uncivil",
+       "無礼な・失礼な",
+       "ʌnˈsɪvəl"
+      ]
+     ],
+     "notes": [
+      {
+       "no": 13,
+       "title": "前置詞 ＋ 名詞 ＋ -ing",
+       "expl": "examples of people being uncivil で「人が失礼にふるまう例」。being の意味上の主語が people。",
+       "pattern": "of 名詞 -ing",
+       "example": "I'm tired of people being rude."
+      },
+      {
+       "no": 14,
+       "title": "名詞 ＋ -ing（〜という意味の…）",
+       "expl": "an adjective meaning rude で「失礼という意味の形容詞」、an informal adjective describing ... で「〜を表すくだけた形容詞」。",
+       "pattern": "名詞 meaning / describing ...",
+       "example": "a word meaning 'happy'"
+      }
+     ],
+     "len": 90
+    },
+    {
+     "body": "And just to note, the noun that goes with this is <span class=\"w\" data-m=\"無礼・失礼な態度\">incivility</span>.",
+     "gram": "And <span class=\"g\">just to note<sup>15</sup></span>, <span class=\"sl\">/</span> <span class=\"ante\" data-a=\"a4\">the noun</span> <span class=\"b1 rel\" data-a=\"a4\"><span class=\"b1\">〈</span></span>that <span class=\"g\">goes with<sup>16</sup></span> this<span class=\"b1\">〉</span> is incivility.",
+     "ja": "ついでに言うと、これに対応する名詞は「incivility」だ。",
+     "voc": [
+      [
+       "incivility",
+       "無礼・失礼な態度",
+       "ˌɪnsɪˈvɪləti"
+      ]
+     ],
+     "notes": [
+      {
+       "no": 15,
+       "title": "just to note（ついでに言うと）",
+       "expl": "補足情報を足すときの前置き。",
+       "pattern": "Just to note, ...",
+       "example": "Just to note, breakfast starts at seven."
+      },
+      {
+       "no": 16,
+       "title": "go with A（Aと対になる・Aに合う）",
+       "expl": "the noun that goes with this で「これと対になる名詞」。",
+       "pattern": "A goes with B",
+       "example": "This wine goes with fish."
+      }
+     ],
+     "len": 61
+    }
+   ]
+  },
+  {
+   "t": 94,
+   "sents": [
+    {
+     "body": "In this episode, we&#x27;ll be hearing more about rude emails at work and, as usual, we&#x27;ll be learning some useful new vocabulary, all of which you can find on our website, bbclearningenglish.com.",
+     "gram": "In this episode, <span class=\"sl\">/</span> <span class=\"g\">we&#x27;ll be hearing<sup>17</sup></span> more about rude emails at work <span class=\"sl\">/</span> and, as usual, <span class=\"sl\">/</span> we&#x27;ll be learning some useful new vocabulary, <span class=\"sl\">/</span> <span class=\"b1\">〈</span><span class=\"g\">all of which<sup>18</sup></span> you can find on our website, bbclearningenglish.com<span class=\"b1\">〉</span>.",
+     "ja": "今回は職場の失礼なメールについてさらに聞いていきます。いつものように役立つ新しい語彙も学びますが、それらはすべて私たちのサイト bbclearningenglish.com で見られます。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 17,
+       "title": "未来進行形 will be -ing",
+       "expl": "we'll be hearing ... / we'll be learning ... で「（この番組の中で）聞いていく／学んでいく」。",
+       "pattern": "S will be -ing",
+       "example": "We'll be serving lunch soon."
+      },
+      {
+       "no": 18,
+       "title": "all of which（そのすべてを）",
+       "expl": "..., all of which you can find on our website で「それらはすべてサイトで見られる」。前の vocabulary 全体を which で受けている。",
+       "pattern": "..., all of which S V",
+       "example": "We have ten rooms, all of which have a view."
+      }
+     ],
+     "len": 191
+    },
+    {
+     "body": "But first, I have a question for you, Phil.",
+     "gram": "But first, I have a question for you, Phil.",
+     "ja": "でもまずは、フィルに質問があるの。",
+     "voc": [],
+     "notes": [],
+     "len": 43
+    },
+    {
+     "body": "Last year, thousands of US government workers received an email requiring them to justify their job by listing five things they had accomplished that week... or resign.",
+     "gram": "Last year, <span class=\"sl\">/</span> thousands of US government workers received an email <span class=\"g\">requiring them to justify<sup>19</sup></span> their job <span class=\"sl\">/</span> <span class=\"g\">by listing<sup>20</sup></span> <span class=\"ante\" data-a=\"a5\">five things</span> <span class=\"b1 rel\" data-a=\"a5\"><span class=\"b1\">〈</span></span>they <span class=\"g\">had accomplished<sup>21</sup></span> that week<span class=\"b1\">〉</span>... <span class=\"sl\">/</span> or resign.",
+     "ja": "去年、何千人ものアメリカ政府職員に、その週に成し遂げたことを5つ挙げて自分の仕事の必要性を示すか、さもなければ辞職するよう求めるメールが届いた。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 19,
+       "title": "名詞 ＋ requiring O to do",
+       "expl": "an email requiring them to justify their job で「仕事の正当性を示すよう求めるメール」。require O to do（Oに〜するよう求める）が -ing の形で email を説明している。",
+       "pattern": "名詞 requiring O to do",
+       "example": "a rule requiring guests to show ID"
+      },
+      {
+       "no": 20,
+       "title": "by -ing（〜することによって）",
+       "expl": "by listing five things で「5つ挙げることによって」、by withdrawing or avoiding で「身を引いたり避けたりすることで」。",
+       "pattern": "by -ing",
+       "example": "You can save money by booking early."
+      },
+      {
+       "no": 21,
+       "title": "過去完了 had 過去分詞",
+       "expl": "five things they had accomplished that week で「その週に（メールを受け取る前までに）成し遂げた5つのこと」。過去の時点よりさらに前のこと。",
+       "pattern": "had 過去分詞",
+       "example": "I had finished before he arrived."
+      }
+     ],
+     "len": 168
+    },
+    {
+     "body": "But who sent this email?",
+     "gram": "But who sent this email?",
+     "ja": "では、このメールを送ったのは誰？",
+     "voc": [],
+     "notes": [],
+     "len": 24
+    },
+    {
+     "body": "Was it: a) Donald Trump, b) JD Vance, or c) Elon Musk?",
+     "gram": "Was it: a) Donald Trump, b) JD Vance, or c) Elon Musk?",
+     "ja": "a) ドナルド・トランプ、b) JD・ヴァンス、c) イーロン・マスクのどれ？",
+     "voc": [],
+     "notes": [],
+     "len": 54
+    },
+    {
+     "body": "Ooh, I don&#x27;t know...",
+     "gram": "Ooh, I don&#x27;t know...",
+     "ja": "うーん、分からないな…",
+     "voc": [],
+     "notes": [],
+     "len": 20
+    },
+    {
+     "body": "Maybe JD Vance?",
+     "gram": "Maybe JD Vance?",
+     "ja": "JD・ヴァンスかな？",
+     "voc": [],
+     "notes": [],
+     "len": 15
+    },
+    {
+     "body": "We&#x27;ll find out later in the programme.",
+     "gram": "We&#x27;ll find out later in the programme.",
+     "ja": "答えは番組の後半で分かります。",
+     "voc": [],
+     "notes": [],
+     "len": 38
+    }
+   ]
+  },
+  {
+   "t": 138,
+   "sents": [
+    {
+     "body": "Now, according to some psychologists, rudeness in emails is based on a fight-or-flight response humans feel when stressed.",
+     "gram": "Now, <span class=\"sl\">/</span> according to some psychologists, <span class=\"sl\">/</span> rudeness in emails <span class=\"g\">is based on<sup>22</sup></span> <span class=\"ante\" data-a=\"a6\">a fight-or-flight response</span> <span class=\"b1 rel\" data-a=\"a6\"><span class=\"b1\">〈</span></span>humans feel <span class=\"b2\">（</span><span class=\"g\">when stressed<sup>23</sup></span><span class=\"b2\">）</span><span class=\"b1\">〉</span>.",
+     "ja": "心理学者によっては、メールでの失礼さは、人がストレスを感じたときに起こる「闘争・逃走反応」に基づいていると考えている。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 22,
+       "title": "be based on A",
+       "expl": "「Aに基づいている」。",
+       "pattern": "S is based on A",
+       "example": "The price is based on the season."
+      },
+      {
+       "no": 23,
+       "title": "when ＋ 過去分詞／-ing（主語と be の省略）",
+       "expl": "when stressed は when they are stressed、when stressed and working to a deadline は when you are stressed and working ... の省略。",
+       "pattern": "when 過去分詞 / -ing",
+       "example": "When asked, he said no."
+      }
+     ],
+     "len": 122
+    },
+    {
+     "body": "Here, psychologist Dr Emma Russell explains these responses for BBC Radio 4&#x27;s All in the Mind.",
+     "gram": "Here, psychologist Dr Emma Russell explains these responses for BBC Radio 4&#x27;s All in the Mind.",
+     "ja": "ここで、心理学者のエマ・ラッセル博士が、BBCラジオ4の「オール・イン・ザ・マインド」でこうした反応を説明しています。",
+     "voc": [],
+     "notes": [],
+     "len": 94
+    }
+   ]
+  },
+  {
+   "t": 155,
+   "sents": [
+    {
+     "body": "So, a fight response is usually when we try to <span class=\"w\" data-m=\"支配する・威圧する\">dominate</span> or <span class=\"w\" data-m=\"見下す・けなす\">belittle</span> other people.",
+     "gram": "So, <span class=\"sl\">/</span> a fight response is usually <span class=\"b3\">［</span><span class=\"g\">when we try to dominate or belittle<sup>24</sup></span> other people<span class=\"b3\">］</span>.",
+     "ja": "闘争反応とは、たいてい人を威圧したり見下したりしようとすることです。",
+     "voc": [
+      [
+       "dominate",
+       "支配する・威圧する",
+       "ˈdɑːmɪneɪt"
+      ],
+      [
+       "belittle",
+       "見下す・けなす",
+       "bɪˈlɪtəl"
+      ]
+     ],
+     "notes": [
+      {
+       "no": 24,
+       "title": "A is when S V（Aとは〜するときのことだ）",
+       "expl": "a fight response is when we try to ... で「闘争反応とは〜しようとすることだ」。定義を説明する会話的な言い方。",
+       "pattern": "A is when S V",
+       "example": "Jet lag is when your body clock is out of sync."
+      }
+     ],
+     "len": 81
+    },
+    {
+     "body": "Emails that are <span class=\"w\" data-m=\"敵意のある\">hostile</span> in tone and language, or even cc&#x27;ing senior <span class=\"w\" data-m=\"人員・職員\">personnel</span> in on the message in order to <span class=\"w\" data-m=\"（問題を上に）上げる\">elevate</span> an issue and put someone in their place.",
+     "gram": "<span class=\"ante\" data-a=\"a7\">Emails</span> <span class=\"b1 rel\" data-a=\"a7\"><span class=\"b1\">〈</span></span>that are hostile in tone and language<span class=\"b1\">〉</span>, <span class=\"sl\">/</span> or even <span class=\"g\">cc&#x27;ing senior personnel in on<sup>25</sup></span> the message <span class=\"sl\">/</span> <span class=\"g\">in order to elevate<sup>26</sup></span> an issue <span class=\"sl\">/</span> and put someone <span class=\"g\">in their place<sup>27</sup></span>.",
+     "ja": "口調や言葉づかいに敵意のあるメールや、さらには問題を上に上げて相手に立場を思い知らせるために、上の人をCCに入れたりすることです。",
+     "voc": [
+      [
+       "hostile",
+       "敵意のある",
+       "ˈhɑːstəl"
+      ],
+      [
+       "personnel",
+       "人員・職員",
+       "ˌpɜːrsəˈnɛl"
+      ],
+      [
+       "elevate",
+       "（問題を上に）上げる",
+       "ˈɛlɪveɪt"
+      ]
+     ],
+     "notes": [
+      {
+       "no": 25,
+       "title": "cc O in on A（OをAのCCに入れる）",
+       "expl": "cc'ing senior personnel in on the message で「上の人をメッセージのCCに入れること」。cc は動詞としても使う。",
+       "pattern": "cc O in on A",
+       "example": "Can you cc me in on the email?"
+      },
+      {
+       "no": 26,
+       "title": "in order to do（〜するために）",
+       "expl": "to do より目的をはっきり示す言い方。",
+       "pattern": "in order to do",
+       "example": "We moved in order to be closer to work."
+      },
+      {
+       "no": 27,
+       "title": "put someone in their place",
+       "expl": "「相手に身のほどを思い知らせる」。番組の語彙。",
+       "pattern": "put O in O's place",
+       "example": "She put him in his place."
+      }
+     ],
+     "len": 156
+    },
+    {
+     "body": "Then the flight response is when people try to protect themselves by withdrawing or avoiding.",
+     "gram": "Then the flight response is <span class=\"b3\">［</span>when people try to protect themselves <span class=\"sl\">/</span> <span class=\"g\">by withdrawing or avoiding<sup>20</sup></span><span class=\"b3\">］</span>.",
+     "ja": "一方、逃走反応は、身を引いたり避けたりして自分を守ろうとすることです。",
+     "voc": [],
+     "notes": [],
+     "len": 93
+    },
+    {
+     "body": "They won&#x27;t reply, or if they do reply, maybe they don&#x27;t answer all of the points in the email.",
+     "gram": "They <span class=\"g\">won&#x27;t reply<sup>28</sup></span>, <span class=\"sl\">/</span> or <span class=\"b2\">（</span>if they <span class=\"g\">do reply<sup>29</sup></span><span class=\"b2\">）</span>, <span class=\"sl\">/</span> maybe they don&#x27;t answer all of the points in the email.",
+     "ja": "返信しないか、返信したとしても、メールのすべての点には答えないかもしれません。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 28,
+       "title": "won't（〜しようとしない）",
+       "expl": "They won't reply は「返信しようとしない」。will not の短縮形で、拒否の意味を表すこともある。",
+       "pattern": "S won't do",
+       "example": "The door won't open."
+      },
+      {
+       "no": 29,
+       "title": "強調の do",
+       "expl": "if they do reply で「返信したとしても」。do が reply を強めている。",
+       "pattern": "if S do 動詞の原形",
+       "example": "If you do come, let me know."
+      }
+     ],
+     "len": 94
+    },
+    {
+     "body": "They&#x27;re just trying to get it off their plate.",
+     "gram": "They&#x27;re just trying to <span class=\"g\">get it off their plate<sup>30</sup></span>.",
+     "ja": "ただ自分の手から離そうとしているんです。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 30,
+       "title": "get A off one's plate",
+       "expl": "plate（皿）にのった仕事を下ろす、つまり「仕事を自分の手から離す・片付ける」。番組の語彙。",
+       "pattern": "get A off one's plate",
+       "example": "I want to get this report off my plate today."
+      }
+     ],
+     "len": 46
+    }
+   ]
+  },
+  {
+   "t": 186,
+   "sents": [
+    {
+     "body": "The fight response can make us belittle someone – make them feel <span class=\"w\" data-m=\"劣った\">inferior</span> or unimportant.",
+     "gram": "The fight response can <span class=\"g\">make us belittle someone<sup>31</sup></span> <span class=\"sl\">/</span> – make them feel inferior or unimportant.",
+     "ja": "闘争反応のせいで、人を見下す、つまり相手に自分は劣っている、大事ではないと感じさせることがある。",
+     "voc": [
+      [
+       "inferior",
+       "劣った",
+       "ɪnˈfɪriər"
+      ]
+     ],
+     "notes": [
+      {
+       "no": 31,
+       "title": "make O do（Oに〜させる）",
+       "expl": "make us belittle someone で「私たちに人を見下させる」。",
+       "pattern": "make O do",
+       "example": "Stress can make us forget things."
+      }
+     ],
+     "len": 89
+    },
+    {
+     "body": "For example, a boss sends a group email in which they give someone else the credit for the work you did.",
+     "gram": "For example, <span class=\"sl\">/</span> a boss sends <span class=\"ante\" data-a=\"a8\">a group email</span> <span class=\"b1 rel\" data-a=\"a8\"><span class=\"b1\">〈</span></span><span class=\"g\">in which<sup>32</sup></span> they <span class=\"g\">give someone else the credit for<sup>33</sup></span> <span class=\"ante\" data-a=\"a9\">the work</span> <span class=\"b1 rel\" data-a=\"a9\"><span class=\"b1\">〈</span></span>you did<span class=\"b1\">〉</span><span class=\"b1\">〉</span>.",
+     "ja": "たとえば上司がグループメールで、あなたがした仕事の手柄を別の人のものにしてしまう。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 32,
+       "title": "前置詞 ＋ which",
+       "expl": "a group email in which they give ... で「その中で〜するグループメール」。in which が email を説明している。",
+       "pattern": "名詞 in which S V",
+       "example": "the room in which we met"
+      },
+      {
+       "no": 33,
+       "title": "give A the credit for B",
+       "expl": "「BをAの手柄にする」。give someone else the credit for the work you did で「あなたの仕事を他人の手柄にする」。",
+       "pattern": "give A (the) credit for B",
+       "example": "She gave her team credit for the success."
+      }
+     ],
+     "len": 104
+    },
+    {
+     "body": "The boss wants to put you in your place – an idiom meaning to show someone that they are less important than they think they are.",
+     "gram": "The boss wants to put you in your place <span class=\"sl\">/</span> – an idiom meaning to show someone <span class=\"b3\">［</span>that they are <span class=\"g\">less important than they think they are<sup>34</sup></span><span class=\"b3\">］</span>.",
+     "ja": "上司はあなたに「put you in your place」したいのだ。これは、相手に本人が思っているほど重要ではないと分からせる、という意味の慣用句。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 34,
+       "title": "less 形容詞 than S think",
+       "expl": "less important than they think they are で「本人が思っているほど重要ではない」。",
+       "pattern": "less 形容詞 than S think",
+       "example": "It's less expensive than you think."
+      }
+     ],
+     "len": 129
+    },
+    {
+     "body": "The flight response, meanwhile, can be seen when co-workers ignore your message or give a quick, unhelpful reply.",
+     "gram": "The flight response, <span class=\"sl\">/</span> <span class=\"g\">meanwhile<sup>35</sup></span>, <span class=\"sl\">/</span> <span class=\"g\">can be seen<sup>36</sup></span> <span class=\"b2\">（</span>when co-workers ignore your message <span class=\"sl\">/</span> or give a quick, unhelpful reply<span class=\"b2\">）</span>.",
+     "ja": "一方、逃走反応は、同僚があなたのメッセージを無視したり、すぐに役に立たない返事をしたりするときに見られる。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 35,
+       "title": "meanwhile（一方で）",
+       "expl": "前の内容と対比させるときに使う。文の途中にカンマで挟むこともできる。",
+       "pattern": "S, meanwhile, V",
+       "example": "Tokyo, meanwhile, was sunny."
+      },
+      {
+       "no": 36,
+       "title": "助動詞 ＋ 受け身",
+       "expl": "can be seen で「見られる」。",
+       "pattern": "can be seen",
+       "example": "The mountain can be seen from the hotel."
+      }
+     ],
+     "len": 113
+    },
+    {
+     "body": "Such colleagues want to get work off their plate – another idiom, meaning to remove tasks from your own <span class=\"w\" data-m=\"仕事量\">workload</span> and give them to someone else to deal with.",
+     "gram": "<span class=\"g\">Such colleagues<sup>37</sup></span> want to get work off their plate <span class=\"sl\">/</span> – another idiom, <span class=\"sl\">/</span> meaning to remove tasks from your own workload <span class=\"sl\">/</span> and give them to someone else <span class=\"g\">to deal with<sup>38</sup></span>.",
+     "ja": "そういう同僚は仕事を「get off their plate」したいのだ。これも慣用句で、自分の仕事量からタスクを外して、ほかの人に対応させるという意味。",
+     "voc": [
+      [
+       "workload",
+       "仕事量",
+       "ˈwɜːrkloʊd"
+      ]
+     ],
+     "notes": [
+      {
+       "no": 37,
+       "title": "such ＋ 複数名詞（そのような〜）",
+       "expl": "Such colleagues で「そのような同僚」。前に出てきた人たちをまとめて指す。",
+       "pattern": "such 名詞",
+       "example": "Such guests are rare."
+      },
+      {
+       "no": 38,
+       "title": "名詞 ＋ to do（〜すべき）",
+       "expl": "give them to someone else to deal with で「ほかの人に対応させるために渡す」。deal with の目的語が them。",
+       "pattern": "give O to A to deal with",
+       "example": "I gave the complaint to my boss to deal with."
+      }
+     ],
+     "len": 156
+    }
+   ]
+  },
+  {
+   "t": 228,
+   "sents": [
+    {
+     "body": "Unfortunately, when stressed and working to a deadline it&#x27;s hard to make sure all your emails are polite.",
+     "gram": "Unfortunately, <span class=\"sl\">/</span> <span class=\"b2\">（</span><span class=\"g\">when stressed and working to a deadline<sup>23</sup></span><span class=\"b2\">）</span> <span class=\"sl\">/</span> <span class=\"g\">it&#x27;s hard to make sure<sup>39</sup></span> <span class=\"b3\">［</span>all your emails are polite<span class=\"b3\">］</span>.",
+     "ja": "残念ながら、ストレスを感じて締め切りに追われているときは、すべてのメールを丁寧にするのは難しい。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 39,
+       "title": "形式主語 It ... to do",
+       "expl": "it's hard to make sure ... で「〜を確実にするのは難しい」。",
+       "pattern": "It's 形容詞 to do",
+       "example": "It's hard to say no."
+      }
+     ],
+     "len": 105
+    },
+    {
+     "body": "That&#x27;s what Emma Russell said when she spoke to BBC Radio 4&#x27;s All in the Mind.",
+     "gram": "That&#x27;s <span class=\"b3\">［</span>what Emma Russell said<span class=\"b3\">］</span> <span class=\"sl\">/</span> <span class=\"b2\">（</span>when she spoke to BBC Radio 4&#x27;s All in the Mind<span class=\"b2\">）</span>.",
+     "ja": "エマ・ラッセルは、BBCラジオ4の「オール・イン・ザ・マインド」でそう話していた。",
+     "voc": [],
+     "notes": [],
+     "len": 78
+    },
+    {
+     "body": "Because we&#x27;re operating in these environments where we are all quite <span class=\"w\" data-m=\"疲れ果てた・くたくたの\">frazzled</span>, we are more at risk of engaging in incivility.",
+     "gram": "<span class=\"b2\">（</span>Because we&#x27;re operating in <span class=\"ante\" data-a=\"a10\">these environments</span> <span class=\"b1 rel\" data-a=\"a10\"><span class=\"b1\">〈</span></span><span class=\"g\">where<sup>40</sup></span> we are all quite frazzled<span class=\"b1\">〉</span><span class=\"b2\">）</span>, <span class=\"sl\">/</span> we are more <span class=\"g\">at risk of engaging in<sup>41</sup></span> incivility.",
+     "ja": "私たちはみんなかなり疲れ切った環境で働いているので、失礼なふるまいをしてしまう危険が高くなっているんです。",
+     "voc": [
+      [
+       "frazzled",
+       "疲れ果てた・くたくたの",
+       "ˈfræzəld"
+      ]
+     ],
+     "notes": [
+      {
+       "no": 40,
+       "title": "関係副詞 where",
+       "expl": "these environments where we are all quite frazzled で「私たちがみんなかなり疲れている環境」。",
+       "pattern": "名詞 where S V",
+       "example": "a place where I can relax"
+      },
+      {
+       "no": 41,
+       "title": "be at risk of -ing（〜する危険がある）",
+       "expl": "more at risk of engaging in incivility で「失礼なふるまいをする危険が高い」。engage in A は「Aに関わる・Aをする」。",
+       "pattern": "be at risk of -ing",
+       "example": "Old buildings are at risk of collapsing."
+      }
+     ],
+     "len": 125
+    },
+    {
+     "body": "We&#x27;re more likely to be uncivil when we&#x27;re frazzled – an informal adjective describing feeling tired or anxious because you&#x27;re doing too many things at the same time.",
+     "gram": "We&#x27;re <span class=\"g\">more likely to be<sup>42</sup></span> uncivil <span class=\"b2\">（</span>when we&#x27;re frazzled<span class=\"b2\">）</span> <span class=\"sl\">/</span> – an informal adjective <span class=\"g\">describing<sup>14</sup></span> feeling tired or anxious <span class=\"sl\">/</span> <span class=\"b2\">（</span>because you&#x27;re doing too many things at the same time<span class=\"b2\">）</span>.",
+     "ja": "私たちは「frazzled」なときほど失礼になりやすい。これは、一度にたくさんのことをやりすぎて、疲れたり不安になったりしている状態を表すくだけた形容詞。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 42,
+       "title": "be more likely to do",
+       "expl": "「より〜しやすい」。",
+       "pattern": "S is more likely to do",
+       "example": "People are more likely to complain when tired."
+      }
+     ],
+     "len": 166
+    },
+    {
+     "body": "Luckily, there are ways to help.",
+     "gram": "Luckily, there are ways to help.",
+     "ja": "幸い、対処法はある。",
+     "voc": [],
+     "notes": [],
+     "len": 32
+    },
+    {
+     "body": "If you feel angry when writing an email, pause before you hit send.",
+     "gram": "<span class=\"b2\">（</span>If you feel angry <span class=\"g\">when writing<sup>43</sup></span> an email<span class=\"b2\">）</span>, <span class=\"sl\">/</span> pause <span class=\"b2\">（</span>before you <span class=\"g\">hit send<sup>44</sup></span><span class=\"b2\">）</span>.",
+     "ja": "メールを書いていて腹が立ったら、送信ボタンを押す前にひと呼吸置こう。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 43,
+       "title": "when -ing（〜しているとき）",
+       "expl": "when writing an email で「メールを書いているとき」。",
+       "pattern": "when -ing",
+       "example": "Be careful when driving."
+      },
+      {
+       "no": 44,
+       "title": "hit send（送信ボタンを押す）",
+       "expl": "hit は「たたく」から「（ボタンを）押す」。send はボタンの名前。",
+       "pattern": "hit send / hit enter",
+       "example": "Check it twice before you hit send."
+      }
+     ],
+     "len": 67
+    },
+    {
+     "body": "One day it might save your friendship or even your job!",
+     "gram": "One day it might save your friendship or even your job!",
+     "ja": "いつか、それが友情や仕事さえも救ってくれるかもしれない！",
+     "voc": [],
+     "notes": [],
+     "len": 55
+    },
+    {
+     "body": "OK.",
+     "gram": "OK.",
+     "ja": "さて。",
+     "voc": [],
+     "notes": [],
+     "len": 3
+    }
+   ]
+  },
+  {
+   "t": 274,
+   "sents": [
+    {
+     "body": "Becca, I&#x27;m going to politely ask you to please reveal the answer to your question.",
+     "gram": "Becca, I&#x27;m going to politely ask you to please reveal the answer to your question.",
+     "ja": "ベッカ、丁寧にお願いするけど、クイズの答えを教えてくれる？",
+     "voc": [],
+     "notes": [],
+     "len": 82
+    },
+    {
+     "body": "Of course, Phil.",
+     "gram": "Of course, Phil.",
+     "ja": "もちろんよ、フィル。",
+     "voc": [],
+     "notes": [],
+     "len": 16
+    },
+    {
+     "body": "I asked you who sent the email requiring workers to justify their employment or resign.",
+     "gram": "I asked you <span class=\"b3\">［</span>who sent the email <span class=\"g\">requiring workers to justify<sup>19</sup></span> their employment or resign<span class=\"b3\">］</span>.",
+     "ja": "職員に自分の雇用の正当性を示すか辞職するよう求めるメールを送ったのは誰か、と聞いたよね。",
+     "voc": [],
+     "notes": [],
+     "len": 87
+    },
+    {
+     "body": "I said that I thought it might have been JD Vance.",
+     "gram": "I said <span class=\"b3\">［</span>that I thought <span class=\"b3\">［</span>it <span class=\"g\">might have been<sup>45</sup></span> JD Vance<span class=\"b3\">］</span><span class=\"b3\">］</span>.",
+     "ja": "僕はJD・ヴァンスかもしれないと答えた。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 45,
+       "title": "might have been（〜だったかもしれない）",
+       "expl": "過去についての控えめな推量。",
+       "pattern": "it might have been A",
+       "example": "It might have been my mistake."
+      }
+     ],
+     "len": 50
+    },
+    {
+     "body": "Well, we&#x27;re not going to fire you, Phil, but you are wrong.",
+     "gram": "Well, we&#x27;re not going to fire you, Phil, but you are wrong.",
+     "ja": "クビにはしないけど、フィル、はずれ。",
+     "voc": [],
+     "notes": [],
+     "len": 59
+    },
+    {
+     "body": "The correct answer was Elon Musk.",
+     "gram": "The correct answer was Elon Musk.",
+     "ja": "正解はイーロン・マスクでした。",
+     "voc": [],
+     "notes": [],
+     "len": 33
+    }
+   ]
+  },
+  {
+   "t": 303,
+   "sents": [
+    {
+     "body": "OK.",
+     "gram": "OK.",
+     "ja": "オッケー。",
+     "voc": [],
+     "notes": [],
+     "len": 3
+    },
+    {
+     "body": "Let&#x27;s recap the vocabulary we&#x27;ve learnt, starting with the idiom &#x27;put someone on the defensive&#x27;, meaning to make someone feel threatened or unsure.",
+     "gram": "Let&#x27;s recap <span class=\"ante\" data-a=\"a11\">the vocabulary</span> <span class=\"b1 rel\" data-a=\"a11\"><span class=\"b1\">〈</span></span>we&#x27;ve learnt<span class=\"b1\">〉</span>, <span class=\"sl\">/</span> <span class=\"g\">starting with<sup>46</sup></span> the idiom &#x27;put someone on the defensive&#x27;, <span class=\"sl\">/</span> meaning to make someone feel threatened or unsure.",
+     "ja": "では、学んだ語彙をおさらいしましょう。まずは慣用句の「put someone on the defensive」、相手に脅かされている、不安だと感じさせるという意味。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 46,
+       "title": "starting with A",
+       "expl": "「Aから始めて」。",
+       "pattern": "..., starting with A",
+       "example": "Let's start with you."
+      }
+     ],
+     "len": 147
+    },
+    {
+     "body": "The adjective &#x27;uncivil&#x27; means impolite, and we have a similar noun that&#x27;s &#x27;incivility&#x27;.",
+     "gram": "The adjective &#x27;uncivil&#x27; means impolite, and we have a similar noun that&#x27;s &#x27;incivility&#x27;.",
+     "ja": "形容詞の「uncivil」は失礼なという意味で、似た名詞に「incivility」がある。",
+     "voc": [],
+     "notes": [],
+     "len": 87
+    },
+    {
+     "body": "&#x27;To belittle someone&#x27; means to make them feel inferior or unimportant.",
+     "gram": "&#x27;To belittle someone&#x27; means to make them feel inferior or unimportant.",
+     "ja": "「belittle someone」は、相手に自分は劣っている、大事ではないと感じさせること。",
+     "voc": [],
+     "notes": [],
+     "len": 70
+    },
+    {
+     "body": "If you put someone in their place, you show them that they&#x27;re not as important as they think they are.",
+     "gram": "<span class=\"b2\">（</span>If you put someone in their place<span class=\"b2\">）</span>, <span class=\"sl\">/</span> you show them <span class=\"b3\">［</span>that they&#x27;re <span class=\"g\">not as important as<sup>47</sup></span> they think they are<span class=\"b3\">］</span>.",
+     "ja": "「put someone in their place」するとは、相手に本人が思っているほど重要ではないと分からせること。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 47,
+       "title": "not as 形容詞 as（〜ほど…ではない）",
+       "expl": "not as important as they think they are で「本人が思っているほど重要ではない」。",
+       "pattern": "not as 形容詞 as S V",
+       "example": "It's not as hard as it looks."
+      }
+     ],
+     "len": 102
+    },
+    {
+     "body": "&#x27;To get something off your plate&#x27; means to give someone else a task or problem instead of dealing with it yourself.",
+     "gram": "&#x27;To get something off your plate&#x27; <span class=\"sl\">/</span> means to give someone else a task or problem <span class=\"sl\">/</span> <span class=\"g\">instead of dealing with it<sup>48</sup></span> yourself.",
+     "ja": "「get something off your plate」は、自分で対応する代わりに、タスクや問題をほかの人に回すこと。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 48,
+       "title": "instead of -ing（〜する代わりに）",
+       "expl": "instead of dealing with it yourself で「自分で対応する代わりに」。",
+       "pattern": "instead of -ing",
+       "example": "Instead of calling, send a message."
+      }
+     ],
+     "len": 115
+    },
+    {
+     "body": "And finally, if you&#x27;re frazzled, you feel tired or anxious because you&#x27;re doing too much.",
+     "gram": "And finally, if you&#x27;re frazzled, you feel tired or anxious because you&#x27;re doing too much.",
+     "ja": "最後に、「frazzled」とは、やることが多すぎて疲れていたり不安になっていたりすること。",
+     "voc": [],
+     "notes": [],
+     "len": 89
+    },
+    {
+     "body": "Once again, our six minutes are up.",
+     "gram": "Once again, <span class=\"sl\">/</span> <span class=\"g\">our six minutes are up<sup>49</sup></span>.",
+     "ja": "今回も6分が経ちました。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 49,
+       "title": "S is up（時間が終わる）",
+       "expl": "our six minutes are up で「6分が終わった」。",
+       "pattern": "time is up",
+       "example": "Time's up!"
+      }
+     ],
+     "len": 35
+    },
+    {
+     "body": "If you want to know more about communication at work, check out our series Office English.",
+     "gram": "If you want to know more about communication at work, check out our series Office English.",
+     "ja": "職場でのコミュニケーションについてもっと知りたい人は、私たちのシリーズ「オフィス・イングリッシュ」を見てみてください。",
+     "voc": [],
+     "notes": [],
+     "len": 90
+    },
+    {
+     "body": "It&#x27;s on our website, along with a quiz and a worksheet for this episode, and that&#x27;s bbclearningenglish.com.",
+     "gram": "It&#x27;s on our website, <span class=\"sl\">/</span> <span class=\"g\">along with<sup>50</sup></span> a quiz and a worksheet for this episode, <span class=\"sl\">/</span> and that&#x27;s bbclearningenglish.com.",
+     "ja": "このエピソードのクイズやワークシートと一緒に、私たちのサイト bbclearningenglish.com にあります。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 50,
+       "title": "along with A（Aと一緒に）",
+       "expl": "along with a quiz and a worksheet で「クイズやワークシートと一緒に」。",
+       "pattern": "along with A",
+       "example": "Breakfast comes along with the room."
+      }
+     ],
+     "len": 107
+    },
+    {
+     "body": "But now it&#x27;s goodbye.",
+     "gram": "But now it&#x27;s goodbye.",
+     "ja": "それではさようなら。",
+     "voc": [],
+     "notes": [],
+     "len": 21
+    },
+    {
+     "body": "Bye!",
+     "gram": "Bye!",
+     "ja": "バイバイ！",
+     "voc": [],
+     "notes": [],
+     "len": 4
+    }
+   ]
+  }
+ ]
+}

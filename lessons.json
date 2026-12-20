@@ -1,5 +1,5 @@
 {
- "current": "is-it-ok-to-disagree",
+ "current": "is-this-the-end-of-british-drinking-culture",
  "lessons": [
   {
    "slug": "is-it-normal-to-talk-to-yourself",
@@ -110,6 +110,36 @@
    "added": "2026-12-20",
    "words": 12,
    "sents": 68
+  },
+  {
+   "slug": "rude-emails",
+   "title": "Rude emails",
+   "source": "BBC 6 Minute English",
+   "minutes": 6,
+   "id": "vxoPApiNZBU",
+   "added": "2026-12-20",
+   "words": 12,
+   "sents": 61
+  },
+  {
+   "slug": "how-advertisers-make-us-spend-money",
+   "title": "How advertisers make us spend money",
+   "source": "BBC 6 Minute English",
+   "minutes": 6,
+   "id": "vOuhs1mA0xo",
+   "added": "2026-12-20",
+   "words": 14,
+   "sents": 81
+  },
+  {
+   "slug": "is-this-the-end-of-british-drinking-culture",
+   "title": "Is this the end of British drinking culture?",
+   "source": "BBC 6 Minute English",
+   "minutes": 6,
+   "id": "9ZdPuQtQyUU",
+   "added": "2026-12-20",
+   "words": 9,
+   "sents": 87
   }
  ]
 }

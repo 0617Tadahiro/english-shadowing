@@ -1,0 +1,1389 @@
+{
+ "id": "9ZdPuQtQyUU",
+ "title": "Is this the end of British drinking culture?",
+ "source": "BBC 6 Minute English",
+ "duration": 372,
+ "ted": "https://bbc.in/4zokMh4",
+ "linkLabel": "BBCのページ",
+ "slug": "is-this-the-end-of-british-drinking-culture",
+ "added": "2026-12-20",
+ "minutes": 6,
+ "paras": [
+  {
+   "t": 0,
+   "sents": [
+    {
+     "body": "Hi Neil.",
+     "gram": "Hi Neil.",
+     "ja": "こんにちは、ニール。",
+     "voc": [],
+     "notes": [],
+     "len": 8
+    },
+    {
+     "body": "Hi Georgie.",
+     "gram": "Hi Georgie.",
+     "ja": "やあ、ジョージー。",
+     "voc": [],
+     "notes": [],
+     "len": 11
+    },
+    {
+     "body": "Do you want to hear something quite unusual for me?",
+     "gram": "Do you want to hear <span class=\"g\">something quite unusual<sup>1</sup></span> for me?",
+     "ja": "僕にしてはかなり珍しい話、聞きたい？",
+     "voc": [],
+     "notes": [
+      {
+       "no": 1,
+       "title": "something ＋ 形容詞",
+       "expl": "something quite unusual で「かなり珍しいこと」。something を修飾する形容詞は後ろに置く。",
+       "pattern": "something 形容詞",
+       "example": "something special"
+      }
+     ],
+     "len": 51
+    },
+    {
+     "body": "Err, yes!",
+     "gram": "Err, yes!",
+     "ja": "え、うん！",
+     "voc": [],
+     "notes": [],
+     "len": 9
+    },
+    {
+     "body": "I haven&#x27;t had an alcoholic drink this year.",
+     "gram": "I <span class=\"g\">haven&#x27;t had<sup>2</sup></span> an alcoholic drink this year.",
+     "ja": "今年は一度もお酒を飲んでないんだ。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 2,
+       "title": "現在完了の否定（今まで一度も）",
+       "expl": "I haven't had an alcoholic drink this year で「今年はまだ一度もお酒を飲んでいない」。this year はまだ続いているので現在完了。",
+       "pattern": "S haven't 過去分詞 this year",
+       "example": "I haven't been abroad this year."
+      }
+     ],
+     "len": 43
+    },
+    {
+     "body": "Wow!",
+     "gram": "Wow!",
+     "ja": "すごい！",
+     "voc": [],
+     "notes": [],
+     "len": 4
+    },
+    {
+     "body": "That is really impressive.",
+     "gram": "That is really impressive.",
+     "ja": "本当にすごいね。",
+     "voc": [],
+     "notes": [],
+     "len": 26
+    },
+    {
+     "body": "How do you feel?",
+     "gram": "How do you feel?",
+     "ja": "どんな気分？",
+     "voc": [],
+     "notes": [],
+     "len": 16
+    },
+    {
+     "body": "Like a new person?",
+     "gram": "Like a new person?",
+     "ja": "生まれ変わった感じ？",
+     "voc": [],
+     "notes": [],
+     "len": 18
+    },
+    {
+     "body": "I do feel very good, I have to say.",
+     "gram": "I <span class=\"g\">do feel<sup>3</sup></span> very good, <span class=\"sl\">/</span> <span class=\"g\">I have to say<sup>4</sup></span>.",
+     "ja": "正直、本当に気分がいいよ。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 3,
+       "title": "強調の do / did",
+       "expl": "I do feel very good で「本当に気分がいい」、I did have a few drinks で「（実際に）何杯か飲んだ」。",
+       "pattern": "S do / did 動詞の原形",
+       "example": "I did call you!"
+      },
+      {
+       "no": 4,
+       "title": "I have to say（正直言って）",
+       "expl": "意見を言うときの前置き・後置き。",
+       "pattern": "..., I have to say.",
+       "example": "It's great, I have to say."
+      }
+     ],
+     "len": 35
+    },
+    {
+     "body": "I can&#x27;t say the same – I did have a few alcoholic drinks at the weekend with my friends.",
+     "gram": "<span class=\"g\">I can&#x27;t say the same<sup>5</sup></span> <span class=\"sl\">/</span> – I <span class=\"g\">did have<sup>3</sup></span> a few alcoholic drinks <span class=\"g\">at the weekend<sup>6</sup></span> with my friends.",
+     "ja": "私は同じことは言えないな。週末に友達と何杯か飲んだから。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 5,
+       "title": "I can't say the same（私は同じことは言えない）",
+       "expl": "相手の話を受けて「自分はそうじゃない」と返す言い方。",
+       "pattern": "I can't say the same.",
+       "example": "\"I slept well.\" \"I can't say the same.\""
+      },
+      {
+       "no": 6,
+       "title": "at the weekend（週末に）",
+       "expl": "イギリス英語の言い方。アメリカ英語では on the weekend。",
+       "pattern": "at the weekend",
+       "example": "What did you do at the weekend?"
+      }
+     ],
+     "len": 88
+    },
+    {
+     "body": "But in many parts of the world, people don&#x27;t drink alcohol at all.",
+     "gram": "But in many parts of the world, <span class=\"sl\">/</span> people don&#x27;t drink alcohol <span class=\"g\">at all<sup>7</sup></span>.",
+     "ja": "でも世界の多くの地域では、お酒をまったく飲まない人も多い。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 7,
+       "title": "not ... at all（まったく〜ない）",
+       "expl": "否定を強める。",
+       "pattern": "not ... at all",
+       "example": "I don't mind at all."
+      }
+     ],
+     "len": 66
+    },
+    {
+     "body": "In the UK it&#x27;s very common – that is until recently.",
+     "gram": "In the UK it&#x27;s very common <span class=\"sl\">/</span> – <span class=\"g\">that is until recently<sup>8</sup></span>.",
+     "ja": "イギリスではお酒はとても一般的だった。少なくとも最近までは。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 8,
+       "title": "that is（つまり・少なくとも）",
+       "expl": "that is until recently で「（ただし）最近まではね」。前の内容に条件を付け足している。",
+       "pattern": "..., that is (until) ...",
+       "example": "It's quiet here – that is, until the weekend."
+      }
+     ],
+     "len": 52
+    },
+    {
+     "body": "Today on 6 Minute English, we&#x27;re going to find out why many people are choosing to give up or <span class=\"w\" data-m=\"〜を減らす\">cut down on</span> alcohol, and we&#x27;ll be asking, Is this the end of British drinking culture?",
+     "gram": "Today on 6 Minute English, <span class=\"sl\">/</span> we&#x27;re going to find out <span class=\"b3\">［</span>why many people are <span class=\"g\">choosing to give up or cut down on<sup>9</sup></span> alcohol<span class=\"b3\">］</span>, <span class=\"sl\">/</span> and we&#x27;ll be asking, <span class=\"sl\">/</span> Is this the end of British drinking culture?",
+     "ja": "今日の6ミニット・イングリッシュでは、なぜ多くの人がお酒をやめたり減らしたりしているのかを探り、「イギリスの飲酒文化は終わりを迎えているのか？」を考えます。",
+     "voc": [
+      [
+       "cut down on",
+       "〜を減らす",
+       "ˌkʌt ˈdaʊn ɑːn"
+      ]
+     ],
+     "notes": [
+      {
+       "no": 9,
+       "title": "be choosing to do",
+       "expl": "are choosing to give up or cut down on alcohol で「お酒をやめたり減らしたりすることを選んでいる」。進行形で今起きている流れを表す。",
+       "pattern": "be choosing to do",
+       "example": "More people are choosing to work from home."
+      }
+     ],
+     "len": 180
+    },
+    {
+     "body": "OK.",
+     "gram": "OK.",
+     "ja": "オッケー。",
+     "voc": [],
+     "notes": [],
+     "len": 3
+    },
+    {
+     "body": "Neil, let&#x27;s start with a quiz question.",
+     "gram": "Neil, let&#x27;s start with a quiz question.",
+     "ja": "ニール、まずはクイズから始めましょう。",
+     "voc": [],
+     "notes": [],
+     "len": 39
+    }
+   ]
+  },
+  {
+   "t": 46,
+   "sents": [
+    {
+     "body": "Many people in the UK and other countries choose to give up alcohol in the new year for the whole of the month of January, but what is the challenge called?",
+     "gram": "Many people in the UK and other countries choose to give up alcohol in the new year <span class=\"sl\">/</span> for <span class=\"g\">the whole of the month of January<sup>10</sup></span>, <span class=\"sl\">/</span> but <span class=\"g\">what is the challenge called<sup>11</sup></span>?",
+     "ja": "イギリスやほかの国の多くの人が、新年に1月いっぱいお酒をやめることにしているけど、このチャレンジは何と呼ばれているでしょう？",
+     "voc": [],
+     "notes": [
+      {
+       "no": 10,
+       "title": "the whole of A（Aの全体）",
+       "expl": "the whole of the month of January で「1月まるごと」。",
+       "pattern": "the whole of A",
+       "example": "the whole of Japan"
+      },
+      {
+       "no": 11,
+       "title": "What is A called?（Aは何と呼ばれる？）",
+       "expl": "名前をたずねる受け身の疑問文。what is the challenge called で「そのチャレンジは何と呼ばれているか」。",
+       "pattern": "What is A called?",
+       "example": "What is this dish called?"
+      }
+     ],
+     "len": 156
+    },
+    {
+     "body": "Is it: a) No-drink New Year b) Alcohol-free January, or c) Dry January?",
+     "gram": "Is it: a) No-drink New Year b) Alcohol-free January, or c) Dry January?",
+     "ja": "a) ノードリンク・ニューイヤー、b) アルコールフリー・ジャニュアリー、c) ドライ・ジャニュアリーのどれ？",
+     "voc": [],
+     "notes": [],
+     "len": 71
+    },
+    {
+     "body": "Well, I know the answer to this, but I&#x27;m not going to give it away.",
+     "gram": "Well, <span class=\"sl\">/</span> I know the answer to this, <span class=\"sl\">/</span> but I&#x27;m not going to <span class=\"g\">give it away<sup>12</sup></span>.",
+     "ja": "答えは知ってるけど、言わないでおくよ。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 12,
+       "title": "give A away（Aをばらす・漏らす）",
+       "expl": "give it away で「答えを言ってしまう」。",
+       "pattern": "give it away",
+       "example": "Don't give away the ending!"
+      }
+     ],
+     "len": 67
+    },
+    {
+     "body": "OK.",
+     "gram": "OK.",
+     "ja": "オッケー。",
+     "voc": [],
+     "notes": [],
+     "len": 3
+    },
+    {
+     "body": "Well, then our listeners can find out the answer at the end of the programme.",
+     "gram": "Well, then our listeners can find out the answer at the end of the programme.",
+     "ja": "じゃあ、リスナーのみなさんは番組の最後に答えを知ることができますね。",
+     "voc": [],
+     "notes": [],
+     "len": 77
+    }
+   ]
+  },
+  {
+   "t": 72,
+   "sents": [
+    {
+     "body": "Yes, they can.",
+     "gram": "Yes, they can.",
+     "ja": "うん、そうだね。",
+     "voc": [],
+     "notes": [],
+     "len": 14
+    },
+    {
+     "body": "So, Georgie, I hear all the time that younger people don&#x27;t drink as much alcohol today as they used to in the past.",
+     "gram": "So, Georgie, <span class=\"sl\">/</span> I hear all the time <span class=\"b3\">［</span>that younger people don&#x27;t drink <span class=\"g\">as much alcohol<sup>13</sup></span> today <span class=\"sl\">/</span> <span class=\"g\">as they used to<sup>14</sup></span> in the past<span class=\"b3\">］</span>.",
+     "ja": "ジョージー、最近の若い人は昔ほどお酒を飲まないってよく聞くんだけど。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 13,
+       "title": "not as much A as ...（〜ほどAを…ない）",
+       "expl": "don't drink as much alcohol today as they used to で「昔ほどお酒を飲まない」。",
+       "pattern": "not as much 名詞 as S V",
+       "example": "I don't sleep as much as I used to."
+      },
+      {
+       "no": 14,
+       "title": "as S used to（以前そうしていたように）",
+       "expl": "as they used to (drink) の drink が省略された形。",
+       "pattern": "as S used to",
+       "example": "It's not as cheap as it used to be."
+      }
+     ],
+     "len": 115
+    },
+    {
+     "body": "Is that true?",
+     "gram": "Is that true?",
+     "ja": "本当なの？",
+     "voc": [],
+     "notes": [],
+     "len": 13
+    },
+    {
+     "body": "Well, in the UK, surveys suggest that 16 to 24-year-olds are more likely to be non-drinkers than the older generations.",
+     "gram": "Well, in the UK, <span class=\"sl\">/</span> surveys suggest <span class=\"b3\">［</span>that <span class=\"g\">16 to 24-year-olds<sup>15</sup></span> are <span class=\"g\">more likely to be<sup>16</sup></span> non-drinkers <span class=\"sl\">/</span> than the older generations<span class=\"b3\">］</span>.",
+     "ja": "イギリスでは、調査によると16〜24歳は、上の世代よりお酒を飲まない人である可能性が高いそうよ。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 15,
+       "title": "〜-year-olds（〜歳の人たち）",
+       "expl": "16 to 24-year-olds で「16〜24歳の人たち」。名詞として使うときはハイフンでつなぎ、複数形の s を付ける。",
+       "pattern": "数字-year-olds",
+       "example": "20-year-olds"
+      },
+      {
+       "no": 16,
+       "title": "be more likely to do",
+       "expl": "「より〜する可能性が高い」。",
+       "pattern": "S is more likely to do",
+       "example": "Young people are more likely to travel alone."
+      }
+     ],
+     "len": 119
+    },
+    {
+     "body": "OK.",
+     "gram": "OK.",
+     "ja": "なるほど。",
+     "voc": [],
+     "notes": [],
+     "len": 3
+    },
+    {
+     "body": "So, why are more young people choosing to be <span class=\"w\" data-m=\"お酒を飲まない・しらふの\">sober</span>?",
+     "gram": "So, why are more young people choosing to be sober?",
+     "ja": "じゃあ、なぜお酒を飲まないことを選ぶ若者が増えているんだろう？",
+     "voc": [
+      [
+       "sober",
+       "お酒を飲まない・しらふの",
+       "ˈsoʊbər"
+      ]
+     ],
+     "notes": [],
+     "len": 51
+    },
+    {
+     "body": "That means not to drink alcohol.",
+     "gram": "That means <span class=\"g\">not to drink<sup>17</sup></span> alcohol.",
+     "ja": "「sober」はお酒を飲まないという意味ね。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 17,
+       "title": "not to do（〜しないこと）",
+       "expl": "not to drink alcohol で「お酒を飲まないこと」。to 不定詞の否定は not を to の前に置く。",
+       "pattern": "not to do",
+       "example": "I decided not to go."
+      }
+     ],
+     "len": 32
+    },
+    {
+     "body": "Well, the BBC World Service podcast What in the World have been investigating this.",
+     "gram": "Well, <span class=\"sl\">/</span> the BBC World Service podcast What in the World <span class=\"sl\">/</span> <span class=\"g\">have been investigating<sup>18</sup></span> this.",
+     "ja": "BBCワールドサービスのポッドキャスト「ホワット・イン・ザ・ワールド」がこのことを調べているの。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 18,
+       "title": "番組名などの集合名詞 ＋ 複数動詞",
+       "expl": "What in the World have been investigating は、番組を「そこで働く人たち」として捉えて複数扱いにしている。イギリス英語でよく見られる。",
+       "pattern": "the team / the podcast have ...",
+       "example": "The team are working hard."
+      }
+     ],
+     "len": 83
+    },
+    {
+     "body": "Presenter Hannah Gelbart met three young people who choose to be sober for some alcohol-free drinks to find out more.",
+     "gram": "Presenter Hannah Gelbart met <span class=\"ante\" data-a=\"a1\">three young people</span> <span class=\"b1 rel\" data-a=\"a1\"><span class=\"b1\">〈</span></span>who choose to be sober<span class=\"b1\">〉</span> <span class=\"sl\">/</span> <span class=\"g\">for some alcohol-free drinks<sup>19</sup></span> <span class=\"sl\">/</span> to find out more.",
+     "ja": "司会者のハンナ・ゲルバートは、お酒を飲まないことを選んだ若者3人とノンアルコールの飲み物を飲みながら、詳しく話を聞いた。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 19,
+       "title": "for ＋ 飲食物（〜を飲みに・食べに）",
+       "expl": "met ... for some alcohol-free drinks で「ノンアルコールの飲み物を飲みに会った」。",
+       "pattern": "meet for a drink / coffee",
+       "example": "Let's meet for coffee."
+      }
+     ],
+     "len": 117
+    }
+   ]
+  },
+  {
+   "t": 110,
+   "sents": [
+    {
+     "body": "Here&#x27;s Daniel&#x27;s story:",
+     "gram": "Here&#x27;s Daniel&#x27;s story:",
+     "ja": "ダニエルの話をどうぞ。",
+     "voc": [],
+     "notes": [],
+     "len": 22
+    },
+    {
+     "body": "Yeah.",
+     "gram": "Yeah.",
+     "ja": "ええ。",
+     "voc": [],
+     "notes": [],
+     "len": 5
+    },
+    {
+     "body": "So, today I don&#x27;t drink at all, but when I was in my early 20s, I think I felt maybe a bit of, like, <span class=\"w\" data-m=\"社会的な圧力・周りからの同調圧力\">societal pressure</span> – you know, work drinks or being at uni, where it was <span class=\"w\" data-m=\"当たり前のこと\">the norm</span> to just join in.",
+     "gram": "So, <span class=\"sl\">/</span> today I don&#x27;t drink at all, <span class=\"sl\">/</span> but <span class=\"b2\">（</span>when I was <span class=\"g\">in my early 20s<sup>20</sup></span><span class=\"b2\">）</span>, <span class=\"sl\">/</span> I think <span class=\"b3\">［</span>I felt maybe a bit of, like, societal pressure<span class=\"b3\">］</span> <span class=\"sl\">/</span> – you know, work drinks or <span class=\"g\">being at uni<sup>21</sup></span>, <span class=\"sl\">/</span> <span class=\"b1\">〈</span><span class=\"g\">where<sup>22</sup></span> <span class=\"g\">it was the norm to just join in<sup>23</sup></span><span class=\"b1\">〉</span>.",
+     "ja": "今はまったく飲まないけど、20代前半のころは、なんとなく周りからのプレッシャーみたいなものを感じていたと思います。仕事の飲み会とか大学とか、とりあえず参加するのが当たり前だったので。",
+     "voc": [
+      [
+       "societal pressure",
+       "社会的な圧力・周りからの同調圧力",
+       "səˈsaɪətəl ˈprɛʃər"
+      ],
+      [
+       "the norm",
+       "当たり前のこと",
+       "ðə ˈnɔːrm"
+      ]
+     ],
+     "notes": [
+      {
+       "no": 20,
+       "title": "in one's early 20s（20代前半）",
+       "expl": "early / mid / late で「前半・半ば・後半」。",
+       "pattern": "in my early / late 20s",
+       "example": "She's in her late 30s."
+      },
+      {
+       "no": 21,
+       "title": "being at uni（大学にいること）",
+       "expl": "uni は university のくだけた言い方。前の work drinks と並べて「仕事の飲み会や大学にいること」と例を挙げている。",
+       "pattern": "being at uni / school",
+       "example": "Being at uni was fun."
+      },
+      {
+       "no": 22,
+       "title": "関係副詞 where（状況・場面）",
+       "expl": "..., where it was the norm to just join in で「そこでは、とりあえず参加するのが当たり前だった」。場所だけでなく状況にも使う。",
+       "pattern": "..., where S V",
+       "example": "a culture where tipping is normal"
+      },
+      {
+       "no": 23,
+       "title": "形式主語 It ... to do",
+       "expl": "it was the norm to just join in で「とりあえず参加するのが当たり前だった」。",
+       "pattern": "It is the norm to do",
+       "example": "It's the norm to bow in Japan."
+      }
+     ],
+     "len": 198
+    },
+    {
+     "body": "I think you&#x27;d probably get a few weird glances if you&#x27;re like, Yeah, I&#x27;m not going to join in at all.",
+     "gram": "I think <span class=\"b3\">［</span>you&#x27;d probably get a few weird <span class=\"g\">glances<sup>24</sup></span> <span class=\"sl\">/</span> <span class=\"b2\">（</span>if <span class=\"g\">you&#x27;re like<sup>25</sup></span>, Yeah, I&#x27;m not going to join in at all<span class=\"b2\">）</span><span class=\"b3\">］</span>.",
+     "ja": "「いや、まったく参加しないよ」なんて言ったら、たぶん変な目で見られていたと思います。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 24,
+       "title": "get a few weird glances（変な目で見られる）",
+       "expl": "glance は「ちらっと見ること」。weird glances で「変な目つき」。",
+       "pattern": "get weird looks / glances",
+       "example": "I got a few weird looks."
+      },
+      {
+       "no": 25,
+       "title": "話し言葉の be like（〜って感じで言う）",
+       "expl": "if you're like, Yeah, I'm not going to ... で「『いや、参加しないよ』って言ったら」。be like で人の発言や態度を引用する。",
+       "pattern": "S is like, ...",
+       "example": "And I was like, 'No way!'"
+      }
+     ],
+     "len": 101
+    },
+    {
+     "body": "So, I did that and I think Covid lockdown just gave me a bit of confidence to say, OK, let me step away from this.",
+     "gram": "So, <span class=\"sl\">/</span> I did that <span class=\"sl\">/</span> and I think <span class=\"b3\">［</span>Covid lockdown just gave me a bit of confidence <span class=\"g\">to say<sup>26</sup></span>, <span class=\"sl\">/</span> OK, <span class=\"g\">let me step away from<sup>27</sup></span> this<span class=\"b3\">］</span>.",
+     "ja": "それで、コロナのロックダウンが「よし、ここから離れよう」と言えるちょっとした自信をくれたんだと思います。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 26,
+       "title": "confidence to do（〜する自信）",
+       "expl": "a bit of confidence to say ... で「〜と言えるちょっとした自信」。",
+       "pattern": "confidence to do",
+       "example": "I don't have the confidence to speak."
+      },
+      {
+       "no": 27,
+       "title": "let me do（〜させて・〜しよう）",
+       "expl": "let me step away from this で「ここから離れよう」。自分に言い聞かせるような言い方。step away from A は「Aから離れる」。",
+       "pattern": "Let me do",
+       "example": "Let me think about it."
+      }
+     ],
+     "len": 114
+    },
+    {
+     "body": "It&#x27;s not necessarily something I want to do moving forward.",
+     "gram": "It&#x27;s <span class=\"g\">not necessarily<sup>28</sup></span> <span class=\"ante\" data-a=\"a2\">something</span> <span class=\"b1 rel\" data-a=\"a2\"><span class=\"b1\">〈</span></span>I want to do<span class=\"b1\">〉</span> <span class=\"g\">moving forward<sup>29</sup></span>.",
+     "ja": "この先も続けたいことでは必ずしもないな、と。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 28,
+       "title": "not necessarily（必ずしも〜ではない）",
+       "expl": "部分否定で、言い方をやわらげる。",
+       "pattern": "It's not necessarily A",
+       "example": "Expensive isn't necessarily better."
+      },
+      {
+       "no": 29,
+       "title": "moving forward（今後は）",
+       "expl": "「これから先」。ビジネスでもよく使う。going forward と同じ。",
+       "pattern": "..., moving forward.",
+       "example": "Moving forward, we'll use the new system."
+      }
+     ],
+     "len": 59
+    },
+    {
+     "body": "So, how many years have you been sober for?",
+     "gram": "So, <span class=\"sl\">/</span> how many years <span class=\"g\">have you been sober for<sup>30</sup></span>?",
+     "ja": "では、お酒をやめて何年になるんですか？",
+     "voc": [],
+     "notes": [
+      {
+       "no": 30,
+       "title": "How long have you been ... for?",
+       "expl": "how many years have you been sober for? で「お酒をやめて何年になる？」。期間をたずねる現在完了。文末の for は省略してもよい。",
+       "pattern": "How long have you been A (for)?",
+       "example": "How long have you been here?"
+      }
+     ],
+     "len": 43
+    },
+    {
+     "body": "I would say it&#x27;s been six years now.",
+     "gram": "<span class=\"g\">I would say<sup>31</sup></span> <span class=\"b3\">［</span><span class=\"g\">it&#x27;s been six years<sup>32</sup></span> now<span class=\"b3\">］</span>.",
+     "ja": "もう6年になると思います。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 31,
+       "title": "I would say（〜だと思う）",
+       "expl": "断定を避けて「〜と言えると思う」とやわらかく答える言い方。",
+       "pattern": "I would say S V",
+       "example": "I'd say it takes an hour."
+      },
+      {
+       "no": 32,
+       "title": "It's been 期間（〜になる）",
+       "expl": "it's been six years now で「もう6年になる」。It has been の短縮。",
+       "pattern": "It's been 期間 (since ...)",
+       "example": "It's been ten years since we met."
+      }
+     ],
+     "len": 36
+    },
+    {
+     "body": "Six years?",
+     "gram": "Six years?",
+     "ja": "6年？",
+     "voc": [],
+     "notes": [],
+     "len": 10
+    }
+   ]
+  },
+  {
+   "t": 140,
+   "sents": [
+    {
+     "body": "So, Daniel says that when he was younger, he felt societal pressure to drink alcohol.",
+     "gram": "So, Daniel says that when he was younger, he felt societal pressure to drink alcohol.",
+     "ja": "ダニエルは、若いころはお酒を飲むよう周りからプレッシャーを感じていたと言っている。",
+     "voc": [],
+     "notes": [],
+     "len": 85
+    },
+    {
+     "body": "&#x27;Societal pressure&#x27; is feeling like you need to do something because lots of people around you are doing it.",
+     "gram": "&#x27;Societal pressure&#x27; is <span class=\"g\">feeling like<sup>33</sup></span> <span class=\"b3\">［</span>you need to do something<span class=\"b3\">］</span> <span class=\"sl\">/</span> <span class=\"b2\">（</span>because lots of people around you are doing it<span class=\"b2\">）</span>.",
+     "ja": "「societal pressure」とは、周りのたくさんの人がしているから自分もしなきゃいけないと感じること。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 33,
+       "title": "feel like S V（〜のように感じる）",
+       "expl": "feeling like you need to do something で「何かをしなきゃいけないように感じること」。",
+       "pattern": "feel like S V",
+       "example": "I feel like I'm always busy."
+      }
+     ],
+     "len": 108
+    },
+    {
+     "body": "Right.",
+     "gram": "Right.",
+     "ja": "そうね。",
+     "voc": [],
+     "notes": [],
+     "len": 6
+    },
+    {
+     "body": "So, Daniel says drinking was the norm at university and after work.",
+     "gram": "So, Daniel says drinking was the norm at university and after work.",
+     "ja": "ダニエルは、大学や仕事のあとは飲むのが当たり前だったと言っている。",
+     "voc": [],
+     "notes": [],
+     "len": 67
+    },
+    {
+     "body": "&#x27;The norm&#x27; is a way of saying that something is normal or common.",
+     "gram": "&#x27;The norm&#x27; is <span class=\"g\">a way of saying<sup>34</sup></span> <span class=\"b3\">［</span>that something is normal or common<span class=\"b3\">］</span>.",
+     "ja": "「the norm」とは、何かが普通、一般的だという言い方。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 34,
+       "title": "a way of -ing（〜する方法・言い方）",
+       "expl": "a way of saying that ... で「〜だという言い方」。a way to do と同じ意味。",
+       "pattern": "a way of -ing",
+       "example": "It's a way of saying thank you."
+      }
+     ],
+     "len": 65
+    },
+    {
+     "body": "But during the Covid-19 pandemic, when people in the UK were unable to socialise and visit pubs and bars, Daniel&#x27;s attitude to alcohol changed.",
+     "gram": "But during the Covid-19 pandemic, <span class=\"sl\">/</span> <span class=\"b1\">〈</span><span class=\"g\">when<sup>35</sup></span> people in the UK <span class=\"g\">were unable to socialise<sup>36</sup></span> and visit pubs and bars<span class=\"b1\">〉</span>, <span class=\"sl\">/</span> Daniel&#x27;s <span class=\"g\">attitude to<sup>37</sup></span> alcohol changed.",
+     "ja": "でも新型コロナのパンデミック中、イギリスの人たちが人と会ったりパブやバーに行ったりできなかったころ、ダニエルのお酒に対する考え方が変わった。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 35,
+       "title": "関係副詞 when（〜のとき）",
+       "expl": "the Covid-19 pandemic, when people ... were unable to ... で「人々が〜できなかったパンデミックの時期」。カンマのあとで時期を説明している。",
+       "pattern": "時期, when S V",
+       "example": "in 2020, when everything closed"
+      },
+      {
+       "no": 36,
+       "title": "be unable to do（〜できない）",
+       "expl": "can't より少しかための言い方。",
+       "pattern": "S is unable to do",
+       "example": "We were unable to contact him."
+      },
+      {
+       "no": 37,
+       "title": "attitude to A（Aに対する態度・考え方）",
+       "expl": "attitude to alcohol で「お酒に対する考え方」。attitude towards A とも言う。",
+       "pattern": "attitude to / towards A",
+       "example": "Her attitude to work is great."
+      }
+     ],
+     "len": 143
+    },
+    {
+     "body": "After that, he decided to be sober and he hasn&#x27;t had a drink for about six years.",
+     "gram": "After that, <span class=\"sl\">/</span> he decided to be sober <span class=\"sl\">/</span> and he <span class=\"g\">hasn&#x27;t had a drink for<sup>38</sup></span> about six years.",
+     "ja": "それ以来、彼はお酒を飲まないことに決めて、もう6年ほど一滴も飲んでいない。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 38,
+       "title": "現在完了の否定 ＋ for 期間",
+       "expl": "hasn't had a drink for about six years で「6年ほど一滴も飲んでいない」。have a drink は「お酒を飲む」。",
+       "pattern": "haven't 過去分詞 for 期間",
+       "example": "I haven't seen him for years."
+      }
+     ],
+     "len": 81
+    }
+   ]
+  },
+  {
+   "t": 176,
+   "sents": [
+    {
+     "body": "So, Georgie, it seems like many young people don&#x27;t drink at all and lots of them share their experience of being sober on social media.",
+     "gram": "So, Georgie, <span class=\"sl\">/</span> <span class=\"g\">it seems like<sup>39</sup></span> many young people don&#x27;t drink at all <span class=\"sl\">/</span> and lots of them share their experience of <span class=\"g\">being sober<sup>40</sup></span> on social media.",
+     "ja": "ジョージー、まったく飲まない若者が多くて、その多くがお酒を飲まない生活をSNSでシェアしているみたいだね。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 39,
+       "title": "It seems like S V（〜のようだ）",
+       "expl": "断定を避けて「〜みたいだ」と言う。",
+       "pattern": "It seems like S V",
+       "example": "It seems like it's going to rain."
+      },
+      {
+       "no": 40,
+       "title": "being ＋ 形容詞（〜であること）",
+       "expl": "their experience of being sober で「お酒を飲まずにいる経験」。前置詞 of のあとの動名詞。",
+       "pattern": "of being 形容詞",
+       "example": "the joy of being free"
+      }
+     ],
+     "len": 135
+    },
+    {
+     "body": "But recently there&#x27;s been a bit of a change, hasn&#x27;t there?",
+     "gram": "But recently <span class=\"sl\">/</span> <span class=\"g\">there&#x27;s been a bit of a change<sup>41</sup></span>, <span class=\"sl\">/</span> <span class=\"g\">hasn&#x27;t there<sup>42</sup></span>?",
+     "ja": "でも最近、ちょっと変化があったんだよね？",
+     "voc": [],
+     "notes": [
+      {
+       "no": 41,
+       "title": "there's been A（Aがあった）",
+       "expl": "there has been の短縮。recently と一緒に「最近〜があった」。a bit of a change で「ちょっとした変化」。",
+       "pattern": "There's been a change.",
+       "example": "There's been a lot of rain."
+      },
+      {
+       "no": 42,
+       "title": "付加疑問 hasn't there?",
+       "expl": "there's been ... に合わせて hasn't there? で「〜だよね？」と確認している。",
+       "pattern": "There's been A, hasn't there?",
+       "example": "There's been an update, hasn't there?"
+      }
+     ],
+     "len": 58
+    },
+    {
+     "body": "Yes.",
+     "gram": "Yes.",
+     "ja": "そう。",
+     "voc": [],
+     "notes": [],
+     "len": 4
+    },
+    {
+     "body": "Whilst many people use social media to share their experience of drinking less alcohol or no alcohol at all, some people have been saying that they want to go out more and drink and have fun with friends.",
+     "gram": "<span class=\"b2\">（</span><span class=\"g\">Whilst<sup>43</sup></span> many people use social media <span class=\"sl\">/</span> to share their experience of drinking less alcohol or no alcohol at all<span class=\"b2\">）</span>, <span class=\"sl\">/</span> some people <span class=\"g\">have been saying<sup>44</sup></span> <span class=\"b3\">［</span>that they want to go out more <span class=\"sl\">/</span> and drink and have fun with friends<span class=\"b3\">］</span>.",
+     "ja": "多くの人がお酒を減らしたりやめたりした経験をSNSでシェアしている一方で、もっと出かけて友達と飲んで楽しみたいと言う人も出てきている。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 43,
+       "title": "whilst（〜である一方）",
+       "expl": "while のイギリス式。対比を表す。",
+       "pattern": "Whilst S V, S V",
+       "example": "Whilst some like it, others don't."
+      },
+      {
+       "no": 44,
+       "title": "現在完了進行形",
+       "expl": "have been saying で「（しばらく前から）言い続けている」。",
+       "pattern": "have been -ing",
+       "example": "People have been talking about it."
+      }
+     ],
+     "len": 204
+    },
+    {
+     "body": "They argue we&#x27;re too worried about fitness and wellness, and that drinking some alcohol to have a good time is fine.",
+     "gram": "They argue <span class=\"b3\">［</span>we&#x27;re too worried about fitness and wellness<span class=\"b3\">］</span>, <span class=\"sl\">/</span> and <span class=\"b3\">［</span>that <span class=\"g\">drinking some alcohol to have a good time<sup>45</sup></span> is fine<span class=\"b3\">］</span>.",
+     "ja": "彼らは、私たちは体づくりや健康を気にしすぎていて、楽しむために少しお酒を飲むのは問題ないと主張している。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 45,
+       "title": "動名詞が主語",
+       "expl": "drinking some alcohol to have a good time（楽しむために少しお酒を飲むこと）や being sober（お酒を飲まないこと）が主語になっている。",
+       "pattern": "-ing ... is ...",
+       "example": "Drinking water is important."
+      }
+     ],
+     "len": 116
+    }
+   ]
+  },
+  {
+   "t": 208,
+   "sents": [
+    {
+     "body": "Here&#x27;s Millie talking more about this to BBC World Service podcast What in the World:",
+     "gram": "Here&#x27;s Millie talking more about this to BBC World Service podcast What in the World:",
+     "ja": "ここでミリーが、BBCワールドサービスのポッドキャスト「ホワット・イン・ザ・ワールド」でさらに話しています。",
+     "voc": [],
+     "notes": [],
+     "len": 85
+    },
+    {
+     "body": "I think we had this, like, rise of <span class=\"w\" data-m=\"自己最適化（自分を高めること）\">self-optimisation</span> content.",
+     "gram": "I think <span class=\"b3\">［</span>we had this, like, <span class=\"g\">rise of<sup>46</sup></span> self-optimisation content<span class=\"b3\">］</span>.",
+     "ja": "自分を高めるようなコンテンツが盛り上がった時期があったと思うんです。",
+     "voc": [
+      [
+       "self-optimisation",
+       "自己最適化（自分を高めること）",
+       "ˌsɛlf ˌɑːptɪmaɪˈzeɪʃən"
+      ]
+     ],
+     "notes": [
+      {
+       "no": 46,
+       "title": "the rise of A（Aの台頭・盛り上がり）",
+       "expl": "rise of self-optimisation content で「自分を高めるコンテンツの盛り上がり」。",
+       "pattern": "the rise of A",
+       "example": "the rise of online booking"
+      }
+     ],
+     "len": 61
+    },
+    {
+     "body": "I think unfortunately <span class=\"w\" data-m=\"お酒を飲まないこと・しらふ\">sobriety</span>, kind of, got swept in with that and it got <span class=\"w\" data-m=\"盛んに宣伝された\">touted</span> as this way to, you know, get up at 5am, do a HYROX.",
+     "gram": "I think <span class=\"b3\">［</span>unfortunately sobriety, kind of, <span class=\"g\">got swept in with<sup>47</sup></span> that <span class=\"sl\">/</span> and it got touted <span class=\"g\">as this way to<sup>48</sup></span>, you know, <span class=\"sl\">/</span> get up at 5am, do a HYROX<span class=\"b3\">］</span>.",
+     "ja": "残念ながら、お酒を飲まないことも、その流れに巻き込まれてしまって、朝5時に起きてハイロックスをやるための方法みたいに持ち上げられてしまったんです。",
+     "voc": [
+      [
+       "sobriety",
+       "お酒を飲まないこと・しらふ",
+       "səˈbraɪəti"
+      ],
+      [
+       "touted",
+       "盛んに宣伝された",
+       "ˈtaʊtɪd"
+      ]
+     ],
+     "notes": [
+      {
+       "no": 47,
+       "title": "get ＋ 過去分詞（〜される）",
+       "expl": "got swept in with that（その流れに巻き込まれた）、got touted（持ち上げられた）、gets touted as ...（〜として持ち上げられる）。be 動詞の代わりに get を使う受け身で、会話でよく使う。",
+       "pattern": "get 過去分詞",
+       "example": "My bag got stolen."
+      },
+      {
+       "no": 48,
+       "title": "as A（Aとして）",
+       "expl": "touted as this way to ... で「〜するための方法として持ち上げられた」。",
+       "pattern": "be touted / seen as A",
+       "example": "It's seen as a luxury."
+      }
+     ],
+     "len": 134
+    },
+    {
+     "body": "And, you know, for many of us, that&#x27;s probably not our reality with not drinking.",
+     "gram": "And, you know, <span class=\"sl\">/</span> for many of us, <span class=\"sl\">/</span> that&#x27;s probably not our reality <span class=\"g\">with not drinking<sup>49</sup></span>.",
+     "ja": "でも私たちの多くにとって、お酒を飲まないことの現実はたぶんそうじゃないんです。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 49,
+       "title": "with ＋ 動名詞の否定",
+       "expl": "our reality with not drinking で「お酒を飲まないことの現実」。not は動名詞の前に置く。",
+       "pattern": "with not -ing",
+       "example": "the problem with not sleeping"
+      }
+     ],
+     "len": 81
+    },
+    {
+     "body": "It&#x27;s that we do it to feel a bit more <span class=\"w\" data-m=\"正気の・心が健やかな\">sane</span> or, you know, things like that.",
+     "gram": "<span class=\"g\">It&#x27;s that<sup>50</sup></span> we do it <span class=\"g\">to feel a bit more sane<sup>51</sup></span> <span class=\"sl\">/</span> or, you know, things like that.",
+     "ja": "少しでも心が健やかでいるためとか、そういう理由でやっているんです。",
+     "voc": [
+      [
+       "sane",
+       "正気の・心が健やかな",
+       "seɪn"
+      ]
+     ],
+     "notes": [
+      {
+       "no": 50,
+       "title": "It's that S V（〜ということなんだ）",
+       "expl": "理由や本当のところを説明するときの言い方。",
+       "pattern": "It's that S V",
+       "example": "It's not that I don't like it. It's that I'm busy."
+      },
+      {
+       "no": 51,
+       "title": "目的の to do",
+       "expl": "to feel a bit more sane で「少しでも心が健やかでいるために」。",
+       "pattern": "do A to do",
+       "example": "I walk to stay healthy."
+      }
+     ],
+     "len": 74
+    },
+    {
+     "body": "And so I think now we are entering this, like, almost <span class=\"w\" data-m=\"反発\">pushback</span> era of that content and you&#x27;re seeing celebrities...",
+     "gram": "And so I think <span class=\"b3\">［</span>now we are entering this, like, almost <span class=\"g\">pushback era<sup>52</sup></span> of that content<span class=\"b3\">］</span> <span class=\"sl\">/</span> and <span class=\"g\">you&#x27;re seeing<sup>53</sup></span> celebrities...",
+     "ja": "だから今は、そういうコンテンツへの反発の時代に入りつつあるんだと思います。有名人も…",
+     "voc": [
+      [
+       "pushback",
+       "反発",
+       "ˈpʊʃbæk"
+      ]
+     ],
+     "notes": [
+      {
+       "no": 52,
+       "title": "名詞 ＋ 名詞（形容詞的に使う）",
+       "expl": "pushback era で「反発の時代」。前の名詞 pushback が era を説明している。",
+       "pattern": "名詞 名詞",
+       "example": "a hotel room / a coffee break"
+      },
+      {
+       "no": 53,
+       "title": "you're seeing A（Aが見られる・Aが増えている）",
+       "expl": "you は「一般の人」。you're seeing celebrities ... で「有名人が〜するのが見られる」。",
+       "pattern": "You're seeing more A",
+       "example": "You're seeing more tourists these days."
+      }
+     ],
+     "len": 115
+    },
+    {
+     "body": "Like, it&#x27;s not just alcohol – you&#x27;re seeing more celebrities smoking and, like, posting that on their Instagram and not worrying if it&#x27;s brand-friendly.",
+     "gram": "Like, <span class=\"sl\">/</span> <span class=\"g\">it&#x27;s not just alcohol<sup>54</sup></span> <span class=\"sl\">/</span> – you&#x27;re seeing <span class=\"g\">more celebrities smoking<sup>55</sup></span> <span class=\"sl\">/</span> and, like, posting that on their Instagram <span class=\"sl\">/</span> and not worrying <span class=\"b3\">［</span><span class=\"g\">if<sup>56</sup></span> it&#x27;s brand-friendly<span class=\"b3\">］</span>.",
+     "ja": "お酒だけじゃなくて、たばこを吸う姿をインスタグラムに投稿して、それがブランドイメージに合うかどうかも気にしない有名人が増えているんです。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 54,
+       "title": "it's not just A（Aだけではない）",
+       "expl": "it's not just alcohol で「お酒だけじゃない」。",
+       "pattern": "It's not just A",
+       "example": "It's not just the price."
+      },
+      {
+       "no": 55,
+       "title": "see O -ing（Oが〜しているのを見る）",
+       "expl": "seeing more celebrities smoking and posting ... で「有名人がたばこを吸ったり投稿したりしているのを見る」。",
+       "pattern": "see O -ing",
+       "example": "I saw kids playing outside."
+      },
+      {
+       "no": 56,
+       "title": "if S V（〜かどうか）",
+       "expl": "not worrying if it's brand-friendly で「ブランドイメージに合うかどうかを気にしない」。この if は whether と同じ。",
+       "pattern": "worry if S V",
+       "example": "I'm not sure if it's open."
+      }
+     ],
+     "len": 152
+    }
+   ]
+  },
+  {
+   "t": 241,
+   "sents": [
+    {
+     "body": "OK.",
+     "gram": "OK.",
+     "ja": "なるほど。",
+     "voc": [],
+     "notes": [],
+     "len": 3
+    },
+    {
+     "body": "So, Millie thinks that being sober is associated with certain kinds of self-optimisation content, where people talk about fitness, diet and having big goals for themselves.",
+     "gram": "So, <span class=\"sl\">/</span> Millie thinks <span class=\"b3\">［</span>that <span class=\"g\">being sober<sup>45</sup></span> <span class=\"g\">is associated with<sup>57</sup></span> <span class=\"ante\" data-a=\"a3\">certain kinds of self-optimisation content</span>, <span class=\"sl\">/</span> <span class=\"b1 rel\" data-a=\"a3\"><span class=\"b1\">〈</span></span><span class=\"g\">where<sup>22</sup></span> people talk about fitness, diet and having big goals for themselves<span class=\"b1\">〉</span><span class=\"b3\">］</span>.",
+     "ja": "ミリーは、お酒を飲まないことが、体づくりや食事、大きな目標を語るような、ある種の自分を高めるコンテンツと結びつけられていると考えている。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 57,
+       "title": "be associated with A（Aと結びつけられる）",
+       "expl": "being sober is associated with ... content で「お酒を飲まないことが〜なコンテンツと結びつけられている」。",
+       "pattern": "A is associated with B",
+       "example": "Kyoto is associated with temples."
+      }
+     ],
+     "len": 172
+    },
+    {
+     "body": "Yes, and Millie says being sober gets touted as a way to get up at 5am to exercise.",
+     "gram": "Yes, <span class=\"sl\">/</span> and Millie says <span class=\"b3\">［</span>being sober <span class=\"g\">gets touted as<sup>47</sup></span> a way <span class=\"g\">to get up at 5am<sup>58</sup></span> to exercise<span class=\"b3\">］</span>.",
+     "ja": "そう。ミリーは、お酒を飲まないことが、朝5時に起きて運動するための方法として持ち上げられていると言っている。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 58,
+       "title": "a way to do（〜する方法）",
+       "expl": "a way to get up at 5am to exercise で「朝5時に起きて運動するための方法」。",
+       "pattern": "a way to do",
+       "example": "a way to save money"
+      }
+     ],
+     "len": 83
+    },
+    {
+     "body": "In other words, people talk about it a lot and try to encourage people to do it.",
+     "gram": "<span class=\"g\">In other words<sup>59</sup></span>, <span class=\"sl\">/</span> people talk about it a lot <span class=\"sl\">/</span> and try to encourage people to do it.",
+     "ja": "つまり、人々がそれについて盛んに話し、ほかの人にも勧めようとしているということ。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 59,
+       "title": "In other words（言い換えると）",
+       "expl": "前の内容を分かりやすく言い直す前置き。",
+       "pattern": "In other words, S V",
+       "example": "In other words, it's free."
+      }
+     ],
+     "len": 80
+    },
+    {
+     "body": "But Millie says that being sober isn&#x27;t always about being super fit and healthy.",
+     "gram": "But Millie says <span class=\"b3\">［</span>that being sober <span class=\"g\">isn&#x27;t always about<sup>60</sup></span> being super fit and healthy<span class=\"b3\">］</span>.",
+     "ja": "でもミリーは、お酒を飲まないことは、必ずしもすごく体を鍛えて健康になることだけが目的ではないと言っている。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 60,
+       "title": "not always（いつも〜とは限らない）",
+       "expl": "isn't always about ... で「いつも〜のためとは限らない」。部分否定。",
+       "pattern": "not always",
+       "example": "It's not always easy."
+      }
+     ],
+     "len": 80
+    },
+    {
+     "body": "For her, it&#x27;s about being sane.",
+     "gram": "For her, it&#x27;s about being sane.",
+     "ja": "彼女にとっては、心が健やかでいることが目的なのだ。",
+     "voc": [],
+     "notes": [],
+     "len": 31
+    },
+    {
+     "body": "But still, Millie thinks there&#x27;s a pushback against self-optimisation content.",
+     "gram": "But still, Millie thinks there&#x27;s a pushback against self-optimisation content.",
+     "ja": "それでもミリーは、自分を高めるコンテンツへの反発が起きていると考えている。",
+     "voc": [],
+     "notes": [],
+     "len": 78
+    },
+    {
+     "body": "&#x27;Pushback&#x27; means a criticism of the content, and people are pushing back by doing the opposite.",
+     "gram": "&#x27;Pushback&#x27; means a criticism of the content, <span class=\"sl\">/</span> and people are <span class=\"g\">pushing back<sup>61</sup></span> <span class=\"g\">by doing the opposite<sup>62</sup></span>.",
+     "ja": "「pushback」とはそのコンテンツへの批判のことで、人々は反対のことをすることで反発している。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 61,
+       "title": "push back（反発する）",
+       "expl": "名詞 pushback（反発）の動詞形。people are pushing back by doing the opposite で「反対のことをすることで反発している」。",
+       "pattern": "push back (against A)",
+       "example": "Staff pushed back against the new rule."
+      },
+      {
+       "no": 62,
+       "title": "by -ing（〜することによって）",
+       "expl": "by doing the opposite で「反対のことをすることで」。",
+       "pattern": "by -ing",
+       "example": "by working together"
+      }
+     ],
+     "len": 95
+    },
+    {
+     "body": "For example, lots of celebrities post about themselves drinking and smoking.",
+     "gram": "For example, <span class=\"sl\">/</span> lots of celebrities post about <span class=\"g\">themselves drinking and smoking<sup>63</sup></span>.",
+     "ja": "たとえば、多くの有名人が、自分が飲んだりたばこを吸ったりしている様子を投稿している。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 63,
+       "title": "前置詞 ＋ 名詞 ＋ -ing",
+       "expl": "post about themselves drinking and smoking で「自分が飲んだり吸ったりしていることについて投稿する」。themselves が drinking の意味上の主語。",
+       "pattern": "about 名詞 -ing",
+       "example": "a photo of them eating"
+      }
+     ],
+     "len": 76
+    }
+   ]
+  },
+  {
+   "t": 287,
+   "sents": [
+    {
+     "body": "Well, Georgie, I&#x27;ve decided to try to give up alcohol for a whole year, but I don&#x27;t think everybody should do that if they don&#x27;t want to.",
+     "gram": "Well, Georgie, <span class=\"sl\">/</span> <span class=\"g\">I&#x27;ve decided to try to give up<sup>64</sup></span> alcohol for a whole year, <span class=\"sl\">/</span> but <span class=\"g\">I don&#x27;t think everybody should do that<sup>65</sup></span> <span class=\"b2\">（</span>if they don&#x27;t want <span class=\"g\">to<sup>66</sup></span><span class=\"b2\">）</span>.",
+     "ja": "ジョージー、僕は1年間お酒をやめてみることにしたけど、やりたくない人までみんながそうすべきだとは思わないよ。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 64,
+       "title": "現在完了（決めたところ）",
+       "expl": "I've decided to try to give up ... で「〜をやめてみることにした」。決めた結果が今も続いている。",
+       "pattern": "I've decided to do",
+       "example": "I've decided to move."
+      },
+      {
+       "no": 65,
+       "title": "I don't think S should ...（〜すべきだとは思わない）",
+       "expl": "英語では「〜しないと思う」ではなく、I don't think ... と否定を前に出すのが自然。",
+       "pattern": "I don't think S V",
+       "example": "I don't think he's coming."
+      },
+      {
+       "no": 66,
+       "title": "to のあとの動詞の省略",
+       "expl": "if they don't want to (do that) / expect you to (do it) のように、繰り返しになる部分を省いて to だけ残している。",
+       "pattern": "..., if you want to.",
+       "example": "You can come if you want to."
+      }
+     ],
+     "len": 137
+    },
+    {
+     "body": "It&#x27;s really up to the individual.",
+     "gram": "It&#x27;s really <span class=\"g\">up to<sup>67</sup></span> the individual.",
+     "ja": "本当に人それぞれだよね。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 67,
+       "title": "be up to A（Aしだいだ）",
+       "expl": "It's really up to the individual で「本当に人それぞれだ」。",
+       "pattern": "It's up to you.",
+       "example": "It's up to you."
+      }
+     ],
+     "len": 33
+    },
+    {
+     "body": "Yeah, I still enjoy having a few drinks with my friends.",
+     "gram": "Yeah, <span class=\"sl\">/</span> I still <span class=\"g\">enjoy having<sup>68</sup></span> a few drinks with my friends.",
+     "ja": "うん、私は今でも友達と何杯か飲むのが好き。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 68,
+       "title": "enjoy -ing（〜するのを楽しむ）",
+       "expl": "enjoy の後ろは -ing。enjoy to do とは言わない。",
+       "pattern": "enjoy -ing",
+       "example": "I enjoy cooking."
+      }
+     ],
+     "len": 56
+    },
+    {
+     "body": "I think it&#x27;s just all about balance, really.",
+     "gram": "I think <span class=\"b3\">［</span>it&#x27;s just <span class=\"g\">all about<sup>69</sup></span> balance<span class=\"b3\">］</span>, really.",
+     "ja": "結局はバランスが大事なんだと思う。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 69,
+       "title": "be all about A（Aがすべてだ・Aが大事だ）",
+       "expl": "it's just all about balance で「結局はバランスがすべてだ」。",
+       "pattern": "It's all about A",
+       "example": "Hospitality is all about people."
+      }
+     ],
+     "len": 44
+    }
+   ]
+  },
+  {
+   "t": 302,
+   "sents": [
+    {
+     "body": "OK.",
+     "gram": "OK.",
+     "ja": "オッケー。",
+     "voc": [],
+     "notes": [],
+     "len": 3
+    },
+    {
+     "body": "Neil, it&#x27;s time to reveal the answer to this week&#x27;s question.",
+     "gram": "Neil, it&#x27;s time to reveal the answer to this week&#x27;s question.",
+     "ja": "ニール、今週のクイズの答えを発表する時間よ。",
+     "voc": [],
+     "notes": [],
+     "len": 61
+    },
+    {
+     "body": "I asked, What was the name given for when people give up alcohol in January?",
+     "gram": "I asked, <span class=\"sl\">/</span> What was the name <span class=\"g\">given for<sup>70</sup></span> <span class=\"b3\">［</span>when people give up alcohol in January<span class=\"b3\">］</span>?",
+     "ja": "「1月にお酒をやめることを何と呼ぶか？」と聞いたよね。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 70,
+       "title": "過去分詞の後置修飾",
+       "expl": "the name given for ... で「〜に付けられた名前」。",
+       "pattern": "名詞 ＋ 過去分詞 ...",
+       "example": "the name given to the baby"
+      }
+     ],
+     "len": 76
+    },
+    {
+     "body": "Yes.",
+     "gram": "Yes.",
+     "ja": "うん。",
+     "voc": [],
+     "notes": [],
+     "len": 4
+    },
+    {
+     "body": "And the answer is Dry January.",
+     "gram": "And the answer is Dry January.",
+     "ja": "答えはドライ・ジャニュアリー。",
+     "voc": [],
+     "notes": [],
+     "len": 30
+    },
+    {
+     "body": "That is correct.",
+     "gram": "That is correct.",
+     "ja": "正解です。",
+     "voc": [],
+     "notes": [],
+     "len": 16
+    },
+    {
+     "body": "Well done!",
+     "gram": "Well done!",
+     "ja": "お見事！",
+     "voc": [],
+     "notes": [],
+     "len": 10
+    }
+   ]
+  },
+  {
+   "t": 317,
+   "sents": [
+    {
+     "body": "Let&#x27;s recap the vocabulary we learned in this programme, starting with &#x27;sober&#x27;, which describes someone who doesn&#x27;t drink alcohol or take recreational drugs.",
+     "gram": "Let&#x27;s recap <span class=\"ante\" data-a=\"a4\">the vocabulary</span> <span class=\"b1 rel\" data-a=\"a4\"><span class=\"b1\">〈</span></span>we learned in this programme<span class=\"b1\">〉</span>, <span class=\"sl\">/</span> <span class=\"g\">starting with<sup>71</sup></span> &#x27;sober&#x27;, <span class=\"sl\">/</span> <span class=\"b1\">〈</span><span class=\"g\">which<sup>72</sup></span> describes <span class=\"ante\" data-a=\"a5\">someone</span> <span class=\"b1 rel\" data-a=\"a5\"><span class=\"b1\">〈</span></span>who doesn&#x27;t drink alcohol or take recreational drugs<span class=\"b1\">〉</span><span class=\"b1\">〉</span>.",
+     "ja": "では、この番組で学んだ語彙をおさらいしましょう。まずは「sober」、お酒を飲まない、あるいは娯楽目的の薬物を使わない人を表す言葉。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 71,
+       "title": "starting with A",
+       "expl": "「Aから始めて」。",
+       "pattern": "..., starting with A",
+       "example": "Let's start with you."
+      },
+      {
+       "no": 72,
+       "title": "非制限用法の , which",
+       "expl": "カンマ＋which で 'sober' の意味を説明している。",
+       "pattern": "語, which describes ...",
+       "example": "'Ryokan', which means a Japanese inn,"
+      }
+     ],
+     "len": 157
+    },
+    {
+     "body": "Societal pressure is the feeling that you should do something because lots of other people expect you to.",
+     "gram": "Societal pressure is the feeling <span class=\"g\">that you should do something<sup>73</sup></span> <span class=\"sl\">/</span> <span class=\"b2\">（</span>because lots of other people expect you <span class=\"g\">to<sup>66</sup></span><span class=\"b2\">）</span>.",
+     "ja": "「societal pressure」は、周りの多くの人に期待されているから、何かをすべきだと感じる気持ち。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 73,
+       "title": "同格の that（〜という）",
+       "expl": "the feeling that you should do something で「何かをすべきだという気持ち」。",
+       "pattern": "the feeling that S V",
+       "example": "I had a feeling that something was wrong."
+      }
+     ],
+     "len": 105
+    },
+    {
+     "body": "Saying something is &#x27;the norm&#x27; is a way to say it&#x27;s usual or common.",
+     "gram": "Saying something is &#x27;the norm&#x27; is a way to say it&#x27;s usual or common.",
+     "ja": "何かが「the norm」だと言うのは、それが普通、一般的だと言うこと。",
+     "voc": [],
+     "notes": [],
+     "len": 68
+    },
+    {
+     "body": "&#x27;Self-optimisation content&#x27; means videos and posts about being fit, healthy and achieving big goals.",
+     "gram": "&#x27;Self-optimisation content&#x27; means videos and posts about being fit, healthy and achieving big goals.",
+     "ja": "「self-optimisation content」とは、体を鍛えること、健康でいること、大きな目標を達成することについての動画や投稿のこと。",
+     "voc": [],
+     "notes": [],
+     "len": 100
+    },
+    {
+     "body": "If somebody touts an idea or lifestyle, they talk about it a lot and try to convince people to do it.",
+     "gram": "If somebody touts an idea or lifestyle, they talk about it a lot and try to convince people to do it.",
+     "ja": "誰かが考えや生き方を「tout」するとは、それについて盛んに話して、ほかの人にもやるよう説得しようとすること。",
+     "voc": [],
+     "notes": [],
+     "len": 101
+    },
+    {
+     "body": "And pushback is strong criticism of a trend, and people doing the opposite.",
+     "gram": "And pushback is strong criticism of a trend, and people doing the opposite.",
+     "ja": "そして「pushback」とは、流行への強い批判と、反対のことをする人たちのこと。",
+     "voc": [],
+     "notes": [],
+     "len": 75
+    },
+    {
+     "body": "Once again, our six minutes are up, but don&#x27;t forget to test what you&#x27;ve learned with the worksheet on our website, bbclearningenglish.com.",
+     "gram": "Once again, <span class=\"sl\">/</span> <span class=\"g\">our six minutes are up<sup>74</sup></span>, <span class=\"sl\">/</span> but <span class=\"g\">don&#x27;t forget to test<sup>75</sup></span> <span class=\"b3\">［</span>what you&#x27;ve learned<span class=\"b3\">］</span> <span class=\"sl\">/</span> with the worksheet on our website, bbclearningenglish.com.",
+     "ja": "今回も6分が経ちました。学んだことを、私たちのサイト bbclearningenglish.com のワークシートで確かめるのを忘れずに。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 74,
+       "title": "S is up（時間が終わる）",
+       "expl": "our six minutes are up で「6分が終わった」。",
+       "pattern": "time is up",
+       "example": "Time's up!"
+      },
+      {
+       "no": 75,
+       "title": "Don't forget to do",
+       "expl": "「忘れずに〜して」。",
+       "pattern": "Don't forget to do",
+       "example": "Don't forget to check out by eleven."
+      }
+     ],
+     "len": 139
+    },
+    {
+     "body": "Thank you for joining us and goodbye.",
+     "gram": "Thank you for joining us and goodbye.",
+     "ja": "ご視聴ありがとうございました。さようなら。",
+     "voc": [],
+     "notes": [],
+     "len": 37
+    },
+    {
+     "body": "Goodbye!",
+     "gram": "Goodbye!",
+     "ja": "さようなら！",
+     "voc": [],
+     "notes": [],
+     "len": 8
+    }
+   ]
+  }
+ ]
+}

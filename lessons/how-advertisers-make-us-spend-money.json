@@ -1,0 +1,1226 @@
+{
+ "id": "vOuhs1mA0xo",
+ "title": "How advertisers make us spend money",
+ "source": "BBC 6 Minute English",
+ "duration": 374,
+ "ted": "https://bbc.in/3SfDt62",
+ "linkLabel": "BBCのページ",
+ "slug": "how-advertisers-make-us-spend-money",
+ "added": "2026-12-20",
+ "minutes": 6,
+ "paras": [
+  {
+   "t": 8,
+   "sents": [
+    {
+     "body": "Hello, this is 6 Minute English from BBC Learning English.",
+     "gram": "Hello, this is 6 Minute English from BBC Learning English.",
+     "ja": "こんにちは、BBCラーニング・イングリッシュの「6ミニット・イングリッシュ」です。",
+     "voc": [],
+     "notes": [],
+     "len": 58
+    },
+    {
+     "body": "I&#x27;m Pippa.",
+     "gram": "I&#x27;m Pippa.",
+     "ja": "ピッパです。",
+     "voc": [],
+     "notes": [],
+     "len": 10
+    },
+    {
+     "body": "And I&#x27;m Phil.",
+     "gram": "And I&#x27;m Phil.",
+     "ja": "フィルです。",
+     "voc": [],
+     "notes": [],
+     "len": 13
+    },
+    {
+     "body": "What&#x27;s the last thing you bought and why did you buy it?",
+     "gram": "What&#x27;s <span class=\"ante\" data-a=\"a1\">the last thing</span> <span class=\"b1 rel\" data-a=\"a1\"><span class=\"b1\">〈</span></span>you bought<span class=\"b1\">〉</span> <span class=\"sl\">/</span> and why did you buy it?",
+     "ja": "最後に買ったものは何で、なぜそれを買ったの？",
+     "voc": [],
+     "notes": [],
+     "len": 56
+    },
+    {
+     "body": "I bought a new pair of headphones recently because my old ones broke, and I did lots of research to try and find a good pair.",
+     "gram": "I bought <span class=\"g\">a new pair of headphones<sup>1</sup></span> recently <span class=\"sl\">/</span> <span class=\"b2\">（</span>because my old <span class=\"g\">ones<sup>2</sup></span> broke<span class=\"b2\">）</span>, <span class=\"sl\">/</span> and I did lots of research <span class=\"sl\">/</span> to <span class=\"g\">try and find<sup>3</sup></span> a good pair.",
+     "ja": "最近、古いのが壊れたから新しいヘッドホンを買ったんだ。いいものを見つけようと、たくさん調べたよ。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 1,
+       "title": "a pair of A",
+       "expl": "2つで1組のものを数える言い方。a pair of headphones（ヘッドホン1つ）、a good pair（いいもの1つ）。",
+       "pattern": "a pair of 名詞",
+       "example": "a pair of shoes"
+      },
+      {
+       "no": 2,
+       "title": "代名詞 ones",
+       "expl": "my old ones の ones は headphones の繰り返しを避けている。複数なので one ではなく ones。",
+       "pattern": "the / my 形容詞 ones",
+       "example": "I like the red ones."
+      },
+      {
+       "no": 3,
+       "title": "try and do（〜しようとする）",
+       "expl": "try to do のくだけた言い方。イギリス英語でよく使う。",
+       "pattern": "try and do",
+       "example": "Try and relax."
+      }
+     ],
+     "len": 125
+    },
+    {
+     "body": "How about you?",
+     "gram": "How about you?",
+     "ja": "君は？",
+     "voc": [],
+     "notes": [],
+     "len": 14
+    },
+    {
+     "body": "I bought a soft drink on the way to work this morning.",
+     "gram": "I bought a soft drink <span class=\"g\">on the way to work<sup>4</sup></span> this morning.",
+     "ja": "今朝、仕事に行く途中で清涼飲料を買ったわ。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 4,
+       "title": "on the way to A（Aへ行く途中で）",
+       "expl": "on the way to work で「仕事に行く途中で」。",
+       "pattern": "on the way to A",
+       "example": "I'll call you on the way home."
+      }
+     ],
+     "len": 54
+    },
+    {
+     "body": "It might be because I saw someone I like promoting it in an advert.",
+     "gram": "It might be <span class=\"b2\">（</span>because I <span class=\"g\">saw <span class=\"ante\" data-a=\"a2\">someone</span> <span class=\"b1 rel\" data-a=\"a2\"><span class=\"b1\">〈</span></span>I like<span class=\"b1\">〉</span> promoting it<sup>5</sup></span> in an advert<span class=\"b2\">）</span>.",
+     "ja": "好きな人が広告でそれを宣伝しているのを見たからかもしれない。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 5,
+       "title": "see O -ing（Oが〜しているのを見る）",
+       "expl": "saw someone I like promoting it で「好きな人がそれを宣伝しているのを見た」。someone I like（私が好きな人）が O。",
+       "pattern": "see O -ing",
+       "example": "I saw him leaving the hotel."
+      }
+     ],
+     "len": 67
+    },
+    {
+     "body": "We call this a celebrity <span class=\"w\" data-m=\"（有名人などによる）推薦・宣伝\">endorsement</span>.",
+     "gram": "We <span class=\"g\">call this a celebrity endorsement<sup>6</sup></span>.",
+     "ja": "これを有名人による推薦と呼ぶ。",
+     "voc": [
+      [
+       "endorsement",
+       "（有名人などによる）推薦・宣伝",
+       "ɪnˈdɔːrsmənt"
+      ]
+     ],
+     "notes": [
+      {
+       "no": 6,
+       "title": "call O C（OをCと呼ぶ）",
+       "expl": "call this a celebrity endorsement で「これを有名人の推薦と呼ぶ」。",
+       "pattern": "call O 名詞",
+       "example": "We call it a soft opening."
+      }
+     ],
+     "len": 37
+    },
+    {
+     "body": "But why do they work?",
+     "gram": "But why do they work?",
+     "ja": "でも、なぜ効果があるのだろう？",
+     "voc": [],
+     "notes": [],
+     "len": 21
+    },
+    {
+     "body": "Let&#x27;s start by hearing from Ben Jones, a behavioural research expert, speaking to BBC World Service programme Business Daily.",
+     "gram": "Let&#x27;s start <span class=\"g\">by hearing from<sup>7</sup></span> Ben Jones, <span class=\"sl\">/</span> <span class=\"g\">a behavioural research expert<sup>8</sup></span>, <span class=\"sl\">/</span> speaking to BBC World Service programme Business Daily.",
+     "ja": "まずは、行動研究の専門家ベン・ジョーンズが、BBCワールドサービスの番組「ビジネス・デイリー」で話しているのを聞いてみましょう。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 7,
+       "title": "start by -ing（〜することから始める）",
+       "expl": "Let's start by hearing from ... で「まず〜の話を聞くことから始めよう」。",
+       "pattern": "start by -ing",
+       "example": "Let's start by introducing ourselves."
+      },
+      {
+       "no": 8,
+       "title": "カンマで挟んだ同格",
+       "expl": "Ben Jones, a behavioural research expert, で「行動研究の専門家であるベン・ジョーンズ」。",
+       "pattern": "人名, 肩書き,",
+       "example": "Mr Ito, our chef, ..."
+      }
+     ],
+     "len": 125
+    }
+   ]
+  },
+  {
+   "t": 47,
+   "sents": [
+    {
+     "body": "When we&#x27;re unsure, we don&#x27;t know what to do, it&#x27;s kind of easy to follow the lead of those who we think are <span class=\"w\" data-m=\"信頼できる\">credible</span> or <span class=\"w\" data-m=\"知識のある\">knowledgeable</span>.",
+     "gram": "<span class=\"b2\">（</span>When we&#x27;re unsure<span class=\"b2\">）</span>, <span class=\"sl\">/</span> we don&#x27;t know what to do, <span class=\"sl\">/</span> <span class=\"g\">it&#x27;s kind of easy to follow<sup>9</sup></span> <span class=\"g\">the lead of<sup>10</sup></span> <span class=\"ante\" data-a=\"a3\">those</span> <span class=\"b1 rel\" data-a=\"a3\"><span class=\"b1\">〈</span></span>who <span class=\"g\">we think are<sup>11</sup></span> credible or knowledgeable<span class=\"b1\">〉</span>.",
+     "ja": "自信がなくてどうしていいか分からないとき、信頼できる、知識があると思う人について行くのは、まあ簡単なんです。",
+     "voc": [
+      [
+       "credible",
+       "信頼できる",
+       "ˈkrɛdəbəl"
+      ],
+      [
+       "knowledgeable",
+       "知識のある",
+       "ˈnɑːlɪdʒəbəl"
+      ]
+     ],
+     "notes": [
+      {
+       "no": 9,
+       "title": "形式主語 It ... to do",
+       "expl": "it's kind of easy to follow ... で「〜について行くのは、まあ簡単だ」。kind of は「ちょっと・まあ」とぼかす話し言葉。",
+       "pattern": "It's 形容詞 to do",
+       "example": "It's easy to forget."
+      },
+      {
+       "no": 10,
+       "title": "follow the lead of A（Aにならう）",
+       "expl": "「Aの先導に従う・Aを手本にする」。",
+       "pattern": "follow the lead of A / follow A's lead",
+       "example": "Other hotels followed our lead."
+      },
+      {
+       "no": 11,
+       "title": "関係詞節に we think が入る形",
+       "expl": "those who we think are credible で「私たちが信頼できると思う人たち」。who のあとに we think が挟まり、who は are の主語になっている。",
+       "pattern": "those who S think are 形容詞",
+       "example": "people who I think are kind"
+      }
+     ],
+     "len": 134
+    },
+    {
+     "body": "It&#x27;s a <span class=\"w\" data-m=\"頭の中の近道（判断の手っ取り早い方法）\">mental shortcut</span>.",
+     "gram": "It&#x27;s a mental shortcut.",
+     "ja": "それは頭の中の近道なんです。",
+     "voc": [
+      [
+       "mental shortcut",
+       "頭の中の近道（判断の手っ取り早い方法）",
+       "ˌmɛntəl ˈʃɔːrtkʌt"
+      ]
+     ],
+     "notes": [],
+     "len": 23
+    },
+    {
+     "body": "It&#x27;s something that helps us <span class=\"w\" data-m=\"（困難などを）うまく乗り切る\">navigate</span> uncertain times or make quick choices.",
+     "gram": "It&#x27;s <span class=\"ante\" data-a=\"a4\">something</span> <span class=\"b1 rel\" data-a=\"a4\"><span class=\"b1\">〈</span></span>that <span class=\"g\">helps us navigate<sup>12</sup></span> uncertain times <span class=\"sl\">/</span> or make quick choices<span class=\"b1\">〉</span>.",
+     "ja": "不確かな時期を乗り切ったり、すばやく選んだりするのを助けてくれるものです。",
+     "voc": [
+      [
+       "navigate",
+       "（困難などを）うまく乗り切る",
+       "ˈnævɪɡeɪt"
+      ]
+     ],
+     "notes": [
+      {
+       "no": 12,
+       "title": "help O do",
+       "expl": "helps us navigate ... or make quick choices で「私たちが〜を乗り切ったり、すばやく選んだりするのを助ける」。",
+       "pattern": "help O do",
+       "example": "This helps me focus."
+      }
+     ],
+     "len": 76
+    },
+    {
+     "body": "We start doing that from an early age.",
+     "gram": "We <span class=\"g\">start doing that<sup>13</sup></span> from an early age.",
+     "ja": "私たちは幼いころからそうし始めます。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 13,
+       "title": "start -ing（〜し始める）",
+       "expl": "start doing that で「そうし始める」。",
+       "pattern": "start -ing",
+       "example": "He started working here last year."
+      }
+     ],
+     "len": 38
+    },
+    {
+     "body": "Our parents... for some people, it&#x27;s about our teachers – you know, these people who help us learn and make sense of the world.",
+     "gram": "Our parents... <span class=\"sl\">/</span> for some people, it&#x27;s about our teachers <span class=\"sl\">/</span> – you know, <span class=\"ante\" data-a=\"a5\">these people</span> <span class=\"b1 rel\" data-a=\"a5\"><span class=\"b1\">〈</span></span>who help us learn and <span class=\"g\">make sense of<sup>14</sup></span> the world<span class=\"b1\">〉</span>.",
+     "ja": "親や、人によっては先生。つまり、私たちが学び、世界を理解するのを助けてくれる人たちです。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 14,
+       "title": "make sense of A（Aを理解する）",
+       "expl": "make sense of the world で「世界を理解する」。make sense（筋が通る）とセットで覚える。",
+       "pattern": "make sense of A",
+       "example": "I can't make sense of this data."
+      }
+     ],
+     "len": 127
+    },
+    {
+     "body": "And some businesses can <span class=\"w\" data-m=\"〜を利用する\">draw on</span> this through things like endorsements – you know, dentists recommending toothpaste, athletes endorsing sportswear.",
+     "gram": "And some businesses can draw on this <span class=\"sl\">/</span> through things like endorsements <span class=\"sl\">/</span> – you know, <span class=\"g\">dentists recommending toothpaste, athletes endorsing sportswear<sup>15</sup></span>.",
+     "ja": "そして企業の中には、推薦のようなものを通してこれを利用するところもあります。歯医者が歯みがき粉を勧めたり、スポーツ選手がスポーツウェアを宣伝したりですね。",
+     "voc": [
+      [
+       "draw on",
+       "〜を利用する",
+       "ˈdrɔː ɑːn"
+      ]
+     ],
+     "notes": [
+      {
+       "no": 15,
+       "title": "名詞 ＋ -ing（〜が…すること）",
+       "expl": "dentists recommending toothpaste で「歯医者が歯みがき粉を勧めること」、a business using behavioural science で「企業が行動科学を使うこと」。",
+       "pattern": "名詞 -ing ...",
+       "example": "an example of guests using the app"
+      }
+     ],
+     "len": 146
+    }
+   ]
+  },
+  {
+   "t": 75,
+   "sents": [
+    {
+     "body": "Ben says that endorsements work as a mental shortcut.",
+     "gram": "Ben says <span class=\"b3\">［</span>that endorsements <span class=\"g\">work as<sup>16</sup></span> a mental shortcut<span class=\"b3\">］</span>.",
+     "ja": "ベンは、推薦は頭の中の近道として働くと言っている。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 16,
+       "title": "work as A（Aとして機能する）",
+       "expl": "endorsements work as a mental shortcut で「推薦は頭の近道として働く」。",
+       "pattern": "work as A",
+       "example": "This room works as an office too."
+      }
+     ],
+     "len": 53
+    },
+    {
+     "body": "This is something that helps us make a decision quickly.",
+     "gram": "This is something that helps us make a decision quickly.",
+     "ja": "これは、私たちがすばやく判断するのを助けてくれるものだ。",
+     "voc": [],
+     "notes": [],
+     "len": 56
+    },
+    {
+     "body": "If we trust the endorsement, then we don&#x27;t need to think about it that much.",
+     "gram": "<span class=\"b2\">（</span>If we trust the endorsement<span class=\"b2\">）</span>, <span class=\"sl\">/</span> then we don&#x27;t need to think about it <span class=\"g\">that much<sup>17</sup></span>.",
+     "ja": "推薦を信頼していれば、それについてあまり考える必要がない。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 17,
+       "title": "not ... that much（それほど〜ない）",
+       "expl": "don't need to think about it that much で「それほど考える必要がない」。",
+       "pattern": "not ... that much",
+       "example": "I don't eat that much."
+      }
+     ],
+     "len": 76
+    },
+    {
+     "body": "In this episode, we&#x27;re going to look at the way that people can be <span class=\"w\" data-m=\"説得される\">convinced</span> to do things.",
+     "gram": "In this episode, <span class=\"sl\">/</span> we&#x27;re going to look at <span class=\"ante\" data-a=\"a6\">the way</span> <span class=\"b1 rel\" data-a=\"a6\"><span class=\"b1\">〈</span></span>that people <span class=\"g\">can be convinced to do<sup>18</sup></span> things<span class=\"b1\">〉</span>.",
+     "ja": "今回は、人がどのようにして何かをするよう説得されるのかを見ていきます。",
+     "voc": [
+      [
+       "convinced",
+       "説得される",
+       "kənˈvɪnst"
+      ]
+     ],
+     "notes": [
+      {
+       "no": 18,
+       "title": "be convinced to do（説得されて〜する）",
+       "expl": "convince O to do（Oを説得して〜させる）の受け身。",
+       "pattern": "S can be convinced to do",
+       "example": "He was convinced to stay another night."
+      }
+     ],
+     "len": 90
+    },
+    {
+     "body": "And as usual, we&#x27;ll learn some useful new words and phrases.",
+     "gram": "And as usual, we&#x27;ll learn some useful new words and phrases.",
+     "ja": "そしていつものように、役立つ新しい単語やフレーズも学びます。",
+     "voc": [],
+     "notes": [],
+     "len": 60
+    },
+    {
+     "body": "And remember, you&#x27;ll find all the vocabulary and a quiz on our website, bbclearningenglish.com.",
+     "gram": "And remember, you&#x27;ll find all the vocabulary and a quiz on our website, bbclearningenglish.com.",
+     "ja": "語彙とクイズはすべて私たちのサイト bbclearningenglish.com にありますよ。",
+     "voc": [],
+     "notes": [],
+     "len": 95
+    }
+   ]
+  },
+  {
+   "t": 100,
+   "sents": [
+    {
+     "body": "OK.",
+     "gram": "OK.",
+     "ja": "オッケー。",
+     "voc": [],
+     "notes": [],
+     "len": 3
+    },
+    {
+     "body": "But first I have a question for you, Pippa.",
+     "gram": "But first I have a question for you, Pippa.",
+     "ja": "でもまずはピッパ、君に質問があるんだ。",
+     "voc": [],
+     "notes": [],
+     "len": 43
+    },
+    {
+     "body": "Today we&#x27;re talking about behavioural science.",
+     "gram": "Today we&#x27;re talking about behavioural science.",
+     "ja": "今日は行動科学の話をしているよね。",
+     "voc": [],
+     "notes": [],
+     "len": 46
+    },
+    {
+     "body": "What&#x27;s the name of the theory that says people respond to small prompts?",
+     "gram": "What&#x27;s the name of <span class=\"ante\" data-a=\"a7\">the theory</span> <span class=\"b1 rel\" data-a=\"a7\"><span class=\"b1\">〈</span></span>that says <span class=\"b3\">［</span>people <span class=\"g\">respond to<sup>19</sup></span> small prompts<span class=\"b3\">］</span><span class=\"b1\">〉</span>?",
+     "ja": "人は小さなきっかけに反応する、とする理論の名前は何でしょう？",
+     "voc": [],
+     "notes": [
+      {
+       "no": 19,
+       "title": "respond to A（Aに反応する）",
+       "expl": "respond to small prompts で「小さなきっかけに反応する」。",
+       "pattern": "respond to A",
+       "example": "Guests respond well to small gifts."
+      }
+     ],
+     "len": 72
+    },
+    {
+     "body": "Is it: a) push theory, b) pull theory, or c) <span class=\"w\" data-m=\"そっと後押し（する）\">nudge</span> theory?",
+     "gram": "Is it: a) push theory, b) pull theory, or c) nudge theory?",
+     "ja": "a) プッシュ理論、b) プル理論、c) ナッジ理論のどれ？",
+     "voc": [
+      [
+       "nudge",
+       "そっと後押し（する）",
+       "nʌdʒ"
+      ]
+     ],
+     "notes": [],
+     "len": 58
+    },
+    {
+     "body": "Oh, I&#x27;m not sure.",
+     "gram": "Oh, I&#x27;m not sure.",
+     "ja": "うーん、自信ないな。",
+     "voc": [],
+     "notes": [],
+     "len": 17
+    },
+    {
+     "body": "I&#x27;m going to say b) pull theory.",
+     "gram": "I&#x27;m going to say b) pull theory.",
+     "ja": "b) のプル理論にするわ。",
+     "voc": [],
+     "notes": [],
+     "len": 32
+    },
+    {
+     "body": "OK.",
+     "gram": "OK.",
+     "ja": "オッケー。",
+     "voc": [],
+     "notes": [],
+     "len": 3
+    },
+    {
+     "body": "Well, we&#x27;ll find out the answer at the end of the programme.",
+     "gram": "Well, we&#x27;ll find out the answer at the end of the programme.",
+     "ja": "答えは番組の最後に分かります。",
+     "voc": [],
+     "notes": [],
+     "len": 60
+    }
+   ]
+  },
+  {
+   "t": 127,
+   "sents": [
+    {
+     "body": "In recent years, many fast-food chains have installed touchscreen machines for people to order their food.",
+     "gram": "In recent years, <span class=\"sl\">/</span> many fast-food chains <span class=\"g\">have installed<sup>20</sup></span> touchscreen machines <span class=\"sl\">/</span> <span class=\"g\">for people to order<sup>21</sup></span> their food.",
+     "ja": "ここ数年、多くのファストフードチェーンが、注文用のタッチパネル端末を導入している。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 20,
+       "title": "現在完了（完了・結果）",
+       "expl": "have installed で「（ここ数年で）導入した」。in recent years と一緒によく使う。",
+       "pattern": "In recent years, S have 過去分詞",
+       "example": "In recent years, prices have risen."
+      },
+      {
+       "no": 21,
+       "title": "for A to do（Aが〜するための）",
+       "expl": "touchscreen machines for people to order their food で「人々が食べ物を注文するためのタッチパネル端末」。",
+       "pattern": "名詞 for A to do",
+       "example": "a space for guests to work"
+      }
+     ],
+     "len": 106
+    },
+    {
+     "body": "They&#x27;ve reported taking more money as a result.",
+     "gram": "They&#x27;ve reported <span class=\"g\">taking more money<sup>22</sup></span> <span class=\"g\">as a result<sup>23</sup></span>.",
+     "ja": "その結果、売り上げが増えたと報告している。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 22,
+       "title": "report -ing（〜したと報告する）",
+       "expl": "reported taking more money で「売り上げが増えたと報告した」。take money は「お金を受け取る・売り上げる」。",
+       "pattern": "report -ing",
+       "example": "Guests reported feeling relaxed."
+      },
+      {
+       "no": 23,
+       "title": "as a result（その結果）",
+       "expl": "原因から結果を述べるときの言い方。",
+       "pattern": "S V as a result.",
+       "example": "Sales went up as a result."
+      }
+     ],
+     "len": 47
+    },
+    {
+     "body": "Could behavioural science tell us why this happens?",
+     "gram": "Could behavioural science tell us why this happens?",
+     "ja": "行動科学で、なぜそうなるのかが分かるのだろうか？",
+     "voc": [],
+     "notes": [],
+     "len": 51
+    },
+    {
+     "body": "Here&#x27;s product designer Dean Ward speaking to BBC World Service&#x27;s Business Daily.",
+     "gram": "<span class=\"g\">Here&#x27;s product designer Dean Ward speaking<sup>24</sup></span> to BBC World Service&#x27;s Business Daily.",
+     "ja": "ここで、プロダクトデザイナーのディーン・ウォードが、BBCワールドサービスの「ビジネス・デイリー」で話しています。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 24,
+       "title": "Here's A -ing",
+       "expl": "「ここでAが〜しています」。音声クリップの紹介。",
+       "pattern": "Here's A speaking to B",
+       "example": "Here's our manager speaking to the press."
+      }
+     ],
+     "len": 81
+    }
+   ]
+  },
+  {
+   "t": 147,
+   "sents": [
+    {
+     "body": "Firstly, the psychology of speaking to someone and feeling judged – we think is a key factor.",
+     "gram": "Firstly, <span class=\"sl\">/</span> <span class=\"g\">the psychology of speaking to someone and feeling judged – we think is<sup>25</sup></span> a key factor.",
+     "ja": "まず、人に話しかけて、どう思われるか気になってしまう心理。それが大きな要因だと考えています。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 25,
+       "title": "話し言葉の語順のくずれ",
+       "expl": "the psychology of ... feeling judged – we think is a key factor は、本来 we think (that) the psychology ... is a key factor。主語を先に言ってから we think を挟んでいる。",
+       "pattern": "S – we think is ...",
+       "example": "The view – I think is the best part."
+      }
+     ],
+     "len": 93
+    },
+    {
+     "body": "So, would you like extra fries?",
+     "gram": "So, <span class=\"sl\">/</span> <span class=\"g\">would you like<sup>26</sup></span> extra fries?",
+     "ja": "たとえば「ポテトを追加しますか？」とか。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 26,
+       "title": "Would you like A?（Aはいかがですか？）",
+       "expl": "店員がよく使う丁寧な勧め方。Would you like to do? なら「〜しますか？」。",
+       "pattern": "Would you like A? / to do?",
+       "example": "Would you like some coffee?"
+      }
+     ],
+     "len": 31
+    },
+    {
+     "body": "Would you like to go large?",
+     "gram": "Would you like to <span class=\"g\">go large<sup>27</sup></span>?",
+     "ja": "「Lサイズにしますか？」とか。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 27,
+       "title": "go large（大きいサイズにする）",
+       "expl": "ファストフード店で「Lサイズにする」という意味のくだけた表現。",
+       "pattern": "go large",
+       "example": "Do you want to go large?"
+      }
+     ],
+     "len": 27
+    },
+    {
+     "body": "Not all people, but I think there&#x27;s definitely a large <span class=\"w\" data-m=\"割合\">proportion</span> of people who may feel judged in those instances and may say no.",
+     "gram": "Not all people, <span class=\"sl\">/</span> but I think <span class=\"b3\">［</span>there&#x27;s definitely <span class=\"ante\" data-a=\"a8\">a large proportion of people</span> <span class=\"b1 rel\" data-a=\"a8\"><span class=\"b1\">〈</span></span>who may <span class=\"g\">feel judged<sup>28</sup></span> in those instances <span class=\"sl\">/</span> and may say no<span class=\"b1\">〉</span><span class=\"b3\">］</span>.",
+     "ja": "全員ではないけど、そういう場面でどう思われるかが気になって、「いいえ」と言ってしまう人はかなりの割合でいると思います。",
+     "voc": [
+      [
+       "proportion",
+       "割合",
+       "prəˈpɔːrʃən"
+      ]
+     ],
+     "notes": [
+      {
+       "no": 28,
+       "title": "feel judged（どう思われるか気になる）",
+       "expl": "「（他人から）評価・批判されていると感じる」。番組の語彙。",
+       "pattern": "feel judged",
+       "example": "I don't want guests to feel judged."
+      }
+     ],
+     "len": 130
+    },
+    {
+     "body": "There&#x27;s the fact that you&#x27;ve got more time to look.",
+     "gram": "There&#x27;s the fact <span class=\"g\">that you&#x27;ve got more time to look<sup>29</sup></span>.",
+     "ja": "それに、見る時間が長く取れるということもあります。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 29,
+       "title": "同格の that（〜という）",
+       "expl": "the fact that you've got more time to look で「見る時間がもっとあるという事実」。",
+       "pattern": "the fact that S V",
+       "example": "the fact that it's free"
+      }
+     ],
+     "len": 51
+    },
+    {
+     "body": "You can see the product, you can see what&#x27;s in it, you can see all the products linked to it as well.",
+     "gram": "You can see the product, <span class=\"sl\">/</span> you can see <span class=\"b3\">［</span>what&#x27;s in it<span class=\"b3\">］</span>, <span class=\"sl\">/</span> you can see all the products <span class=\"g\">linked to it<sup>30</sup></span> as well.",
+     "ja": "商品が見られるし、中に何が入っているかも見られるし、それに関連する商品も全部見られます。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 30,
+       "title": "過去分詞の後置修飾",
+       "expl": "the products linked to it で「それに関連づけられた商品」、a TV show set in a restaurant で「レストランを舞台にしたテレビ番組」。",
+       "pattern": "名詞 ＋ 過去分詞 ...",
+       "example": "a film set in Tokyo"
+      }
+     ],
+     "len": 101
+    },
+    {
+     "body": "And also around <span class=\"w\" data-m=\"アップセル（追加・上位商品を勧めること）\">upsell</span> as well.",
+     "gram": "And also around upsell as well.",
+     "ja": "それからアップセルの面でもそうです。",
+     "voc": [
+      [
+       "upsell",
+       "アップセル（追加・上位商品を勧めること）",
+       "ˈʌpsɛl"
+      ]
+     ],
+     "notes": [],
+     "len": 31
+    },
+    {
+     "body": "Would you like to add this?",
+     "gram": "Would you like to add this?",
+     "ja": "「これを追加しますか？」",
+     "voc": [],
+     "notes": [],
+     "len": 27
+    },
+    {
+     "body": "Would you like to do that?",
+     "gram": "Would you like to do that?",
+     "ja": "「こちらはいかがですか？」",
+     "voc": [],
+     "notes": [],
+     "len": 26
+    },
+    {
+     "body": "Because you&#x27;ve got more time and you&#x27;re not being judged, you&#x27;re very much more inclined to actually say yes to these things.",
+     "gram": "<span class=\"b2\">（</span>Because you&#x27;ve got more time <span class=\"sl\">/</span> and you&#x27;re not <span class=\"g\">being judged<sup>31</sup></span><span class=\"b2\">）</span>, <span class=\"sl\">/</span> you&#x27;re very much more <span class=\"g\">inclined to actually say yes<sup>32</sup></span> to these things.",
+     "ja": "時間がたっぷりあって、誰にもどう思われることもないので、こういうものに「はい」と言いやすくなるんです。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 31,
+       "title": "受け身の進行形",
+       "expl": "you're not being judged で「（その場で）評価されていない」。be being 過去分詞 は「〜されている最中だ」。",
+       "pattern": "be being 過去分詞",
+       "example": "The room is being cleaned."
+      },
+      {
+       "no": 32,
+       "title": "be inclined to do（〜したくなる・〜しがちだ）",
+       "expl": "very much more inclined to actually say yes で「実際に『はい』と言う気にずっとなりやすい」。",
+       "pattern": "be inclined to do",
+       "example": "I'm inclined to agree."
+      }
+     ],
+     "len": 125
+    },
+    {
+     "body": "And that&#x27;s typically what we&#x27;re seeing – an increased <span class=\"w\" data-m=\"1回の買い物の合計額（客単価）\">basket spend</span> of typically 25–30%.",
+     "gram": "And that&#x27;s typically <span class=\"b3\">［</span>what we&#x27;re seeing<span class=\"b3\">］</span> <span class=\"sl\">/</span> – an increased basket spend of typically 25–30%.",
+     "ja": "実際に見られているのがそれで、客単価がだいたい25〜30%上がっています。",
+     "voc": [
+      [
+       "basket spend",
+       "1回の買い物の合計額（客単価）",
+       "ˈbæskɪt ˌspɛnd"
+      ]
+     ],
+     "notes": [],
+     "len": 87
+    }
+   ]
+  },
+  {
+   "t": 184,
+   "sents": [
+    {
+     "body": "If people feel judged, then it means that they worry what other people will think of them.",
+     "gram": "<span class=\"b2\">（</span>If people feel judged<span class=\"b2\">）</span>, <span class=\"sl\">/</span> then it means <span class=\"b3\">［</span>that they <span class=\"g\">worry what other people will think of them<sup>33</sup></span><span class=\"b3\">］</span>.",
+     "ja": "人が「feel judged」するとは、ほかの人にどう思われるかを気にするということ。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 33,
+       "title": "worry what S V（〜かを気にする）",
+       "expl": "worry what other people will think of them で「ほかの人にどう思われるかを気にする」。worry about what ... の about を省いた形。think of A は「Aのことを思う」。",
+       "pattern": "worry (about) what S V",
+       "example": "Don't worry what others think."
+      }
+     ],
+     "len": 90
+    },
+    {
+     "body": "If we have to ask a human for extra fries, we might worry what they think of us, but no one feels judged by a computer screen.",
+     "gram": "<span class=\"b2\">（</span>If we have to <span class=\"g\">ask a human for<sup>34</sup></span> extra fries<span class=\"b2\">）</span>, <span class=\"sl\">/</span> we might worry <span class=\"b3\">［</span>what they think of us<span class=\"b3\">］</span>, <span class=\"sl\">/</span> but <span class=\"g\">no one feels<sup>35</sup></span> judged by a computer screen.",
+     "ja": "人にポテトの追加を頼まなきゃいけないとなると、どう思われるか気になるかもしれないけど、パソコンの画面にどう思われるかを気にする人はいない。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 34,
+       "title": "ask A for B（AにBを頼む）",
+       "expl": "ask a human for extra fries で「人にポテトの追加を頼む」。",
+       "pattern": "ask A for B",
+       "example": "Can I ask you for a favour?"
+      },
+      {
+       "no": 35,
+       "title": "no one ＋ 単数動詞",
+       "expl": "no one feels judged で「誰も評価されていると感じない」。no one は単数扱い。",
+       "pattern": "No one V(s)",
+       "example": "No one knows."
+      }
+     ],
+     "len": 126
+    },
+    {
+     "body": "If you upsell something, then you get someone to spend more.",
+     "gram": "<span class=\"b2\">（</span>If you upsell something<span class=\"b2\">）</span>, <span class=\"sl\">/</span> then you <span class=\"g\">get someone to spend<sup>36</sup></span> more.",
+     "ja": "何かを「upsell」するとは、相手にもっとお金を使ってもらうこと。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 36,
+       "title": "get O to do（Oに〜してもらう）",
+       "expl": "get someone to spend more で「相手にもっとお金を使ってもらう」。",
+       "pattern": "get O to do",
+       "example": "I got him to help me."
+      }
+     ],
+     "len": 60
+    },
+    {
+     "body": "For example, waiters often try to get people to buy larger <span class=\"w\" data-m=\"（食べ物の）一人前・量\">portions</span>, more drinks, or dessert.",
+     "gram": "For example, waiters often try to get people to buy larger portions, more drinks, or dessert.",
+     "ja": "たとえば、ウェイターはよく、もっと大きいサイズや追加の飲み物、デザートを頼んでもらおうとする。",
+     "voc": [
+      [
+       "portions",
+       "（食べ物の）一人前・量",
+       "ˈpɔːrʃənz"
+      ]
+     ],
+     "notes": [],
+     "len": 93
+    },
+    {
+     "body": "Dean says that upselling can increase people&#x27;s basket spend.",
+     "gram": "Dean says that upselling can increase people&#x27;s basket spend.",
+     "ja": "ディーンは、アップセルで客単価を上げられると言っている。",
+     "voc": [],
+     "notes": [],
+     "len": 60
+    },
+    {
+     "body": "A basket spend is the total amount that someone spends in one <span class=\"w\" data-m=\"取引・（1回の）支払い\">transaction</span>, on everything that&#x27;s in their basket.",
+     "gram": "A basket spend is <span class=\"ante\" data-a=\"a9\">the total amount</span> <span class=\"b1 rel\" data-a=\"a9\"><span class=\"b1\">〈</span></span>that someone <span class=\"g\">spends<sup>37</sup></span> in one transaction, <span class=\"sl\">/</span> on <span class=\"ante\" data-a=\"a10\">everything</span> <span class=\"b1 rel\" data-a=\"a10\"><span class=\"b1\">〈</span></span>that&#x27;s in their basket<span class=\"b1\">〉</span><span class=\"b1\">〉</span>.",
+     "ja": "「basket spend」とは、1回の支払いで、かごに入っているすべてのものに使う合計金額のこと。",
+     "voc": [
+      [
+       "transaction",
+       "取引・（1回の）支払い",
+       "trænˈzækʃən"
+      ]
+     ],
+     "notes": [
+      {
+       "no": 37,
+       "title": "spend 金額 on A",
+       "expl": "the total amount that someone spends ... on everything ... で「すべてのものに使う合計金額」。spend の目的語 the total amount が前に出ている。",
+       "pattern": "spend money on A",
+       "example": "How much do you spend on food?"
+      }
+     ],
+     "len": 112
+    }
+   ]
+  },
+  {
+   "t": 217,
+   "sents": [
+    {
+     "body": "Now, this is an example of a business using behavioural science to nudge people to do things.",
+     "gram": "Now, <span class=\"sl\">/</span> this is an example of <span class=\"g\">a business using behavioural science<sup>15</sup></span> <span class=\"sl\">/</span> to <span class=\"g\">nudge people to do<sup>38</sup></span> things.",
+     "ja": "これは、企業が行動科学を使って、人が何かをするようそっと後押ししている例だ。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 38,
+       "title": "nudge O to do",
+       "expl": "nudge は「ひじで軽く突く」から「そっと後押しする」。nudge people to do things で「人が何かをするようそっと促す」。",
+       "pattern": "nudge O to do",
+       "example": "The sign nudges guests to reuse towels."
+      }
+     ],
+     "len": 93
+    },
+    {
+     "body": "But it&#x27;s not just businesses that use behavioural science in this way.",
+     "gram": "But <span class=\"g\">it&#x27;s not just businesses that<sup>39</sup></span> use behavioural science in this way.",
+     "ja": "でも、行動科学をこういうふうに使うのは企業だけではない。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 39,
+       "title": "強調構文 It's not just A that ...",
+       "expl": "it's not just businesses that use ... で「〜を使っているのは企業だけではない」。",
+       "pattern": "It's not just A that V",
+       "example": "It's not just tourists who love Kyoto."
+      }
+     ],
+     "len": 70
+    },
+    {
+     "body": "In Tunisia, the United Nations World Food Programme wanted to encourage people to eat food together more often.",
+     "gram": "In Tunisia, <span class=\"sl\">/</span> the United Nations World Food Programme wanted to <span class=\"g\">encourage people to eat<sup>40</sup></span> food together more often.",
+     "ja": "チュニジアでは、国連世界食糧計画が、人々がもっと一緒に食事をするよう促したいと考えた。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 40,
+       "title": "encourage O to do",
+       "expl": "「Oに〜するよう促す」。",
+       "pattern": "encourage O to do",
+       "example": "We encourage staff to speak up."
+      }
+     ],
+     "len": 111
+    },
+    {
+     "body": "They made a TV show set in a restaurant.",
+     "gram": "They made a TV show <span class=\"g\">set in<sup>30</sup></span> a restaurant.",
+     "ja": "そこで、レストランを舞台にしたテレビ番組を作った。",
+     "voc": [],
+     "notes": [],
+     "len": 40
+    },
+    {
+     "body": "Let&#x27;s hear from Takwa Khelifi from the World Food Programme, talking to BBC World Service&#x27;s Business Daily.",
+     "gram": "Let&#x27;s hear from Takwa Khelifi from the World Food Programme, talking to BBC World Service&#x27;s Business Daily.",
+     "ja": "世界食糧計画のタクワ・ケリフィが、BBCワールドサービスの「ビジネス・デイリー」で話しているのを聞いてみましょう。",
+     "voc": [],
+     "notes": [],
+     "len": 107
+    }
+   ]
+  },
+  {
+   "t": 242,
+   "sents": [
+    {
+     "body": "So, we needed something really creative and really different to think outside of the box,",
+     "gram": "So, <span class=\"sl\">/</span> we needed <span class=\"g\">something really creative and really different<sup>41</sup></span> <span class=\"sl\">/</span> to <span class=\"g\">think outside of the box<sup>42</sup></span>,",
+     "ja": "私たちには、常識にとらわれない発想をするために、本当に創造的で、まったく違う何かが必要でした。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 41,
+       "title": "something ＋ 形容詞",
+       "expl": "something really creative、something extra のように、something を修飾する形容詞は後ろに置く。",
+       "pattern": "something 形容詞",
+       "example": "something new"
+      },
+      {
+       "no": 42,
+       "title": "think outside the box",
+       "expl": "「常識にとらわれずに考える」。ここでは outside of the box と of が入っているが意味は同じ。番組の語彙。",
+       "pattern": "think outside the box",
+       "example": "We need to think outside the box."
+      }
+     ],
+     "len": 89
+    },
+    {
+     "body": "or to let people see themselves in those stories, because people are learning and changing by imitating and modelling and, like, observing others&#x27; behaviours and others&#x27; actions and emotional reactions to things.",
+     "gram": "or to <span class=\"g\">let people see themselves<sup>43</sup></span> in those stories, <span class=\"sl\">/</span> <span class=\"b2\">（</span>because people are learning and changing <span class=\"sl\">/</span> by imitating and modelling and, like, <span class=\"sl\">/</span> observing others&#x27; behaviours and others&#x27; actions <span class=\"sl\">/</span> and emotional reactions to things<span class=\"b2\">）</span>.",
+     "ja": "あるいは、人々が物語の中に自分の姿を見られるようにするためです。人は、ほかの人の行動やふるまい、物事への感情的な反応をまねしたり、手本にしたり、観察したりすることで学び、変わっていくからです。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 43,
+       "title": "let O do（Oに〜させてあげる）",
+       "expl": "let people see themselves in those stories で「人々が物語の中に自分を見られるようにする」。",
+       "pattern": "let O do",
+       "example": "Let me help you."
+      }
+     ],
+     "len": 212
+    },
+    {
+     "body": "So, this is why we tried this project or this... tried this product or this TV series – in order that you impact people.",
+     "gram": "So, <span class=\"sl\">/</span> <span class=\"g\">this is why<sup>44</sup></span> we tried this project or this... <span class=\"sl\">/</span> tried this product or this TV series <span class=\"sl\">/</span> – <span class=\"g\">in order that you impact<sup>45</sup></span> people.",
+     "ja": "だからこのプロジェクト、というかこの番組を試したんです。人々に影響を与えるために。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 44,
+       "title": "This is why S V（だから〜なのだ）",
+       "expl": "理由を説明したあとに結論を言う形。",
+       "pattern": "This is why S V",
+       "example": "This is why we changed the menu."
+      },
+      {
+       "no": 45,
+       "title": "in order that S V（〜するために）",
+       "expl": "in order that you impact people で「人々に影響を与えるために」。in order to do のかための言い方。",
+       "pattern": "in order that S can V",
+       "example": "We start early in order that guests can rest."
+      }
+     ],
+     "len": 120
+    },
+    {
+     "body": "Takwa says that they needed to think outside the box.",
+     "gram": "Takwa says that they needed to think outside the box.",
+     "ja": "タクワは、常識にとらわれない発想が必要だったと言っている。",
+     "voc": [],
+     "notes": [],
+     "len": 53
+    }
+   ]
+  },
+  {
+   "t": 278,
+   "sents": [
+    {
+     "body": "This means to try and think in a different way, to come up with something creative.",
+     "gram": "This means <span class=\"sl\">/</span> to try and think in a different way, <span class=\"sl\">/</span> to <span class=\"g\">come up with<sup>46</sup></span> <span class=\"g\">something creative<sup>41</sup></span>.",
+     "ja": "これは、違う考え方をして、創造的なものを生み出そうとするという意味。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 46,
+       "title": "come up with A（Aを思いつく・生み出す）",
+       "expl": "come up with something creative で「創造的なものを生み出す」。",
+       "pattern": "come up with A",
+       "example": "She came up with a great idea."
+      }
+     ],
+     "len": 83
+    },
+    {
+     "body": "The TV programme leads to people modelling behaviour.",
+     "gram": "The TV programme <span class=\"g\">leads to people modelling<sup>47</sup></span> behaviour.",
+     "ja": "このテレビ番組は、人々が行動の手本を示すことにつながっている。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 47,
+       "title": "lead to 名詞 -ing（〜が…することにつながる）",
+       "expl": "leads to people modelling behaviour で「人々が行動の手本を示すことにつながる」。",
+       "pattern": "lead to A -ing",
+       "example": "It led to guests staying longer."
+      }
+     ],
+     "len": 53
+    },
+    {
+     "body": "If you <span class=\"w\" data-m=\"（行動の）手本を示す\">model</span> behaviour, then you behave in a way that other people can copy.",
+     "gram": "<span class=\"b2\">（</span>If you model behaviour<span class=\"b2\">）</span>, <span class=\"sl\">/</span> then you behave in <span class=\"ante\" data-a=\"a11\">a way</span> <span class=\"b1 rel\" data-a=\"a11\"><span class=\"b1\">〈</span></span>that other people can copy<span class=\"b1\">〉</span>.",
+     "ja": "行動を「model」するとは、ほかの人がまねできるようにふるまうこと。",
+     "voc": [
+      [
+       "model",
+       "（行動の）手本を示す",
+       "ˈmɑːdəl"
+      ]
+     ],
+     "notes": [],
+     "len": 76
+    },
+    {
+     "body": "Now Phil, I think it&#x27;s time to hear the answer to your question.",
+     "gram": "Now Phil, I think it&#x27;s time to hear the answer to your question.",
+     "ja": "さてフィル、そろそろクイズの答えを聞く時間ね。",
+     "voc": [],
+     "notes": [],
+     "len": 64
+    },
+    {
+     "body": "Yes, it is.",
+     "gram": "Yes, it is.",
+     "ja": "そうだね。",
+     "voc": [],
+     "notes": [],
+     "len": 11
+    },
+    {
+     "body": "I asked what theory says that people respond to small prompts to change their behaviour.",
+     "gram": "I asked <span class=\"b3\">［</span><span class=\"g\">what theory says<sup>48</sup></span> <span class=\"b3\">［</span>that people respond to small prompts to change their behaviour<span class=\"b3\">］</span><span class=\"b3\">］</span>.",
+     "ja": "人は小さなきっかけに反応して行動を変える、とする理論は何か、と聞いたんだ。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 48,
+       "title": "what ＋ 名詞 が主語の疑問",
+       "expl": "what theory says ... で「どの理論が〜と言っているか」。what theory が主語なので語順は平叙文と同じ。",
+       "pattern": "what 名詞 V",
+       "example": "Do you know what bus goes there?"
+      }
+     ],
+     "len": 88
+    },
+    {
+     "body": "I thought it was pull theory...",
+     "gram": "I thought it was pull theory...",
+     "ja": "私はプル理論だと思った…",
+     "voc": [],
+     "notes": [],
+     "len": 31
+    },
+    {
+     "body": "...which I&#x27;m afraid was the wrong answer.",
+     "gram": "...<span class=\"g\">which<sup>49</sup></span> <span class=\"g\">I&#x27;m afraid<sup>50</sup></span> was the wrong answer.",
+     "ja": "…残念ながら、それははずれ。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 49,
+       "title": "非制限用法の which（前の文全体を受ける）",
+       "expl": "...which I'm afraid was the wrong answer は、前の文（プル理論だと思った）を which で受けて「それは残念ながら間違いだった」。",
+       "pattern": "..., which V",
+       "example": "He was late, which annoyed me."
+      },
+      {
+       "no": 50,
+       "title": "I'm afraid（残念ながら）",
+       "expl": "which と was の間に挟まっている。悪い知らせを和らげる言い方。",
+       "pattern": "I'm afraid S V",
+       "example": "I'm afraid we're full."
+      }
+     ],
+     "len": 41
+    },
+    {
+     "body": "Nudge theory says that people&#x27;s behaviour can be changed by small prompts or nudges.",
+     "gram": "Nudge theory says <span class=\"b3\">［</span>that people&#x27;s behaviour <span class=\"g\">can be changed by<sup>51</sup></span> small prompts or nudges<span class=\"b3\">］</span>.",
+     "ja": "ナッジ理論では、人の行動は小さなきっかけ、つまり「ナッジ」で変えられるとされている。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 51,
+       "title": "助動詞 ＋ 受け身",
+       "expl": "can be changed by small prompts で「小さなきっかけによって変えられる」。",
+       "pattern": "can be 過去分詞 by A",
+       "example": "Plans can be changed."
+      }
+     ],
+     "len": 84
+    }
+   ]
+  },
+  {
+   "t": 314,
+   "sents": [
+    {
+     "body": "OK.",
+     "gram": "OK.",
+     "ja": "オッケー。",
+     "voc": [],
+     "notes": [],
+     "len": 3
+    },
+    {
+     "body": "Let&#x27;s recap the vocabulary we&#x27;ve learned, starting with mental shortcut, which is something that helps us make a decision quickly, usually because we don&#x27;t need to think about it.",
+     "gram": "Let&#x27;s recap <span class=\"ante\" data-a=\"a12\">the vocabulary</span> <span class=\"b1 rel\" data-a=\"a12\"><span class=\"b1\">〈</span></span>we&#x27;ve learned<span class=\"b1\">〉</span>, <span class=\"sl\">/</span> <span class=\"g\">starting with<sup>52</sup></span> mental shortcut, <span class=\"sl\">/</span> <span class=\"b1\">〈</span>which is <span class=\"ante\" data-a=\"a13\">something</span> <span class=\"b1 rel\" data-a=\"a13\"><span class=\"b1\">〈</span></span>that helps us make a decision quickly<span class=\"b1\">〉</span>, <span class=\"sl\">/</span> usually <span class=\"b2\">（</span>because we don&#x27;t need to think about it<span class=\"b2\">）</span><span class=\"b1\">〉</span>.",
+     "ja": "では、学んだ語彙をおさらいしましょう。まずは「mental shortcut」、たいていは考える必要がないので、すばやく判断するのを助けてくれるもの。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 52,
+       "title": "starting with A",
+       "expl": "「Aから始めて」。",
+       "pattern": "..., starting with A",
+       "example": "Let's start with you."
+      }
+     ],
+     "len": 179
+    },
+    {
+     "body": "If someone feels judged, then they&#x27;re worried about what other people think about them.",
+     "gram": "If someone feels judged, then they&#x27;re worried about what other people think about them.",
+     "ja": "人が「feel judged」するとは、ほかの人にどう思われているかを気にしているということ。",
+     "voc": [],
+     "notes": [],
+     "len": 87
+    },
+    {
+     "body": "Upsell refers to persuading someone to buy something extra, like a dessert at a restaurant.",
+     "gram": "Upsell <span class=\"g\">refers to persuading<sup>53</sup></span> someone to buy <span class=\"g\">something extra<sup>41</sup></span>, <span class=\"sl\">/</span> like a dessert at a restaurant.",
+     "ja": "「upsell」は、レストランのデザートのように、追加で何かを買うよう相手に勧めることを指す。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 53,
+       "title": "refer to -ing（〜することを指す）",
+       "expl": "refers to persuading someone to buy ... で「人に〜を買うよう勧めることを指す」。",
+       "pattern": "A refers to -ing",
+       "example": "'Upgrade' refers to moving to a better room."
+      }
+     ],
+     "len": 91
+    },
+    {
+     "body": "Basket spend is what you spend in one transaction on the things in your shopping basket.",
+     "gram": "Basket spend is what you spend in one transaction on the things in your shopping basket.",
+     "ja": "「basket spend」は、買い物かごに入っているものに、1回の支払いで使う金額のこと。",
+     "voc": [],
+     "notes": [],
+     "len": 88
+    },
+    {
+     "body": "If you think outside the box, then you think about something in a different way to come up with a creative solution.",
+     "gram": "If you think outside the box, then you think about something in a different way to come up with a creative solution.",
+     "ja": "「think outside the box」するとは、創造的な解決策を生み出すために、違う角度から考えること。",
+     "voc": [],
+     "notes": [],
+     "len": 116
+    },
+    {
+     "body": "And finally, modelling is behaving in a way that others can copy.",
+     "gram": "And finally, modelling is behaving in a way that others can copy.",
+     "ja": "最後に、「modelling」はほかの人がまねできるようにふるまうこと。",
+     "voc": [],
+     "notes": [],
+     "len": 65
+    },
+    {
+     "body": "Once again, our six minutes are up, but why not head over to our website, bbclearningenglish.com, to try the quiz and worksheet for this episode.",
+     "gram": "Once again, <span class=\"sl\">/</span> <span class=\"g\">our six minutes are up<sup>54</sup></span>, <span class=\"sl\">/</span> but <span class=\"g\">why not head over to<sup>55</sup></span> our website, bbclearningenglish.com, <span class=\"sl\">/</span> to try the quiz and worksheet for this episode.",
+     "ja": "今回も6分が経ちました。私たちのサイト bbclearningenglish.com で、このエピソードのクイズとワークシートに挑戦してみてください。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 54,
+       "title": "S is up（時間が終わる）",
+       "expl": "our six minutes are up で「6分が終わった」。",
+       "pattern": "time is up",
+       "example": "Time's up!"
+      },
+      {
+       "no": 55,
+       "title": "Why not do?（〜してみたらどう？）",
+       "expl": "why not head over to our website で「サイトに行ってみたらどう？」。head over to は「〜へ行く」。",
+       "pattern": "Why not do?",
+       "example": "Why not try it?"
+      }
+     ],
+     "len": 145
+    },
+    {
+     "body": "See you again soon!",
+     "gram": "See you again soon!",
+     "ja": "またね！",
+     "voc": [],
+     "notes": [],
+     "len": 19
+    },
+    {
+     "body": "Bye!",
+     "gram": "Bye!",
+     "ja": "バイバイ！",
+     "voc": [],
+     "notes": [],
+     "len": 4
+    }
+   ]
+  }
+ ]
+}
