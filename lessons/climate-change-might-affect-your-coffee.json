@@ -1,0 +1,1231 @@
+{
+ "id": "AeaSvauKFAQ",
+ "title": "Climate change might affect your coffee!",
+ "source": "BBC 6 Minute English",
+ "duration": 371,
+ "ted": "https://bbc.in/4l2r2qR",
+ "linkLabel": "BBCのページ",
+ "slug": "climate-change-might-affect-your-coffee",
+ "added": "2026-12-20",
+ "minutes": 6,
+ "paras": [
+  {
+   "t": 0,
+   "sents": [
+    {
+     "body": "Hi Neil.",
+     "gram": "Hi Neil.",
+     "ja": "こんにちは、ニール。",
+     "voc": [],
+     "notes": [],
+     "len": 8
+    },
+    {
+     "body": "Hi Georgie.",
+     "gram": "Hi Georgie.",
+     "ja": "やあ、ジョージー。",
+     "voc": [],
+     "notes": [],
+     "len": 11
+    },
+    {
+     "body": "Neil, from our time in the office, I know you&#x27;re a big coffee drinker, but could you live without it?",
+     "gram": "Neil, <span class=\"sl\">/</span> from our time in the office, <span class=\"sl\">/</span> I know <span class=\"b3\">［</span>you&#x27;re <span class=\"g\">a big coffee drinker<sup>1</sup></span><span class=\"b3\">］</span>, <span class=\"sl\">/</span> but <span class=\"g\">could you live without it<sup>2</sup></span>?",
+     "ja": "ニール、オフィスで一緒にいたから、あなたがコーヒーをたくさん飲むのは知ってるけど、コーヒーなしで生きていける？",
+     "voc": [],
+     "notes": [
+      {
+       "no": 1,
+       "title": "a big ＋ 〜する人",
+       "expl": "a big coffee drinker で「コーヒーをたくさん飲む人」。big は「体が大きい」ではなく「よく〜する」。a big eater（大食い）も同じ。",
+       "pattern": "a big 名詞-er",
+       "example": "He's a big reader."
+      },
+      {
+       "no": 2,
+       "title": "could（仮定・可能性）",
+       "expl": "could you live without it? は「（もしなかったら）コーヒーなしで生きていける？」。現実ではない状況を想像してたずねている。",
+       "pattern": "Could you do ...?（もし〜なら）",
+       "example": "Could you live in the countryside?"
+      }
+     ],
+     "len": 101
+    },
+    {
+     "body": "Ooh, that&#x27;s hard.",
+     "gram": "Ooh, that&#x27;s hard.",
+     "ja": "うーん、それは難しいね。",
+     "voc": [],
+     "notes": [],
+     "len": 17
+    },
+    {
+     "body": "I could of course live without it, but I don&#x27;t want to.",
+     "gram": "I could of course live without it, <span class=\"sl\">/</span> but I don&#x27;t want <span class=\"g\">to<sup>3</sup></span>.",
+     "ja": "もちろん生きてはいけるけど、そうしたくはない。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 3,
+       "title": "to のあとの動詞の省略",
+       "expl": "I don't want to. は I don't want to live without it. の繰り返しを省いた形。to だけ残すのがポイント。",
+       "pattern": "I don't want to. / I'd love to.",
+       "example": "\"Will you come?\" \"I'd love to.\""
+      }
+     ],
+     "len": 55
+    },
+    {
+     "body": "My life would be worse.",
+     "gram": "My life <span class=\"g\">would be<sup>4</sup></span> worse.",
+     "ja": "人生が今より悪くなるだろうね。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 4,
+       "title": "would（仮定の結果）",
+       "expl": "My life would be worse は「（コーヒーがなければ）人生はもっと悪くなるだろう」。if 節を言わずに仮定の結果だけ言っている。",
+       "pattern": "S would do",
+       "example": "That would be great."
+      }
+     ],
+     "len": 23
+    },
+    {
+     "body": "I need two cups a day.",
+     "gram": "I need two cups <span class=\"g\">a day<sup>5</sup></span>.",
+     "ja": "1日2杯は必要なんだ。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 5,
+       "title": "数量 ＋ a ＋ 期間（〜につき）",
+       "expl": "two cups a day で「1日に2杯」。この a は per と同じ。",
+       "pattern": "回数 a day / week",
+       "example": "I work out three times a week."
+      }
+     ],
+     "len": 22
+    },
+    {
+     "body": "Me too.",
+     "gram": "Me too.",
+     "ja": "私も。",
+     "voc": [],
+     "notes": [],
+     "len": 7
+    },
+    {
+     "body": "Two cups a day... sometimes three if I really need it.",
+     "gram": "Two cups a day... sometimes three if I really need it.",
+     "ja": "1日2杯…本当に必要なときは3杯のこともある。",
+     "voc": [],
+     "notes": [],
+     "len": 54
+    },
+    {
+     "body": "Well, today on 6 Minute English, we&#x27;re talking about Vietnamese coffee.",
+     "gram": "Well, today on 6 Minute English, we&#x27;re talking about Vietnamese coffee.",
+     "ja": "さて、今日の6ミニット・イングリッシュはベトナムのコーヒーの話です。",
+     "voc": [],
+     "notes": [],
+     "len": 71
+    },
+    {
+     "body": "Vietnam is a nation that likes to drink coffee, and it also <span class=\"w\" data-m=\"輸出する\">exports</span> coffee around the world.",
+     "gram": "Vietnam is <span class=\"ante\" data-a=\"a1\">a nation</span> <span class=\"b1 rel\" data-a=\"a1\"><span class=\"b1\">〈</span></span>that likes to drink coffee<span class=\"b1\">〉</span>, <span class=\"sl\">/</span> and it also exports coffee around the world.",
+     "ja": "ベトナムはコーヒーを飲むのが好きな国で、世界中にコーヒーを輸出してもいる。",
+     "voc": [
+      [
+       "exports",
+       "輸出する",
+       "ɪkˈspɔːrts"
+      ]
+     ],
+     "notes": [],
+     "len": 92
+    },
+    {
+     "body": "But climate change is <span class=\"w\" data-m=\"〜に影響を与えている\">impacting</span> coffee <span class=\"w\" data-m=\"生産者・栽培農家\">growers</span> and could change the global coffee industry.",
+     "gram": "But climate change <span class=\"g\">is impacting<sup>6</sup></span> coffee growers <span class=\"sl\">/</span> and could change the global coffee industry.",
+     "ja": "でも気候変動がコーヒー農家に影響を与えていて、世界のコーヒー産業を変えるかもしれない。",
+     "voc": [
+      [
+       "impacting",
+       "〜に影響を与えている",
+       "ɪmˈpæktɪŋ"
+      ],
+      [
+       "growers",
+       "生産者・栽培農家",
+       "ˈɡroʊərz"
+      ]
+     ],
+     "notes": [
+      {
+       "no": 6,
+       "title": "動詞の impact",
+       "expl": "impact は名詞「影響」だけでなく、動詞「〜に影響を与える」としても使う。is impacting で「影響を与えている」。affect とほぼ同じ。",
+       "pattern": "impact A",
+       "example": "The strike impacted many travelers."
+      }
+     ],
+     "len": 91
+    },
+    {
+     "body": "Today on 6 Minute English, we&#x27;ll be talking about this and asking, Will Vietnamese coffee beat climate change?",
+     "gram": "Today on 6 Minute English, <span class=\"sl\">/</span> <span class=\"g\">we&#x27;ll be talking<sup>7</sup></span> about this and asking, <span class=\"sl\">/</span> Will Vietnamese coffee <span class=\"g\">beat<sup>8</sup></span> climate change?",
+     "ja": "今日の6ミニット・イングリッシュではこのことについて話し、「ベトナムのコーヒーは気候変動に打ち勝てるのか？」を考えます。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 7,
+       "title": "未来進行形 will be -ing",
+       "expl": "we'll be talking ... and asking は「（この番組の中で）話して、問いかけていきます」。予定された流れを伝える。",
+       "pattern": "S will be -ing",
+       "example": "We'll be landing in ten minutes."
+      },
+      {
+       "no": 8,
+       "title": "beat A（Aに打ち勝つ）",
+       "expl": "beat は「たたく」から「（相手・困難に）勝つ」。beat climate change で「気候変動に打ち勝つ」。",
+       "pattern": "beat A",
+       "example": "We beat the other team."
+      }
+     ],
+     "len": 110
+    }
+   ]
+  },
+  {
+   "t": 46,
+   "sents": [
+    {
+     "body": "OK.",
+     "gram": "OK.",
+     "ja": "オッケー。",
+     "voc": [],
+     "notes": [],
+     "len": 3
+    },
+    {
+     "body": "Neil, let&#x27;s start with a quiz question.",
+     "gram": "Neil, let&#x27;s start with a quiz question.",
+     "ja": "ニール、まずはクイズから始めましょう。",
+     "voc": [],
+     "notes": [],
+     "len": 39
+    },
+    {
+     "body": "Vietnam is a big exporter of coffee, as we&#x27;ve mentioned, but how many people in Vietnam are estimated to work in the coffee industry?",
+     "gram": "Vietnam is a big exporter of coffee, <span class=\"sl\">/</span> <span class=\"b2\">（</span>as we&#x27;ve mentioned<span class=\"b2\">）</span>, <span class=\"sl\">/</span> but how many people in Vietnam <span class=\"g\">are estimated to work<sup>9</sup></span> in the coffee industry?",
+     "ja": "さっき言ったように、ベトナムはコーヒーの大輸出国だけど、ベトナムではコーヒー産業で働いている人は何人くらいと推定されているでしょう？",
+     "voc": [],
+     "notes": [
+      {
+       "no": 9,
+       "title": "be estimated to do",
+       "expl": "「〜すると推定されている」。how many people are estimated to work ... で「何人が働いていると推定されているか」。",
+       "pattern": "S is estimated to do",
+       "example": "The hotel is estimated to cost $10 million."
+      }
+     ],
+     "len": 133
+    },
+    {
+     "body": "Is it: a) 500,000, b) one million, or c) 2.5 million?",
+     "gram": "Is it: a) 500,000, b) one million, or c) 2.5 million?",
+     "ja": "a) 50万人、b) 100万人、c) 250万人のどれ？",
+     "voc": [],
+     "notes": [],
+     "len": 53
+    },
+    {
+     "body": "Well, Vietnam has quite a big population, I think, so I&#x27;ll say b) a million.",
+     "gram": "Well, <span class=\"sl\">/</span> Vietnam has <span class=\"g\">quite a big population<sup>10</sup></span>, I think, <span class=\"sl\">/</span> so I&#x27;ll say b) a million.",
+     "ja": "ベトナムは人口がけっこう多いと思うから、b) の100万人にするよ。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 10,
+       "title": "quite a ＋ 形容詞 ＋ 名詞",
+       "expl": "quite a big population で「かなり多い人口」。quite は a の前に置くのがポイント。",
+       "pattern": "quite a 形容詞 名詞",
+       "example": "It was quite a long trip."
+      }
+     ],
+     "len": 76
+    },
+    {
+     "body": "OK.",
+     "gram": "OK.",
+     "ja": "オッケー。",
+     "voc": [],
+     "notes": [],
+     "len": 3
+    },
+    {
+     "body": "Well, we&#x27;ll find out the answer at the end of the programme.",
+     "gram": "Well, we&#x27;ll find out the answer at the end of the programme.",
+     "ja": "答えは番組の最後に分かります。",
+     "voc": [],
+     "notes": [],
+     "len": 60
+    }
+   ]
+  },
+  {
+   "t": 73,
+   "sents": [
+    {
+     "body": "So, Georgie, how important is coffee to Vietnam?",
+     "gram": "So, Georgie, <span class=\"sl\">/</span> <span class=\"g\">how important is coffee<sup>11</sup></span> to Vietnam?",
+     "ja": "ジョージー、ベトナムにとってコーヒーはどれくらい大事なの？",
+     "voc": [],
+     "notes": [
+      {
+       "no": 11,
+       "title": "How ＋ 形容詞 ＋ is S?",
+       "expl": "how important is coffee で「コーヒーはどれくらい大事か」。How の直後に形容詞を置く。",
+       "pattern": "How 形容詞 is S?",
+       "example": "How big is the room?"
+      }
+     ],
+     "len": 48
+    },
+    {
+     "body": "Well, it is a big part of the economy.",
+     "gram": "Well, it is a big part of the economy.",
+     "ja": "経済の大きな部分を占めてるの。",
+     "voc": [],
+     "notes": [],
+     "len": 38
+    },
+    {
+     "body": "Vietnamese coffee is exported around the world, but it&#x27;s also part of daily lives.",
+     "gram": "Vietnamese coffee is exported around the world, but it&#x27;s also part of daily lives.",
+     "ja": "ベトナムのコーヒーは世界中に輸出されているけど、日々の生活の一部でもある。",
+     "voc": [],
+     "notes": [],
+     "len": 82
+    },
+    {
+     "body": "Anyone who&#x27;s been to Vietnam will have seen that coffee shops are very common in Vietnam cities.",
+     "gram": "<span class=\"ante\" data-a=\"a2\">Anyone</span> <span class=\"b1 rel\" data-a=\"a2\"><span class=\"b1\">〈</span></span>who&#x27;s been to Vietnam<span class=\"b1\">〉</span> <span class=\"sl\">/</span> <span class=\"g\">will have seen<sup>12</sup></span> <span class=\"b3\">［</span>that coffee shops are very common in Vietnam cities<span class=\"b3\">］</span>.",
+     "ja": "ベトナムに行ったことがある人なら、ベトナムの都市にはカフェがとても多いのを見たことがあるはず。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 12,
+       "title": "will have 過去分詞（〜したことがあるはず）",
+       "expl": "Anyone who's been to Vietnam will have seen ... は「ベトナムに行ったことがある人なら〜を見たはず」。will have done で過去についての確信ある推量。",
+       "pattern": "S will have 過去分詞",
+       "example": "You will have heard the news."
+      }
+     ],
+     "len": 96
+    },
+    {
+     "body": "And Vietnamese people drink a lot of coffee as well as exporting it to other countries.",
+     "gram": "And Vietnamese people drink a lot of coffee <span class=\"sl\">/</span> <span class=\"g\">as well as exporting it<sup>13</sup></span> to other countries.",
+     "ja": "それにベトナムの人たちは、コーヒーをほかの国に輸出するだけでなく、自分たちもたくさん飲む。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 13,
+       "title": "A as well as B（Bだけでなく A も）",
+       "expl": "drink a lot of coffee as well as exporting it で「輸出するだけでなく自分たちも飲む」。as well as の後ろの動詞は -ing。",
+       "pattern": "A as well as -ing",
+       "example": "She speaks French as well as English."
+      }
+     ],
+     "len": 87
+    },
+    {
+     "body": "Sen Nguyen is a BBC journalist from Vietnam.",
+     "gram": "Sen Nguyen is a BBC journalist from Vietnam.",
+     "ja": "セン・グエンはベトナム出身のBBCのジャーナリストだ。",
+     "voc": [],
+     "notes": [],
+     "len": 44
+    },
+    {
+     "body": "She shared her own coffee habit with Mariko Oi, host of BBC World Service podcast Asia Specific.",
+     "gram": "She shared her own coffee habit with Mariko Oi, <span class=\"sl\">/</span> <span class=\"g\">host of BBC World Service podcast Asia Specific<sup>14</sup></span>.",
+     "ja": "彼女は、BBCワールドサービスのポッドキャスト「アジア・スペシフィック」の司会者マリコ・オオイに、自分のコーヒー習慣について話した。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 14,
+       "title": "カンマで説明を付け加える同格",
+       "expl": "Mariko Oi, host of ... で「〜の司会者であるマリコ・オオイ」。人名のあとに肩書きを足す。",
+       "pattern": "人名, 肩書き",
+       "example": "I met Mr Kato, the new GM."
+      }
+     ],
+     "len": 96
+    }
+   ]
+  },
+  {
+   "t": 107,
+   "sents": [
+    {
+     "body": "Sen, you told me before that you can&#x27;t <span class=\"w\" data-m=\"（ちゃんと）働く・機能する\">function</span> without coffee, so <span class=\"w\" data-m=\"白状する\">fess up</span>.",
+     "gram": "Sen, <span class=\"sl\">/</span> you told me before <span class=\"b3\">［</span>that you can&#x27;t function without coffee<span class=\"b3\">］</span>, <span class=\"sl\">/</span> so fess up.",
+     "ja": "セン、前にコーヒーがないと頭が働かないって言ってたよね。正直に言って。",
+     "voc": [
+      [
+       "function",
+       "（ちゃんと）働く・機能する",
+       "ˈfʌŋkʃən"
+      ],
+      [
+       "fess up",
+       "白状する",
+       "ˌfɛs ˈʌp"
+      ]
+     ],
+     "notes": [],
+     "len": 75
+    },
+    {
+     "body": "How many cups have you had today?",
+     "gram": "How many cups <span class=\"g\">have you had<sup>15</sup></span> today?",
+     "ja": "今日はもう何杯飲んだの？",
+     "voc": [],
+     "notes": [
+      {
+       "no": 15,
+       "title": "現在完了（今までの量）",
+       "expl": "How many cups have you had today? は「今日（今までに）何杯飲んだ？」。今日という期間がまだ続いているので現在完了。",
+       "pattern": "How many ... have you had?",
+       "example": "How many emails have you sent today?"
+      }
+     ],
+     "len": 33
+    },
+    {
+     "body": "<span class=\"w\" data-m=\"バレた\">Busted</span>.",
+     "gram": "Busted.",
+     "ja": "バレたか。",
+     "voc": [
+      [
+       "Busted",
+       "バレた",
+       "ˈbʌstɪd"
+      ]
+     ],
+     "notes": [],
+     "len": 7
+    },
+    {
+     "body": "This is my third one today.",
+     "gram": "This is my third <span class=\"g\">one<sup>16</sup></span> today.",
+     "ja": "今日はこれが3杯目。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 16,
+       "title": "代名詞 one",
+       "expl": "my third one の one は cup of coffee の繰り返しを避けている。",
+       "pattern": "the / my 形容詞 one",
+       "example": "I like the blue one."
+      }
+     ],
+     "len": 27
+    },
+    {
+     "body": "I love... I love that&#x27;s our Asia Specific <span class=\"w\" data-m=\"マグカップ\">mug</span> though.",
+     "gram": "I love... <span class=\"sl\">/</span> I love <span class=\"b3\">［</span>that&#x27;s our Asia Specific mug<span class=\"b3\">］</span> <span class=\"g\">though<sup>17</sup></span>.",
+     "ja": "それにしても、うちの「アジア・スペシフィック」のマグカップなのがいいよね。",
+     "voc": [
+      [
+       "mug",
+       "マグカップ",
+       "mʌɡ"
+      ]
+     ],
+     "notes": [
+      {
+       "no": 17,
+       "title": "文末の though（でも・それにしても）",
+       "expl": "文末に置く though は「でもね」「それにしても」と軽く付け足す話し言葉。",
+       "pattern": "S V, though.",
+       "example": "It's expensive. It's good, though."
+      }
+     ],
+     "len": 53
+    }
+   ]
+  },
+  {
+   "t": 122,
+   "sents": [
+    {
+     "body": "Mariko says that Sen admits she can&#x27;t function without coffee, meaning she can&#x27;t work effectively without the drink.",
+     "gram": "Mariko says <span class=\"b3\">［</span>that Sen admits <span class=\"b3\">［</span>she can&#x27;t function without coffee<span class=\"b3\">］</span><span class=\"b3\">］</span>, <span class=\"sl\">/</span> <span class=\"g\">meaning<sup>18</sup></span> <span class=\"b3\">［</span>she can&#x27;t work effectively without the drink<span class=\"b3\">］</span>.",
+     "ja": "マリコは、センがコーヒーなしでは頭が働かないと認めていると言っている。つまり、コーヒーがないとうまく仕事ができないということ。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 18,
+       "title": "..., meaning ...（つまり〜ということ）",
+       "expl": "前の内容をカンマ＋meaning で言い換え・説明している。番組の語彙説明でよく使われる形。",
+       "pattern": "..., meaning S V / 形容詞",
+       "example": "The room is fully booked, meaning we can't move you."
+      }
+     ],
+     "len": 116
+    },
+    {
+     "body": "Yes.",
+     "gram": "Yes.",
+     "ja": "そう。",
+     "voc": [],
+     "notes": [],
+     "len": 4
+    },
+    {
+     "body": "Mariko asks Sen to fess up about how many cups of coffee she&#x27;s had to drink.",
+     "gram": "Mariko <span class=\"g\">asks Sen to fess up<sup>19</sup></span> about <span class=\"b3\">［</span>how many cups of coffee she&#x27;s had to drink<span class=\"b3\">］</span>.",
+     "ja": "マリコは、コーヒーを何杯飲んだのか正直に言うようセンに求めている。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 19,
+       "title": "ask O to do",
+       "expl": "「Oに〜するよう頼む・求める」。asks Sen to fess up で「センに白状するよう求める」。",
+       "pattern": "ask O to do",
+       "example": "Can I ask you to wait here?"
+      }
+     ],
+     "len": 76
+    },
+    {
+     "body": "Fess up is an informal way to ask someone to admit or confess something.",
+     "gram": "Fess up is an informal way <span class=\"g\">to ask someone to admit or confess something<sup>20</sup></span>.",
+     "ja": "「fess up」は、何かを認めたり白状したりするよう人に求める、くだけた言い方だ。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 20,
+       "title": "a way to do（〜する方法・言い方）",
+       "expl": "an informal way to ask someone to ... で「人に〜するよう求めるくだけた言い方」。to do が way を後ろから説明している。",
+       "pattern": "a way to do",
+       "example": "This is a good way to save money."
+      }
+     ],
+     "len": 72
+    },
+    {
+     "body": "Sen replies, Busted.",
+     "gram": "Sen replies, Busted.",
+     "ja": "センは「バレた」と答える。",
+     "voc": [],
+     "notes": [],
+     "len": 20
+    },
+    {
+     "body": "If you&#x27;re busted, you&#x27;re discovered doing something you shouldn&#x27;t be doing or something you&#x27;ve tried to hide.",
+     "gram": "<span class=\"b2\">（</span>If you&#x27;re busted<span class=\"b2\">）</span>, <span class=\"sl\">/</span> you&#x27;re <span class=\"g\">discovered doing<sup>21</sup></span> <span class=\"ante\" data-a=\"a3\">something</span> <span class=\"b1 rel\" data-a=\"a3\"><span class=\"b1\">〈</span></span>you shouldn&#x27;t be doing<span class=\"b1\">〉</span> <span class=\"sl\">/</span> or <span class=\"ante\" data-a=\"a4\">something</span> <span class=\"b1 rel\" data-a=\"a4\"><span class=\"b1\">〈</span></span>you&#x27;ve tried to hide<span class=\"b1\">〉</span>.",
+     "ja": "「busted」とは、すべきでないことや隠そうとしていたことをしているところを見つかること。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 21,
+       "title": "be discovered -ing",
+       "expl": "「〜しているところを見つかる」。discover O -ing（Oが〜しているのを見つける）の受け身。",
+       "pattern": "be discovered / caught -ing",
+       "example": "He was caught sleeping at work."
+      }
+     ],
+     "len": 109
+    },
+    {
+     "body": "Right.",
+     "gram": "Right.",
+     "ja": "そうだね。",
+     "voc": [],
+     "notes": [],
+     "len": 6
+    },
+    {
+     "body": "Sen admits she&#x27;s already had three cups of coffee.",
+     "gram": "Sen admits she&#x27;s already had three cups of coffee.",
+     "ja": "センはもうコーヒーを3杯飲んだと認めている。",
+     "voc": [],
+     "notes": [],
+     "len": 50
+    },
+    {
+     "body": "That&#x27;s even more than you drink, Neil!",
+     "gram": "That&#x27;s <span class=\"g\">even more than<sup>22</sup></span> you drink, Neil!",
+     "ja": "ニール、あなたよりも多いじゃない！",
+     "voc": [],
+     "notes": [
+      {
+       "no": 22,
+       "title": "even ＋ 比較級",
+       "expl": "even more than ... で「〜よりもさらに多い」。even は比較級を強める。",
+       "pattern": "even 比較級 than A",
+       "example": "It's even colder today."
+      }
+     ],
+     "len": 38
+    },
+    {
+     "body": "Three cups of coffee...",
+     "gram": "Three cups of coffee...",
+     "ja": "コーヒー3杯…",
+     "voc": [],
+     "notes": [],
+     "len": 23
+    },
+    {
+     "body": "I think I would never sleep again if I had three cups.",
+     "gram": "I think <span class=\"b3\">［</span>I would never sleep again <span class=\"b2\">（</span><span class=\"g\">if I had<sup>23</sup></span> three cups<span class=\"b2\">）</span><span class=\"b3\">］</span>.",
+     "ja": "3杯も飲んだら、もう二度と眠れなくなりそうだよ。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 23,
+       "title": "仮定法過去（もし〜したら）",
+       "expl": "I would never sleep again if I had three cups で「もし3杯飲んだら二度と眠れないだろう」。現実ではないことは過去形 ＋ would で言う。",
+       "pattern": "S would do if S 過去形",
+       "example": "I would buy it if I had the money."
+      }
+     ],
+     "len": 54
+    }
+   ]
+  },
+  {
+   "t": 160,
+   "sents": [
+    {
+     "body": "Now, Vietnam is the second biggest exporter of coffee in the world after Brazil, but they export a different kind of coffee, don&#x27;t they?",
+     "gram": "Now, <span class=\"sl\">/</span> Vietnam is <span class=\"g\">the second biggest exporter<sup>24</sup></span> of coffee in the world after Brazil, <span class=\"sl\">/</span> but they export a different kind of coffee, <span class=\"sl\">/</span> <span class=\"g\">don&#x27;t they<sup>25</sup></span>?",
+     "ja": "ところで、ベトナムはブラジルに次いで世界第2位のコーヒー輸出国だけど、輸出しているコーヒーの種類が違うんだよね？",
+     "voc": [],
+     "notes": [
+      {
+       "no": 24,
+       "title": "the second ＋ 最上級（2番目に〜）",
+       "expl": "the second biggest exporter で「2番目に大きい輸出国」。after Brazil で「ブラジルに次いで」。",
+       "pattern": "the second / third 最上級",
+       "example": "Osaka is the second largest city in Japan."
+      },
+      {
+       "no": 25,
+       "title": "付加疑問 don't they?",
+       "expl": "肯定文のあとに don't they? を付けて「〜だよね？」と確認する。主語 they と動詞 export に合わせている。",
+       "pattern": "肯定文, don't / doesn't S?",
+       "example": "You work here, don't you?"
+      }
+     ],
+     "len": 136
+    },
+    {
+     "body": "Yes, that&#x27;s right.",
+     "gram": "Yes, that&#x27;s right.",
+     "ja": "そう、その通り。",
+     "voc": [],
+     "notes": [],
+     "len": 18
+    },
+    {
+     "body": "Brazil produces arabica beans, whereas Vietnam is famous for robusta coffee beans.",
+     "gram": "Brazil produces arabica beans, <span class=\"sl\">/</span> <span class=\"b2\">（</span><span class=\"g\">whereas<sup>26</sup></span> Vietnam is famous for robusta coffee beans<span class=\"b2\">）</span>.",
+     "ja": "ブラジルはアラビカ豆を生産しているのに対して、ベトナムはロブスタ豆で有名だ。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 26,
+       "title": "whereas（〜であるのに対して）",
+       "expl": "2つのことを対比させる接続詞。Brazil ... whereas Vietnam ... で「ブラジルは〜なのに対して、ベトナムは…」。",
+       "pattern": "S V, whereas S V",
+       "example": "I like tea, whereas my wife prefers coffee."
+      }
+     ],
+     "len": 82
+    },
+    {
+     "body": "Arabica coffee is often preferred in places like the UK because it&#x27;s sweeter and less <span class=\"w\" data-m=\"苦い\">bitter</span> than robusta.",
+     "gram": "Arabica coffee <span class=\"g\">is often preferred<sup>27</sup></span> in places like the UK <span class=\"sl\">/</span> <span class=\"b2\">（</span>because it&#x27;s sweeter and <span class=\"g\">less bitter than<sup>28</sup></span> robusta<span class=\"b2\">）</span>.",
+     "ja": "アラビカはロブスタより甘くて苦みが少ないので、イギリスなどでは好まれることが多い。",
+     "voc": [
+      [
+       "bitter",
+       "苦い",
+       "ˈbɪtər"
+      ]
+     ],
+     "notes": [
+      {
+       "no": 27,
+       "title": "受け身 ＋ 頻度の副詞",
+       "expl": "is often preferred で「好まれることが多い」。often は be 動詞と過去分詞の間に入る。",
+       "pattern": "be often 過去分詞",
+       "example": "This room is often used for meetings."
+      },
+      {
+       "no": 28,
+       "title": "less ＋ 形容詞 ＋ than（〜ほど…でない）",
+       "expl": "less bitter than robusta で「ロブスタより苦くない」。more の反対。",
+       "pattern": "less 形容詞 than A",
+       "example": "This hotel is less expensive than that one."
+      }
+     ],
+     "len": 106
+    },
+    {
+     "body": "And climate change is having an impact on the production of coffee.",
+     "gram": "And climate change <span class=\"g\">is having an impact on<sup>29</sup></span> the production of coffee.",
+     "ja": "そして気候変動はコーヒーの生産に影響を与えている。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 29,
+       "title": "have an impact on A",
+       "expl": "「Aに影響を与える」。名詞の impact を使った言い方。is having で「今まさに影響を与えている」。",
+       "pattern": "have an impact on A",
+       "example": "Tourism has a big impact on the economy."
+      }
+     ],
+     "len": 67
+    },
+    {
+     "body": "Could we see a change in the types of coffee that we drink around the world?",
+     "gram": "Could we see a change in <span class=\"ante\" data-a=\"a5\">the types of coffee</span> <span class=\"b1 rel\" data-a=\"a5\"><span class=\"b1\">〈</span></span>that we drink around the world<span class=\"b1\">〉</span>?",
+     "ja": "世界中で飲まれるコーヒーの種類が変わることもありうるのかな？",
+     "voc": [],
+     "notes": [],
+     "len": 76
+    }
+   ]
+  },
+  {
+   "t": 192,
+   "sents": [
+    {
+     "body": "Yes.",
+     "gram": "Yes.",
+     "ja": "ええ。",
+     "voc": [],
+     "notes": [],
+     "len": 4
+    },
+    {
+     "body": "So, another difference between robusta and arabica beans is the climate they prefer.",
+     "gram": "So, <span class=\"sl\">/</span> another difference between robusta and arabica beans <span class=\"sl\">/</span> is <span class=\"ante\" data-a=\"a6\">the climate</span> <span class=\"b1 rel\" data-a=\"a6\"><span class=\"b1\">〈</span></span>they prefer<span class=\"b1\">〉</span>.",
+     "ja": "ロブスタ豆とアラビカ豆のもう1つの違いは、好む気候だ。",
+     "voc": [],
+     "notes": [],
+     "len": 84
+    },
+    {
+     "body": "Arabica plants prefer to be in cooler climates at higher <span class=\"w\" data-m=\"標高\">altitudes</span>, and as global average temperatures increase, it&#x27;s becoming more difficult to grow arabica coffee.",
+     "gram": "Arabica plants prefer to be in cooler climates at higher altitudes, <span class=\"sl\">/</span> and <span class=\"b2\">（</span><span class=\"g\">as<sup>30</sup></span> global average temperatures increase<span class=\"b2\">）</span>, <span class=\"sl\">/</span> <span class=\"g\">it&#x27;s becoming more difficult to grow<sup>31</sup></span> arabica coffee.",
+     "ja": "アラビカは標高の高い涼しい気候を好むので、世界の平均気温が上がるにつれて、アラビカコーヒーを育てるのが難しくなってきている。",
+     "voc": [
+      [
+       "altitudes",
+       "標高",
+       "ˈæltɪtuːdz"
+      ]
+     ],
+     "notes": [
+      {
+       "no": 30,
+       "title": "比例の as（〜するにつれて）",
+       "expl": "as global average temperatures increase で「世界の平均気温が上がるにつれて」。後ろの As arabica becomes harder ... も同じ。",
+       "pattern": "As S V, S V",
+       "example": "As the city grows, prices rise."
+      },
+      {
+       "no": 31,
+       "title": "形式主語 it ... to do ＋ 進行形",
+       "expl": "it's becoming more difficult to grow ... で「〜を育てるのがますます難しくなってきている」。it は to grow ... を指す。",
+       "pattern": "It is becoming 形容詞 to do",
+       "example": "It's becoming harder to find staff."
+      }
+     ],
+     "len": 165
+    },
+    {
+     "body": "So, could we in the future <span class=\"w\" data-m=\"結局〜することになる\">end up</span> drinking more Vietnamese robusta coffee?",
+     "gram": "So, <span class=\"sl\">/</span> could we in the future <span class=\"g\">end up drinking<sup>32</sup></span> more Vietnamese robusta coffee?",
+     "ja": "じゃあ将来、私たちは結局ベトナムのロブスタコーヒーをもっと飲むことになるのかな？",
+     "voc": [
+      [
+       "end up",
+       "結局〜することになる",
+       "ˌɛnd ˈʌp"
+      ]
+     ],
+     "notes": [
+      {
+       "no": 32,
+       "title": "end up -ing（結局〜することになる）",
+       "expl": "予定や希望とは別に、最終的にそうなるときに使う。",
+       "pattern": "end up -ing",
+       "example": "We ended up staying at home."
+      }
+     ],
+     "len": 74
+    },
+    {
+     "body": "Yes, perhaps.",
+     "gram": "Yes, perhaps.",
+     "ja": "うん、たぶんね。",
+     "voc": [],
+     "notes": [],
+     "len": 13
+    },
+    {
+     "body": "As arabica becomes harder to grow, it&#x27;s likely to become more expensive, so robusta coffee is another option, or <span class=\"w\" data-m=\"ブレンド\">blends</span> of arabica and robusta.",
+     "gram": "<span class=\"b2\">（</span>As arabica becomes harder to grow<span class=\"b2\">）</span>, <span class=\"sl\">/</span> it&#x27;s <span class=\"g\">likely to become<sup>33</sup></span> more expensive, <span class=\"sl\">/</span> so robusta coffee is another option, <span class=\"sl\">/</span> or blends of arabica and robusta.",
+     "ja": "アラビカは育てにくくなるにつれて値段が上がりそうだから、ロブスタやアラビカとロブスタのブレンドがもう1つの選択肢になる。",
+     "voc": [
+      [
+       "blends",
+       "ブレンド",
+       "blɛndz"
+      ]
+     ],
+     "notes": [
+      {
+       "no": 33,
+       "title": "be likely to do（〜しそうだ）",
+       "expl": "it's likely to become more expensive で「値段が上がりそうだ」。可能性が高いことを表す。",
+       "pattern": "S is likely to do",
+       "example": "Prices are likely to go up."
+      }
+     ],
+     "len": 143
+    },
+    {
+     "body": "But Vietnamese coffee growers are experiencing the impacts of climate change too, so let&#x27;s hear more from Sen Nguyen on BBC World Service podcast Asia Specific.",
+     "gram": "But Vietnamese coffee growers are experiencing the impacts of climate change too, so let&#x27;s hear more from Sen Nguyen on BBC World Service podcast Asia Specific.",
+     "ja": "でもベトナムのコーヒー農家も気候変動の影響を受けているので、BBCワールドサービスのポッドキャスト「アジア・スペシフィック」でセン・グエンの話をもっと聞いてみましょう。",
+     "voc": [],
+     "notes": [],
+     "len": 160
+    }
+   ]
+  },
+  {
+   "t": 233,
+   "sents": [
+    {
+     "body": "My experience interviewing and working and talking to farmers in Southern Vietnam is that they don&#x27;t often use that word.",
+     "gram": "<span class=\"g\">My experience interviewing and working and talking to farmers in Southern Vietnam<sup>34</sup></span> <span class=\"sl\">/</span> is <span class=\"b3\">［</span>that they don&#x27;t often use that word<span class=\"b3\">］</span>.",
+     "ja": "ベトナム南部の農家にインタビューしたり、一緒に働いたり話したりしてきた経験から言うと、彼らはその言葉をあまり使わないんです。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 34,
+       "title": "長い主語",
+       "expl": "My experience interviewing and working and talking to farmers in Southern Vietnam までが主語で、動詞は is。experience のあとの -ing が「〜した経験」を説明している。",
+       "pattern": "My experience -ing ... is that S V",
+       "example": "My experience working in hotels is that guests remember small things."
+      }
+     ],
+     "len": 121
+    },
+    {
+     "body": "They don&#x27;t use the word climate change.",
+     "gram": "They don&#x27;t use the word climate change.",
+     "ja": "「気候変動」という言葉を使わないんです。",
+     "voc": [],
+     "notes": [],
+     "len": 39
+    },
+    {
+     "body": "They would describe the weather patterns have been more <span class=\"w\" data-m=\"不安定な・予測できない\">erratic</span>.",
+     "gram": "They <span class=\"g\">would describe<sup>35</sup></span> <span class=\"b3\">［</span>the weather patterns have been more erratic<span class=\"b3\">］</span>.",
+     "ja": "彼らは、天気のパターンが前より不安定になったと言うんです。",
+     "voc": [
+      [
+       "erratic",
+       "不安定な・予測できない",
+       "ɪˈrætɪk"
+      ]
+     ],
+     "notes": [
+      {
+       "no": 35,
+       "title": "would（〜するものだ・〜するだろう）",
+       "expl": "They would describe ... は「彼らは（たいてい）〜と表現するだろう」。よくあるふるまいを想像して言う would。",
+       "pattern": "S would do",
+       "example": "He would always say thank you."
+      }
+     ],
+     "len": 64
+    },
+    {
+     "body": "Rain has been <span class=\"w\" data-m=\"降ったりやんだり\">come-and-go</span>.",
+     "gram": "Rain has been come-and-go.",
+     "ja": "雨は降ったりやんだりだと。",
+     "voc": [
+      [
+       "come-and-go",
+       "降ったりやんだり",
+       "ˌkʌm ən ˈɡoʊ"
+      ]
+     ],
+     "notes": [],
+     "len": 26
+    },
+    {
+     "body": "The heat has been <span class=\"w\" data-m=\"耐えられない\">unbearable</span> over the years.",
+     "gram": "The heat <span class=\"g\">has been unbearable over the years<sup>36</sup></span>.",
+     "ja": "暑さはここ何年も耐えられないほどだと。",
+     "voc": [
+      [
+       "unbearable",
+       "耐えられない",
+       "ʌnˈbɛrəbəl"
+      ]
+     ],
+     "notes": [
+      {
+       "no": 36,
+       "title": "現在完了 ＋ over the years",
+       "expl": "has been unbearable over the years で「ここ何年もの間ずっと耐えがたい」。over the years は「長年にわたって」。",
+       "pattern": "have been 形容詞 over the years",
+       "example": "The town has changed a lot over the years."
+      }
+     ],
+     "len": 44
+    },
+    {
+     "body": "And the point I&#x27;m trying to make here is that climate change is affecting them, but they might not see it as that word or through that <span class=\"w\" data-m=\"ものの見方・考え方\">frame of mind</span>, but they see it from their working experience.",
+     "gram": "And <span class=\"ante\" data-a=\"a7\">the point</span> <span class=\"b1 rel\" data-a=\"a7\"><span class=\"b1\">〈</span></span><span class=\"g\">I&#x27;m trying to make<sup>37</sup></span> here<span class=\"b1\">〉</span> <span class=\"sl\">/</span> is <span class=\"b3\">［</span>that climate change is affecting them<span class=\"b3\">］</span>, <span class=\"sl\">/</span> but they might not see it as that word <span class=\"sl\">/</span> or through that frame of mind, <span class=\"sl\">/</span> but they see it from their working experience.",
+     "ja": "ここで私が言いたいのは、気候変動は彼らに影響しているけど、彼らはそれをその言葉や、そういう考え方で捉えているわけではなく、自分たちの仕事の経験から捉えているということです。",
+     "voc": [
+      [
+       "frame of mind",
+       "ものの見方・考え方",
+       "ˌfreɪm əv ˈmaɪnd"
+      ]
+     ],
+     "notes": [
+      {
+       "no": 37,
+       "title": "make a point（主張する）",
+       "expl": "the point I'm trying to make で「私が言おうとしている要点」。make a point の point が前に出た形。",
+       "pattern": "the point I'm trying to make is ...",
+       "example": "The point I'm trying to make is simple."
+      }
+     ],
+     "len": 196
+    }
+   ]
+  },
+  {
+   "t": 261,
+   "sents": [
+    {
+     "body": "Sen explains that coffee farmers report weather patterns being more erratic, meaning unpredictable and changing often.",
+     "gram": "Sen explains <span class=\"b3\">［</span>that coffee farmers report <span class=\"g\">weather patterns being more erratic<sup>38</sup></span><span class=\"b3\">］</span>, <span class=\"sl\">/</span> meaning unpredictable and changing often.",
+     "ja": "センは、コーヒー農家たちが天気のパターンが前より「erratic」、つまり予測できず頻繁に変わるようになったと話していると説明している。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 38,
+       "title": "report O -ing（Oが〜していると伝える）",
+       "expl": "report weather patterns being more erratic で「天気のパターンがより不安定になっていると報告する」。being の意味上の主語が weather patterns。",
+       "pattern": "report / see O -ing",
+       "example": "Guests reported the lift making a strange noise."
+      }
+     ],
+     "len": 118
+    },
+    {
+     "body": "Coffee farmers have also been describing the heat as unbearable, meaning extremely difficult or painful to experience.",
+     "gram": "Coffee farmers <span class=\"g\">have also been describing<sup>39</sup></span> the heat <span class=\"g\">as unbearable<sup>40</sup></span>, <span class=\"sl\">/</span> meaning extremely difficult or painful to experience.",
+     "ja": "コーヒー農家たちはまた、暑さを「unbearable」、つまり経験するのがとてもつらい、苦しいものだと言い続けている。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 39,
+       "title": "現在完了進行形",
+       "expl": "have also been describing は「（しばらく前から今まで）ずっと〜と言い続けている」。",
+       "pattern": "have been -ing",
+       "example": "I've been working here for two years."
+      },
+      {
+       "no": 40,
+       "title": "describe O as C",
+       "expl": "「OをCだと表現する」。describing the heat as unbearable で「暑さを耐えられないと表現する」。",
+       "pattern": "describe O as 形容詞 / 名詞",
+       "example": "Guests describe the hotel as quiet."
+      }
+     ],
+     "len": 118
+    },
+    {
+     "body": "Despite this extreme weather, Sen says farmers don&#x27;t see these difficulties with a climate change frame of mind.",
+     "gram": "<span class=\"g\">Despite this extreme weather<sup>41</sup></span>, <span class=\"sl\">/</span> Sen says <span class=\"b3\">［</span>farmers don&#x27;t see these difficulties with a climate change frame of mind<span class=\"b3\">］</span>.",
+     "ja": "こうした極端な天気にもかかわらず、農家はこうした困難を気候変動という見方では捉えていないとセンは言う。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 41,
+       "title": "despite A（Aにもかかわらず）",
+       "expl": "前置詞なので後ろは名詞。despite this extreme weather で「この極端な天気にもかかわらず」。",
+       "pattern": "Despite 名詞, S V",
+       "example": "Despite the rain, the event went ahead."
+      }
+     ],
+     "len": 112
+    },
+    {
+     "body": "A frame of mind is a <span class=\"w\" data-m=\"視点・見方\">perspective</span>, way of thinking, or a mood.",
+     "gram": "A frame of mind is a perspective, way of thinking, or a mood.",
+     "ja": "「frame of mind」とは、ものの見方、考え方、または気分のこと。",
+     "voc": [
+      [
+       "perspective",
+       "視点・見方",
+       "pərˈspɛktɪv"
+      ]
+     ],
+     "notes": [],
+     "len": 61
+    },
+    {
+     "body": "So, climate change and extreme weather are impacting Vietnamese coffee farmers, but they&#x27;re focussed more on the specific weather they&#x27;re experiencing rather than the global change in temperatures.",
+     "gram": "So, <span class=\"sl\">/</span> climate change and extreme weather are impacting Vietnamese coffee farmers, <span class=\"sl\">/</span> but they&#x27;re <span class=\"g\">focussed more on<sup>42</sup></span> <span class=\"ante\" data-a=\"a8\">the specific weather</span> <span class=\"b1 rel\" data-a=\"a8\"><span class=\"b1\">〈</span></span>they&#x27;re experiencing<span class=\"b1\">〉</span> <span class=\"sl\">/</span> <span class=\"g\">rather than<sup>43</sup></span> the global change in temperatures.",
+     "ja": "つまり、気候変動や極端な天気はベトナムのコーヒー農家に影響しているけど、農家が気にしているのは世界的な気温の変化よりも、自分たちが経験している具体的な天気のほうなのだ。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 42,
+       "title": "be focussed on A",
+       "expl": "「Aに集中している・Aを重視している」。focussed はイギリス式のつづり（アメリカ式は focused）。more が入って「よりAに目が向いている」。",
+       "pattern": "be focus(s)ed on A",
+       "example": "We're focused on service quality."
+      },
+      {
+       "no": 43,
+       "title": "A rather than B（BよりもむしろA）",
+       "expl": "the specific weather ... rather than the global change で「世界的な変化よりもむしろ具体的な天気」。",
+       "pattern": "A rather than B",
+       "example": "I'd stay in rather than go out."
+      }
+     ],
+     "len": 197
+    },
+    {
+     "body": "Whilst climate change is a bigger worry for arabica coffee growers, it&#x27;s impacting farmers growing robusta coffee in Vietnam too.",
+     "gram": "<span class=\"b2\">（</span><span class=\"g\">Whilst<sup>44</sup></span> climate change is a bigger worry for arabica coffee growers<span class=\"b2\">）</span>, <span class=\"sl\">/</span> it&#x27;s impacting farmers <span class=\"g\">growing robusta coffee in Vietnam<sup>45</sup></span> too.",
+     "ja": "気候変動はアラビカの生産者にとってより大きな心配ではあるけど、ベトナムでロブスタを育てている農家にも影響しているのだ。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 44,
+       "title": "whilst（〜ではあるが）",
+       "expl": "while のイギリス式の言い方。ここでは「〜だけれども」という対比・譲歩の意味。",
+       "pattern": "Whilst S V, S V",
+       "example": "Whilst I agree, I think we should wait."
+      },
+      {
+       "no": 45,
+       "title": "現在分詞の後置修飾",
+       "expl": "farmers growing robusta coffee で「ロブスタを育てている農家」。-ing のかたまりが farmers を説明している。",
+       "pattern": "名詞 ＋ -ing ...",
+       "example": "people working in tourism"
+      }
+     ],
+     "len": 129
+    }
+   ]
+  },
+  {
+   "t": 305,
+   "sents": [
+    {
+     "body": "I think, Georgie, it&#x27;s time now for the answer to the quiz question you asked earlier.",
+     "gram": "I think, Georgie, <span class=\"sl\">/</span> <span class=\"b3\">［</span>it&#x27;s time now for the answer to <span class=\"ante\" data-a=\"a9\">the quiz question</span> <span class=\"b1 rel\" data-a=\"a9\"><span class=\"b1\">〈</span></span>you asked earlier<span class=\"b1\">〉</span><span class=\"b3\">］</span>.",
+     "ja": "ジョージー、そろそろさっきのクイズの答えの時間だね。",
+     "voc": [],
+     "notes": [],
+     "len": 86
+    },
+    {
+     "body": "Yes, I asked you how many people work in the coffee industry in Vietnam?",
+     "gram": "Yes, <span class=\"sl\">/</span> I asked you <span class=\"b3\">［</span>how many people work in the coffee industry in Vietnam<span class=\"b3\">］</span>?",
+     "ja": "そう、ベトナムのコーヒー産業で働く人は何人かと聞いたのよね。",
+     "voc": [],
+     "notes": [],
+     "len": 72
+    },
+    {
+     "body": "Yeah, and I guessed b) a million people.",
+     "gram": "Yeah, and I guessed b) a million people.",
+     "ja": "うん、僕は b) の100万人と予想した。",
+     "voc": [],
+     "notes": [],
+     "len": 40
+    },
+    {
+     "body": "Was I right?",
+     "gram": "Was I right?",
+     "ja": "合ってた？",
+     "voc": [],
+     "notes": [],
+     "len": 12
+    },
+    {
+     "body": "Unfortunately not, Neil.",
+     "gram": "<span class=\"g\">Unfortunately not<sup>46</sup></span>, Neil.",
+     "ja": "残念ながら違うの、ニール。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 46,
+       "title": "Unfortunately not（残念ながら違う）",
+       "expl": "Was I right? への返事で、No, you weren't を短く言ったもの。I'm afraid not も同じように使う。",
+       "pattern": "Unfortunately not. / I'm afraid not.",
+       "example": "\"Is the room ready?\" \"Unfortunately not.\""
+      }
+     ],
+     "len": 24
+    },
+    {
+     "body": "No, the correct answer was c) 2.5 million.",
+     "gram": "No, the correct answer was c) 2.5 million.",
+     "ja": "正解は c) の250万人。",
+     "voc": [],
+     "notes": [],
+     "len": 42
+    },
+    {
+     "body": "Wow, that&#x27;s <span class=\"w\" data-m=\"すごくたくさん\">loads</span>!",
+     "gram": "Wow, that&#x27;s loads!",
+     "ja": "うわ、すごく多いね！",
+     "voc": [
+      [
+       "loads",
+       "すごくたくさん",
+       "loʊdz"
+      ]
+     ],
+     "notes": [],
+     "len": 18
+    }
+   ]
+  },
+  {
+   "t": 327,
+   "sents": [
+    {
+     "body": "OK.",
+     "gram": "OK.",
+     "ja": "オッケー。",
+     "voc": [],
+     "notes": [],
+     "len": 3
+    },
+    {
+     "body": "It&#x27;s time to recap the vocabulary we learned in this programme, starting with the verb &#x27;function&#x27;, which means work effectively.",
+     "gram": "It&#x27;s time to recap <span class=\"ante\" data-a=\"a10\">the vocabulary</span> <span class=\"b1 rel\" data-a=\"a10\"><span class=\"b1\">〈</span></span>we learned in this programme<span class=\"b1\">〉</span>, <span class=\"sl\">/</span> <span class=\"g\">starting with<sup>47</sup></span> the verb &#x27;function&#x27;, <span class=\"sl\">/</span> <span class=\"b1\">〈</span><span class=\"g\">which<sup>48</sup></span> means work effectively<span class=\"b1\">〉</span>.",
+     "ja": "では、この番組で学んだ語彙をおさらいしましょう。まずは動詞の「function」、うまく働くという意味。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 47,
+       "title": "starting with A",
+       "expl": "「Aから始めて」。並べて紹介する最初の1つを示す。",
+       "pattern": "..., starting with A",
+       "example": "Let's go round the table, starting with you."
+      },
+      {
+       "no": 48,
+       "title": "非制限用法の , which",
+       "expl": "カンマ＋which で the verb 'function' に意味の説明を付けている。",
+       "pattern": "名詞, which V ...",
+       "example": "We use Slack, which is very handy."
+      }
+     ],
+     "len": 128
+    },
+    {
+     "body": "&#x27;Fess up&#x27; is an informal expression meaning admit or confess something.",
+     "gram": "&#x27;Fess up&#x27; is an informal expression meaning admit or confess something.",
+     "ja": "「fess up」は、何かを認める、白状するという意味のくだけた表現。",
+     "voc": [],
+     "notes": [],
+     "len": 71
+    },
+    {
+     "body": "&#x27;Busted&#x27; means discovered doing something you shouldn&#x27;t be or that you were hiding.",
+     "gram": "&#x27;Busted&#x27; means discovered doing something you shouldn&#x27;t be or that you were hiding.",
+     "ja": "「busted」は、すべきでないことや隠していたことをしているところを見つかるという意味。",
+     "voc": [],
+     "notes": [],
+     "len": 83
+    },
+    {
+     "body": "&#x27;Erratic&#x27; means unpredictable and changing often.",
+     "gram": "&#x27;Erratic&#x27; means unpredictable and changing often.",
+     "ja": "「erratic」は、予測できず頻繁に変わるという意味。",
+     "voc": [],
+     "notes": [],
+     "len": 49
+    },
+    {
+     "body": "&#x27;Unbearable&#x27; means extremely difficult or painful to experience.",
+     "gram": "&#x27;Unbearable&#x27; means extremely difficult or painful to experience.",
+     "ja": "「unbearable」は、経験するのがとてもつらい、苦しいという意味。",
+     "voc": [],
+     "notes": [],
+     "len": 64
+    },
+    {
+     "body": "And a frame of mind is a way of thinking, perspective, or mood.",
+     "gram": "And a frame of mind is a way of thinking, perspective, or mood.",
+     "ja": "そして「frame of mind」は、考え方、ものの見方、気分のこと。",
+     "voc": [],
+     "notes": [],
+     "len": 63
+    },
+    {
+     "body": "Once again, our six minutes are up, but you can test yourself with the worksheet on our website, bbclearningenglish.com.",
+     "gram": "Once again, <span class=\"sl\">/</span> <span class=\"g\">our six minutes are up<sup>49</sup></span>, <span class=\"sl\">/</span> but you can test yourself with the worksheet <span class=\"sl\">/</span> on our website, bbclearningenglish.com.",
+     "ja": "今回も6分が経ちました。私たちのサイト bbclearningenglish.com のワークシートで力試しができます。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 49,
+       "title": "S is up（時間が終わる）",
+       "expl": "our six minutes are up で「6分が終わった」。",
+       "pattern": "time is up",
+       "example": "Time's up!"
+      }
+     ],
+     "len": 120
+    },
+    {
+     "body": "Thanks for joining us and goodbye.",
+     "gram": "Thanks for joining us and goodbye.",
+     "ja": "ご視聴ありがとうございました。さようなら。",
+     "voc": [],
+     "notes": [],
+     "len": 34
+    },
+    {
+     "body": "Goodbye.",
+     "gram": "Goodbye.",
+     "ja": "さようなら。",
+     "voc": [],
+     "notes": [],
+     "len": 8
+    }
+   ]
+  }
+ ]
+}

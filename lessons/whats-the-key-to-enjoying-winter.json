@@ -1,0 +1,1301 @@
+{
+ "id": "Xeo5bOP7PFc",
+ "title": "What's the key to enjoying winter?",
+ "source": "BBC 6 Minute English",
+ "duration": 379,
+ "ted": "https://bbc.in/4tNbj0Z",
+ "linkLabel": "BBCのページ",
+ "slug": "whats-the-key-to-enjoying-winter",
+ "added": "2026-12-20",
+ "minutes": 6,
+ "paras": [
+  {
+   "t": 0,
+   "sents": [
+    {
+     "body": "Hi Neil.",
+     "gram": "Hi Neil.",
+     "ja": "こんにちは、ニール。",
+     "voc": [],
+     "notes": [],
+     "len": 8
+    },
+    {
+     "body": "Hi Beth.",
+     "gram": "Hi Beth.",
+     "ja": "やあ、ベス。",
+     "voc": [],
+     "notes": [],
+     "len": 8
+    },
+    {
+     "body": "So, we are in the middle of winter right now, but do you prefer summer or winter?",
+     "gram": "So, <span class=\"sl\">/</span> we are <span class=\"g\">in the middle of<sup>1</sup></span> winter right now, <span class=\"sl\">/</span> but do you <span class=\"g\">prefer summer or winter<sup>2</sup></span>?",
+     "ja": "今はちょうど冬の真っただ中だけど、夏と冬ならどっちが好き？",
+     "voc": [],
+     "notes": [
+      {
+       "no": 1,
+       "title": "in the middle of A",
+       "expl": "「Aの真ん中・最中に」。in the middle of winter で「冬の真っただ中」。",
+       "pattern": "in the middle of A",
+       "example": "I'm in the middle of a meeting."
+      },
+      {
+       "no": 2,
+       "title": "prefer A or B?",
+       "expl": "「AとBどちらが好き？」。prefer A to B（BよりAが好き）の形もよく使う。",
+       "pattern": "Do you prefer A or B?",
+       "example": "Do you prefer tea or coffee?"
+      }
+     ],
+     "len": 81
+    },
+    {
+     "body": "I prefer summer, I have to say.",
+     "gram": "I prefer summer, <span class=\"sl\">/</span> <span class=\"g\">I have to say<sup>3</sup></span>.",
+     "ja": "正直、夏のほうが好きだな。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 3,
+       "title": "I have to say（正直言って）",
+       "expl": "意見の前後に付けて「正直に言うと」「言わせてもらうと」。",
+       "pattern": "..., I have to say.",
+       "example": "The food was great, I have to say."
+      }
+     ],
+     "len": 31
+    },
+    {
+     "body": "I like it when it&#x27;s warm and I like it when it&#x27;s sunny.",
+     "gram": "I <span class=\"g\">like it when<sup>4</sup></span> it&#x27;s warm <span class=\"sl\">/</span> and I like it when it&#x27;s sunny.",
+     "ja": "暖かいときが好きだし、晴れているときが好き。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 4,
+       "title": "like it when S V",
+       "expl": "「Sが〜するときが好きだ」。it は when 以下を指す。",
+       "pattern": "I like it when S V",
+       "example": "I like it when guests say thank you."
+      }
+     ],
+     "len": 55
+    },
+    {
+     "body": "And the winter is dark and cold and wet.",
+     "gram": "And the winter is dark and cold and wet.",
+     "ja": "冬は暗くて寒くて、じめじめしてる。",
+     "voc": [],
+     "notes": [],
+     "len": 40
+    },
+    {
+     "body": "But I&#x27;m trying to like winter more.",
+     "gram": "But <span class=\"g\">I&#x27;m trying to like<sup>5</sup></span> winter more.",
+     "ja": "でも、冬をもっと好きになろうとしてるんだ。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 5,
+       "title": "be trying to do",
+       "expl": "「〜しようとしている（努力中）」。",
+       "pattern": "I'm trying to do",
+       "example": "I'm trying to eat less sugar."
+      }
+     ],
+     "len": 35
+    },
+    {
+     "body": "OK.",
+     "gram": "OK.",
+     "ja": "オッケー。",
+     "voc": [],
+     "notes": [],
+     "len": 3
+    },
+    {
+     "body": "Good.",
+     "gram": "Good.",
+     "ja": "いいね。",
+     "voc": [],
+     "notes": [],
+     "len": 5
+    },
+    {
+     "body": "I think there&#x27;s lots of things to enjoy about winter, like hot chocolate, but many people find living through winter difficult, like you.",
+     "gram": "I think <span class=\"b3\">［</span><span class=\"g\">there&#x27;s lots of things<sup>6</sup></span> to enjoy about winter, <span class=\"sl\">/</span> like hot chocolate<span class=\"b3\">］</span>, <span class=\"sl\">/</span> but many people <span class=\"g\">find living through winter difficult<sup>7</sup></span>, <span class=\"sl\">/</span> like you.",
+     "ja": "冬にはホットチョコレートとか、楽しめることがたくさんあると思うけど、あなたみたいに冬を過ごすのがつらいと感じる人も多いよね。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 6,
+       "title": "there's ＋ 複数名詞（話し言葉）",
+       "expl": "文法上は there are lots of things だが、会話では there's を使うことがよくある。",
+       "pattern": "there's lots of 名詞",
+       "example": "There's lots of people here."
+      },
+      {
+       "no": 7,
+       "title": "find O C（OをCだと感じる）",
+       "expl": "find living through winter difficult で「冬を過ごすのがつらいと感じる」。found winter limiting も同じ形。",
+       "pattern": "find O 形容詞",
+       "example": "I find this job rewarding."
+      }
+     ],
+     "len": 137
+    },
+    {
+     "body": "They can have a low mood and feel tired.",
+     "gram": "They can have <span class=\"g\">a low mood<sup>8</sup></span> and feel tired.",
+     "ja": "気分が落ち込んだり、疲れを感じたりすることがある。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 8,
+       "title": "a low mood（落ち込んだ気分）",
+       "expl": "low は「低い」から「元気がない」。be in a low mood とも言う。",
+       "pattern": "have a low mood",
+       "example": "Bad weather puts me in a low mood."
+      }
+     ],
+     "len": 40
+    },
+    {
+     "body": "Some people even experience <span class=\"w\" data-m=\"季節性感情障害\">seasonal affective disorder</span>, also known as SAD, a mental health condition which makes them feel <span class=\"w\" data-m=\"気分が落ち込んだ\">depressed</span> during the winter months.",
+     "gram": "Some people even experience seasonal affective disorder, <span class=\"sl\">/</span> <span class=\"g\">also known as SAD<sup>9</sup></span>, <span class=\"sl\">/</span> <span class=\"ante\" data-a=\"a1\">a mental health condition</span> <span class=\"b1 rel\" data-a=\"a1\"><span class=\"b1\">〈</span></span>which <span class=\"g\">makes them feel depressed<sup>10</sup></span> during the winter months<span class=\"b1\">〉</span>.",
+     "ja": "中には季節性感情障害、略して「SAD」になる人もいる。これは冬の間に気分が落ち込んでしまう心の不調のことだ。",
+     "voc": [
+      [
+       "seasonal affective disorder",
+       "季節性感情障害",
+       "ˌsiːzənəl əˈfɛktɪv dɪsˌɔːrdər"
+      ],
+      [
+       "depressed",
+       "気分が落ち込んだ",
+       "dɪˈprɛst"
+      ]
+     ],
+     "notes": [
+      {
+       "no": 9,
+       "title": "also known as A（Aとしても知られる・略してA）",
+       "expl": "略称や別名を紹介するときの言い方。",
+       "pattern": "A, also known as B",
+       "example": "Kyoto, also known as the old capital"
+      },
+      {
+       "no": 10,
+       "title": "make O do（Oに〜させる）",
+       "expl": "makes them feel depressed で「彼らを落ち込んだ気分にさせる」。make の後ろは動詞の原形。",
+       "pattern": "make O do",
+       "example": "This song makes me smile."
+      }
+     ],
+     "len": 159
+    },
+    {
+     "body": "We&#x27;re going to be talking about the impact of winter on today&#x27;s episode of 6 Minute English, and we&#x27;ll be asking, How can we enjoy the winter months?",
+     "gram": "<span class=\"g\">We&#x27;re going to be talking<sup>11</sup></span> about the impact of winter <span class=\"sl\">/</span> on today&#x27;s episode of 6 Minute English, <span class=\"sl\">/</span> and we&#x27;ll be asking, <span class=\"sl\">/</span> How can we enjoy the winter months?",
+     "ja": "今日の6ミニット・イングリッシュでは冬が与える影響について話して、「どうすれば冬の時期を楽しめるのか？」を考えます。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 11,
+       "title": "be going to be -ing",
+       "expl": "「〜していく予定だ」。will be -ing と同じく、予定された流れを伝える。",
+       "pattern": "S is going to be -ing",
+       "example": "We're going to be talking about sleep."
+      }
+     ],
+     "len": 149
+    }
+   ]
+  },
+  {
+   "t": 54,
+   "sents": [
+    {
+     "body": "OK.",
+     "gram": "OK.",
+     "ja": "オッケー。",
+     "voc": [],
+     "notes": [],
+     "len": 3
+    },
+    {
+     "body": "Let&#x27;s start with our quiz question.",
+     "gram": "Let&#x27;s start with our quiz question.",
+     "ja": "まずはクイズから始めましょう。",
+     "voc": [],
+     "notes": [],
+     "len": 35
+    },
+    {
+     "body": "True or false, Neil?",
+     "gram": "True or false, Neil?",
+     "ja": "ニール、正しいか間違いか？",
+     "voc": [],
+     "notes": [],
+     "len": 20
+    },
+    {
+     "body": "Vitamin D is good for our bones, teeth and muscles.",
+     "gram": "Vitamin D is good for our bones, teeth and muscles.",
+     "ja": "ビタミンDは骨や歯、筋肉に良い。",
+     "voc": [],
+     "notes": [],
+     "len": 51
+    },
+    {
+     "body": "Vitamin D – that&#x27;s the one that comes from sunshine, isn&#x27;t it?",
+     "gram": "Vitamin D <span class=\"sl\">/</span> – that&#x27;s <span class=\"ante\" data-a=\"a2\">the one</span> <span class=\"b1 rel\" data-a=\"a2\"><span class=\"b1\">〈</span></span>that comes from sunshine<span class=\"b1\">〉</span>, <span class=\"sl\">/</span> <span class=\"g\">isn&#x27;t it<sup>12</sup></span>?",
+     "ja": "ビタミンDって、日光から取れるやつだよね？",
+     "voc": [],
+     "notes": [
+      {
+       "no": 12,
+       "title": "付加疑問 isn't it?",
+       "expl": "前の文に合わせて「〜だよね？」と確認する。",
+       "pattern": "S is ..., isn't it?",
+       "example": "It's cold today, isn't it?"
+      }
+     ],
+     "len": 62
+    },
+    {
+     "body": "I&#x27;m going to say that&#x27;s true.",
+     "gram": "I&#x27;m going to say that&#x27;s true.",
+     "ja": "正しい、にしておくよ。",
+     "voc": [],
+     "notes": [],
+     "len": 29
+    },
+    {
+     "body": "OK.",
+     "gram": "OK.",
+     "ja": "オッケー。",
+     "voc": [],
+     "notes": [],
+     "len": 3
+    },
+    {
+     "body": "Well, we will find out the answer later in the programme, and listen carefully – you might find out sooner.",
+     "gram": "Well, <span class=\"sl\">/</span> we will find out the answer later in the programme, <span class=\"sl\">/</span> and <span class=\"g\">listen carefully – you might find out sooner<sup>13</sup></span>.",
+     "ja": "答えは番組の後半で分かります。よく聞いていれば、もっと早く分かるかもね。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 13,
+       "title": "命令文 ＋ ダッシュ（〜すれば…かも）",
+       "expl": "listen carefully – you might find out sooner で「よく聞いて。そうすればもっと早く分かるかも」。命令文 ＋ and と同じ流れ。",
+       "pattern": "命令文 – S might do",
+       "example": "Come early – you might get a good seat."
+      }
+     ],
+     "len": 107
+    }
+   ]
+  },
+  {
+   "t": 75,
+   "sents": [
+    {
+     "body": "So, Beth, lots of people feel a bit down in the winter, but I want to find out why that is.",
+     "gram": "So, Beth, <span class=\"sl\">/</span> lots of people feel <span class=\"g\">a bit down<sup>14</sup></span> in the winter, <span class=\"sl\">/</span> but I want to find out <span class=\"b3\">［</span><span class=\"g\">why that is<sup>15</sup></span><span class=\"b3\">］</span>.",
+     "ja": "ベス、冬になると少し気分が落ち込む人が多いけど、それがなぜなのか知りたいんだ。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 14,
+       "title": "feel down（落ち込む）",
+       "expl": "down は「下」から「気分が沈んで」。a bit が付いて「ちょっと落ち込む」。",
+       "pattern": "feel (a bit) down",
+       "example": "I've been feeling a bit down lately."
+      },
+      {
+       "no": 15,
+       "title": "why that is（それがなぜなのか）",
+       "expl": "find out の目的語になる名詞節。疑問文 why is that? の語順を平叙文にしている。",
+       "pattern": "find out why S V",
+       "example": "I want to know why that is."
+      }
+     ],
+     "len": 91
+    },
+    {
+     "body": "OK.",
+     "gram": "OK.",
+     "ja": "オッケー。",
+     "voc": [],
+     "notes": [],
+     "len": 3
+    },
+    {
+     "body": "Well, experts don&#x27;t know for sure, but one thing that seems to be important is the amount of light.",
+     "gram": "Well, <span class=\"sl\">/</span> experts don&#x27;t know <span class=\"g\">for sure<sup>16</sup></span>, <span class=\"sl\">/</span> but <span class=\"ante\" data-a=\"a3\">one thing</span> <span class=\"b1 rel\" data-a=\"a3\"><span class=\"b1\">〈</span></span>that <span class=\"g\">seems to be<sup>17</sup></span> important<span class=\"b1\">〉</span> <span class=\"sl\">/</span> is the amount of light.",
+     "ja": "専門家にもはっきりとは分かっていないけど、大事そうなことの1つは光の量なの。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 16,
+       "title": "for sure（確かに・はっきりと）",
+       "expl": "don't know for sure で「はっきりとは分からない」。",
+       "pattern": "know for sure",
+       "example": "Nobody knows for sure."
+      },
+      {
+       "no": 17,
+       "title": "seem to be ...（〜のようだ）",
+       "expl": "one thing that seems to be important で「大事そうなことの1つ」。断定を避ける言い方。",
+       "pattern": "S seem(s) to be 形容詞",
+       "example": "He seems to be busy."
+      }
+     ],
+     "len": 99
+    },
+    {
+     "body": "So, countries that are far from the <span class=\"w\" data-m=\"赤道\">equator</span> get shorter days in the winter.",
+     "gram": "So, <span class=\"sl\">/</span> <span class=\"ante\" data-a=\"a4\">countries</span> <span class=\"b1 rel\" data-a=\"a4\"><span class=\"b1\">〈</span></span>that are far from the equator<span class=\"b1\">〉</span> <span class=\"sl\">/</span> get shorter days in the winter.",
+     "ja": "赤道から遠い国は、冬になると日が短くなる。",
+     "voc": [
+      [
+       "equator",
+       "赤道",
+       "ɪˈkweɪtər"
+      ]
+     ],
+     "notes": [],
+     "len": 75
+    },
+    {
+     "body": "That means they get less sunlight and therefore less vitamin D, which we get from <span class=\"w\" data-m=\"（日光などに）さらされること\">exposure</span> to the sun.",
+     "gram": "That means <span class=\"b3\">［</span>they get less sunlight <span class=\"sl\">/</span> and <span class=\"g\">therefore<sup>18</sup></span> less vitamin D<span class=\"b3\">］</span>, <span class=\"sl\">/</span> <span class=\"b1\">〈</span><span class=\"g\">which<sup>19</sup></span> we get from exposure to the sun<span class=\"b1\">〉</span>.",
+     "ja": "つまり日光が少なくなって、その分ビタミンDも少なくなる。ビタミンDは日光を浴びることで得られるものだからね。",
+     "voc": [
+      [
+       "exposure",
+       "（日光などに）さらされること",
+       "ɪkˈspoʊʒər"
+      ]
+     ],
+     "notes": [
+      {
+       "no": 18,
+       "title": "therefore（したがって）",
+       "expl": "「だから・その結果」。less sunlight and therefore less vitamin D で「日光が少なく、したがってビタミンDも少ない」。",
+       "pattern": "A and therefore B",
+       "example": "It's cheaper and therefore popular."
+      },
+      {
+       "no": 19,
+       "title": "非制限用法の , which",
+       "expl": "カンマ＋which で vitamin D に「それは日光を浴びて得るものだ」と補足している。",
+       "pattern": "名詞, which S V",
+       "example": "We use Notion, which I love."
+      }
+     ],
+     "len": 102
+    },
+    {
+     "body": "And vitamin D does help keep our bones, teeth and muscles healthy.",
+     "gram": "And vitamin D <span class=\"g\">does help<sup>20</sup></span> <span class=\"g\">keep our bones, teeth and muscles healthy<sup>21</sup></span>.",
+     "ja": "そしてビタミンDは、確かに骨や歯、筋肉を健康に保つのに役立つ。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 20,
+       "title": "強調の do / does",
+       "expl": "vitamin D does help ... の does は「本当に・確かに」と動詞を強めている。後ろは原形。",
+       "pattern": "S does / do 動詞の原形",
+       "example": "I do like this place."
+      },
+      {
+       "no": 21,
+       "title": "help (to) keep O C",
+       "expl": "help keep our bones ... healthy で「骨などを健康に保つのに役立つ」。help の後ろは to なしの原形もOK。keep O 形容詞 で「Oを〜に保つ」。",
+       "pattern": "help keep O 形容詞",
+       "example": "Exercise helps keep you healthy."
+      }
+     ],
+     "len": 66
+    },
+    {
+     "body": "Many people take tablets to make sure they get enough vitamin D in the winter, but getting through the winter is about more than just sunlight and vitamin D, isn&#x27;t it?",
+     "gram": "Many people take tablets <span class=\"sl\">/</span> to <span class=\"g\">make sure<sup>22</sup></span> <span class=\"b3\">［</span>they get enough vitamin D in the winter<span class=\"b3\">］</span>, <span class=\"sl\">/</span> but <span class=\"g\">getting through the winter<sup>23</sup></span> is about more than just sunlight and vitamin D, <span class=\"sl\">/</span> <span class=\"g\">isn&#x27;t it<sup>12</sup></span>?",
+     "ja": "冬にビタミンDを十分に取れるよう、サプリを飲む人も多い。でも、冬を乗り切るのは日光やビタミンDだけの問題じゃないよね？",
+     "voc": [],
+     "notes": [
+      {
+       "no": 22,
+       "title": "make sure (that) S V",
+       "expl": "「確実に〜するようにする」。make sure they get enough vitamin D で「ビタミンDを十分に取れるようにする」。",
+       "pattern": "make sure S V",
+       "example": "Make sure you lock the door."
+      },
+      {
+       "no": 23,
+       "title": "動名詞が主語",
+       "expl": "getting through the winter（冬を乗り切ること）が主語、is が動詞。get through で「乗り切る」。",
+       "pattern": "-ing ... is ...",
+       "example": "Getting up early is hard."
+      }
+     ],
+     "len": 167
+    }
+   ]
+  },
+  {
+   "t": 114,
+   "sents": [
+    {
+     "body": "Well, one person who has learnt to love winter is Kari Liebowitz, health psychologist and author of the book How to Winter.",
+     "gram": "Well, <span class=\"sl\">/</span> <span class=\"ante\" data-a=\"a5\">one person</span> <span class=\"b1 rel\" data-a=\"a5\"><span class=\"b1\">〈</span></span>who <span class=\"g\">has learnt to love<sup>24</sup></span> winter<span class=\"b1\">〉</span> <span class=\"sl\">/</span> is Kari Liebowitz, <span class=\"sl\">/</span> <span class=\"g\">health psychologist and author of the book How to Winter<sup>25</sup></span>.",
+     "ja": "冬を好きになれた人の1人が、健康心理学者で『How to Winter』という本の著者でもあるカリ・リーボウィッツだ。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 24,
+       "title": "learn to do（〜できるようになる）",
+       "expl": "has learnt to love winter で「冬を好きになれた」。learn to do は「（経験を通して）〜するようになる」。learnt はイギリス式の過去分詞。",
+       "pattern": "learn to do",
+       "example": "I've learnt to enjoy cooking."
+      },
+      {
+       "no": 25,
+       "title": "カンマで肩書きを付け加える",
+       "expl": "Kari Liebowitz のあとに「健康心理学者で〜の著者」と説明を足している。",
+       "pattern": "人名, 肩書き",
+       "example": "Ms Tanaka, our chef, made this."
+      }
+     ],
+     "len": 123
+    },
+    {
+     "body": "Here she is speaking to BBC Radio 4 programme Winter Well.",
+     "gram": "<span class=\"g\">Here she is speaking<sup>26</sup></span> to BBC Radio 4 programme Winter Well.",
+     "ja": "ここで彼女が、BBCラジオ4の番組「Winter Well」で話しています。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 26,
+       "title": "Here she is -ing",
+       "expl": "音声クリップを紹介する定番の言い方。「では彼女が〜しているところをどうぞ」。",
+       "pattern": "Here S is -ing",
+       "example": "Here he is talking to our reporter."
+      }
+     ],
+     "len": 58
+    },
+    {
+     "body": "I actually call myself a <span class=\"w\" data-m=\"心を入れ替えた・改心した\">reformed</span> winter hater.",
+     "gram": "I actually <span class=\"g\">call myself a reformed winter hater<sup>27</sup></span>.",
+     "ja": "私は自分のことを、冬嫌いを卒業した人間だと言っているんです。",
+     "voc": [
+      [
+       "reformed",
+       "心を入れ替えた・改心した",
+       "rɪˈfɔːrmd"
+      ]
+     ],
+     "notes": [
+      {
+       "no": 27,
+       "title": "call oneself C（自分をCと呼ぶ）",
+       "expl": "call myself a reformed winter hater で「自分のことを冬嫌いを卒業した人と呼ぶ」。",
+       "pattern": "call oneself 名詞",
+       "example": "He calls himself a foodie."
+      }
+     ],
+     "len": 47
+    },
+    {
+     "body": "I grew up in a really <span class=\"w\" data-m=\"夏中心の\">summer-centric</span> beach town, you know, where everything that was fun that you loved to do, you did in summer and winter was depressing and <span class=\"w\" data-m=\"制約の多い\">limiting</span> and uncomfortable.",
+     "gram": "I grew up in <span class=\"ante\" data-a=\"a6\">a really summer-centric beach town</span>, you know, <span class=\"sl\">/</span> <span class=\"b1 rel\" data-a=\"a6\"><span class=\"b1\">〈</span></span><span class=\"g\">where<sup>28</sup></span> <span class=\"g\">everything that was fun that you loved to do, you did<sup>29</sup></span> in summer <span class=\"sl\">/</span> and winter was depressing and limiting and uncomfortable<span class=\"b1\">〉</span>.",
+     "ja": "私は夏中心の海辺の町で育ったんです。楽しくて好きなことは全部夏にやるもので、冬は気が滅入って、できることが限られて、居心地の悪い季節でした。",
+     "voc": [
+      [
+       "summer-centric",
+       "夏中心の",
+       "ˌsʌmər ˈsɛntrɪk"
+      ],
+      [
+       "limiting",
+       "制約の多い",
+       "ˈlɪmɪtɪŋ"
+      ]
+     ],
+     "notes": [
+      {
+       "no": 28,
+       "title": "関係副詞 where",
+       "expl": "a ... beach town, where ... で「その町では〜」。カンマのあとで町の様子を説明している。",
+       "pattern": "場所, where S V",
+       "example": "Kamakura, where I grew up, is by the sea."
+      },
+      {
+       "no": 29,
+       "title": "目的語を前に出す語順",
+       "expl": "everything that was fun that you loved to do, you did in summer は、本来 you did everything ... in summer。目的語を前に出して「楽しいことは全部、夏にやった」と強調している。",
+       "pattern": "目的語, S V",
+       "example": "That, I don't believe."
+      }
+     ],
+     "len": 186
+    },
+    {
+     "body": "Kari describes herself as a reformed winter hater.",
+     "gram": "Kari <span class=\"g\">describes herself as<sup>30</sup></span> a reformed winter hater.",
+     "ja": "カリは自分のことを、冬嫌いを卒業した人だと言っている。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 30,
+       "title": "describe O as C",
+       "expl": "「OをCだと表現する」。describes herself as ... で「自分を〜だと言う」。",
+       "pattern": "describe O as 名詞",
+       "example": "Guests describe the staff as friendly."
+      }
+     ],
+     "len": 50
+    }
+   ]
+  },
+  {
+   "t": 148,
+   "sents": [
+    {
+     "body": "The adjective &#x27;reformed&#x27; means improved or changed because you don&#x27;t do something you used to do anymore.",
+     "gram": "The adjective &#x27;reformed&#x27; means improved or changed <span class=\"sl\">/</span> <span class=\"b2\">（</span>because you don&#x27;t do <span class=\"ante\" data-a=\"a7\">something</span> <span class=\"b1 rel\" data-a=\"a7\"><span class=\"b1\">〈</span></span>you <span class=\"g\">used to do<sup>31</sup></span><span class=\"b1\">〉</span> <span class=\"g\">anymore<sup>32</sup></span><span class=\"b2\">）</span>.",
+     "ja": "形容詞の「reformed」は、以前していたことをもうしなくなったので、良くなった、変わったという意味。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 31,
+       "title": "used to do（以前は〜していた）",
+       "expl": "something you used to do で「以前していたこと」。今はもうしていないという含みがある。",
+       "pattern": "used to do",
+       "example": "I used to smoke."
+      },
+      {
+       "no": 32,
+       "title": "not ... anymore（もう〜ない）",
+       "expl": "don't do ... anymore で「もう〜しない」。否定文の文末に置く。",
+       "pattern": "not ... anymore",
+       "example": "I don't live there anymore."
+      }
+     ],
+     "len": 105
+    },
+    {
+     "body": "In this case, Kari is a reformed winter hater – she used to hate winter, but now she doesn&#x27;t.",
+     "gram": "In this case, <span class=\"sl\">/</span> Kari is a reformed winter hater <span class=\"sl\">/</span> – she used to hate winter, <span class=\"sl\">/</span> but now she <span class=\"g\">doesn&#x27;t<sup>33</sup></span>.",
+     "ja": "この場合、カリは冬嫌いを卒業した人。昔は冬が嫌いだったけど、今はそうじゃないということ。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 33,
+       "title": "代動詞 doesn't",
+       "expl": "now she doesn't は now she doesn't hate winter の hate winter を省いた形。",
+       "pattern": "..., but now S doesn't.",
+       "example": "I used to like it, but now I don't."
+      }
+     ],
+     "len": 93
+    },
+    {
+     "body": "Kari grew up in a summer-centric beach town.",
+     "gram": "Kari grew up in a summer-centric beach town.",
+     "ja": "カリは夏中心の海辺の町で育った。",
+     "voc": [],
+     "notes": [],
+     "len": 44
+    },
+    {
+     "body": "The <span class=\"w\" data-m=\"接尾辞\">suffix</span> &#x27;-centric&#x27; means focussed on or centred around.",
+     "gram": "The suffix &#x27;-centric&#x27; means focussed on or centred around.",
+     "ja": "接尾辞の「-centric」は、〜に集中した、〜を中心にした、という意味。",
+     "voc": [
+      [
+       "suffix",
+       "接尾辞",
+       "ˈsʌfɪks"
+      ]
+     ],
+     "notes": [],
+     "len": 58
+    },
+    {
+     "body": "So, growing up in a town that was more focussed on summer, Kari found winter limiting.",
+     "gram": "So, <span class=\"sl\">/</span> <span class=\"g\">growing up in <span class=\"ante\" data-a=\"a8\">a town</span> <span class=\"b1 rel\" data-a=\"a8\"><span class=\"b1\">〈</span></span>that was more focussed on summer<span class=\"b1\">〉</span><sup>34</sup></span>, <span class=\"sl\">/</span> Kari <span class=\"g\">found winter limiting<sup>7</sup></span>.",
+     "ja": "つまり、夏を中心にした町で育ったので、カリにとって冬はできることが限られた季節だった。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 34,
+       "title": "分詞構文（〜したので）",
+       "expl": "growing up in a town ... は「〜の町で育ったので」。主語は後ろの Kari と同じ。",
+       "pattern": "-ing ..., S V",
+       "example": "Living near the sea, I love seafood."
+      }
+     ],
+     "len": 86
+    },
+    {
+     "body": "If something is limiting, it stops you doing the things you want.",
+     "gram": "<span class=\"b2\">（</span>If something is limiting<span class=\"b2\">）</span>, <span class=\"sl\">/</span> it <span class=\"g\">stops you doing<sup>35</sup></span> <span class=\"ante\" data-a=\"a9\">the things</span> <span class=\"b1 rel\" data-a=\"a9\"><span class=\"b1\">〈</span></span>you want<span class=\"b1\">〉</span>.",
+     "ja": "何かが「limiting」だというのは、それのせいでやりたいことができないということ。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 35,
+       "title": "stop O (from) -ing",
+       "expl": "「Oが〜するのを妨げる」。stops you doing the things you want で「やりたいことができないようにする」。イギリス英語では from を省くことが多い。",
+       "pattern": "stop O (from) -ing",
+       "example": "The rain stopped us going out."
+      }
+     ],
+     "len": 65
+    },
+    {
+     "body": "So, Neil, this sounds quite similar to what you said.",
+     "gram": "So, Neil, <span class=\"sl\">/</span> this <span class=\"g\">sounds quite similar to<sup>36</sup></span> <span class=\"b3\">［</span>what you said<span class=\"b3\">］</span>.",
+     "ja": "ニール、これってあなたが言ってたことにけっこう似てるね。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 36,
+       "title": "sound ＋ 形容詞（〜に聞こえる）",
+       "expl": "this sounds quite similar to ... で「これは〜にけっこう似ているね」。話を聞いた感想を言うときの形。",
+       "pattern": "S sounds 形容詞",
+       "example": "That sounds great."
+      }
+     ],
+     "len": 53
+    },
+    {
+     "body": "You&#x27;ve been trying to enjoy winter more, even though you used to not like it.",
+     "gram": "<span class=\"g\">You&#x27;ve been trying to enjoy<sup>37</sup></span> winter more, <span class=\"sl\">/</span> <span class=\"b2\">（</span>even though you <span class=\"g\">used to not like<sup>38</sup></span> it<span class=\"b2\">）</span>.",
+     "ja": "前は冬が好きじゃなかったけど、もっと楽しもうとしてるんだよね。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 37,
+       "title": "現在完了進行形",
+       "expl": "You've been trying ... で「（前から今まで）ずっと〜しようとしている」。",
+       "pattern": "have been -ing",
+       "example": "I've been trying to call you."
+      },
+      {
+       "no": 38,
+       "title": "used to not do（以前は〜しなかった）",
+       "expl": "used to not like it で「以前は好きではなかった」。didn't use to like it とも言える。",
+       "pattern": "used to not do",
+       "example": "I used to not eat vegetables."
+      }
+     ],
+     "len": 77
+    },
+    {
+     "body": "Yes, that&#x27;s true.",
+     "gram": "Yes, that&#x27;s true.",
+     "ja": "うん、その通り。",
+     "voc": [],
+     "notes": [],
+     "len": 17
+    }
+   ]
+  },
+  {
+   "t": 188,
+   "sents": [
+    {
+     "body": "So, Beth, I&#x27;m interested to know what other things people can do to make sure they stay healthy in winter and feel good.",
+     "gram": "So, Beth, <span class=\"sl\">/</span> I&#x27;m interested to know <span class=\"b3\">［</span>what other things people can do <span class=\"sl\">/</span> to make sure <span class=\"b3\">［</span>they <span class=\"g\">stay healthy<sup>39</sup></span> in winter and feel good<span class=\"b3\">］</span><span class=\"b3\">］</span>.",
+     "ja": "ベス、冬に健康で気分よく過ごせるように、ほかにどんなことができるのか知りたいな。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 39,
+       "title": "stay ＋ 形容詞（〜のままでいる）",
+       "expl": "stay healthy で「健康でいる」。stay は be 動詞のように後ろに形容詞を取る。",
+       "pattern": "stay 形容詞",
+       "example": "Stay safe!"
+      }
+     ],
+     "len": 120
+    },
+    {
+     "body": "OK.",
+     "gram": "OK.",
+     "ja": "オッケー。",
+     "voc": [],
+     "notes": [],
+     "len": 3
+    },
+    {
+     "body": "Well, as part of her research, Kari visited countries that have more extreme winters than the UK – for example, Norway.",
+     "gram": "Well, <span class=\"sl\">/</span> <span class=\"g\">as part of her research<sup>40</sup></span>, <span class=\"sl\">/</span> Kari visited <span class=\"ante\" data-a=\"a10\">countries</span> <span class=\"b1 rel\" data-a=\"a10\"><span class=\"b1\">〈</span></span>that have more extreme winters than the UK<span class=\"b1\">〉</span> <span class=\"sl\">/</span> – for example, Norway.",
+     "ja": "カリは研究の一環で、イギリスより冬が厳しい国、たとえばノルウェーを訪れたの。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 40,
+       "title": "as part of A（Aの一環として）",
+       "expl": "as part of her research で「研究の一環として」。",
+       "pattern": "as part of A",
+       "example": "As part of the training, we visited hotels."
+      }
+     ],
+     "len": 119
+    },
+    {
+     "body": "And she observed that people there <span class=\"w\" data-m=\"喜んで受け入れる\">embrace</span> winter, meaning they accept it enthusiastically.",
+     "gram": "And she observed <span class=\"b3\">［</span>that people there embrace winter<span class=\"b3\">］</span>, <span class=\"sl\">/</span> <span class=\"g\">meaning<sup>41</sup></span> <span class=\"b3\">［</span>they accept it enthusiastically<span class=\"b3\">］</span>.",
+     "ja": "そして、そこの人たちは冬を「embrace」している、つまり前向きに受け入れていることに気づいた。",
+     "voc": [
+      [
+       "embrace",
+       "喜んで受け入れる",
+       "ɪmˈbreɪs"
+      ]
+     ],
+     "notes": [
+      {
+       "no": 41,
+       "title": "..., meaning S V（つまり〜ということ）",
+       "expl": "前の内容を言い換える。番組の語彙説明でよく使う形。",
+       "pattern": "..., meaning S V",
+       "example": "It's fully booked, meaning we need another hotel."
+      }
+     ],
+     "len": 91
+    },
+    {
+     "body": "They do winter activities like skiing, but they also do <span class=\"w\" data-m=\"居心地のいい\">cosy</span> things like sitting around a fire and eating by candlelight.",
+     "gram": "They do winter activities like skiing, <span class=\"sl\">/</span> but they also do cosy things like <span class=\"g\">sitting around a fire and eating by candlelight<sup>42</sup></span>.",
+     "ja": "スキーのような冬のアクティビティもするけど、暖炉を囲んで座ったり、ろうそくの明かりで食事をしたりといった、ほっとすることもする。",
+     "voc": [
+      [
+       "cosy",
+       "居心地のいい",
+       "ˈkoʊzi"
+      ]
+     ],
+     "notes": [
+      {
+       "no": 42,
+       "title": "like ＋ -ing（〜するような）",
+       "expl": "things like sitting around a fire and eating by candlelight で「暖炉を囲んで座ったり、ろうそくの明かりで食べたりといったこと」。前置詞 like の後ろは -ing。",
+       "pattern": "things like -ing",
+       "example": "I enjoy things like reading and walking."
+      }
+     ],
+     "len": 121
+    },
+    {
+     "body": "Kari believes that part of the reason that people in the UK dislike winter is because they don&#x27;t change their behaviour with the season.",
+     "gram": "Kari believes <span class=\"b3\">［</span>that <span class=\"g\">part of the reason that people in the UK dislike winter is because<sup>43</sup></span> they don&#x27;t change their behaviour with the season<span class=\"b3\">］</span>.",
+     "ja": "カリは、イギリスの人が冬を嫌う理由の1つは、季節に合わせて行動を変えないからだと考えている。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 43,
+       "title": "The reason ... is because ...",
+       "expl": "part of the reason that people in the UK dislike winter is because ... で「イギリス人が冬を嫌う理由の一部は〜だからだ」。文法的には is that ... が正式だが、is because も会話ではよく使われる。",
+       "pattern": "The reason (that) S V is because S V",
+       "example": "The reason I'm late is because of the train."
+      }
+     ],
+     "len": 136
+    }
+   ]
+  },
+  {
+   "t": 227,
+   "sents": [
+    {
+     "body": "Here she is explaining more to BBC Radio four programme Winter Well.",
+     "gram": "Here she is explaining more to BBC Radio four programme Winter Well.",
+     "ja": "ここで彼女が、BBCラジオ4の番組「Winter Well」でさらに説明しています。",
+     "voc": [],
+     "notes": [],
+     "len": 68
+    },
+    {
+     "body": "There&#x27;s this feeling, like, yeah, we should... we should <span class=\"w\" data-m=\"耐え抜く・我慢してやり抜く\">tough it out</span>, right?",
+     "gram": "There&#x27;s this feeling, like, yeah, <span class=\"sl\">/</span> <span class=\"g\">we should... we should tough it out<sup>44</sup></span>, right?",
+     "ja": "「冬は我慢して乗り切るべきだ」っていう感覚があるんですよね。",
+     "voc": [
+      [
+       "tough it out",
+       "耐え抜く・我慢してやり抜く",
+       "ˌtʌf ɪt ˈaʊt"
+      ]
+     ],
+     "notes": [
+      {
+       "no": 44,
+       "title": "should do（〜すべきだ）",
+       "expl": "we should tough it out で「我慢して乗り切るべきだ」。言いよどんで should を繰り返している話し言葉。",
+       "pattern": "S should do",
+       "example": "We should leave now."
+      }
+     ],
+     "len": 77
+    },
+    {
+     "body": "We have lights and electricity and schedules and calendars and demands, and there&#x27;s no good reason why we shouldn&#x27;t be able to be just as productive year-round, but I think that that&#x27;s a bit of a <span class=\"w\" data-m=\"誤った思い込み\">fallacy</span>.",
+     "gram": "We have lights and electricity and schedules and calendars and demands, <span class=\"sl\">/</span> and there&#x27;s <span class=\"ante\" data-a=\"a11\">no good reason</span> <span class=\"b1 rel\" data-a=\"a11\"><span class=\"b1\">〈</span></span><span class=\"g\">why<sup>45</sup></span> we shouldn&#x27;t be able to be <span class=\"g\">just as productive<sup>46</sup></span> year-round<span class=\"b1\">〉</span>, <span class=\"sl\">/</span> but I think <span class=\"b3\">［</span>that that&#x27;s <span class=\"g\">a bit of a fallacy<sup>47</sup></span><span class=\"b3\">］</span>.",
+     "ja": "明かりも電気も予定もカレンダーもやるべきこともあるから、1年中同じように生産的でいられないはずがない、と。でも、それはちょっと間違った思い込みだと思うんです。",
+     "voc": [
+      [
+       "fallacy",
+       "誤った思い込み",
+       "ˈfæləsi"
+      ]
+     ],
+     "notes": [
+      {
+       "no": 45,
+       "title": "関係副詞 why",
+       "expl": "no good reason why ... で「〜であるべき正当な理由はない」。reason のあとの why ...が reason を説明している。",
+       "pattern": "the reason why S V",
+       "example": "There's no reason why you can't do it."
+      },
+      {
+       "no": 46,
+       "title": "just as 形容詞（まったく同じくらい〜）",
+       "expl": "just as productive year-round で「1年中まったく同じくらい生産的に」。",
+       "pattern": "just as 形容詞 (as A)",
+       "example": "The new room is just as big."
+      },
+      {
+       "no": 47,
+       "title": "a bit of a ＋ 名詞（ちょっとした〜）",
+       "expl": "a bit of a fallacy で「ちょっと間違った考え」。断言を和らげる言い方。",
+       "pattern": "a bit of a 名詞",
+       "example": "It was a bit of a problem."
+      }
+     ],
+     "len": 204
+    },
+    {
+     "body": "Every other living thing on Earth, plant or animal, changes its behaviour in winter and slows down in some way.",
+     "gram": "<span class=\"g\">Every other living thing on Earth<sup>48</sup></span>, <span class=\"sl\">/</span> plant or animal, <span class=\"sl\">/</span> changes its behaviour in winter <span class=\"sl\">/</span> and slows down in some way.",
+     "ja": "地球上のほかの生き物はみんな、植物でも動物でも、冬には行動を変えて、何らかの形でペースを落とすんです。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 48,
+       "title": "every other ＋ 単数名詞（ほかのすべての〜）",
+       "expl": "every other living thing で「ほかのすべての生き物」。単数扱いなので動詞は changes。every other day（1日おき）とは意味が違う。",
+       "pattern": "every other 名詞（単数）",
+       "example": "Every other guest was happy."
+      }
+     ],
+     "len": 111
+    }
+   ]
+  },
+  {
+   "t": 257,
+   "sents": [
+    {
+     "body": "Kari observes that many people believe they should tough it out during winter.",
+     "gram": "Kari observes that many people believe they should tough it out during winter.",
+     "ja": "カリは、多くの人が冬の間は我慢して乗り切るべきだと思っていると指摘している。",
+     "voc": [],
+     "notes": [],
+     "len": 78
+    },
+    {
+     "body": "If you tough it out, you deal with something difficult without help.",
+     "gram": "<span class=\"b2\">（</span>If you tough it out<span class=\"b2\">）</span>, <span class=\"sl\">/</span> you <span class=\"g\">deal with<sup>49</sup></span> something difficult without help.",
+     "ja": "「tough it out」とは、助けを借りずに困難なことに対処すること。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 49,
+       "title": "deal with A（Aに対処する）",
+       "expl": "deal with something difficult で「難しいことに対処する」。",
+       "pattern": "deal with A",
+       "example": "I'll deal with the complaint."
+      }
+     ],
+     "len": 68
+    },
+    {
+     "body": "Often we feel we should be <span class=\"w\" data-m=\"生産的な\">productive</span>, meaning achieving lots of things all year round.",
+     "gram": "Often we feel <span class=\"b3\">［</span>we should be productive<span class=\"b3\">］</span>, <span class=\"sl\">/</span> meaning achieving lots of things all year round.",
+     "ja": "私たちは、1年中ずっと生産的でいるべき、つまりたくさんのことを成し遂げるべきだと感じがちだ。",
+     "voc": [
+      [
+       "productive",
+       "生産的な",
+       "prəˈdʌktɪv"
+      ]
+     ],
+     "notes": [],
+     "len": 87
+    },
+    {
+     "body": "But Kari thinks this is a fallacy, a belief that many people think is true but is actually incorrect.",
+     "gram": "But Kari thinks <span class=\"b3\">［</span>this is a fallacy<span class=\"b3\">］</span>, <span class=\"sl\">/</span> <span class=\"ante\" data-a=\"a12\">a belief</span> <span class=\"b1 rel\" data-a=\"a12\"><span class=\"b1\">〈</span></span>that <span class=\"g\">many people think is true<sup>50</sup></span> but is actually incorrect<span class=\"b1\">〉</span>.",
+     "ja": "でもカリは、これは「fallacy」だと考えている。多くの人が正しいと思っているけど、実は間違っている思い込みのことだ。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 50,
+       "title": "関係詞節に think などが入る形",
+       "expl": "a belief that many people think is true は「多くの人が正しいと思っている思い込み」。that の後ろに many people think が挟まり、that は is true の主語になっている。",
+       "pattern": "名詞 that S think V",
+       "example": "the man that I thought was the manager"
+      }
+     ],
+     "len": 101
+    },
+    {
+     "body": "And as Kari says, other plants and animals change their behaviour in winter.",
+     "gram": "And as Kari says, other plants and animals change their behaviour in winter.",
+     "ja": "カリが言うように、ほかの植物や動物は冬になると行動を変える。",
+     "voc": [],
+     "notes": [],
+     "len": 76
+    },
+    {
+     "body": "Trees often lose their leaves to save energy, and animals like bears <span class=\"w\" data-m=\"冬眠する\">hibernate</span> in the colder months.",
+     "gram": "Trees often lose their leaves <span class=\"g\">to save energy<sup>51</sup></span>, <span class=\"sl\">/</span> and animals like bears hibernate in the colder months.",
+     "ja": "木はエネルギーを節約するために葉を落とすことが多いし、クマのような動物は寒い時期に冬眠する。",
+     "voc": [
+      [
+       "hibernate",
+       "冬眠する",
+       "ˈhaɪbərneɪt"
+      ]
+     ],
+     "notes": [
+      {
+       "no": 51,
+       "title": "目的の to do（〜するために）",
+       "expl": "lose their leaves to save energy で「エネルギーを節約するために葉を落とす」。",
+       "pattern": "S V to do",
+       "example": "I came here to learn English."
+      }
+     ],
+     "len": 100
+    }
+   ]
+  },
+  {
+   "t": 289,
+   "sents": [
+    {
+     "body": "OK Beth.",
+     "gram": "OK Beth.",
+     "ja": "なるほどね、ベス。",
+     "voc": [],
+     "notes": [],
+     "len": 8
+    },
+    {
+     "body": "So, instead of always trying to pretend that the weather&#x27;s good and we have lots of energy, it&#x27;s actually better just to change our behaviour in the winter.",
+     "gram": "So, <span class=\"sl\">/</span> <span class=\"g\">instead of always trying to pretend<sup>52</sup></span> <span class=\"b3\">［</span>that the weather&#x27;s good <span class=\"sl\">/</span> and we have lots of energy<span class=\"b3\">］</span>, <span class=\"sl\">/</span> <span class=\"g\">it&#x27;s actually better just to change<sup>53</sup></span> our behaviour in the winter.",
+     "ja": "つまり、天気がいいふりや元気なふりをいつもしようとするより、冬は行動を変えたほうが実はいいってことだね。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 52,
+       "title": "instead of -ing（〜する代わりに）",
+       "expl": "instead of always trying to pretend ... で「いつも〜のふりをしようとする代わりに」。前置詞なので後ろは -ing。",
+       "pattern": "instead of -ing",
+       "example": "Instead of driving, take the train."
+      },
+      {
+       "no": 53,
+       "title": "形式主語 It ... to do",
+       "expl": "it's actually better just to change ... で「〜を変えるほうが実はいい」。It は to change ... を指す。",
+       "pattern": "It's better to do",
+       "example": "It's better to book early."
+      }
+     ],
+     "len": 156
+    },
+    {
+     "body": "Exactly, yeah.",
+     "gram": "Exactly, yeah.",
+     "ja": "その通り。",
+     "voc": [],
+     "notes": [],
+     "len": 14
+    },
+    {
+     "body": "Slowing down, enjoying the things that you can only do in winter and making sure we rest.",
+     "gram": "<span class=\"g\">Slowing down, <span class=\"sl\">/</span> enjoying <span class=\"ante\" data-a=\"a13\">the things</span> <span class=\"b1 rel\" data-a=\"a13\"><span class=\"b1\">〈</span></span>that you can only do in winter<span class=\"b1\">〉</span> <span class=\"sl\">/</span> and making sure we rest<sup>54</sup></span>.",
+     "ja": "ペースを落として、冬にしかできないことを楽しんで、ちゃんと休むようにすること。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 54,
+       "title": "-ing を並べた答え方",
+       "expl": "Slowing down, enjoying ..., and making sure we rest. は主語も動詞もない、-ing の並びだけの文。会話では「何をするか」をこうして並べて答えることが多い。",
+       "pattern": "-ing, -ing and -ing.",
+       "example": "\"What's your plan?\" \"Sleeping and eating.\""
+      }
+     ],
+     "len": 89
+    },
+    {
+     "body": "Kari thinks that all of these are helpful.",
+     "gram": "Kari thinks that all of these are helpful.",
+     "ja": "カリは、これらはどれも役に立つと考えているの。",
+     "voc": [],
+     "notes": [],
+     "len": 42
+    }
+   ]
+  },
+  {
+   "t": 306,
+   "sents": [
+    {
+     "body": "Good advice for you!",
+     "gram": "Good advice for you!",
+     "ja": "あなたにぴったりのアドバイスね！",
+     "voc": [],
+     "notes": [],
+     "len": 20
+    },
+    {
+     "body": "Yeah, I&#x27;m going to try these things!",
+     "gram": "Yeah, I&#x27;m going to try these things!",
+     "ja": "うん、やってみるよ！",
+     "voc": [],
+     "notes": [],
+     "len": 36
+    },
+    {
+     "body": "OK.",
+     "gram": "OK.",
+     "ja": "オッケー。",
+     "voc": [],
+     "notes": [],
+     "len": 3
+    },
+    {
+     "body": "OK.",
+     "gram": "OK.",
+     "ja": "オッケー。",
+     "voc": [],
+     "notes": [],
+     "len": 3
+    },
+    {
+     "body": "Neil, I think it&#x27;s time for the answer to our quiz question.",
+     "gram": "Neil, I think it&#x27;s time for the answer to our quiz question.",
+     "ja": "ニール、そろそろクイズの答えの時間ね。",
+     "voc": [],
+     "notes": [],
+     "len": 60
+    },
+    {
+     "body": "I asked you, true or false?",
+     "gram": "I asked you, true or false?",
+     "ja": "正しいか間違いか、と聞いたよね。",
+     "voc": [],
+     "notes": [],
+     "len": 27
+    },
+    {
+     "body": "Vitamin D is good for our bones, muscles and teeth.",
+     "gram": "Vitamin D is good for our bones, muscles and teeth.",
+     "ja": "ビタミンDは骨や筋肉、歯に良い。",
+     "voc": [],
+     "notes": [],
+     "len": 51
+    },
+    {
+     "body": "And I said that that is true.",
+     "gram": "And I said <span class=\"b3\">［</span><span class=\"g\">that that is true<sup>55</sup></span><span class=\"b3\">］</span>.",
+     "ja": "僕は正しいと答えた。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 55,
+       "title": "that that（接続詞 that ＋ 指示代名詞 that）",
+       "expl": "I said that that is true の最初の that は「〜ということ」、2つ目は「それ」。続けて出てくるので戸惑いやすい。",
+       "pattern": "S said that that is ...",
+       "example": "I think that that is a good idea."
+      }
+     ],
+     "len": 29
+    },
+    {
+     "body": "And it is true.",
+     "gram": "And it is true.",
+     "ja": "そして実際、正しいの。",
+     "voc": [],
+     "notes": [],
+     "len": 15
+    }
+   ]
+  },
+  {
+   "t": 323,
+   "sents": [
+    {
+     "body": "Well done.",
+     "gram": "Well done.",
+     "ja": "お見事。",
+     "voc": [],
+     "notes": [],
+     "len": 10
+    },
+    {
+     "body": "We heard that answer in the programme.",
+     "gram": "We heard that answer in the programme.",
+     "ja": "答えは番組の中で出てきたよね。",
+     "voc": [],
+     "notes": [],
+     "len": 38
+    },
+    {
+     "body": "OK.",
+     "gram": "OK.",
+     "ja": "オッケー。",
+     "voc": [],
+     "notes": [],
+     "len": 3
+    },
+    {
+     "body": "Let&#x27;s recap the vocabulary we learned in this programme, starting with &#x27;reformed&#x27;, meaning improved because you no longer do something you used to do.",
+     "gram": "Let&#x27;s recap <span class=\"ante\" data-a=\"a14\">the vocabulary</span> <span class=\"b1 rel\" data-a=\"a14\"><span class=\"b1\">〈</span></span>we learned in this programme<span class=\"b1\">〉</span>, <span class=\"sl\">/</span> <span class=\"g\">starting with<sup>56</sup></span> &#x27;reformed&#x27;, <span class=\"sl\">/</span> meaning improved <span class=\"sl\">/</span> <span class=\"b2\">（</span>because you <span class=\"g\">no longer do<sup>57</sup></span> <span class=\"ante\" data-a=\"a15\">something</span> <span class=\"b1 rel\" data-a=\"a15\"><span class=\"b1\">〈</span></span>you used to do<span class=\"b1\">〉</span><span class=\"b2\">）</span>.",
+     "ja": "では、この番組で学んだ語彙をおさらいしましょう。まずは「reformed」、以前していたことをもうしないので良くなった、という意味。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 56,
+       "title": "starting with A",
+       "expl": "「Aから始めて」。並べて紹介する最初の1つを示す。",
+       "pattern": "..., starting with A",
+       "example": "Let's begin, starting with you."
+      },
+      {
+       "no": 57,
+       "title": "no longer do（もう〜しない）",
+       "expl": "no longer do something you used to do で「以前していたことをもうしない」。not ... anymore より少しかための言い方。",
+       "pattern": "S no longer do",
+       "example": "He no longer works here."
+      }
+     ],
+     "len": 150
+    },
+    {
+     "body": "The suffix &#x27;-centric&#x27; means focussed on or centred around.",
+     "gram": "The suffix &#x27;-centric&#x27; means focussed on or centred around.",
+     "ja": "接尾辞の「-centric」は、〜に集中した、〜を中心にした、という意味。",
+     "voc": [],
+     "notes": [],
+     "len": 58
+    },
+    {
+     "body": "If something is limiting, it stops you doing everything you want.",
+     "gram": "If something is limiting, it stops you doing everything you want.",
+     "ja": "何かが「limiting」だというのは、それのせいでやりたいことが全部はできないということ。",
+     "voc": [],
+     "notes": [],
+     "len": 65
+    },
+    {
+     "body": "The phrase &#x27;tough it out&#x27; means deal with a difficult situation without help.",
+     "gram": "The phrase &#x27;tough it out&#x27; means deal with a difficult situation without help.",
+     "ja": "「tough it out」という表現は、助けを借りずに困難な状況に対処するという意味。",
+     "voc": [],
+     "notes": [],
+     "len": 77
+    },
+    {
+     "body": "If someone is productive, they achieve lots of things.",
+     "gram": "If someone is productive, they achieve lots of things.",
+     "ja": "人が「productive」だというのは、たくさんのことを成し遂げるということ。",
+     "voc": [],
+     "notes": [],
+     "len": 54
+    },
+    {
+     "body": "And a fallacy is a belief that many people think is true but is actually incorrect.",
+     "gram": "And a fallacy is a belief that many people think is true but is actually incorrect.",
+     "ja": "そして「fallacy」とは、多くの人が正しいと思っているけど、実は間違っている思い込みのこと。",
+     "voc": [],
+     "notes": [],
+     "len": 83
+    },
+    {
+     "body": "And it&#x27;s time to test what you have learned in this episode with the worksheet on our website.",
+     "gram": "And it&#x27;s time to test <span class=\"b3\">［</span>what you have learned in this episode<span class=\"b3\">］</span> <span class=\"sl\">/</span> with the worksheet on our website.",
+     "ja": "このエピソードで学んだことを、私たちのサイトのワークシートで確かめてみましょう。",
+     "voc": [],
+     "notes": [],
+     "len": 94
+    },
+    {
+     "body": "Go to bbclearningenglish.com.",
+     "gram": "Go to bbclearningenglish.com.",
+     "ja": "bbclearningenglish.com へどうぞ。",
+     "voc": [],
+     "notes": [],
+     "len": 29
+    },
+    {
+     "body": "And you can also sign up for an email newsletter so you never miss another one of our programmes.",
+     "gram": "And you can also <span class=\"g\">sign up for<sup>58</sup></span> an email newsletter <span class=\"sl\">/</span> <span class=\"b2\">（</span><span class=\"g\">so<sup>59</sup></span> you never miss another one of our programmes<span class=\"b2\">）</span>.",
+     "ja": "メールマガジンに登録すれば、番組を見逃すこともなくなりますよ。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 58,
+       "title": "sign up for A（Aに登録する）",
+       "expl": "sign up for an email newsletter で「メールマガジンに登録する」。",
+       "pattern": "sign up for A",
+       "example": "I signed up for the course."
+      },
+      {
+       "no": 59,
+       "title": "so (that) S V（〜するように）",
+       "expl": "so you never miss ... で「見逃すことがないように」。目的を表す so that の that が省略されている。",
+       "pattern": "..., so (that) S V",
+       "example": "Speak louder so everyone can hear."
+      }
+     ],
+     "len": 97
+    },
+    {
+     "body": "You can find the link underneath this video.",
+     "gram": "You can find the link underneath this video.",
+     "ja": "リンクはこの動画の下にあります。",
+     "voc": [],
+     "notes": [],
+     "len": 44
+    },
+    {
+     "body": "Bye for now.",
+     "gram": "Bye for now.",
+     "ja": "ではまた。",
+     "voc": [],
+     "notes": [],
+     "len": 12
+    },
+    {
+     "body": "Goodbye!",
+     "gram": "Goodbye!",
+     "ja": "さようなら！",
+     "voc": [],
+     "notes": [],
+     "len": 8
+    }
+   ]
+  }
+ ]
+}

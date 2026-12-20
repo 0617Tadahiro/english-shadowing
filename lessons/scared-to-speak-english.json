@@ -1,0 +1,1153 @@
+{
+ "id": "YAsDeXcYyTg",
+ "title": "Scared to speak English?",
+ "source": "BBC 6 Minute English",
+ "duration": 408,
+ "ted": "https://bbc.in/4pUtMVX",
+ "linkLabel": "BBCのページ",
+ "slug": "scared-to-speak-english",
+ "added": "2026-12-20",
+ "minutes": 7,
+ "paras": [
+  {
+   "t": 6,
+   "sents": [
+    {
+     "body": "Hello and welcome to 6 Minute English from BBC Learning English.",
+     "gram": "Hello and welcome to 6 Minute English from BBC Learning English.",
+     "ja": "こんにちは、BBCラーニング・イングリッシュの「6ミニット・イングリッシュ」へようこそ。",
+     "voc": [],
+     "notes": [],
+     "len": 64
+    },
+    {
+     "body": "I&#x27;m Pippa.",
+     "gram": "I&#x27;m Pippa.",
+     "ja": "ピッパです。",
+     "voc": [],
+     "notes": [],
+     "len": 10
+    },
+    {
+     "body": "And I&#x27;m Beth.",
+     "gram": "And I&#x27;m Beth.",
+     "ja": "ベスです。",
+     "voc": [],
+     "notes": [],
+     "len": 13
+    },
+    {
+     "body": "Have you ever been scared of speaking in English?",
+     "gram": "<span class=\"g\">Have you ever been<sup>1</sup></span> scared of speaking in English?",
+     "ja": "英語で話すのが怖いと思ったことはありますか？",
+     "voc": [],
+     "notes": [
+      {
+       "no": 1,
+       "title": "Have you ever 過去分詞?（経験）",
+       "expl": "「今までに〜したことある？」。現在完了で経験をたずねる定番の形。ever は「今までに」。",
+       "pattern": "Have you ever been / done ...?",
+       "example": "Have you ever been to Okinawa?"
+      }
+     ],
+     "len": 49
+    },
+    {
+     "body": "In this episode, we&#x27;re talking about why speaking in a foreign language can be so stressful.",
+     "gram": "In this episode, <span class=\"sl\">/</span> we&#x27;re talking about <span class=\"b3\">［</span><span class=\"g\">why<sup>2</sup></span> <span class=\"g\">speaking in a foreign language<sup>3</sup></span> can be so stressful<span class=\"b3\">］</span>.",
+     "ja": "今回は、外国語で話すことがなぜそんなにストレスになるのかについて話します。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 2,
+       "title": "why S V の名詞節",
+       "expl": "why speaking in a foreign language can be so stressful（なぜ外国語で話すことがそんなにストレスになりうるのか）が about の目的語。疑問文の語順にしない。",
+       "pattern": "about why S V",
+       "example": "Let's talk about why prices go up in summer."
+      },
+      {
+       "no": 3,
+       "title": "動名詞が主語",
+       "expl": "speaking in a foreign language（外国語で話すこと）が主語、can be が動詞。",
+       "pattern": "-ing ... ＋ V",
+       "example": "Speaking in public can be scary."
+      }
+     ],
+     "len": 92
+    },
+    {
+     "body": "So, Pippa, do you ever get nervous speaking in a different language?",
+     "gram": "So, Pippa, <span class=\"sl\">/</span> do you ever <span class=\"g\">get nervous speaking<sup>4</sup></span> in a different language?",
+     "ja": "ピッパ、外国語で話すときに緊張することってある？",
+     "voc": [],
+     "notes": [
+      {
+       "no": 4,
+       "title": "get nervous -ing",
+       "expl": "「〜するときに緊張する」。get ＋ 形容詞で「〜な状態になる」、後ろの -ing は「〜しながら・〜するときに」。",
+       "pattern": "get 形容詞 -ing",
+       "example": "I get nervous talking to new people."
+      }
+     ],
+     "len": 68
+    },
+    {
+     "body": "Yes, I learnt French when I was younger and I was actually quite good at it, I think, but I was really nervous when I was speaking French.",
+     "gram": "Yes, <span class=\"sl\">/</span> I learnt French <span class=\"b2\">（</span>when I was younger<span class=\"b2\">）</span> <span class=\"sl\">/</span> and I was actually <span class=\"g\">quite good at it<sup>5</sup></span>, I think, <span class=\"sl\">/</span> but I was really nervous <span class=\"b2\">（</span>when I was speaking French<span class=\"b2\">）</span>.",
+     "ja": "うん。若いころフランス語を習って、実はけっこう得意だったと思うんだけど、フランス語を話すときはすごく緊張してた。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 5,
+       "title": "be good at A",
+       "expl": "「Aが得意だ」。quite が付いて「けっこう得意」。it は French を指す。",
+       "pattern": "be (quite) good at A",
+       "example": "She's quite good at Excel."
+      }
+     ],
+     "len": 138
+    },
+    {
+     "body": "How about you?",
+     "gram": "How about you?",
+     "ja": "あなたは？",
+     "voc": [],
+     "notes": [],
+     "len": 14
+    },
+    {
+     "body": "Yeah, I&#x27;ve always felt like that with Spanish.",
+     "gram": "Yeah, <span class=\"sl\">/</span> <span class=\"g\">I&#x27;ve always felt<sup>6</sup></span> like that with Spanish.",
+     "ja": "うん、私はスペイン語でずっとそう感じてる。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 6,
+       "title": "現在完了（継続）",
+       "expl": "I've always felt like that は「（昔から今まで）ずっとそう感じてきた」。always と一緒によく使う。",
+       "pattern": "S have always 過去分詞",
+       "example": "I've always wanted to visit Kyoto."
+      }
+     ],
+     "len": 46
+    },
+    {
+     "body": "I am scared to speak because I don&#x27;t want to make mistakes, even though I know it&#x27;s OK to make mistakes.",
+     "gram": "I am scared to speak <span class=\"b2\">（</span>because I don&#x27;t want to make mistakes<span class=\"b2\">）</span>, <span class=\"sl\">/</span> <span class=\"b2\">（</span><span class=\"g\">even though<sup>7</sup></span> I know <span class=\"b3\">［</span>it&#x27;s OK to make mistakes<span class=\"b3\">］</span><span class=\"b2\">）</span>.",
+     "ja": "間違えても大丈夫だと分かっているのに、間違えたくなくて話すのが怖いの。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 7,
+       "title": "even though S V（〜なのに）",
+       "expl": "事実を認めたうえで「それなのに」。even if（たとえ〜でも、仮定）との違いに注意。",
+       "pattern": "even though S V",
+       "example": "I went out, even though it was raining."
+      }
+     ],
+     "len": 104
+    },
+    {
+     "body": "Well, in this episode of 6 Minute English, we&#x27;ll be hearing about how to feel less nervous when you speak English.",
+     "gram": "Well, <span class=\"sl\">/</span> in this episode of 6 Minute English, <span class=\"sl\">/</span> we&#x27;ll be hearing about <span class=\"g\">how to feel less nervous<sup>8</sup></span> <span class=\"b2\">（</span>when you speak English<span class=\"b2\">）</span>.",
+     "ja": "今回の6ミニット・イングリッシュでは、英語を話すときの緊張を和らげる方法について聞いていきます。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 8,
+       "title": "how to do（〜する方法）",
+       "expl": "how to feel less nervous で「緊張を減らす方法」。about の目的語になる名詞のかたまり。",
+       "pattern": "how to do",
+       "example": "Can you show me how to use this?"
+      }
+     ],
+     "len": 114
+    },
+    {
+     "body": "And as usual, we&#x27;ll be learning some useful new words and phrases.",
+     "gram": "And as usual, we&#x27;ll be learning some useful new words and phrases.",
+     "ja": "そしていつものように、役立つ新しい単語やフレーズも学びます。",
+     "voc": [],
+     "notes": [],
+     "len": 66
+    },
+    {
+     "body": "You can practise these with the quiz and worksheet on our website, bbclearningenglish.com.",
+     "gram": "You can practise these with the quiz and worksheet on our website, bbclearningenglish.com.",
+     "ja": "それらは私たちのサイト bbclearningenglish.com のクイズとワークシートで練習できます。",
+     "voc": [],
+     "notes": [],
+     "len": 90
+    },
+    {
+     "body": "But first I have a question for you, Pippa.",
+     "gram": "But first I have a question for you, Pippa.",
+     "ja": "でもまずはピッパ、あなたに質問があるの。",
+     "voc": [],
+     "notes": [],
+     "len": 43
+    }
+   ]
+  },
+  {
+   "t": 67,
+   "sents": [
+    {
+     "body": "So, English has around one million words, but on average, how many words does a typical English speaker use in daily conversation?",
+     "gram": "So, <span class=\"sl\">/</span> English has around one million words, <span class=\"sl\">/</span> but <span class=\"g\">on average<sup>9</sup></span>, <span class=\"sl\">/</span> how many words does a typical English speaker use <span class=\"sl\">/</span> in daily conversation?",
+     "ja": "英語には約100万語あるけど、平均すると、典型的な英語話者が日常会話で使う単語はいくつでしょう？",
+     "voc": [],
+     "notes": [
+      {
+       "no": 9,
+       "title": "on average（平均して）",
+       "expl": "「平均すると」。数字の話の前置きによく使う。",
+       "pattern": "On average, S V",
+       "example": "On average, guests stay two nights."
+      }
+     ],
+     "len": 130
+    },
+    {
+     "body": "Is it a) between 2000 and 3000?",
+     "gram": "Is it a) between 2000 and 3000?",
+     "ja": "a) 2000〜3000語？",
+     "voc": [],
+     "notes": [],
+     "len": 31
+    },
+    {
+     "body": "b) between 20000 and 30000.",
+     "gram": "b) between 20000 and 30000.",
+     "ja": "b) 2万〜3万語。",
+     "voc": [],
+     "notes": [],
+     "len": 27
+    },
+    {
+     "body": "Or c) between 200000 and 300000.",
+     "gram": "Or c) between 200000 and 300000.",
+     "ja": "それとも c) 20万〜30万語。",
+     "voc": [],
+     "notes": [],
+     "len": 32
+    },
+    {
+     "body": "I&#x27;m going to say a) 2000 to 3000.",
+     "gram": "I&#x27;m going to say a) 2000 to 3000.",
+     "ja": "a) の2000〜3000語にするわ。",
+     "voc": [],
+     "notes": [],
+     "len": 33
+    },
+    {
+     "body": "OK.",
+     "gram": "OK.",
+     "ja": "オッケー。",
+     "voc": [],
+     "notes": [],
+     "len": 3
+    },
+    {
+     "body": "Well we will find out later in the programme.",
+     "gram": "Well we will find out later in the programme.",
+     "ja": "答えは番組の後半で分かります。",
+     "voc": [],
+     "notes": [],
+     "len": 45
+    }
+   ]
+  },
+  {
+   "t": 99,
+   "sents": [
+    {
+     "body": "Now, Pippa, you said you found it stressful speaking in French, even though you are quite good at it.",
+     "gram": "Now, Pippa, <span class=\"sl\">/</span> you said <span class=\"b3\">［</span>you <span class=\"g\">found it stressful speaking<sup>10</sup></span> in French<span class=\"b3\">］</span>, <span class=\"sl\">/</span> <span class=\"b2\">（</span>even though you are quite good at it<span class=\"b2\">）</span>.",
+     "ja": "ところでピッパ、フランス語はかなり得意なのに、話すのはストレスだったって言ってたよね。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 10,
+       "title": "find it 形容詞 -ing（〜するのは…だと感じる）",
+       "expl": "you found it stressful speaking in French で「フランス語で話すのはストレスだと感じた」。it は後ろの speaking ... を指す仮の目的語。",
+       "pattern": "find it 形容詞 -ing / to do",
+       "example": "I find it hard to wake up early."
+      }
+     ],
+     "len": 101
+    },
+    {
+     "body": "Now, someone else who has had this experience is Hanan Razek.",
+     "gram": "Now, <span class=\"sl\">/</span> <span class=\"ante\" data-a=\"a1\">someone else</span> <span class=\"b1 rel\" data-a=\"a1\"><span class=\"b1\">〈</span></span>who has had this experience<span class=\"b1\">〉</span> <span class=\"sl\">/</span> is Hanan Razek.",
+     "ja": "同じ経験をした人がもう1人いて、それがハナン・ラゼクさん。",
+     "voc": [],
+     "notes": [],
+     "len": 61
+    },
+    {
+     "body": "Hanan is a journalist at BBC Arabic and also host of the podcast Beating Speaking Anxiety.",
+     "gram": "Hanan is a journalist at BBC Arabic <span class=\"sl\">/</span> and also <span class=\"g\">host of<sup>11</sup></span> the podcast Beating Speaking Anxiety.",
+     "ja": "ハナンはBBCアラビア語放送のジャーナリストで、ポッドキャスト「話すことへの不安を乗り越える」の司会者でもある。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 11,
+       "title": "役職名の前の冠詞の省略",
+       "expl": "host of the podcast は本来 the host of ... だが、役職・肩書きを表すときは冠詞を省略することが多い。",
+       "pattern": "(be) host / head / author of A",
+       "example": "He is head of sales."
+      }
+     ],
+     "len": 90
+    },
+    {
+     "body": "Here she is telling BBC Learning English presenter Georgie about speaking English.",
+     "gram": "<span class=\"g\">Here she is telling<sup>12</sup></span> BBC Learning English presenter Georgie <span class=\"sl\">/</span> about speaking English.",
+     "ja": "ここで彼女が、BBCラーニング・イングリッシュの司会者ジョージーに、英語で話すことについて話しています。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 12,
+       "title": "Here she is -ing（ここで彼女が〜している）",
+       "expl": "音声クリップを紹介する定番の言い方。「では、彼女が〜しているところをどうぞ」。",
+       "pattern": "Here S is -ing ...",
+       "example": "Here he is talking about his work."
+      }
+     ],
+     "len": 82
+    }
+   ]
+  },
+  {
+   "t": 123,
+   "sents": [
+    {
+     "body": "My English was actually pretty good but having conversations with people, I found it really difficult.",
+     "gram": "My English was actually <span class=\"g\">pretty good<sup>13</sup></span> <span class=\"sl\">/</span> but <span class=\"g\">having conversations with people, I found it<sup>14</sup></span> really difficult.",
+     "ja": "私の英語は実はかなりできていたんですが、人と会話するのは本当に難しく感じていました。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 13,
+       "title": "修飾語の pretty（かなり）",
+       "expl": "形容詞の前の pretty は「かなり・けっこう」。very よりややくだけた、控えめな強さ。番組でも語彙として紹介されている。",
+       "pattern": "pretty ＋ 形容詞",
+       "example": "The hotel was pretty busy."
+      },
+      {
+       "no": 14,
+       "title": "話題を先に出す話し言葉",
+       "expl": "having conversations with people, I found it really difficult は「人と会話すること、それは本当に難しかった」。話題を先に言ってから it で受け直す、会話でよくある語順。",
+       "pattern": "話題, S V it ...",
+       "example": "Speaking English, I find it fun."
+      }
+     ],
+     "len": 102
+    },
+    {
+     "body": "So when I first joined the BBC, the Learning English team made an <span class=\"w\" data-m=\"評価・判定\">assessment</span> of my English level, which they used to do for all new joiners to see if they need any help or courses.",
+     "gram": "So <span class=\"b2\">（</span>when I first joined the BBC<span class=\"b2\">）</span>, <span class=\"sl\">/</span> the Learning English team made <span class=\"ante\" data-a=\"a2\">an assessment of my English level</span>, <span class=\"sl\">/</span> <span class=\"b1 rel\" data-a=\"a2\"><span class=\"b1\">〈</span></span><span class=\"g\">which<sup>15</sup></span> they <span class=\"g\">used to do<sup>16</sup></span> for all <span class=\"g\">new joiners<sup>17</sup></span> <span class=\"sl\">/</span> to see <span class=\"b3\">［</span>if they need any help or courses<span class=\"b3\">］</span><span class=\"b1\">〉</span>.",
+     "ja": "BBCに入ったとき、ラーニング・イングリッシュのチームが私の英語レベルを判定してくれたんです。当時は新しく入った人全員に、助けや講座が必要かを見るためにやっていたんです。",
+     "voc": [
+      [
+       "assessment",
+       "評価・判定",
+       "əˈsɛsmənt"
+      ]
+     ],
+     "notes": [
+      {
+       "no": 15,
+       "title": "非制限用法の , which",
+       "expl": "カンマ＋which で前の内容（英語レベルの判定）に補足説明を付けている。「それは〜するためにやっていたものだ」。",
+       "pattern": "名詞, which S V",
+       "example": "We have a breakfast buffet, which guests love."
+      },
+      {
+       "no": 16,
+       "title": "used to do（以前は〜していた）",
+       "expl": "「昔はやっていた（今はもうやっていない）」。過去の習慣を表す。",
+       "pattern": "used to do",
+       "example": "I used to live in Osaka."
+      },
+      {
+       "no": 17,
+       "title": "new joiners（新入社員）",
+       "expl": "joiner は「加わる人」。new joiners で「新しく入った人・新入社員」。イギリスの職場でよく使う。",
+       "pattern": "new joiners",
+       "example": "We hold training for new joiners every April."
+      }
+     ],
+     "len": 180
+    },
+    {
+     "body": "My results were pretty good and I was <span class=\"w\" data-m=\"流暢な\">fluent</span>.",
+     "gram": "My results were pretty good and I was fluent.",
+     "ja": "結果はかなり良くて、流暢だと判定されました。",
+     "voc": [
+      [
+       "fluent",
+       "流暢な",
+       "ˈfluːənt"
+      ]
+     ],
+     "notes": [],
+     "len": 45
+    },
+    {
+     "body": "But on that very same day, leaving the building and going to get some coffee, I couldn&#x27;t really understand what the barista was saying,",
+     "gram": "But on <span class=\"g\">that very same day<sup>18</sup></span>, <span class=\"sl\">/</span> <span class=\"g\">leaving the building and going to get some coffee<sup>19</sup></span>, <span class=\"sl\">/</span> I couldn&#x27;t really understand <span class=\"b3\">［</span>what the barista was saying<span class=\"b3\">］</span>,",
+     "ja": "でもまさにその日、建物を出てコーヒーを買いに行ったら、バリスタの言っていることがよく分からなくて、",
+     "voc": [],
+     "notes": [
+      {
+       "no": 18,
+       "title": "the very same A（まさにその同じA）",
+       "expl": "very を名詞の前に置くと「まさにその」という強調になる。",
+       "pattern": "that very same day / the very same A",
+       "example": "I met him that very same evening."
+      },
+      {
+       "no": 19,
+       "title": "分詞構文（〜しながら・〜して）",
+       "expl": "leaving the building and going to get some coffee は「建物を出て、コーヒーを買いに行ったとき」。hoping that ... は「〜を願いながら」。主語は後ろの I と同じ。",
+       "pattern": "-ing ..., S V / S V, -ing ...",
+       "example": "Walking to the station, I saw an old friend."
+      }
+     ],
+     "len": 135
+    },
+    {
+     "body": "and I felt pretty nervous to order coffee and was trying to <span class=\"w\" data-m=\"強調する\">stress</span> every single word, hoping that my grammar is correct and I am pronouncing the words right.",
+     "gram": "and I felt pretty nervous to order coffee <span class=\"sl\">/</span> and was trying to stress <span class=\"g\">every single word<sup>20</sup></span>, <span class=\"sl\">/</span> <span class=\"g\">hoping<sup>19</sup></span> <span class=\"b3\">［</span>that my grammar is correct <span class=\"sl\">/</span> and I am pronouncing the words right<span class=\"b3\">］</span>.",
+     "ja": "コーヒーを注文するのにかなり緊張して、文法が合っていますように、発音が正しくできていますようにと願いながら、一語一語を強く言おうとしていました。",
+     "voc": [
+      [
+       "stress",
+       "強調する",
+       "strɛs"
+      ]
+     ],
+     "notes": [
+      {
+       "no": 20,
+       "title": "every single A（ひとつ残らず）",
+       "expl": "every を single で強めて「一語一語すべて」。",
+       "pattern": "every single 名詞",
+       "example": "She checked every single detail."
+      }
+     ],
+     "len": 157
+    }
+   ]
+  },
+  {
+   "t": 162,
+   "sents": [
+    {
+     "body": "Yeah, I&#x27;m sure that&#x27;s a situation lots of people can <span class=\"w\" data-m=\"共感する\">relate to</span>.",
+     "gram": "Yeah, <span class=\"sl\">/</span> I&#x27;m sure <span class=\"b3\">［</span>that&#x27;s <span class=\"ante\" data-a=\"a3\">a situation</span> <span class=\"b1 rel\" data-a=\"a3\"><span class=\"b1\">〈</span></span>lots of people can <span class=\"g\">relate to<sup>21</sup></span><span class=\"b1\">〉</span><span class=\"b3\">］</span>.",
+     "ja": "ええ、それは多くの人が共感できる状況だと思います。",
+     "voc": [
+      [
+       "relate to",
+       "共感する",
+       "rɪˈleɪt tuː"
+      ]
+     ],
+     "notes": [
+      {
+       "no": 21,
+       "title": "前置詞で終わる関係詞節",
+       "expl": "a situation lots of people can relate to は relate to a situation の a situation が前に出た形。前置詞 to が文末に残る。",
+       "pattern": "名詞 S V 前置詞",
+       "example": "This is the hotel I told you about."
+      }
+     ],
+     "len": 63
+    },
+    {
+     "body": "Hanan&#x27;s results on her English assessment were pretty good, but she was still pretty nervous to speak in English, for example when ordering a coffee in English.",
+     "gram": "Hanan&#x27;s results on her English assessment were pretty good, <span class=\"sl\">/</span> but she was still pretty nervous to speak in English, <span class=\"sl\">/</span> for example <span class=\"b2\">（</span><span class=\"g\">when ordering<sup>22</sup></span> a coffee in English<span class=\"b2\">）</span>.",
+     "ja": "ハナンの英語の判定結果はかなり良かったけど、それでも英語で話すのはかなり緊張した。たとえば英語でコーヒーを注文するときなどに。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 22,
+       "title": "when -ing（〜するときに）",
+       "expl": "when ordering a coffee は when she was ordering ... の主語と be 動詞を省いた形。",
+       "pattern": "when -ing",
+       "example": "Be careful when crossing the road."
+      }
+     ],
+     "len": 160
+    },
+    {
+     "body": "The <span class=\"w\" data-m=\"修飾語\">modifier</span> pretty means quite or a bit.",
+     "gram": "The modifier pretty means quite or a bit.",
+     "ja": "修飾語の「pretty」は「かなり」や「少し」という意味。",
+     "voc": [
+      [
+       "modifier",
+       "修飾語",
+       "ˈmɑːdɪfaɪər"
+      ]
+     ],
+     "notes": [],
+     "len": 41
+    },
+    {
+     "body": "Georgie says that Hanan&#x27;s experience is something that lots of people can relate to.",
+     "gram": "Georgie says <span class=\"b3\">［</span>that Hanan&#x27;s experience is <span class=\"ante\" data-a=\"a4\">something</span> <span class=\"b1 rel\" data-a=\"a4\"><span class=\"b1\">〈</span></span>that lots of people can relate to<span class=\"b1\">〉</span><span class=\"b3\">］</span>.",
+     "ja": "ジョージーは、ハナンの経験は多くの人が共感できるものだと言っている。",
+     "voc": [],
+     "notes": [],
+     "len": 84
+    },
+    {
+     "body": "If you relate to a situation, you know what it feels like, usually because a similar thing has happened to you.",
+     "gram": "<span class=\"b2\">（</span>If you relate to a situation<span class=\"b2\">）</span>, <span class=\"sl\">/</span> you know <span class=\"b3\">［</span><span class=\"g\">what it feels like<sup>23</sup></span><span class=\"b3\">］</span>, <span class=\"sl\">/</span> usually <span class=\"b2\">（</span>because a similar thing has happened to you<span class=\"b2\">）</span>.",
+     "ja": "ある状況に「relate to」するとは、それがどんな感じか分かるということ。たいていは自分にも似たことがあったからだ。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 23,
+       "title": "what S is like（Sがどんな感じか）",
+       "expl": "what it feels like で「それがどんな感じか」、what you're really like で「本当の自分がどんな人か」。like は「〜のような」。",
+       "pattern": "what S is like",
+       "example": "What's the new manager like?"
+      }
+     ],
+     "len": 111
+    }
+   ]
+  },
+  {
+   "t": 191,
+   "sents": [
+    {
+     "body": "So lots of people feel nervous speaking another language, even if they&#x27;re good at it, like Hanan.",
+     "gram": "So lots of people feel nervous speaking another language, <span class=\"sl\">/</span> <span class=\"b2\">（</span><span class=\"g\">even if<sup>24</sup></span> they&#x27;re good at it<span class=\"b2\">）</span>, <span class=\"sl\">/</span> like Hanan.",
+     "ja": "つまり、ハナンのように得意な人でも、多くの人は外国語を話すときに緊張する。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 24,
+       "title": "even if S V（たとえ〜でも）",
+       "expl": "「たとえ得意だとしても」。even though（〜なのに、事実）と違い、仮定や一般論でも使える。",
+       "pattern": "even if S V",
+       "example": "Even if it rains, we'll go."
+      }
+     ],
+     "len": 97
+    },
+    {
+     "body": "We can call this speaking <span class=\"w\" data-m=\"不安\">anxiety</span>.",
+     "gram": "We can <span class=\"g\">call this speaking anxiety<sup>25</sup></span>.",
+     "ja": "これを「話すことへの不安」と呼べる。",
+     "voc": [
+      [
+       "anxiety",
+       "不安",
+       "æŋˈzaɪəti"
+      ]
+     ],
+     "notes": [
+      {
+       "no": 25,
+       "title": "call O C（OをCと呼ぶ）",
+       "expl": "call this speaking anxiety で「これを話すことへの不安と呼ぶ」。",
+       "pattern": "call O 名詞",
+       "example": "We call him the boss."
+      }
+     ],
+     "len": 34
+    },
+    {
+     "body": "Anxiety means an uncomfortable feeling or worry about something that is happening or could happen in the future.",
+     "gram": "Anxiety means an uncomfortable feeling or worry <span class=\"sl\">/</span> about <span class=\"ante\" data-a=\"a5\">something</span> <span class=\"b1 rel\" data-a=\"a5\"><span class=\"b1\">〈</span></span>that is happening <span class=\"sl\">/</span> or could happen in the future<span class=\"b1\">〉</span>.",
+     "ja": "「anxiety」とは、今起きていること、またはこれから起こるかもしれないことへの不快な気持ちや心配のこと。",
+     "voc": [],
+     "notes": [],
+     "len": 112
+    },
+    {
+     "body": "So why do so many people have anxiety about speaking a foreign language?",
+     "gram": "So why do so many people have anxiety about speaking a foreign language?",
+     "ja": "では、なぜこんなに多くの人が外国語を話すことに不安を感じるのだろう？",
+     "voc": [],
+     "notes": [],
+     "len": 72
+    }
+   ]
+  },
+  {
+   "t": 213,
+   "sents": [
+    {
+     "body": "Experts think it&#x27;s connected to the beliefs we have about ourselves.",
+     "gram": "Experts think <span class=\"b3\">［</span>it&#x27;s <span class=\"g\">connected to<sup>26</sup></span> <span class=\"ante\" data-a=\"a6\">the beliefs</span> <span class=\"b1 rel\" data-a=\"a6\"><span class=\"b1\">〈</span></span>we have about ourselves<span class=\"b1\">〉</span><span class=\"b3\">］</span>.",
+     "ja": "専門家は、それが自分自身について抱いている思い込みと関係していると考えている。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 26,
+       "title": "be connected to A",
+       "expl": "「Aとつながっている・関係している」。",
+       "pattern": "be connected to A",
+       "example": "Stress is connected to sleep."
+      }
+     ],
+     "len": 68
+    },
+    {
+     "body": "Han Luo, professor of Chinese at Lafayette College in the United States, explains more to BBC Learning English presenter Georgie.",
+     "gram": "Han Luo, <span class=\"sl\">/</span> <span class=\"g\">professor of Chinese at Lafayette College in the United States<sup>27</sup></span>, <span class=\"sl\">/</span> explains more to BBC Learning English presenter Georgie.",
+     "ja": "アメリカのラファイエット大学で中国語を教えるハン・ルオ教授が、BBCラーニング・イングリッシュの司会者ジョージーに詳しく説明している。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 27,
+       "title": "カンマで挟んだ同格",
+       "expl": "Han Luo の後ろの professor of Chinese ... は、その人が誰かを説明している。主語は Han Luo、動詞は explains。",
+       "pattern": "S, 説明, V",
+       "example": "Mr Sato, our manager, will join us."
+      }
+     ],
+     "len": 129
+    },
+    {
+     "body": "You know, usually the beliefs that cause anxiety, especially <span class=\"w\" data-m=\"ひどい・深刻な\">severe</span> anxiety, are, we call it <span class=\"w\" data-m=\"不合理な\">irrational</span> beliefs.",
+     "gram": "You know, <span class=\"sl\">/</span> usually <span class=\"ante\" data-a=\"a7\">the beliefs</span> <span class=\"b1 rel\" data-a=\"a7\"><span class=\"b1\">〈</span></span>that cause anxiety, <span class=\"sl\">/</span> especially severe anxiety<span class=\"b1\">〉</span>, <span class=\"sl\">/</span> are, <span class=\"sl\">/</span> <span class=\"g\">we call it<sup>28</sup></span> irrational beliefs.",
+     "ja": "不安、特にひどい不安を引き起こす思い込みは、たいてい「不合理な思い込み」と呼ばれるものなんです。",
+     "voc": [
+      [
+       "severe",
+       "ひどい・深刻な",
+       "sɪˈvɪr"
+      ],
+      [
+       "irrational",
+       "不合理な",
+       "ɪˈræʃənəl"
+      ]
+     ],
+     "notes": [
+      {
+       "no": 28,
+       "title": "話し言葉のくずれ",
+       "expl": "we call it ... や all those learner internal, you know, factors は、話しながら言葉を探しているときの言い方。文法的にきっちりしていなくても意味は通じる、という実例。",
+       "pattern": "（話し言葉）",
+       "example": "It's, you know, kind of hard to explain."
+      }
+     ],
+     "len": 112
+    },
+    {
+     "body": "And also like, uh, some low <span class=\"w\" data-m=\"自己認識・自己像\">self-perceptions</span>, um, fear of negative <span class=\"w\" data-m=\"評価\">evaluation</span>, all those learner <span class=\"w\" data-m=\"内面の\">internal</span>, you know, factors.",
+     "gram": "And also like, uh, <span class=\"sl\">/</span> some low self-perceptions, <span class=\"sl\">/</span> um, fear of negative evaluation, <span class=\"sl\">/</span> <span class=\"g\">all those learner internal, you know, factors<sup>28</sup></span>.",
+     "ja": "それから、低い自己評価とか、否定的に評価されることへの恐れとか、そういう学習者の内面的な要因です。",
+     "voc": [
+      [
+       "self-perceptions",
+       "自己認識・自己像",
+       "ˌsɛlf pərˈsɛpʃənz"
+      ],
+      [
+       "evaluation",
+       "評価",
+       "ɪˌvæljuˈeɪʃən"
+      ],
+      [
+       "internal",
+       "内面の",
+       "ɪnˈtɜːrnəl"
+      ]
+     ],
+     "notes": [],
+     "len": 125
+    }
+   ]
+  },
+  {
+   "t": 248,
+   "sents": [
+    {
+     "body": "And Han says that learners worry about mistakes because they&#x27;re scared of negative evaluation.",
+     "gram": "And Han says that learners worry about mistakes because they&#x27;re scared of negative evaluation.",
+     "ja": "ハンは、学習者が間違いを気にするのは、否定的に評価されるのが怖いからだと言っている。",
+     "voc": [],
+     "notes": [],
+     "len": 94
+    },
+    {
+     "body": "In other words, that people will <span class=\"w\" data-m=\"（人を）判断する・決めつける\">judge</span> them for their mistakes and think badly of them.",
+     "gram": "<span class=\"g\">In other words<sup>29</sup></span>, <span class=\"sl\">/</span> that people will judge them for their mistakes <span class=\"sl\">/</span> and <span class=\"g\">think badly of them<sup>30</sup></span>.",
+     "ja": "つまり、人から間違いで判断されて、悪く思われるのではということだ。",
+     "voc": [
+      [
+       "judge",
+       "（人を）判断する・決めつける",
+       "dʒʌdʒ"
+      ]
+     ],
+     "notes": [
+      {
+       "no": 29,
+       "title": "In other words（言い換えると）",
+       "expl": "前に言ったことを分かりやすく言い直すときの前置き。",
+       "pattern": "In other words, S V",
+       "example": "In other words, we need more staff."
+      },
+      {
+       "no": 30,
+       "title": "think badly of A（Aを悪く思う）",
+       "expl": "think well / badly of A で「Aを良く／悪く思う」。",
+       "pattern": "think badly / well of A",
+       "example": "Don't think badly of him."
+      }
+     ],
+     "len": 87
+    },
+    {
+     "body": "Han argues that irrational beliefs can make us <span class=\"w\" data-m=\"不安な\">anxious</span>.",
+     "gram": "Han argues <span class=\"b3\">［</span>that irrational beliefs can <span class=\"g\">make us anxious<sup>31</sup></span><span class=\"b3\">］</span>.",
+     "ja": "ハンは、不合理な思い込みが私たちを不安にさせうると主張している。",
+     "voc": [
+      [
+       "anxious",
+       "不安な",
+       "ˈæŋkʃəs"
+      ]
+     ],
+     "notes": [
+      {
+       "no": 31,
+       "title": "make O C（OをCにする）",
+       "expl": "make us anxious で「私たちを不安にさせる」。",
+       "pattern": "make O 形容詞",
+       "example": "The news made me happy."
+      }
+     ],
+     "len": 55
+    },
+    {
+     "body": "Irrational beliefs are beliefs that aren&#x27;t based on things that are true.",
+     "gram": "Irrational beliefs are <span class=\"ante\" data-a=\"a8\">beliefs</span> <span class=\"b1 rel\" data-a=\"a8\"><span class=\"b1\">〈</span></span>that aren&#x27;t <span class=\"g\">based on<sup>32</sup></span> <span class=\"ante\" data-a=\"a9\">things</span> <span class=\"b1 rel\" data-a=\"a9\"><span class=\"b1\">〈</span></span>that are true<span class=\"b1\">〉</span><span class=\"b1\">〉</span>.",
+     "ja": "不合理な思い込みとは、本当のことに基づいていない思い込みのことだ。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 32,
+       "title": "be based on A",
+       "expl": "「Aに基づいている」。aren't based on things that are true で「本当のことに基づいていない」。",
+       "pattern": "be based on A",
+       "example": "The film is based on a true story."
+      }
+     ],
+     "len": 73
+    },
+    {
+     "body": "They&#x27;re not logical.",
+     "gram": "They&#x27;re not logical.",
+     "ja": "論理的ではないのだ。",
+     "voc": [],
+     "notes": [],
+     "len": 20
+    },
+    {
+     "body": "Han says some people who have speaking anxiety have low self-perceptions.",
+     "gram": "Han says <span class=\"b3\">［</span><span class=\"g\"><span class=\"ante\" data-a=\"a10\">some people</span> <span class=\"b1 rel\" data-a=\"a10\"><span class=\"b1\">〈</span></span>who have speaking anxiety<span class=\"b1\">〉</span> have<sup>33</sup></span> low self-perceptions<span class=\"b3\">］</span>.",
+     "ja": "ハンによれば、話すことへの不安がある人の中には、自己評価が低い人もいる。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 33,
+       "title": "関係詞で長くなった主語",
+       "expl": "some people who have speaking anxiety（話すことに不安がある人）までが主語で、動詞は have。who have ... の have と間違えないように。",
+       "pattern": "S 〈who V ...〉 V",
+       "example": "People who work here get free lunch."
+      }
+     ],
+     "len": 73
+    },
+    {
+     "body": "Your self-perception is what you think about yourself.",
+     "gram": "Your self-perception is <span class=\"b3\">［</span><span class=\"g\">what you think about yourself<sup>34</sup></span><span class=\"b3\">］</span>.",
+     "ja": "「self-perception」とは、自分について自分がどう思っているかということ。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 34,
+       "title": "what S V（Sが〜すること・もの）",
+       "expl": "what you think about yourself で「自分について自分が思っていること」。",
+       "pattern": "what S V",
+       "example": "That's what I want."
+      }
+     ],
+     "len": 54
+    },
+    {
+     "body": "Self-perception and irrational beliefs are both internal factors.",
+     "gram": "Self-perception and irrational beliefs are both internal factors.",
+     "ja": "自己認識も不合理な思い込みも、どちらも内面的な要因だ。",
+     "voc": [],
+     "notes": [],
+     "len": 65
+    },
+    {
+     "body": "They come from inside your head, not from the people around you.",
+     "gram": "They come from inside your head, <span class=\"sl\">/</span> <span class=\"g\">not from<sup>35</sup></span> the people around you.",
+     "ja": "それは周りの人からではなく、自分の頭の中から来るものだ。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 35,
+       "title": "A, not B（BではなくA）",
+       "expl": "from inside your head, not from the people around you で「周りの人からではなく頭の中から」。",
+       "pattern": "A, not B",
+       "example": "It's a hotel, not a hostel."
+      }
+     ],
+     "len": 64
+    }
+   ]
+  },
+  {
+   "t": 285,
+   "sents": [
+    {
+     "body": "So, for example, when you speak your first language, you might feel confident and intelligent, but when you speak in a new language, you make mistakes and feel less confident.",
+     "gram": "So, for example, <span class=\"sl\">/</span> <span class=\"b2\">（</span>when you speak your first language<span class=\"b2\">）</span>, <span class=\"sl\">/</span> you <span class=\"g\">might feel<sup>36</sup></span> confident and intelligent, <span class=\"sl\">/</span> but <span class=\"b2\">（</span>when you speak in a new language<span class=\"b2\">）</span>, <span class=\"sl\">/</span> you make mistakes and feel less confident.",
+     "ja": "たとえば、母語で話すときは自信があって頭も良く感じるかもしれないけど、新しい言語で話すと間違えて、自信がなくなる。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 36,
+       "title": "might do（〜かもしれない）",
+       "expl": "可能性を控えめに言う。may よりさらに弱い推量。",
+       "pattern": "S might do",
+       "example": "It might rain later."
+      }
+     ],
+     "len": 175
+    },
+    {
+     "body": "You can&#x27;t show people what you&#x27;re really like, and this is <span class=\"w\" data-m=\"もどかしい・いらいらさせる\">frustrating</span>.",
+     "gram": "You can&#x27;t show people <span class=\"b3\">［</span><span class=\"g\">what you&#x27;re really like<sup>23</sup></span><span class=\"b3\">］</span>, <span class=\"sl\">/</span> and this is frustrating.",
+     "ja": "本当の自分がどんな人なのかを見せられなくて、それがもどかしい。",
+     "voc": [
+      [
+       "frustrating",
+       "もどかしい・いらいらさせる",
+       "ˈfrʌstreɪtɪŋ"
+      ]
+     ],
+     "notes": [],
+     "len": 71
+    },
+    {
+     "body": "But as we tell people all the time at BBC Learning English, mistakes are normal.",
+     "gram": "But <span class=\"b2\">（</span><span class=\"g\">as<sup>37</sup></span> we tell people all the time at BBC Learning English<span class=\"b2\">）</span>, <span class=\"sl\">/</span> mistakes are normal.",
+     "ja": "でも、私たちBBCラーニング・イングリッシュがいつも言っているように、間違いは普通のことだ。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 37,
+       "title": "接続詞 as（〜のように）",
+       "expl": "as we tell people all the time で「私たちがいつも言っているように」。",
+       "pattern": "as S V, ...",
+       "example": "As I said, the room is ready."
+      }
+     ],
+     "len": 80
+    },
+    {
+     "body": "You have to try to speak, even though you make mistakes, and mistakes can be a good thing.",
+     "gram": "You have to try to speak, even though you make mistakes, and mistakes can be a good thing.",
+     "ja": "間違えても話そうとしなきゃいけないし、間違いは良いことにもなりうる。",
+     "voc": [],
+     "notes": [],
+     "len": 90
+    },
+    {
+     "body": "They can help us learn.",
+     "gram": "They can <span class=\"g\">help us learn<sup>38</sup></span>.",
+     "ja": "間違いは私たちが学ぶ助けになるのだ。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 38,
+       "title": "help O ＋ 動詞の原形",
+       "expl": "help us learn で「私たちが学ぶのを助ける」、help you feel ... で「あなたが〜と感じられるようにする」。",
+       "pattern": "help O do",
+       "example": "This app helps you sleep."
+      }
+     ],
+     "len": 23
+    },
+    {
+     "body": "And if you want more tips to improve your speaking, listen to the Beating Speaking Anxiety podcast.",
+     "gram": "And if you want more tips to improve your speaking, listen to the Beating Speaking Anxiety podcast.",
+     "ja": "話す力を伸ばすためのコツをもっと知りたいなら、ポッドキャスト「話すことへの不安を乗り越える」を聞いてみて。",
+     "voc": [],
+     "notes": [],
+     "len": 99
+    },
+    {
+     "body": "There&#x27;s a link in the notes below this episode.",
+     "gram": "There&#x27;s a link in the notes below this episode.",
+     "ja": "このエピソードの下の説明欄にリンクがあります。",
+     "voc": [],
+     "notes": [],
+     "len": 47
+    },
+    {
+     "body": "But Beth, I think it&#x27;s time for the answer to your quiz question.",
+     "gram": "But Beth, <span class=\"sl\">/</span> I think <span class=\"b3\">［</span><span class=\"g\">it&#x27;s time for<sup>39</sup></span> the answer to your quiz question<span class=\"b3\">］</span>.",
+     "ja": "でもベス、そろそろクイズの答えの時間じゃない？",
+     "voc": [],
+     "notes": [
+      {
+       "no": 39,
+       "title": "It's time for A",
+       "expl": "「Aの時間だ」。番組でクイズの答えに移るときの決まり文句。",
+       "pattern": "It's time for A / to do",
+       "example": "It's time for lunch."
+      }
+     ],
+     "len": 65
+    }
+   ]
+  },
+  {
+   "t": 326,
+   "sents": [
+    {
+     "body": "Yes, I asked you how many words does the average English speaker use in daily communication?",
+     "gram": "Yes, <span class=\"sl\">/</span> I asked you <span class=\"g\">how many words does the average English speaker use<sup>40</sup></span> in daily communication?",
+     "ja": "そう、平均的な英語話者は日々のやりとりでいくつの単語を使っているか、という質問だったね。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 40,
+       "title": "話し言葉の間接疑問",
+       "expl": "I asked you how many words does ... use? は、書き言葉なら how many words the average English speaker uses と平叙文の語順にするところ。会話では疑問文の語順のまま言うこともある。",
+       "pattern": "ask O 疑問詞 ...",
+       "example": "I asked him where he lives."
+      }
+     ],
+     "len": 92
+    },
+    {
+     "body": "The answer is 20000 to 30000.",
+     "gram": "The answer is 20000 to 30000.",
+     "ja": "答えは2万〜3万語。",
+     "voc": [],
+     "notes": [],
+     "len": 29
+    },
+    {
+     "body": "That&#x27;s quite a lot.",
+     "gram": "That&#x27;s quite a lot.",
+     "ja": "けっこう多いね。",
+     "voc": [],
+     "notes": [],
+     "len": 19
+    },
+    {
+     "body": "Yeah.",
+     "gram": "Yeah.",
+     "ja": "うん。",
+     "voc": [],
+     "notes": [],
+     "len": 5
+    },
+    {
+     "body": "That&#x27;s <span class=\"w\" data-m=\"すごくたくさん\">loads</span>.",
+     "gram": "That&#x27;s loads.",
+     "ja": "めちゃくちゃ多い。",
+     "voc": [
+      [
+       "loads",
+       "すごくたくさん",
+       "loʊdz"
+      ]
+     ],
+     "notes": [],
+     "len": 13
+    }
+   ]
+  },
+  {
+   "t": 340,
+   "sents": [
+    {
+     "body": "OK, let&#x27;s <span class=\"w\" data-m=\"おさらいする\">recap</span> the vocabulary we&#x27;ve learnt.",
+     "gram": "OK, let&#x27;s recap the vocabulary we&#x27;ve learnt.",
+     "ja": "では、学んだ語彙をおさらいしましょう。",
+     "voc": [
+      [
+       "recap",
+       "おさらいする",
+       "ˈriːkæp"
+      ]
+     ],
+     "notes": [],
+     "len": 44
+    },
+    {
+     "body": "Pretty can be used as a modifier to mean quite or a bit.",
+     "gram": "Pretty <span class=\"g\">can be used<sup>41</sup></span> as a modifier <span class=\"sl\">/</span> to mean quite or a bit.",
+     "ja": "「pretty」は修飾語として「かなり」や「少し」という意味で使える。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 41,
+       "title": "助動詞 ＋ 受け身",
+       "expl": "can be used as ... で「〜として使われうる・使える」。",
+       "pattern": "can be 過去分詞",
+       "example": "This room can be used for meetings."
+      }
+     ],
+     "len": 56
+    },
+    {
+     "body": "If you relate to a person or situation you understand them, usually because you&#x27;ve experienced something similar.",
+     "gram": "<span class=\"b2\">（</span>If you relate to a person or situation<span class=\"b2\">）</span> <span class=\"sl\">/</span> you understand them, <span class=\"sl\">/</span> usually <span class=\"b2\">（</span>because you&#x27;ve experienced <span class=\"g\">something similar<sup>42</sup></span><span class=\"b2\">）</span>.",
+     "ja": "人や状況に「relate to」するとは、たいてい自分も似た経験をしたからこそ、それを理解できるということ。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 42,
+       "title": "something ＋ 形容詞",
+       "expl": "something similar で「何か似たこと」。something や anything を修飾する形容詞は後ろに置く。",
+       "pattern": "something 形容詞",
+       "example": "I want something cold."
+      }
+     ],
+     "len": 113
+    },
+    {
+     "body": "Anxiety is feeling uncomfortable or worried about something that is happening or could happen in the future.",
+     "gram": "Anxiety is feeling uncomfortable or worried about something that is happening or could happen in the future.",
+     "ja": "「anxiety」とは、今起きていること、またはこれから起こるかもしれないことを不快に感じたり心配したりすること。",
+     "voc": [],
+     "notes": [],
+     "len": 108
+    },
+    {
+     "body": "Irrational beliefs are beliefs about something that is not true.",
+     "gram": "Irrational beliefs are beliefs about something that is not true.",
+     "ja": "「irrational beliefs」とは、本当ではないことについての思い込み。",
+     "voc": [],
+     "notes": [],
+     "len": 64
+    },
+    {
+     "body": "They&#x27;re not logical.",
+     "gram": "They&#x27;re not logical.",
+     "ja": "論理的ではない。",
+     "voc": [],
+     "notes": [],
+     "len": 20
+    },
+    {
+     "body": "Self-perception is the way you see yourself.",
+     "gram": "Self-perception is <span class=\"g\">the way you see yourself<sup>43</sup></span>.",
+     "ja": "「self-perception」とは、自分で自分をどう見ているか。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 43,
+       "title": "the way S V（Sが〜するやり方）",
+       "expl": "the way you see yourself で「自分の見方」。how と同じ意味で、the way how とは言わない。",
+       "pattern": "the way S V",
+       "example": "I like the way she talks."
+      }
+     ],
+     "len": 44
+    },
+    {
+     "body": "And internal means inside the body or mind.",
+     "gram": "And internal means inside the body or mind.",
+     "ja": "そして「internal」は体や心の内側という意味。",
+     "voc": [],
+     "notes": [],
+     "len": 43
+    },
+    {
+     "body": "Once again, our six minutes are up.",
+     "gram": "Once again, <span class=\"sl\">/</span> <span class=\"g\">our six minutes are up<sup>44</sup></span>.",
+     "ja": "今回も6分が経ちました。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 44,
+       "title": "S is up（時間が終わる）",
+       "expl": "our six minutes are up で「6分が終わった」。time's up（時間切れ）と同じ up。",
+       "pattern": "time is up",
+       "example": "Time's up, please stop writing."
+      }
+     ],
+     "len": 35
+    },
+    {
+     "body": "But if you&#x27;d like to find out more about speaking anxiety, then <span class=\"w\" data-m=\"〜へ行く\">head over to</span> our website, bbclearningenglish.com to find our Beating Speaking Anxiety series.",
+     "gram": "But <span class=\"b2\">（</span>if <span class=\"g\">you&#x27;d like to find out<sup>45</sup></span> more about speaking anxiety<span class=\"b2\">）</span>, <span class=\"sl\">/</span> then head over to our website, bbclearningenglish.com <span class=\"sl\">/</span> to find our Beating Speaking Anxiety series.",
+     "ja": "話すことへの不安についてもっと知りたい人は、私たちのサイト bbclearningenglish.com で「話すことへの不安を乗り越える」シリーズを見てみてください。",
+     "voc": [
+      [
+       "head over to",
+       "〜へ行く",
+       "ˌhɛd ˈoʊvər tuː"
+      ]
+     ],
+     "notes": [
+      {
+       "no": 45,
+       "title": "would like to do",
+       "expl": "you'd like to find out ... で「〜を知りたいなら」。want to より丁寧な言い方。",
+       "pattern": "if you'd like to do",
+       "example": "If you'd like to join, let me know."
+      }
+     ],
+     "len": 157
+    },
+    {
+     "body": "There are podcasts about the things we find scary when speaking a different language, and videos with tips to help you feel more confident with speaking.",
+     "gram": "There are podcasts about <span class=\"ante\" data-a=\"a11\">the things</span> <span class=\"b1 rel\" data-a=\"a11\"><span class=\"b1\">〈</span></span>we <span class=\"g\">find scary<sup>46</sup></span> <span class=\"b2\">（</span>when speaking a different language<span class=\"b2\">）</span><span class=\"b1\">〉</span>, <span class=\"sl\">/</span> and videos with tips <span class=\"sl\">/</span> to <span class=\"g\">help you feel<sup>38</sup></span> more confident with speaking.",
+     "ja": "外国語を話すときに怖いと感じることについてのポッドキャストや、話すことにもっと自信が持てるコツを紹介する動画があります。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 46,
+       "title": "find O C（OをCだと感じる）",
+       "expl": "the things we find scary で「私たちが怖いと感じること」。find の目的語 the things が前に出ている。",
+       "pattern": "find O 形容詞",
+       "example": "I find this book interesting."
+      }
+     ],
+     "len": 153
+    },
+    {
+     "body": "Thanks for joining us and goodbye.",
+     "gram": "Thanks for joining us and goodbye.",
+     "ja": "ご視聴ありがとうございました。さようなら。",
+     "voc": [],
+     "notes": [],
+     "len": 34
+    },
+    {
+     "body": "Goodbye.",
+     "gram": "Goodbye.",
+     "ja": "さようなら。",
+     "voc": [],
+     "notes": [],
+     "len": 8
+    }
+   ]
+  }
+ ]
+}

@@ -1,5 +1,5 @@
 {
- "current": "the-future-of-food",
+ "current": "whats-the-key-to-enjoying-winter",
  "lessons": [
   {
    "slug": "is-it-normal-to-talk-to-yourself",
@@ -50,6 +50,36 @@
    "added": "2026-12-18",
    "words": 41,
    "sents": 61
+  },
+  {
+   "slug": "scared-to-speak-english",
+   "title": "Scared to speak English?",
+   "source": "BBC 6 Minute English",
+   "minutes": 7,
+   "id": "YAsDeXcYyTg",
+   "added": "2026-12-20",
+   "words": 17,
+   "sents": 78
+  },
+  {
+   "slug": "climate-change-might-affect-your-coffee",
+   "title": "Climate change might affect your coffee!",
+   "source": "BBC 6 Minute English",
+   "minutes": 6,
+   "id": "AeaSvauKFAQ",
+   "added": "2026-12-20",
+   "words": 17,
+   "sents": 85
+  },
+  {
+   "slug": "whats-the-key-to-enjoying-winter",
+   "title": "What's the key to enjoying winter?",
+   "source": "BBC 6 Minute English",
+   "minutes": 6,
+   "id": "Xeo5bOP7PFc",
+   "added": "2026-12-20",
+   "words": 14,
+   "sents": 87
   }
  ]
 }
