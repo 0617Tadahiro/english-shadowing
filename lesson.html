@@ -36,7 +36,7 @@ button{font:inherit;color:inherit}
 @media(min-width:960px){.gview .legend{display:block}}
 
 /* reader */
-.reader{padding:6px calc(16px + var(--sr)) calc(var(--barH) + 260px + var(--sb)) calc(16px + var(--sl))}
+.reader{padding:6px calc(16px + var(--sr)) calc(var(--barH) + var(--mhh,200px) + 76px + var(--sb)) calc(16px + var(--sl))}
 .wrap{max-width:1000px;margin:0 auto}
 @media(min-width:960px){.reader{padding:10px 40px calc(var(--barH) + 40vh)}}
 @media(min-width:960px) and (max-width:1520px){.wrap{margin-left:max(0px,calc(100vw - 80px - 1000px - 236px));margin-right:auto}}
@@ -87,11 +87,15 @@ button{font:inherit;color:inherit}
 @media(max-width:600px){.en{font-size:17px}}
 
 /* mini player (YouTube minimum viewport 200x200) */
-.mini{position:fixed;z-index:15;width:200px;right:calc(10px + var(--sr));bottom:calc(var(--barH) + var(--sb) + 10px);border-radius:12px;overflow:hidden;box-shadow:0 8px 24px rgba(0,0,0,.28);background:#000;touch-action:none;transition:left .2s,top .2s}
+.mini{position:fixed;z-index:15;width:var(--mw,200px);right:calc(10px + var(--sr));bottom:calc(var(--barH) + var(--sb) + 10px);border-radius:12px;overflow:hidden;box-shadow:0 8px 24px rgba(0,0,0,.28);background:#000;touch-action:none;transition:left .2s,top .2s}
 @media(min-width:960px){.mini{right:24px;bottom:calc(var(--barH) + 16px)}}
 .mini .grip{height:16px;display:flex;align-items:center;justify-content:center;cursor:grab;background:#000}
 .mini .grip:before{content:"";width:34px;height:4px;border-radius:2px;background:#666}
-.mini .vbox{position:relative;width:200px;height:200px}
+.mini .vbox{position:relative;width:100%;height:var(--mh,200px)}
+.mini .rs{position:absolute;top:0;left:0;width:34px;height:16px;cursor:nwse-resize;display:flex;align-items:center;justify-content:center;color:#888;touch-action:none;z-index:3}
+.mini[data-c$="l"] .rs{left:auto;right:0;cursor:nesw-resize}
+.mini .rs svg{width:12px;height:12px;fill:none;stroke:currentColor;stroke-width:1.6;stroke-linecap:round}
+.mini .rs:hover{color:#ccc}
 .mini .vbox>div,.mini iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
 .mini .tap{z-index:2;background:transparent;cursor:pointer;-webkit-tap-highlight-color:transparent}
 .mini.drag{transition:none;cursor:grabbing}
@@ -161,7 +165,7 @@ kbd{border:1px solid var(--line);border-bottom-width:2px;border-radius:4px;paddi
   <div id="text"></div>
 </div></main>
 
-<div class="mini" id="mini"><div class="grip" id="grip" title="ドラッグで移動"></div><div class="vbox"><div id="player"></div><div class="tap" id="tap" hidden></div></div></div>
+<div class="mini" id="mini"><div class="grip" id="grip" title="ドラッグで移動"></div><div class="rs" id="rs" title="ドラッグで大きさを変更（タップで大／小）"><svg viewBox="0 0 12 12"><path d="M1 5V1h4M1 1l4 4M11 7v4H7M11 11L7 7"/></svg></div><div class="vbox"><div id="player"></div><div class="tap" id="tap" hidden></div></div></div>
 
 <footer class="bar" id="bar">
   <div class="info"><b id="bTtl"></b><span id="bMeta"></span></div>
@@ -385,9 +389,25 @@ const up=e=>{if(!drag)return;const d=drag;drag=null;mini.classList.remove('drag'
   const r=mini.getBoundingClientRect(),cx=r.left+r.width/2,cy=r.top+r.height/2;
   const c=(cy<innerHeight/2?'t':'b')+(cx<innerWidth/2?'l':'r');setCorner(c);LS.set('miniC',c);};
 ['#grip','#tap'].forEach(s=>{const el=$(s);el.addEventListener('pointerdown',down);el.addEventListener('pointermove',move);el.addEventListener('pointerup',up);el.addEventListener('pointercancel',up);});
+/* mini player: resize (keeps YouTube's 200x200 minimum; grows to 16:9) */
+const maxW=()=>{const topH=$('.top').getBoundingClientRect().bottom,barT=$('#bar').getBoundingClientRect().top,availH=barT-topH-40;
+  return Math.max(200,Math.min(innerWidth-20,innerWidth>=960?720:innerWidth-20,Math.floor(availH*16/9)));};
+function setSize(w){w=Math.round(Math.max(200,Math.min(w,maxW())));const h=Math.max(200,Math.round(w*9/16));
+  mini.style.setProperty('--mw',w+'px');mini.style.setProperty('--mh',h+'px');document.documentElement.style.setProperty('--mhh',h+'px');mini.dataset.w=w;}
+let rsz=null;const rs=$('#rs');
+rs.addEventListener('pointerdown',e=>{e.stopPropagation();rsz={x:e.clientX,y:e.clientY,w:+mini.dataset.w||200,moved:false};rs.setPointerCapture(e.pointerId);});
+rs.addEventListener('pointermove',e=>{if(!rsz)return;const dx=e.clientX-rsz.x,dy=e.clientY-rsz.y;if(!rsz.moved&&Math.hypot(dx,dy)<6)return;
+  if(!rsz.moved){rsz.moved=true;mini.classList.add('drag');}
+  const c=mini.dataset.c||'br',hx=(c.endsWith('r')?-dx:dx),vy=(c.startsWith('b')?-dy:dy)*16/9;
+  setSize(rsz.w+(Math.abs(hx)>=Math.abs(vy)?hx:vy));setCorner(c);});
+const rsEnd=()=>{if(!rsz)return;const d=rsz;rsz=null;mini.classList.remove('drag');
+  if(!d.moved){setSize((+mini.dataset.w||200)>260?200:(innerWidth>=960?480:innerWidth-20));setCorner(mini.dataset.c||'br');}
+  LS.set('miniW',mini.dataset.w);setTimeout(()=>{setCorner(mini.dataset.c||'br');},10);};
+rs.addEventListener('pointerup',rsEnd);rs.addEventListener('pointercancel',rsEnd);
+setSize(+LS.get('miniW')||200);
 setCorner(LS.get('miniC')||'br');
 
-let rz;addEventListener('resize',()=>{clearTimeout(rz);rz=setTimeout(()=>{setCorner(mini.dataset.c);closeBoxes();relayout();},150)});
+let rz;addEventListener('resize',()=>{clearTimeout(rz);rz=setTimeout(()=>{setSize(+mini.dataset.w||200);setCorner(mini.dataset.c);closeBoxes();relayout();},150)});
 document.fonts&&document.fonts.ready.then(()=>relayout());
 
 /* ---------- load ---------- */
