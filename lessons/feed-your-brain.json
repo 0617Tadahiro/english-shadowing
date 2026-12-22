@@ -1,0 +1,947 @@
+{
+ "id": "FZDImEiPgMk",
+ "title": "Feed your brain",
+ "source": "BBC 6 Minute English",
+ "duration": 379,
+ "ted": "https://www.bbc.co.uk/learningenglish/english/features/6-minute-english",
+ "linkLabel": "BBCのページ",
+ "slug": "feed-your-brain",
+ "added": "2026-12-22",
+ "minutes": 6,
+ "paras": [
+  {
+   "t": 7,
+   "sents": [
+    {
+     "body": "Hello.",
+     "gram": "Hello.",
+     "ja": "こんにちは。",
+     "voc": [],
+     "notes": [],
+     "len": 6
+    },
+    {
+     "body": "This is Six Minute English from BBC Learning English.",
+     "gram": "This is Six Minute English from BBC Learning English.",
+     "ja": "BBCラーニング・イングリッシュの「6ミニット・イングリッシュ」です。",
+     "voc": [],
+     "notes": [],
+     "len": 53
+    },
+    {
+     "body": "I&#x27;m Phil.",
+     "gram": "I&#x27;m Phil.",
+     "ja": "フィルです。",
+     "voc": [],
+     "notes": [],
+     "len": 9
+    },
+    {
+     "body": "And I&#x27;m Georgie.",
+     "gram": "And I&#x27;m Georgie.",
+     "ja": "ジョージーです。",
+     "voc": [],
+     "notes": [],
+     "len": 16
+    },
+    {
+     "body": "Has this ever happened to you?",
+     "gram": "<span class=\"g\">Has this ever happened to you<sup>1</sup></span>?",
+     "ja": "こんな経験はありませんか？",
+     "voc": [],
+     "notes": [
+      {
+       "no": 1,
+       "title": "Has this ever happened to you?（こんな経験はある？）",
+       "expl": "現在完了の経験用法。happen to A で「Aに起こる」。",
+       "pattern": "Has A ever happened to you?",
+       "example": "Has that ever happened to you?"
+      }
+     ],
+     "len": 30
+    },
+    {
+     "body": "You eat a doughnut and get a sugar rush.",
+     "gram": "You eat a doughnut and get a <span class=\"g\">sugar rush<sup>2</sup></span>.",
+     "ja": "ドーナツを食べて、シュガーラッシュになる。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 2,
+       "title": "sugar rush（シュガーラッシュ）",
+       "expl": "甘いものを食べて急に興奮し、元気になること。",
+       "pattern": "get a sugar rush",
+       "example": "Kids get a sugar rush after cake."
+      }
+     ],
+     "len": 40
+    },
+    {
+     "body": "A strong feeling of excitement and energy, only to collapse an hour later with a headache?",
+     "gram": "A strong feeling of excitement and energy, <span class=\"sl\">/</span> <span class=\"g\">only to collapse an hour later<sup>3</sup></span> with a headache?",
+     "ja": "興奮して元気がわいてくる強い感覚――なのに1時間後には頭が痛くなって、ぐったりしてしまう？",
+     "voc": [],
+     "notes": [
+      {
+       "no": 3,
+       "title": "only to do（結局〜するだけ）",
+       "expl": "only to collapse an hour later で「なのに1時間後にはぐったりしてしまう」。期待はずれの結果を表す。",
+       "pattern": "..., only to do",
+       "example": "I hurried, only to miss the train."
+      }
+     ],
+     "len": 90
+    },
+    {
+     "body": "Food affects us more than we realise.",
+     "gram": "Food affects us more than we realise.",
+     "ja": "食べ物は、思っている以上に私たちに影響しています。",
+     "voc": [],
+     "notes": [],
+     "len": 37
+    },
+    {
+     "body": "That&#x27;s because what we eat alters our brain chemistry, changing our mood and emotions.",
+     "gram": "<span class=\"g\">That&#x27;s because<sup>4</sup></span> <span class=\"b3\">［</span>what we eat<span class=\"b3\">］</span> <span class=\"g\">alters our brain chemistry<sup>5</sup></span>, <span class=\"sl\">/</span> <span class=\"g\">changing our mood and emotions<sup>6</sup></span>.",
+     "ja": "それは、食べるものが脳内の化学的なはたらきを変え、気分や感情を変えるからです。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 4,
+       "title": "That's because S V（それは〜だからだ）",
+       "expl": "That's because what we eat alters ... で「それは食べるものが…を変えるからだ」。",
+       "pattern": "That's because S V",
+       "example": "That's because it's cheap."
+      },
+      {
+       "no": 5,
+       "title": "alter A（Aを変える）",
+       "expl": "alters our brain chemistry で「脳内の化学的なはたらきを変える」。change より少しかたい語。",
+       "pattern": "alter A",
+       "example": "We altered the plan."
+      },
+      {
+       "no": 6,
+       "title": "分詞構文 -ing（そして〜する）",
+       "expl": "changing our mood and emotions で「そして気分や感情を変える」。",
+       "pattern": "S V, -ing",
+       "example": "It rained, ruining the picnic."
+      }
+     ],
+     "len": 86
+    },
+    {
+     "body": "Our brain is working 24 hours a day, even while we sleep.",
+     "gram": "Our brain is working 24 hours a day, <span class=\"sl\">/</span> <span class=\"g\">even while we sleep<sup>7</sup></span>.",
+     "ja": "脳は、眠っている間も1日24時間はたらいています。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 7,
+       "title": "even while S V（〜している間でさえ）",
+       "expl": "even while we sleep で「眠っている間も」。",
+       "pattern": "even while S V",
+       "example": "He works even while he eats."
+      }
+     ],
+     "len": 57
+    },
+    {
+     "body": "So it needs more fuel than other body parts.",
+     "gram": "So it needs more fuel than other body parts.",
+     "ja": "だから、体のほかの部分より多くの燃料が必要なんです。",
+     "voc": [],
+     "notes": [],
+     "len": 44
+    }
+   ]
+  },
+  {
+   "t": 40,
+   "sents": [
+    {
+     "body": "So can we eat our way to feeling happy?",
+     "gram": "So can we <span class=\"g\">eat our way to feeling happy<sup>8</sup></span>?",
+     "ja": "では、食べることで幸せな気分になれるのでしょうか？",
+     "voc": [],
+     "notes": [
+      {
+       "no": 8,
+       "title": "eat one's way to A（食べることでAに至る）",
+       "expl": "eat our way to feeling happy で「食べることで幸せな気分になる」。動詞 ＋ one's way は「〜しながら進む」。",
+       "pattern": "V one's way to A",
+       "example": "She talked her way into the job."
+      }
+     ],
+     "len": 39
+    },
+    {
+     "body": "In this programme, we&#x27;ll be discussing the relationship between food and the brain and, as usual, we&#x27;ll be learning some useful new vocabulary as well.",
+     "gram": "In this programme, we&#x27;ll be discussing the relationship between food and the brain and, as usual, we&#x27;ll be learning some useful new vocabulary as well.",
+     "ja": "この番組では食べ物と脳の関係について話し、いつものように役に立つ新しい語彙も学びます。",
+     "voc": [],
+     "notes": [],
+     "len": 151
+    }
+   ]
+  },
+  {
+   "t": 54,
+   "sents": [
+    {
+     "body": "Sounds great, Georgie.",
+     "gram": "Sounds great, Georgie.",
+     "ja": "いいね、ジョージー。",
+     "voc": [],
+     "notes": [],
+     "len": 22
+    },
+    {
+     "body": "But first I have a question for you.",
+     "gram": "But first I have a question for you.",
+     "ja": "でもまずはクイズだよ。",
+     "voc": [],
+     "notes": [],
+     "len": 36
+    },
+    {
+     "body": "Humans, with an average brain weighing one and a half kilos, are one of the cleverest animals, but which <span class=\"w\" data-m=\"哺乳類\">mammal</span> has the biggest brain?",
+     "gram": "Humans, <span class=\"g\">with an average brain weighing one and a half kilos<sup>9</sup></span>, <span class=\"sl\">/</span> are <span class=\"g\">one of the cleverest animals<sup>10</sup></span>, <span class=\"sl\">/</span> but which mammal has the biggest brain?",
+     "ja": "人間は、平均で1.5キロの脳を持ち、最もかしこい動物の1つですが、いちばん大きな脳を持つ哺乳類はどれでしょう？",
+     "voc": [
+      [
+       "mammal",
+       "哺乳類",
+       "ˈmæml"
+      ]
+     ],
+     "notes": [
+      {
+       "no": 9,
+       "title": "with A -ing（Aが〜していて）",
+       "expl": "with an average brain weighing one and a half kilos で「平均で1.5キロの脳を持っていて」。",
+       "pattern": "with A -ing",
+       "example": "with the TV playing"
+      },
+      {
+       "no": 10,
+       "title": "one of the 最上級 複数名詞（最も〜なものの1つ）",
+       "expl": "one of the cleverest animals で「最もかしこい動物の1つ」。",
+       "pattern": "one of the 最上級 複数名詞",
+       "example": "one of the tallest buildings"
+      }
+     ],
+     "len": 134
+    },
+    {
+     "body": "Is it: A) an African elephant, B) a dolphin or C) a sperm whale.",
+     "gram": "Is it: A) an African elephant, B) a dolphin or C) a sperm whale.",
+     "ja": "A) アフリカゾウ、B) イルカ、C) マッコウクジラ、どれでしょう？",
+     "voc": [],
+     "notes": [],
+     "len": 64
+    },
+    {
+     "body": "I think it&#x27;s an African elephant.",
+     "gram": "I think it&#x27;s an African elephant.",
+     "ja": "アフリカゾウだと思う。",
+     "voc": [],
+     "notes": [],
+     "len": 33
+    },
+    {
+     "body": "OK, Georgie. I&#x27;ll reveal the answer later in the programme.",
+     "gram": "OK, Georgie. I&#x27;ll reveal the answer later in the programme.",
+     "ja": "わかった、ジョージー。答えは番組の後半で明かすよ。",
+     "voc": [],
+     "notes": [],
+     "len": 59
+    }
+   ]
+  },
+  {
+   "t": 83,
+   "sents": [
+    {
+     "body": "Now, did you know that, despite making up only 2% of our total weight, our brain uses 20% of the body&#x27;s energy.",
+     "gram": "Now, did you know <span class=\"b3\">［</span>that, <span class=\"b2\">（</span><span class=\"g\">despite making up only 2% of our total weight<sup>11</sup></span><span class=\"b2\">）</span>, our brain uses 20% of the body&#x27;s energy<span class=\"b3\">］</span>.",
+     "ja": "ところで、脳は体重全体の2%しかないのに、体のエネルギーの20%を使っていることを知っていましたか。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 11,
+       "title": "despite -ing（〜するにもかかわらず）",
+       "expl": "despite making up only 2% of our total weight で「体重全体の2%しかないのに」。",
+       "pattern": "despite -ing",
+       "example": "Despite being tired, she ran."
+      }
+     ],
+     "len": 111
+    },
+    {
+     "body": "<span class=\"w\" data-m=\"栄養学者\">Nutritionist</span> Dr Reeta Achari does.",
+     "gram": "Nutritionist Dr Reeta Achari <span class=\"g\">does<sup>12</sup></span>.",
+     "ja": "栄養学者のリータ・アチャリ博士は知っています。",
+     "voc": [
+      [
+       "Nutritionist",
+       "栄養学者",
+       "nuˈtrɪʃənɪst"
+      ]
+     ],
+     "notes": [
+      {
+       "no": 12,
+       "title": "代動詞 does（そうする）",
+       "expl": "Dr Reeta Achari does で「リータ・アチャリ博士は知っている」。does は前の know の代わり。",
+       "pattern": "S does.",
+       "example": "I don't like it, but he does."
+      }
+     ],
+     "len": 34
+    },
+    {
+     "body": "She thinks we should be specifically eating for our brains, as she explained to BBC World Service Programme, The Food Chain:",
+     "gram": "She thinks <span class=\"b3\">［</span>we should be <span class=\"g\">specifically eating for our brains<sup>13</sup></span><span class=\"b3\">］</span>, <span class=\"sl\">/</span> as she explained to BBC World Service Programme, The Food Chain:",
+     "ja": "彼女は、私たちは脳のために意識して食べるべきだと考えていて、BBCワールド・サービスの「フード・チェーン」でこう説明しました。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 13,
+       "title": "specifically（特に・意識して）",
+       "expl": "specifically eating for our brains で「脳のために意識して食べる」。",
+       "pattern": "specifically for A",
+       "example": "It's made specifically for kids."
+      }
+     ],
+     "len": 124
+    },
+    {
+     "body": "Eating every day, right?",
+     "gram": "Eating every day, right?",
+     "ja": "毎日食べること、ですよね？",
+     "voc": [],
+     "notes": [],
+     "len": 24
+    },
+    {
+     "body": "And eating a balanced diet so you get the full <span class=\"w\" data-m=\"全部そろったもの\">complement</span> of vitamins and minerals is <span class=\"w\" data-m=\"きわめて重要な\">critical</span>.",
+     "gram": "And <span class=\"g\">eating a balanced diet<sup>14</sup></span> <span class=\"b2\">（</span><span class=\"g\">so you get the full<sup>15</sup></span> complement of vitamins and minerals<span class=\"b2\">）</span> <span class=\"sl\">/</span> is critical.",
+     "ja": "そして、ビタミンとミネラルを全部そろえてとれるように、バランスのとれた食事をすることがきわめて大事です。",
+     "voc": [
+      [
+       "complement",
+       "全部そろったもの",
+       "ˈkɑːmplɪmənt"
+      ],
+      [
+       "critical",
+       "きわめて重要な",
+       "ˈkrɪtɪkl"
+      ]
+     ],
+     "notes": [
+      {
+       "no": 14,
+       "title": "動名詞の主語（-ing が主語）",
+       "expl": "eating a balanced diet / including these / adding some fresh vegetables ... が主語。",
+       "pattern": "-ing ... is ...",
+       "example": "Eating well is important."
+      },
+      {
+       "no": 15,
+       "title": "so (that) S V（〜するように）",
+       "expl": "so you get the full complement of vitamins and minerals で「ビタミンとミネラルを全部そろえてとれるように」。that が省かれている。",
+       "pattern": "S V so (that) S V",
+       "example": "Speak up so I can hear you."
+      }
+     ],
+     "len": 95
+    },
+    {
+     "body": "If you go low in something and one day if you just, you know, don&#x27;t eat any protein for a day or - for me in my situation, if I don&#x27;t eat any vegetables - I know the next day I&#x27;m not as <span class=\"w\" data-m=\"頭がさえた\">sharp</span>.",
+     "gram": "<span class=\"b2\">（</span>If you <span class=\"g\">go low in something<sup>16</sup></span><span class=\"b2\">）</span> and one day <span class=\"b2\">（</span>if you just, you know, don&#x27;t eat any protein for a day<span class=\"b2\">）</span> <span class=\"sl\">/</span> or - for me in my situation, <span class=\"b2\">（</span>if I don&#x27;t eat any vegetables<span class=\"b2\">）</span> - <span class=\"sl\">/</span> I know <span class=\"b3\">［</span>the next day I&#x27;m not as sharp<span class=\"b3\">］</span>.",
+     "ja": "何かが足りなくなると――たとえば1日たんぱく質をまったくとらないとか、私の場合なら野菜をまったく食べないとか――次の日は頭のさえがいつもほどではないとわかるんです。",
+     "voc": [
+      [
+       "sharp",
+       "頭がさえた",
+       "ʃɑːrp"
+      ]
+     ],
+     "notes": [
+      {
+       "no": 16,
+       "title": "go low in/on A（Aが少なくなる）",
+       "expl": "go low in something で「何かが足りなくなる」。",
+       "pattern": "go low on A",
+       "example": "We're going low on milk."
+      }
+     ],
+     "len": 192
+    }
+   ]
+  },
+  {
+   "t": 132,
+   "sents": [
+    {
+     "body": "Number one on Dr Achari’s list of brain foods is a regular and balanced diet, a diet containing the proper types and amounts of food needed to stay healthy.",
+     "gram": "Number one on Dr Achari’s list of brain foods is a regular and balanced diet, <span class=\"sl\">/</span> a diet <span class=\"g\">containing the proper types and amounts of food<sup>17</sup></span> <span class=\"g\">needed to stay healthy<sup>18</sup></span>.",
+     "ja": "アチャリ博士の脳に良い食べ物リストの1番は、規則正しくバランスのとれた食事、つまり健康でいるのに必要な種類と量の食べ物を含む食事です。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 17,
+       "title": "名詞 ＋ containing A（Aを含む名詞）",
+       "expl": "a diet containing the proper types and amounts of food で「適切な種類と量の食べ物を含む食事」。",
+       "pattern": "名詞 containing A",
+       "example": "a box containing books"
+      },
+      {
+       "no": 18,
+       "title": "名詞 ＋ needed to do（〜するのに必要な名詞）",
+       "expl": "food needed to stay healthy で「健康でいるのに必要な食べ物」。",
+       "pattern": "名詞 needed to do",
+       "example": "the skills needed to win"
+      }
+     ],
+     "len": 156
+    },
+    {
+     "body": "Remember the ‘Rainbow Rule’ – eat foods of many different colours with lots of <span class=\"w\" data-m=\"葉物野菜\">leafy greens</span>.",
+     "gram": "Remember the ‘Rainbow Rule’ – <span class=\"sl\">/</span> eat foods of many different colours with lots of leafy greens.",
+     "ja": "「虹のルール」を覚えておいてね。葉物野菜をたっぷり入れて、いろいろな色の食べ物を食べること。",
+     "voc": [
+      [
+       "leafy greens",
+       "葉物野菜",
+       "ˈliːfi ɡriːnz"
+      ]
+     ],
+     "notes": [],
+     "len": 92
+    },
+    {
+     "body": "A balanced diet also includes different types of nutrients – vitamins, fibre, protein and so on.",
+     "gram": "A balanced diet also includes different types of nutrients – <span class=\"sl\">/</span> vitamins, fibre, protein <span class=\"g\">and so on<sup>19</sup></span>.",
+     "ja": "バランスのとれた食事には、ビタミン、食物繊維、たんぱく質など、いろいろな種類の栄養素も含まれます。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 19,
+       "title": "and so on（など）",
+       "expl": "vitamins, fibre, protein and so on で「ビタミン、食物繊維、たんぱく質など」。",
+       "pattern": "A, B, and so on",
+       "example": "cats, dogs, and so on"
+      }
+     ],
+     "len": 96
+    },
+    {
+     "body": "But including these isn&#x27;t always possible.",
+     "gram": "But <span class=\"g\">including these<sup>14</sup></span> <span class=\"g\">isn&#x27;t always possible<sup>20</sup></span>.",
+     "ja": "でも、これらをいつも全部とれるとは限りません。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 20,
+       "title": "not always（いつも〜とは限らない）",
+       "expl": "isn't always possible で「いつも可能とは限らない」。部分否定。",
+       "pattern": "not always 〜",
+       "example": "It's not always easy."
+      }
+     ],
+     "len": 42
+    },
+    {
+     "body": "You might go low on, meaning have very little of, one food type.",
+     "gram": "You might go low on, <span class=\"sl\">/</span> <span class=\"g\">meaning have very little of<sup>21</sup></span>, <span class=\"sl\">/</span> one food type.",
+     "ja": "ある種類の食べ物が go low on、つまりとても少なくなることもあるでしょう。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 21,
+       "title": ", meaning ...,（つまり…という意味で）",
+       "expl": "go low on, meaning have very little of, one food type で「ある食べ物が go low on、つまりとても少なくなる」。途中に説明を挟んでいる。",
+       "pattern": "A, meaning B,",
+       "example": "She's bilingual, meaning she speaks two languages."
+      }
+     ],
+     "len": 64
+    },
+    {
+     "body": "Dr Achari says when this happens to her, she’s not as sharp – as intelligent and quick to notice things, as usual.",
+     "gram": "Dr Achari says <span class=\"b3\">［</span><span class=\"b2\">（</span>when this happens to her<span class=\"b2\">）</span>, she’s <span class=\"g\">not as sharp<sup>22</sup></span> – as intelligent and <span class=\"g\">quick to notice things<sup>23</sup></span>, as usual<span class=\"b3\">］</span>.",
+     "ja": "アチャリ博士は、そうなると、いつもほど sharp、つまり頭がよくはたらかず、物事にすぐ気づけなくなると言っています。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 22,
+       "title": "not as 形容詞（いつもほど〜ではない）",
+       "expl": "she’s not as sharp ... as usual で「いつもほど頭がさえない」。",
+       "pattern": "not as A as usual",
+       "example": "I'm not as tired as usual."
+      },
+      {
+       "no": 23,
+       "title": "quick to do（すぐに〜する）",
+       "expl": "quick to notice things で「物事にすぐ気づく」。",
+       "pattern": "be quick to do",
+       "example": "He's quick to help."
+      }
+     ],
+     "len": 114
+    }
+   ]
+  },
+  {
+   "t": 181,
+   "sents": [
+    {
+     "body": "Dr Achari names lots of different foods which help boost our brains, from wild caught Alaskan salmon and avocado to berries and walnuts.",
+     "gram": "Dr Achari <span class=\"g\">names<sup>24</sup></span> lots of <span class=\"ante\" data-a=\"a1\">different foods</span> <span class=\"b1 rel\" data-a=\"a1\"><span class=\"b1\">〈</span></span>which <span class=\"g\">help boost our brains<sup>25</sup></span><span class=\"b1\">〉</span>, <span class=\"sl\">/</span> <span class=\"g\">from wild caught Alaskan salmon and avocado to berries and walnuts<sup>26</sup></span>.",
+     "ja": "アチャリ博士は、天然のアラスカ産サーモンやアボカドから、ベリーやくるみまで、脳のはたらきを高めるのに役立つたくさんの食べ物を挙げています。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 24,
+       "title": "name A（Aを挙げる）",
+       "expl": "Dr Achari names lots of different foods で「アチャリ博士はたくさんの食べ物を挙げている」。name は動詞。",
+       "pattern": "name A",
+       "example": "Can you name three fruits?"
+      },
+      {
+       "no": 25,
+       "title": "help do（〜するのに役立つ）",
+       "expl": "foods which help boost our brains で「脳のはたらきを高めるのに役立つ食べ物」。help の後ろに原形。",
+       "pattern": "help do",
+       "example": "This helps reduce stress."
+      },
+      {
+       "no": 26,
+       "title": "from A to B（AからBまで）",
+       "expl": "from wild caught Alaskan salmon and avocado to berries and walnuts で「天然のアラスカ産サーモンやアボカドから、ベリーやくるみまで」。",
+       "pattern": "from A to B",
+       "example": "from apples to oranges"
+      }
+     ],
+     "len": 136
+    },
+    {
+     "body": "But hang on, Georgie!",
+     "gram": "But <span class=\"g\">hang on<sup>27</sup></span>, Georgie!",
+     "ja": "でもちょっと待って、ジョージー！",
+     "voc": [],
+     "notes": [
+      {
+       "no": 27,
+       "title": "hang on（ちょっと待って）",
+       "expl": "But hang on, Georgie! で「でもちょっと待って、ジョージー！」。",
+       "pattern": "Hang on!",
+       "example": "Hang on a minute."
+      }
+     ],
+     "len": 21
+    },
+    {
+     "body": "Wild caught Alaskan salmon?!",
+     "gram": "Wild caught Alaskan salmon?!",
+     "ja": "天然のアラスカ産サーモン？！",
+     "voc": [],
+     "notes": [],
+     "len": 28
+    },
+    {
+     "body": "Very nice, and very... expensive!",
+     "gram": "Very nice, and very... expensive!",
+     "ja": "とてもいいけど、とても…高いよ！",
+     "voc": [],
+     "notes": [],
+     "len": 33
+    },
+    {
+     "body": "It sounds like these superfoods are just for the super-rich!",
+     "gram": "It sounds like <span class=\"b3\">［</span>these superfoods are just for the super-rich<span class=\"b3\">］</span>!",
+     "ja": "こういうスーパーフードは、超お金持ちのためのものみたいだね！",
+     "voc": [],
+     "notes": [],
+     "len": 60
+    }
+   ]
+  },
+  {
+   "t": 203,
+   "sents": [
+    {
+     "body": "Well, not according to blogger Michelle Munt.",
+     "gram": "Well, not according to blogger Michelle Munt.",
+     "ja": "でも、ブロガーのミシェル・マントによれば、そうではありません。",
+     "voc": [],
+     "notes": [],
+     "len": 45
+    },
+    {
+     "body": "Here she is telling BBC World Service’s, The Food Chain, how eating well needn’t cost a fortune:",
+     "gram": "Here she is telling BBC World Service’s, The Food Chain, <span class=\"sl\">/</span> <span class=\"b3\">［</span>how eating well <span class=\"g\">needn’t cost a fortune<sup>28</sup></span><span class=\"b3\">］</span>:",
+     "ja": "ここで彼女が、BBCワールド・サービスの「フード・チェーン」で、よく食べるのに大金はいらないと話します。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 28,
+       "title": "needn't do（〜する必要はない）",
+       "expl": "eating well needn’t cost a fortune で「よく食べるのに大金はいらない」。cost a fortune は「大金がかかる」。",
+       "pattern": "S needn't do",
+       "example": "You needn't worry."
+      }
+     ],
+     "len": 96
+    },
+    {
+     "body": "It&#x27;s not expensive and everyone&#x27;s got a freezer these days so, yes, you can batch cook things, freeze them, and then use them in like a week&#x27;s time or something... so I think the problem is again it&#x27;s about our lifestyles, it&#x27;s about the fact that we feel like we&#x27;ve got limited time, and therefore people are trying to cut the time down in the kitchen by cooking things that are pre-made or even worse we&#x27;re just <span class=\"w\" data-m=\"放り込む\">chucking</span> it in the microwave but actually you can do fresh food in 20 minutes flat...",
+     "gram": "It&#x27;s not expensive and everyone&#x27;s got a freezer these days <span class=\"sl\">/</span> so, yes, you can <span class=\"g\">batch cook things<sup>29</sup></span>, freeze them, <span class=\"sl\">/</span> and then use them <span class=\"g\">in like a week&#x27;s time<sup>30</sup></span> or something... <span class=\"sl\">/</span> so I think the problem is again it&#x27;s about our lifestyles, <span class=\"sl\">/</span> it&#x27;s about the fact <span class=\"b3\">［</span>that we feel like we&#x27;ve got limited time<span class=\"b3\">］</span>, <span class=\"sl\">/</span> and therefore people are trying to <span class=\"g\">cut the time down in the kitchen<sup>31</sup></span> <span class=\"sl\">/</span> by cooking <span class=\"ante\" data-a=\"a2\">things</span> <span class=\"b1 rel\" data-a=\"a2\"><span class=\"b1\">〈</span></span>that are pre-made<span class=\"b1\">〉</span> <span class=\"sl\">/</span> or even worse we&#x27;re just chucking it in the microwave <span class=\"sl\">/</span> but actually you can do fresh food <span class=\"g\">in 20 minutes flat<sup>32</sup></span>...",
+     "ja": "高くないし、今はみんな冷凍庫を持っているでしょう。だから、まとめて作って冷凍して、1週間後くらいに使えばいいんです。問題はやっぱり生活スタイルで、時間が限られていると感じていることなんだと思います。だから、出来合いのものを作ったり、もっと悪いと電子レンジに放り込むだけにしたりして、台所での時間を減らそうとする。でも本当は、新鮮な料理がぴったり20分でできるんです…",
+     "voc": [
+      [
+       "chucking",
+       "放り込む",
+       "ˈtʃʌkɪŋ"
+      ]
+     ],
+     "notes": [
+      {
+       "no": 29,
+       "title": "batch cook（まとめて作る）",
+       "expl": "一度にたくさん作って、残りを保存しておくこと。",
+       "pattern": "batch cook A",
+       "example": "I batch cook soup on Sundays."
+      },
+      {
+       "no": 30,
+       "title": "in A's time（A後に）",
+       "expl": "in like a week's time で「1週間後くらいに」。like は会話の「〜くらい」。",
+       "pattern": "in a week's time",
+       "example": "See you in two weeks' time."
+      },
+      {
+       "no": 31,
+       "title": "cut A down（Aを減らす）",
+       "expl": "cut the time down in the kitchen で「台所での時間を減らす」。",
+       "pattern": "cut A down",
+       "example": "Cut down the sugar."
+      },
+      {
+       "no": 32,
+       "title": "in 時間 flat（ちょうど〜で・たった〜で）",
+       "expl": "in 20 minutes flat で「ぴったり20分で」。速さを強調する。",
+       "pattern": "in N minutes flat",
+       "example": "He ran it in ten seconds flat."
+      }
+     ],
+     "len": 499
+    }
+   ]
+  },
+  {
+   "t": 242,
+   "sents": [
+    {
+     "body": "Michelle&#x27;s idea for brain food on a budget involves batch cooking.",
+     "gram": "Michelle&#x27;s idea for brain food <span class=\"g\">on a budget<sup>33</sup></span> involves batch cooking.",
+     "ja": "ミシェルの、お金をかけずに脳に良い食事をとるアイデアは、まとめて作ることです。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 33,
+       "title": "on a budget（お金をかけずに・予算内で）",
+       "expl": "brain food on a budget で「お金をかけない脳に良い食事」。",
+       "pattern": "on a budget",
+       "example": "travelling on a budget"
+      }
+     ],
+     "len": 66
+    },
+    {
+     "body": "Batch cooking means cooking a lot of food at one time, then saving some to eat later, usually by freezing it.",
+     "gram": "Batch cooking means cooking a lot of food at one time, then saving some to eat later, usually by freezing it.",
+     "ja": "batch cooking とは、一度にたくさんの料理を作り、たいていは冷凍して、一部を後で食べるためにとっておくことです。",
+     "voc": [],
+     "notes": [],
+     "len": 109
+    },
+    {
+     "body": "Although microwave ready meals are convenient, they lack many nutrients needed by the brain.",
+     "gram": "<span class=\"b2\">（</span>Although microwave ready meals are convenient<span class=\"b2\">）</span>, <span class=\"sl\">/</span> they <span class=\"g\">lack many nutrients<sup>34</sup></span> <span class=\"g\">needed by the brain<sup>35</sup></span>.",
+     "ja": "電子レンジで温めるだけの食事は便利ですが、脳に必要な栄養素の多くが足りません。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 34,
+       "title": "lack A（Aが足りない）",
+       "expl": "they lack many nutrients で「多くの栄養素が足りない」。lack は他動詞で of は不要。",
+       "pattern": "S lacks A",
+       "example": "He lacks confidence."
+      },
+      {
+       "no": 35,
+       "title": "名詞 ＋ needed by A（Aに必要とされる名詞）",
+       "expl": "many nutrients needed by the brain で「脳に必要な多くの栄養素」。",
+       "pattern": "名詞 needed by A",
+       "example": "the tools needed by builders"
+      }
+     ],
+     "len": 92
+    },
+    {
+     "body": "Luckily, adding some fresh vegetables to batch cooked food means anyone can make a brain-healthy meal quickly, or in 20 minutes flat as Michelle says, using the word flat to mean &#x27;exactly&#x27; and to emphasise that it can be done quickly.",
+     "gram": "Luckily, <span class=\"g\">adding some fresh vegetables to batch cooked food<sup>14</sup></span> means <span class=\"b3\">［</span>anyone can make a brain-healthy meal quickly<span class=\"b3\">］</span>, <span class=\"sl\">/</span> or in 20 minutes flat as Michelle says, <span class=\"sl\">/</span> <span class=\"g\">using the word flat to mean &#x27;exactly&#x27;<sup>36</sup></span> and to emphasise <span class=\"b3\">［</span>that it can be done quickly<span class=\"b3\">］</span>.",
+     "ja": "うれしいことに、まとめて作った料理に新鮮な野菜を少し加えれば、誰でも脳に良い食事を手早く、ミシェルの言う「20 minutes flat」で作れます。flat は「ちょうど」という意味で、手早くできることを強調するのに使われています。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 36,
+       "title": "use A to mean B（AをBという意味で使う）",
+       "expl": "using the word flat to mean 'exactly' で「flat という語を『ちょうど』という意味で使って」。",
+       "pattern": "use A to mean B",
+       "example": "We use 'cool' to mean 'great'."
+      }
+     ],
+     "len": 234
+    }
+   ]
+  },
+  {
+   "t": 278,
+   "sents": [
+    {
+     "body": "OK, so we need a balanced diets, and batch cooking for big brains!",
+     "gram": "OK, so we need a balanced diets, and batch cooking for big brains!",
+     "ja": "なるほど、大きな脳にはバランスのとれた食事と、まとめ作りが必要なんだね！",
+     "voc": [],
+     "notes": [],
+     "len": 66
+    },
+    {
+     "body": "Now, let&#x27;s test your brain, Georgie, with my question.",
+     "gram": "Now, let&#x27;s test your brain, Georgie, with my question.",
+     "ja": "さて、ジョージー、クイズできみの脳を試してみよう。",
+     "voc": [],
+     "notes": [],
+     "len": 54
+    },
+    {
+     "body": "Right.",
+     "gram": "Right.",
+     "ja": "いいわよ。",
+     "voc": [],
+     "notes": [],
+     "len": 6
+    }
+   ]
+  },
+  {
+   "t": 287,
+   "sents": [
+    {
+     "body": "You asked which mammal has the biggest brain, and I guessed it was an African elephant...",
+     "gram": "You asked which mammal has the biggest brain, and I guessed it was an African elephant...",
+     "ja": "いちばん大きな脳を持つ哺乳類はどれかと聞かれて、私はアフリカゾウと答えた…",
+     "voc": [],
+     "notes": [],
+     "len": 89
+    },
+    {
+     "body": "Which was... the wrong answer, I&#x27;m afraid!",
+     "gram": "Which was... the wrong answer, <span class=\"g\">I&#x27;m afraid<sup>37</sup></span>!",
+     "ja": "それは…残念だけど不正解！",
+     "voc": [],
+     "notes": [
+      {
+       "no": 37,
+       "title": "I'm afraid（残念ながら）",
+       "expl": "文末に置いても「残念だけど」の意味になる。",
+       "pattern": "..., I'm afraid.",
+       "example": "It's closed, I'm afraid."
+      }
+     ],
+     "len": 42
+    },
+    {
+     "body": "In fact, the biggest brain belongs to the sperm whale, weighing about eight kilos.",
+     "gram": "In fact, the biggest brain <span class=\"g\">belongs to the sperm whale<sup>38</sup></span>, <span class=\"sl\">/</span> <span class=\"g\">weighing about eight kilos<sup>39</sup></span>.",
+     "ja": "実は、いちばん大きな脳を持つのはマッコウクジラで、重さは約8キロあるんだ。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 38,
+       "title": "belong to A（Aのものである）",
+       "expl": "the biggest brain belongs to the sperm whale で「いちばん大きな脳を持つのはマッコウクジラだ」。",
+       "pattern": "A belongs to B",
+       "example": "This bag belongs to me."
+      },
+      {
+       "no": 39,
+       "title": "分詞構文 -ing（〜の重さで）",
+       "expl": "weighing about eight kilos で「重さが約8キロで」。",
+       "pattern": "名詞, weighing N",
+       "example": "a baby weighing three kilos"
+      }
+     ],
+     "len": 82
+    },
+    {
+     "body": "And the sperm whale&#x27;s main food?",
+     "gram": "And the sperm whale&#x27;s main food?",
+     "ja": "それで、マッコウクジラの主な食べ物は？",
+     "voc": [],
+     "notes": [],
+     "len": 32
+    },
+    {
+     "body": "Fish!",
+     "gram": "Fish!",
+     "ja": "魚！",
+     "voc": [],
+     "notes": [],
+     "len": 5
+    }
+   ]
+  },
+  {
+   "t": 307,
+   "sents": [
+    {
+     "body": "OK, let&#x27;s recap the vocabulary we&#x27;ve learned in this programme starting with sugar rush, suddenly feeling excited and full of energy after eating food which contains a lot of sugar.",
+     "gram": "OK, let&#x27;s recap <span class=\"ante\" data-a=\"a3\">the vocabulary</span> <span class=\"b1 rel\" data-a=\"a3\"><span class=\"b1\">〈</span></span>we&#x27;ve learned in this programme<span class=\"b1\">〉</span> <span class=\"g\">starting with sugar rush<sup>40</sup></span>, <span class=\"sl\">/</span> suddenly feeling excited and <span class=\"g\">full of energy<sup>41</sup></span> after eating <span class=\"ante\" data-a=\"a4\">food</span> <span class=\"b1 rel\" data-a=\"a4\"><span class=\"b1\">〈</span></span>which contains a lot of sugar<span class=\"b1\">〉</span>.",
+     "ja": "では、この番組で学んだ語彙をおさらいしましょう。まずは sugar rush、砂糖の多い食べ物を食べたあと、急に興奮して元気いっぱいになることです。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 40,
+       "title": "starting with A（Aから始めて）",
+       "expl": "starting with sugar rush で「sugar rush から始めて」。",
+       "pattern": "..., starting with A",
+       "example": "Let's start with you."
+      },
+      {
+       "no": 41,
+       "title": "full of A（Aでいっぱい）",
+       "expl": "full of energy で「元気いっぱい」。",
+       "pattern": "full of A",
+       "example": "The room was full of people."
+      }
+     ],
+     "len": 181
+    },
+    {
+     "body": "A balanced diet includes the correct combinations of food needed to stay healthy.",
+     "gram": "A balanced diet includes the correct combinations of food needed to stay healthy.",
+     "ja": "balanced diet は、健康でいるのに必要な食べ物の正しい組み合わせを含む食事です。",
+     "voc": [],
+     "notes": [],
+     "len": 81
+    },
+    {
+     "body": "If you go low on something, you have very little of it.",
+     "gram": "If you go low on something, you have very little of it.",
+     "ja": "何かが go low on するとは、それがとても少ないことです。",
+     "voc": [],
+     "notes": [],
+     "len": 55
+    },
+    {
+     "body": "If you describe someone as sharp, you mean they&#x27;re intelligent and quick to react to things.",
+     "gram": "<span class=\"b2\">（</span>If you <span class=\"g\">describe someone as sharp<sup>42</sup></span><span class=\"b2\">）</span>, <span class=\"sl\">/</span> you mean <span class=\"b3\">［</span>they&#x27;re intelligent and quick to react to things<span class=\"b3\">］</span>.",
+     "ja": "人を sharp だと言うのは、頭がよく、物事にすばやく反応できるという意味です。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 42,
+       "title": "describe A as B（AをBと言い表す）",
+       "expl": "describe someone as sharp で「人を頭がさえていると言う」。",
+       "pattern": "describe A as B",
+       "example": "She described him as kind."
+      }
+     ],
+     "len": 92
+    },
+    {
+     "body": "Batch cooking means cooking a lot of food at the same time and saving some for later.",
+     "gram": "Batch cooking means cooking a lot of food at the same time and saving some for later.",
+     "ja": "batch cooking は、一度にたくさんの料理を作り、一部を後のためにとっておくことです。",
+     "voc": [],
+     "notes": [],
+     "len": 85
+    },
+    {
+     "body": "And finally, doing something in 20 minutes flat means 20 minutes exactly, and is used to emphasise that it&#x27;s done very quickly.",
+     "gram": "And finally, doing something in 20 minutes flat means 20 minutes exactly, and is used to emphasise that it&#x27;s done very quickly.",
+     "ja": "そして最後に、何かを in 20 minutes flat でするとは、ちょうど20分でという意味で、とても手早くできることを強調するのに使います。",
+     "voc": [],
+     "notes": [],
+     "len": 127
+    }
+   ]
+  },
+  {
+   "t": 351,
+   "sents": [
+    {
+     "body": "Once again our six minutes are up!",
+     "gram": "Once again our six minutes <span class=\"g\">are up<sup>43</sup></span>!",
+     "ja": "今回も6分が終わりました！",
+     "voc": [],
+     "notes": [
+      {
+       "no": 43,
+       "title": "S is/are up（時間が終わる）",
+       "expl": "our six minutes are up で「6分が終わった」。",
+       "pattern": "time is up",
+       "example": "Time's up!"
+      }
+     ],
+     "len": 34
+    },
+    {
+     "body": "Have fun cooking up your own brain boosting breakfasts and remember to join us again next time, here at 6 Minute English.",
+     "gram": "<span class=\"g\">Have fun cooking up your own brain boosting breakfasts<sup>44</sup></span> <span class=\"sl\">/</span> and <span class=\"g\">remember to join us again<sup>45</sup></span> next time, here at 6 Minute English.",
+     "ja": "脳を元気にする朝ごはんを、楽しんで作ってみてね。そして次回もまた「6ミニット・イングリッシュ」に来てね。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 44,
+       "title": "have fun -ing（楽しんで〜する）",
+       "expl": "Have fun cooking up your own brain boosting breakfasts で「脳を元気にする朝ごはんを楽しんで作ってね」。cook up は「手早く作る」。",
+       "pattern": "have fun -ing",
+       "example": "Have fun playing!"
+      },
+      {
+       "no": 45,
+       "title": "remember to do（忘れずに〜する）",
+       "expl": "remember to join us again next time で「次回も忘れずに来てね」。",
+       "pattern": "remember to do",
+       "example": "Remember to call me."
+      }
+     ],
+     "len": 121
+    },
+    {
+     "body": "Goodbye for now!",
+     "gram": "Goodbye for now!",
+     "ja": "ではまた！",
+     "voc": [],
+     "notes": [],
+     "len": 16
+    },
+    {
+     "body": "Bye!",
+     "gram": "Bye!",
+     "ja": "バイバイ！",
+     "voc": [],
+     "notes": [],
+     "len": 4
+    }
+   ]
+  }
+ ]
+}
