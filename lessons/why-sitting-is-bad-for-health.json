@@ -1,0 +1,1099 @@
+{
+ "id": "DsQMLrPdLf8",
+ "title": "Why sitting is bad for health",
+ "source": "BBC 6 Minute English",
+ "duration": 382,
+ "ted": "https://www.bbc.co.uk/learningenglish/english/features/6-minute-english",
+ "linkLabel": "BBCのページ",
+ "slug": "why-sitting-is-bad-for-health",
+ "added": "2026-12-22",
+ "minutes": 6,
+ "paras": [
+  {
+   "t": 7,
+   "sents": [
+    {
+     "body": "Hello. This is 6 Minute English from BBC Learning English.",
+     "gram": "Hello. This is 6 Minute English from BBC Learning English.",
+     "ja": "こんにちは。BBCラーニング・イングリッシュの「6ミニット・イングリッシュ」です。",
+     "voc": [],
+     "notes": [],
+     "len": 58
+    },
+    {
+     "body": "I&#x27;m Phil and I&#x27;m Georgie.",
+     "gram": "I&#x27;m Phil and I&#x27;m Georgie.",
+     "ja": "フィルです。ジョージーです。",
+     "voc": [],
+     "notes": [],
+     "len": 25
+    }
+   ]
+  },
+  {
+   "t": 13,
+   "sents": [
+    {
+     "body": "We all know how important exercise is to stay fit and reduce the risk of heart disease.",
+     "gram": "We all know <span class=\"b3\">［</span><span class=\"g\">how important exercise is<sup>1</sup></span> <span class=\"sl\">/</span> to stay fit and reduce the risk of heart disease<span class=\"b3\">］</span>.",
+     "ja": "体を健康に保ち、心臓病のリスクを減らすのに運動がどれほど大切かは、誰もが知っています。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 1,
+       "title": "how 形容詞 S is（どれほど〜か）",
+       "expl": "how important exercise is で「運動がどれほど大切か」。know の目的語になっている。",
+       "pattern": "know how 形容詞 S is",
+       "example": "You know how busy I am."
+      }
+     ],
+     "len": 87
+    },
+    {
+     "body": "Do you exercise much, Phil?",
+     "gram": "Do you exercise much, Phil?",
+     "ja": "フィルはよく運動する？",
+     "voc": [],
+     "notes": [],
+     "len": 27
+    },
+    {
+     "body": "I try to.",
+     "gram": "I <span class=\"g\">try to<sup>2</sup></span>.",
+     "ja": "しようとはしてるよ。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 2,
+       "title": "代不定詞 try to（〜しようとする）",
+       "expl": "I try to の後ろに exercise が省略されている。",
+       "pattern": "S try to.",
+       "example": "I don't always win, but I try to."
+      }
+     ],
+     "len": 9
+    },
+    {
+     "body": "I ride my bike at the weekend, but to be honest, I do spend a lot of time sitting down.",
+     "gram": "I ride my bike at the weekend, <span class=\"sl\">/</span> but <span class=\"g\">to be honest<sup>3</sup></span>, <span class=\"sl\">/</span> I <span class=\"g\">do spend a lot of time sitting down<sup>4</sup></span>.",
+     "ja": "週末は自転車に乗るけど、正直に言うと、座っている時間はすごく長いんだ。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 3,
+       "title": "to be honest（正直に言うと）",
+       "expl": "言いにくいことを言う前の前置き。",
+       "pattern": "To be honest, S V",
+       "example": "To be honest, I'm tired."
+      },
+      {
+       "no": 4,
+       "title": "強調の do（実際に〜する）",
+       "expl": "I do spend a lot of time sitting down で「実際、座っている時間はすごく長い」。",
+       "pattern": "S do 動詞の原形",
+       "example": "I do like it."
+      }
+     ],
+     "len": 87
+    }
+   ]
+  },
+  {
+   "t": 28,
+   "sents": [
+    {
+     "body": "Sitting too much is becoming an increasing problem in the modern world.",
+     "gram": "<span class=\"g\">Sitting too much<sup>5</sup></span> is becoming an increasing problem in the modern world.",
+     "ja": "座りすぎは、現代の世界でますます大きな問題になっています。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 5,
+       "title": "動名詞の主語（-ing が主語）",
+       "expl": "Sitting too much が主語。「座りすぎること」。",
+       "pattern": "-ing ... is ...",
+       "example": "Walking is good for you."
+      }
+     ],
+     "len": 71
+    },
+    {
+     "body": "Maybe you take the bus or train to work, then sit at a desk all day, then go home feeling tired and just sit in front of the television all evening as well.",
+     "gram": "Maybe you take the bus or train to work, <span class=\"sl\">/</span> then sit at a desk all day, <span class=\"sl\">/</span> then go home <span class=\"g\">feeling tired<sup>6</sup></span> <span class=\"sl\">/</span> and just sit in front of the television all evening as well.",
+     "ja": "バスや電車で通勤して、一日じゅう机に座り、疲れて家に帰って、夜もずっとテレビの前に座っているかもしれません。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 6,
+       "title": "分詞構文 -ing（〜の状態で）",
+       "expl": "go home feeling tired で「疲れた気分で家に帰る」。",
+       "pattern": "動詞 ... -ing",
+       "example": "He came home feeling happy."
+      }
+     ],
+     "len": 156
+    },
+    {
+     "body": "Added together, that&#x27;s hours of sitting every single day.",
+     "gram": "<span class=\"g\">Added together<sup>7</sup></span>, <span class=\"sl\">/</span> that&#x27;s hours of sitting <span class=\"g\">every single day<sup>8</sup></span>.",
+     "ja": "合わせると、毎日何時間も座っていることになります。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 7,
+       "title": "Added together,（合わせると）",
+       "expl": "過去分詞で始まる分詞構文。「足し合わせると」。",
+       "pattern": "Added together, ...",
+       "example": "Added together, it's a lot of money."
+      },
+      {
+       "no": 8,
+       "title": "every single 名詞（ひとつ残らず毎〜）",
+       "expl": "every single day で「毎日欠かさず」。",
+       "pattern": "every single 名詞",
+       "example": "I check it every single morning."
+      }
+     ],
+     "len": 57
+    }
+   ]
+  },
+  {
+   "t": 46,
+   "sents": [
+    {
+     "body": "In this programme, we&#x27;ll be finding out exactly how much sitting is too much and of course, we&#x27;ll be learning some useful new vocabulary.",
+     "gram": "In this programme, <span class=\"sl\">/</span> we&#x27;ll be <span class=\"g\">finding out<sup>9</sup></span> <span class=\"b3\">［</span>exactly how much sitting is too much<span class=\"b3\">］</span> <span class=\"sl\">/</span> and of course, we&#x27;ll be learning some useful new vocabulary.",
+     "ja": "この番組では、どれだけ座るのが座りすぎなのかを調べます。もちろん、役に立つ新しい語彙も学びます。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 9,
+       "title": "find out（調べてわかる）",
+       "expl": "find out exactly how much sitting is too much で「どれだけ座るのが座りすぎなのかを正確に調べる」。",
+       "pattern": "find out wh-節",
+       "example": "Let's find out what happened."
+      }
+     ],
+     "len": 137
+    }
+   ]
+  },
+  {
+   "t": 55,
+   "sents": [
+    {
+     "body": "But first, are you sitting comfortably, Phil?",
+     "gram": "But first, are you sitting comfortably, Phil?",
+     "ja": "でもまずは、楽に座ってる、フィル？",
+     "voc": [],
+     "notes": [],
+     "len": 45
+    },
+    {
+     "body": "Because I have a question for you.",
+     "gram": "Because I have a question for you.",
+     "ja": "クイズがあるからね。",
+     "voc": [],
+     "notes": [],
+     "len": 34
+    },
+    {
+     "body": "On average, how many hours a day do British adults spend sitting down?",
+     "gram": "<span class=\"g\">On average<sup>10</sup></span>, <span class=\"sl\">/</span> how many hours a day do British adults <span class=\"g\">spend sitting down<sup>11</sup></span>?",
+     "ja": "イギリスの大人は平均で1日に何時間座っているでしょう？",
+     "voc": [],
+     "notes": [
+      {
+       "no": 10,
+       "title": "on average（平均で）",
+       "expl": "On average で「平均すると」。",
+       "pattern": "On average, S V",
+       "example": "On average, I sleep 7 hours."
+      },
+      {
+       "no": 11,
+       "title": "spend 時間 -ing（〜して時間を過ごす）",
+       "expl": "how many hours a day do British adults spend sitting down で「イギリスの大人は1日に何時間座って過ごすか」。",
+       "pattern": "spend 時間 -ing",
+       "example": "I spend hours reading."
+      }
+     ],
+     "len": 70
+    },
+    {
+     "body": "Is it a) seven hours b) nine hours or c) twelve hours?",
+     "gram": "Is it a) seven hours b) nine hours or c) twelve hours?",
+     "ja": "a) 7時間、b) 9時間、c) 12時間、どれでしょう？",
+     "voc": [],
+     "notes": [],
+     "len": 54
+    },
+    {
+     "body": "I&#x27;ll guess it&#x27;s seven hours.",
+     "gram": "I&#x27;ll guess it&#x27;s seven hours.",
+     "ja": "7時間だと思う。",
+     "voc": [],
+     "notes": [],
+     "len": 28
+    }
+   ]
+  },
+  {
+   "t": 74,
+   "sents": [
+    {
+     "body": "OK, Phil, I&#x27;ll reveal the correct answer later.",
+     "gram": "OK, Phil, I&#x27;ll reveal the correct answer later.",
+     "ja": "わかった、フィル。正解はあとで発表するね。",
+     "voc": [],
+     "notes": [],
+     "len": 47
+    },
+    {
+     "body": "Charlotte Edwardson is a professor of health and behaviour studies, who has <span class=\"w\" data-m=\"調べた・研究した\">investigated</span> the link between sitting and health problems in her lab at Leicester University.",
+     "gram": "Charlotte Edwardson is <span class=\"ante\" data-a=\"a1\">a professor of health and behaviour studies</span>, <span class=\"b1 rel\" data-a=\"a1\"><span class=\"b1\">〈</span></span>who has investigated <span class=\"g\">the link between sitting and health problems<sup>12</sup></span> in her lab at Leicester University<span class=\"b1\">〉</span>.",
+     "ja": "シャーロット・エドワードソンは健康と行動の研究をする教授で、レスター大学の研究室で、座ることと健康問題の関係を調べてきました。",
+     "voc": [
+      [
+       "investigated",
+       "調べた・研究した",
+       "ɪnˈvestɪɡeɪtɪd"
+      ]
+     ],
+     "notes": [
+      {
+       "no": 12,
+       "title": "the link between A and B（AとBの関係）",
+       "expl": "the link between sitting and health problems で「座ることと健康問題の関係」。",
+       "pattern": "the link between A and B",
+       "example": "the link between diet and health"
+      }
+     ],
+     "len": 169
+    },
+    {
+     "body": "Here she talks to BBC Radio Four programme &#x27;Inside Health&#x27;.",
+     "gram": "Here she talks to BBC Radio Four programme &#x27;Inside Health&#x27;.",
+     "ja": "ここで彼女が、BBCラジオ4の番組「インサイド・ヘルス」で話しています。",
+     "voc": [],
+     "notes": [],
+     "len": 59
+    }
+   ]
+  },
+  {
+   "t": 91,
+   "sents": [
+    {
+     "body": "If we think about our daily activities, a lot of activities are done sitting down.",
+     "gram": "<span class=\"b2\">（</span>If we think about our daily activities<span class=\"b2\">）</span>, <span class=\"sl\">/</span> a lot of activities <span class=\"g\">are done sitting down<sup>13</sup></span>.",
+     "ja": "毎日の活動を考えてみると、多くの活動は座ったまま行われています。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 13,
+       "title": "受け身 are done -ing（〜しながら行われる）",
+       "expl": "are done sitting down で「座ったまま行われる」。",
+       "pattern": "be done 状態",
+       "example": "It's done standing up."
+      }
+     ],
+     "len": 82
+    },
+    {
+     "body": "Movement in our everyday lives has really been <span class=\"w\" data-m=\"（技術や設計で）なくされた\">engineered out</span> with <span class=\"w\" data-m=\"進歩\">advances</span> in technology and our bodies just weren&#x27;t designed to sit this much so it&#x27;s going to cause problems with our health.",
+     "gram": "Movement in our everyday lives <span class=\"g\">has really been engineered out<sup>14</sup></span> <span class=\"sl\">/</span> with advances in technology <span class=\"sl\">/</span> and our bodies just weren&#x27;t <span class=\"g\">designed to sit this much<sup>15</sup></span> <span class=\"sl\">/</span> so it&#x27;s going to cause problems with our health.",
+     "ja": "技術の進歩で、日常生活の中で体を動かすことは本当になくなってきました。でも私たちの体は、こんなに座るようにはできていないので、健康に問題が起きるんです。",
+     "voc": [
+      [
+       "engineered out",
+       "（技術や設計で）なくされた",
+       "ˌendʒɪˈnɪrd aʊt"
+      ],
+      [
+       "advances",
+       "進歩",
+       "ədˈvænsɪz"
+      ]
+     ],
+     "notes": [
+      {
+       "no": 14,
+       "title": "現在完了の受け身 has been 過去分詞（〜されてきた）",
+       "expl": "has really been engineered out で「（技術で）なくされてきた」。have been engineered out of laptops は「ノートパソコンから外されてきた」。",
+       "pattern": "S has been 過去分詞",
+       "example": "The road has been closed."
+      },
+      {
+       "no": 15,
+       "title": "be designed to do（〜するように作られている）",
+       "expl": "our bodies just weren't designed to sit this much で「体はこんなに座るようには作られていない」。",
+       "pattern": "be designed to do",
+       "example": "This chair is designed to support your back."
+      }
+     ],
+     "len": 192
+    },
+    {
+     "body": "So when you sit down, you&#x27;re not using the largest muscles in your body.",
+     "gram": "So <span class=\"b2\">（</span>when you sit down<span class=\"b2\">）</span>, <span class=\"sl\">/</span> you&#x27;re not using the largest muscles in your body.",
+     "ja": "座っていると、体のいちばん大きな筋肉を使わないんです。",
+     "voc": [],
+     "notes": [],
+     "len": 72
+    },
+    {
+     "body": "So, these are the ones in your legs and your bum.",
+     "gram": "So, these are <span class=\"g\">the ones in your legs and your bum<sup>16</sup></span>.",
+     "ja": "つまり、脚とお尻の筋肉です。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 16,
+       "title": "the ones（それら＝前の名詞）",
+       "expl": "the ones in your legs and your bum で「脚とお尻の（筋肉）」。ones は muscles をくり返さないための語。",
+       "pattern": "the ones 修飾語",
+       "example": "I like the ones on the left."
+      }
+     ],
+     "len": 49
+    },
+    {
+     "body": "So, that means that your muscle activity goes down.",
+     "gram": "So, that means that your muscle activity goes down.",
+     "ja": "だから、筋肉の活動が落ちるわけです。",
+     "voc": [],
+     "notes": [],
+     "len": 51
+    },
+    {
+     "body": "When your muscle activity goes down, your blood <span class=\"w\" data-m=\"循環\">circulation</span> reduces.",
+     "gram": "<span class=\"b2\">（</span>When your muscle activity goes down<span class=\"b2\">）</span>, <span class=\"sl\">/</span> your blood circulation reduces.",
+     "ja": "筋肉の活動が落ちると、血のめぐりが悪くなります。",
+     "voc": [
+      [
+       "circulation",
+       "循環",
+       "ˌsɜːrkjəˈleɪʃn"
+      ]
+     ],
+     "notes": [],
+     "len": 68
+    }
+   ]
+  },
+  {
+   "t": 113,
+   "sents": [
+    {
+     "body": "Throughout history, humans have always walked and moved their bodies.",
+     "gram": "<span class=\"g\">Throughout history<sup>17</sup></span>, <span class=\"sl\">/</span> humans have always walked and moved their bodies.",
+     "ja": "歴史を通じて、人間はいつも歩いて体を動かしてきました。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 17,
+       "title": "throughout A（Aを通じてずっと）",
+       "expl": "Throughout history で「歴史を通じて」。",
+       "pattern": "throughout 名詞",
+       "example": "throughout the year"
+      }
+     ],
+     "len": 69
+    },
+    {
+     "body": "Now, modern technologies like <span class=\"w\" data-m=\"エンジン付きの\">motorised</span> vehicles and office jobs means we spend more and more time sitting.",
+     "gram": "Now, modern technologies like motorised vehicles and office jobs means <span class=\"b3\">［</span>we spend <span class=\"g\">more and more time sitting<sup>18</sup></span><span class=\"b3\">］</span>.",
+     "ja": "今では、車のような乗り物や事務の仕事といった現代の技術のせいで、座っている時間がどんどん長くなっています。",
+     "voc": [
+      [
+       "motorised",
+       "エンジン付きの",
+       "ˈmoʊtəraɪzd"
+      ]
+     ],
+     "notes": [
+      {
+       "no": 18,
+       "title": "more and more 名詞（ますます多くの〜）",
+       "expl": "more and more time sitting で「ますます長い座る時間」。比較級をくり返して「ますます」。",
+       "pattern": "more and more 名詞",
+       "example": "More and more people work from home."
+      }
+     ],
+     "len": 107
+    },
+    {
+     "body": "Modern life has engineered out the need for us to move.",
+     "gram": "Modern life has engineered out <span class=\"g\">the need for us to move<sup>19</sup></span>.",
+     "ja": "現代の暮らしは、私たちが体を動かす必要をなくしてしまいました。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 19,
+       "title": "the need for O to do（Oが〜する必要）",
+       "expl": "the need for us to move で「私たちが体を動かす必要」。for us が to move の主語。",
+       "pattern": "the need for A to do",
+       "example": "There's no need for you to come."
+      }
+     ],
+     "len": 55
+    }
+   ]
+  },
+  {
+   "t": 131,
+   "sents": [
+    {
+     "body": "When you engineer something out, you design things in such a way that it is no longer required, for example CD drives have been engineered out of laptops because downloads are more popular.",
+     "gram": "<span class=\"b2\">（</span>When you engineer something out<span class=\"b2\">）</span>, <span class=\"sl\">/</span> you design things <span class=\"g\">in such a way that it is no longer required<sup>20</sup></span>, <span class=\"sl\">/</span> for example CD drives <span class=\"g\">have been engineered out of laptops<sup>14</sup></span> <span class=\"sl\">/</span> <span class=\"b2\">（</span>because downloads are more popular<span class=\"b2\">）</span>.",
+     "ja": "engineer something out とは、それがもういらなくなるように物を設計することです。たとえば、ダウンロードのほうが広まったので、ノートパソコンからCDドライブがなくなりました。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 20,
+       "title": "in such a way that ...（〜するようなやり方で）",
+       "expl": "design things in such a way that it is no longer required で「それがもういらなくなるように物を設計する」。",
+       "pattern": "in such a way that S V",
+       "example": "Write it in such a way that kids can understand."
+      }
+     ],
+     "len": 189
+    },
+    {
+     "body": "Charlotte says humans are not used to sitting this much.",
+     "gram": "Charlotte says <span class=\"b3\">［</span>humans <span class=\"g\">are not used to sitting this much<sup>21</sup></span><span class=\"b3\">］</span>.",
+     "ja": "シャーロットは、人間はこんなに座ることに慣れていないと言っています。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 21,
+       "title": "be used to -ing（〜に慣れている）",
+       "expl": "are not used to sitting this much で「こんなに座ることに慣れていない」。to の後ろは -ing。used to do（以前は〜した）と区別。",
+       "pattern": "be used to -ing",
+       "example": "I'm used to getting up early."
+      }
+     ],
+     "len": 56
+    },
+    {
+     "body": "Here, the words &#x27;this much&#x27; mean &#x27;in such large amounts&#x27;.",
+     "gram": "Here, the words &#x27;this much&#x27; mean &#x27;in such large amounts&#x27;.",
+     "ja": "ここで this much は「こんなにたくさん」という意味です。",
+     "voc": [],
+     "notes": [],
+     "len": 57
+    }
+   ]
+  },
+  {
+   "t": 156,
+   "sents": [
+    {
+     "body": "It&#x27;s a negative thing.",
+     "gram": "It&#x27;s a negative thing.",
+     "ja": "それはよくないことです。",
+     "voc": [],
+     "notes": [],
+     "len": 22
+    },
+    {
+     "body": "One negative being the harm to blood circulation, the flow of blood through the heart and blood <span class=\"w\" data-m=\"血管\">vessels</span>, which carries <span class=\"w\" data-m=\"酸素\">oxygen</span> around the body.",
+     "gram": "One negative being the harm to blood circulation, <span class=\"sl\">/</span> the flow of blood through the heart and blood vessels, <span class=\"sl\">/</span> <span class=\"b1\">〈</span>which carries oxygen around the body<span class=\"b1\">〉</span>.",
+     "ja": "悪い点の1つは血液の循環への害です。血液の循環とは、心臓と血管を通る血の流れで、体じゅうに酸素を運んでいます。",
+     "voc": [
+      [
+       "vessels",
+       "血管",
+       "ˈveslz"
+      ],
+      [
+       "oxygen",
+       "酸素",
+       "ˈɑːksɪdʒən"
+      ]
+     ],
+     "notes": [],
+     "len": 142
+    },
+    {
+     "body": "When we sit, we stop using important muscles.",
+     "gram": "<span class=\"b2\">（</span>When we sit<span class=\"b2\">）</span>, we <span class=\"g\">stop using important muscles<sup>22</sup></span>.",
+     "ja": "座ると、大事な筋肉を使わなくなります。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 22,
+       "title": "stop -ing（〜するのをやめる）",
+       "expl": "stop using important muscles で「大事な筋肉を使わなくなる」。",
+       "pattern": "stop -ing",
+       "example": "Stop talking."
+      }
+     ],
+     "len": 45
+    },
+    {
+     "body": "This reduces blood circulation and causes a range of other effects like increased levels of <span class=\"w\" data-m=\"ブドウ糖（血糖）\">glucose</span> and fat and decreased energy levels.",
+     "gram": "This reduces blood circulation <span class=\"sl\">/</span> and causes <span class=\"g\">a range of other effects<sup>23</sup></span> <span class=\"sl\">/</span> like increased levels of glucose and fat and decreased energy levels.",
+     "ja": "これで血のめぐりが悪くなり、血糖や脂肪が増えたり、エネルギーが減ったりといった、さまざまな影響が出ます。",
+     "voc": [
+      [
+       "glucose",
+       "ブドウ糖（血糖）",
+       "ˈɡluːkoʊs"
+      ]
+     ],
+     "notes": [
+      {
+       "no": 23,
+       "title": "a range of A（さまざまなA）",
+       "expl": "a range of other effects で「ほかのさまざまな影響」。",
+       "pattern": "a range of 名詞",
+       "example": "a range of colours"
+      }
+     ],
+     "len": 136
+    },
+    {
+     "body": "The body uses 20% more energy when simply standing than when sitting down and walking uses 92% more energy and that&#x27;s not to mention the damage sitting too much causes to muscle movement and blood pressure.",
+     "gram": "The body uses 20% more energy <span class=\"g\">when simply standing<sup>24</sup></span> than when sitting down <span class=\"sl\">/</span> and walking uses 92% more energy <span class=\"sl\">/</span> and <span class=\"g\">that&#x27;s not to mention<sup>25</sup></span> <span class=\"ante\" data-a=\"a2\">the damage</span> <span class=\"b1 rel\" data-a=\"a2\"><span class=\"b1\">〈</span></span>sitting too much causes to muscle movement and blood pressure<span class=\"b1\">〉</span>.",
+     "ja": "体は、ただ立っているだけで座っているときより20％多くエネルギーを使い、歩けば92％多く使います。それに、座りすぎが筋肉の動きや血圧に与える害は言うまでもありません。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 24,
+       "title": "when -ing（〜しているときに）",
+       "expl": "when simply standing で「ただ立っているときに」。when の後ろの主語と be 動詞が省略されている。",
+       "pattern": "when -ing",
+       "example": "Be careful when driving."
+      },
+      {
+       "no": 25,
+       "title": "not to mention A（Aは言うまでもなく）",
+       "expl": "that's not to mention the damage ... で「…の害は言うまでもない」。the damage を sitting too much causes ... が説明している。",
+       "pattern": "..., not to mention A",
+       "example": "It's cheap, not to mention delicious."
+      }
+     ],
+     "len": 206
+    },
+    {
+     "body": "But the hard truth is that sitting is a big part of modern life.",
+     "gram": "But <span class=\"g\">the hard truth is<sup>26</sup></span> <span class=\"b3\">［</span>that sitting is a big part of modern life<span class=\"b3\">］</span>.",
+     "ja": "でも厳しい現実は、座ることが現代の暮らしの大きな部分を占めているということです。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 26,
+       "title": "the hard truth is that ...（厳しい現実は〜だ）",
+       "expl": "hard は「つらい・厳しい」。",
+       "pattern": "The hard truth is that S V",
+       "example": "The hard truth is that we need more money."
+      }
+     ],
+     "len": 64
+    }
+   ]
+  },
+  {
+   "t": 200,
+   "sents": [
+    {
+     "body": "Everything is <span class=\"w\" data-m=\"〜に合わせて作られている\">geared around</span> sitting.",
+     "gram": "Everything is geared around sitting.",
+     "ja": "何もかもが座ることに合わせて作られています。",
+     "voc": [
+      [
+       "geared around",
+       "〜に合わせて作られている",
+       "ɡɪrd əˈraʊnd"
+      ]
+     ],
+     "notes": [],
+     "len": 36
+    },
+    {
+     "body": "It&#x27;s organised towards that particular activity and that makes it hard to stop.",
+     "gram": "It&#x27;s organised towards that particular activity <span class=\"sl\">/</span> and that <span class=\"g\">makes it hard to stop<sup>27</sup></span>.",
+     "ja": "まさにその活動に向けて整えられているので、やめるのが難しいんです。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 27,
+       "title": "make it 形容詞 to do（〜するのを…にする）",
+       "expl": "makes it hard to stop で「やめるのを難しくする」。it は to stop を指す。",
+       "pattern": "make it 形容詞 to do",
+       "example": "The noise made it hard to sleep."
+      }
+     ],
+     "len": 79
+    },
+    {
+     "body": "Here&#x27;s Professor Edwardson again, talking with James Gallagher, presenter of BBC Radio Four programme &#x27;Inside Health&#x27;.",
+     "gram": "<span class=\"g\">Here&#x27;s Professor Edwardson again, talking<sup>28</sup></span> with James Gallagher, <span class=\"sl\">/</span> presenter of BBC Radio Four programme &#x27;Inside Health&#x27;.",
+     "ja": "こちらは再びエドワードソン教授が、BBCラジオ4の番組「インサイド・ヘルス」の司会者ジェームズ・ギャラガーと話しているところです。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 28,
+       "title": "Here's A -ing（こちらは〜しているAです）",
+       "expl": "番組でクリップを紹介するときの決まり文句。",
+       "pattern": "Here's A -ing ...",
+       "example": "Here's Tom talking about his trip."
+      }
+     ],
+     "len": 118
+    }
+   ]
+  },
+  {
+   "t": 218,
+   "sents": [
+    {
+     "body": "How much do you feel like you&#x27;re just <span class=\"w\" data-m=\"流れに逆らっている\">swimming against the tide</span> with all of this?",
+     "gram": "How much do you <span class=\"g\">feel like you&#x27;re just swimming against the tide<sup>29</sup></span> with all of this?",
+     "ja": "こういうことすべてに対して、流れに逆らって泳いでいるような気持ちはどれくらいありますか？",
+     "voc": [
+      [
+       "swimming against the tide",
+       "流れに逆らっている",
+       "ˈswɪmɪŋ əˈɡenst ðə taɪd"
+      ]
+     ],
+     "notes": [
+      {
+       "no": 29,
+       "title": "feel like S V（〜のような気がする）",
+       "expl": "feel like you're just swimming against the tide で「流れに逆らって泳いでいるような気がする」。",
+       "pattern": "feel like S V",
+       "example": "I feel like I'm always busy."
+      }
+     ],
+     "len": 81
+    },
+    {
+     "body": "Like the whole of society is like driving us more and more towards, you know, sitting down all the time and you&#x27;re like: &#x27;please don&#x27;t&#x27;.",
+     "gram": "Like the whole of society is like <span class=\"g\">driving us more and more towards<sup>30</sup></span>, you know, sitting down all the time <span class=\"sl\">/</span> and you&#x27;re like: &#x27;please don&#x27;t&#x27;.",
+     "ja": "社会全体が私たちをどんどんずっと座っている方向へ追いやっていて、あなたは「お願いだからやめて」と言っているような。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 30,
+       "title": "drive O towards A（OをAの方へ追いやる）",
+       "expl": "driving us more and more towards ... sitting down で「私たちをどんどん座る方向へ追いやる」。",
+       "pattern": "drive O towards A",
+       "example": "High prices are driving people towards cheaper shops."
+      }
+     ],
+     "len": 136
+    },
+    {
+     "body": "Sitting is so much part of our everyday activities.",
+     "gram": "Sitting is <span class=\"g\">so much part of our everyday activities<sup>31</sup></span>.",
+     "ja": "座ることは、毎日の活動にすっかり組み込まれているんです。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 31,
+       "title": "so much part of A（すっかりAの一部）",
+       "expl": "Sitting is so much part of our everyday activities で「座ることは日常の活動にすっかり組み込まれている」。",
+       "pattern": "S is so much part of A",
+       "example": "Music is so much part of my life."
+      }
+     ],
+     "len": 51
+    },
+    {
+     "body": "You know, you go into a meeting, someone&#x27;s &quot;come and take a seat&quot;.",
+     "gram": "You know, you go into a meeting, someone&#x27;s &quot;<span class=\"g\">come and take a seat<sup>32</sup></span>&quot;.",
+     "ja": "会議に行けば、誰かが「どうぞ座って」と言うし。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 32,
+       "title": "come and do（来て〜して）",
+       "expl": "come and take a seat で「どうぞ座って」。come to do より口語的。",
+       "pattern": "come and 動詞",
+       "example": "Come and see me."
+      }
+     ],
+     "len": 66
+    },
+    {
+     "body": "You go in to your GP surgery - &quot;come and take a seat&quot;.",
+     "gram": "You go in to your GP surgery - &quot;come and take a seat&quot;.",
+     "ja": "かかりつけの診療所に行っても「どうぞ座って」です。",
+     "voc": [],
+     "notes": [],
+     "len": 54
+    },
+    {
+     "body": "Everything&#x27;s geared around sitting.",
+     "gram": "Everything&#x27;s geared around sitting.",
+     "ja": "何もかもが座ることに合わせてあるんです。",
+     "voc": [],
+     "notes": [],
+     "len": 35
+    },
+    {
+     "body": "As technology advances and it tries to make our life easier, it then leads to us sitting even more.",
+     "gram": "<span class=\"b2\">（</span><span class=\"g\">As technology advances<sup>33</sup></span> and it tries to make our life easier<span class=\"b2\">）</span>, <span class=\"sl\">/</span> it then <span class=\"g\">leads to us sitting even more<sup>34</sup></span>.",
+     "ja": "技術が進んで暮らしを楽にしようとすると、それがさらに座ることにつながるんです。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 33,
+       "title": "as（〜するにつれて）",
+       "expl": "As technology advances で「技術が進むにつれて」。",
+       "pattern": "As S V, S V",
+       "example": "As you get older, you learn more."
+      },
+      {
+       "no": 34,
+       "title": "lead to O -ing（Oが〜することにつながる）",
+       "expl": "leads to us sitting even more で「私たちがさらに座ることにつながる」。us は -ing の意味上の主語。",
+       "pattern": "lead to A / lead to O -ing",
+       "example": "This led to people leaving."
+      }
+     ],
+     "len": 99
+    }
+   ]
+  },
+  {
+   "t": 244,
+   "sents": [
+    {
+     "body": "James asks if Charlotte is swimming against the tide of modern life.",
+     "gram": "James asks <span class=\"b3\">［</span><span class=\"g\">if Charlotte is swimming against the tide<sup>35</sup></span> of modern life<span class=\"b3\">］</span>.",
+     "ja": "ジェームズは、シャーロットが現代の暮らしの流れに逆らって泳いでいるのか、とたずねています。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 35,
+       "title": "ask if ...（〜かどうかたずねる）",
+       "expl": "James asks if Charlotte is swimming against the tide で「ジェームズは、シャーロットが流れに逆らっているのかとたずねる」。",
+       "pattern": "ask if S V",
+       "example": "She asked if I was OK."
+      }
+     ],
+     "len": 68
+    },
+    {
+     "body": "If you&#x27;re swimming against the tide, you&#x27;re doing the opposite of what most people are doing.",
+     "gram": "<span class=\"b2\">（</span>If you&#x27;re swimming against the tide<span class=\"b2\">）</span>, <span class=\"sl\">/</span> you&#x27;re doing <span class=\"g\">the opposite of<sup>36</sup></span> <span class=\"b3\">［</span>what most people are doing<span class=\"b3\">］</span>.",
+     "ja": "swimming against the tide とは、ほとんどの人がしていることと反対のことをすることです。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 36,
+       "title": "the opposite of A（Aの反対）",
+       "expl": "the opposite of what most people are doing で「ほとんどの人がしていることの反対」。",
+       "pattern": "the opposite of A",
+       "example": "Hot is the opposite of cold."
+      }
+     ],
+     "len": 93
+    },
+    {
+     "body": "He also says that society is driving us towards sitting more.",
+     "gram": "He also says that society is driving us towards sitting more.",
+     "ja": "彼はまた、社会が私たちをもっと座る方向へ追いやっているとも言っています。",
+     "voc": [],
+     "notes": [],
+     "len": 61
+    },
+    {
+     "body": "To drive someone towards something means pushing them to accept a new situation.",
+     "gram": "<span class=\"g\">To drive someone towards something<sup>37</sup></span> means <span class=\"g\">pushing them to accept a new situation<sup>38</sup></span>.",
+     "ja": "drive someone towards something は、人を新しい状況を受け入れるように押しやることです。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 37,
+       "title": "to do が主語（〜することは）",
+       "expl": "To drive someone towards something means ... で「drive someone towards something とは…という意味だ」。",
+       "pattern": "To do means ...",
+       "example": "To recap means to repeat."
+      },
+      {
+       "no": 38,
+       "title": "push O to do（Oに〜するよう迫る）",
+       "expl": "pushing them to accept a new situation で「新しい状況を受け入れるよう押しやること」。",
+       "pattern": "push O to do",
+       "example": "My coach pushed me to try harder."
+      }
+     ],
+     "len": 80
+    },
+    {
+     "body": "Even when the situation isn&#x27;t so good.",
+     "gram": "Even when the situation isn&#x27;t so good.",
+     "ja": "その状況があまりよくない場合でもね。",
+     "voc": [],
+     "notes": [],
+     "len": 38
+    }
+   ]
+  },
+  {
+   "t": 270,
+   "sents": [
+    {
+     "body": "Luckily, there&#x27;s some simple advice to help.",
+     "gram": "Luckily, there&#x27;s some simple advice to help.",
+     "ja": "幸い、役に立つ簡単なアドバイスがあります。",
+     "voc": [],
+     "notes": [],
+     "len": 44
+    },
+    {
+     "body": "Break up periods of sitting 30 minutes or more with a few minutes of walking or moving your arms.",
+     "gram": "<span class=\"g\">Break up periods of sitting<sup>39</sup></span> 30 minutes or more <span class=\"sl\">/</span> with a few minutes of walking or moving your arms.",
+     "ja": "30分以上座ったら、数分歩いたり腕を動かしたりして区切りましょう。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 39,
+       "title": "break up A（Aを区切る）",
+       "expl": "Break up periods of sitting 30 minutes or more with ... で「30分以上座る時間を…で区切りなさい」。",
+       "pattern": "break up A with B",
+       "example": "Break up your study time with short breaks."
+      }
+     ],
+     "len": 97
+    },
+    {
+     "body": "Also, try to spend less than half of your <span class=\"w\" data-m=\"起きている時間\">waking hours</span> sitting down.",
+     "gram": "Also, try to spend <span class=\"g\">less than half of your waking hours<sup>40</sup></span> sitting down.",
+     "ja": "それから、起きている時間の半分未満しか座らないようにしましょう。",
+     "voc": [
+      [
+       "waking hours",
+       "起きている時間",
+       "ˈweɪkɪŋ aʊərz"
+      ]
+     ],
+     "notes": [
+      {
+       "no": 40,
+       "title": "less than half of A（Aの半分未満）",
+       "expl": "less than half of your waking hours で「起きている時間の半分未満」。",
+       "pattern": "less than half of A",
+       "example": "Less than half of the class came."
+      }
+     ],
+     "len": 68
+    },
+    {
+     "body": "Good to know.",
+     "gram": "<span class=\"g\">Good to know<sup>41</sup></span>.",
+     "ja": "いいことを聞いた。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 41,
+       "title": "Good to know.（いいことを聞いた）",
+       "expl": "It's good to know. の短縮。役に立つ情報への返事。",
+       "pattern": "Good to know.",
+       "example": "The shop opens at 7? Good to know."
+      }
+     ],
+     "len": 13
+    },
+    {
+     "body": "Now, about your question, Georgie.",
+     "gram": "Now, about your question, Georgie.",
+     "ja": "さて、クイズのことだけど、ジョージー。",
+     "voc": [],
+     "notes": [],
+     "len": 34
+    }
+   ]
+  },
+  {
+   "t": 287,
+   "sents": [
+    {
+     "body": "Right, my question was how long does the average British adult spend sitting each day?",
+     "gram": "Right, my question was how long does the average British adult spend sitting each day?",
+     "ja": "そうだね。質問は、イギリスの平均的な大人は毎日どれくらい座っているか、だったね。",
+     "voc": [],
+     "notes": [],
+     "len": 86
+    },
+    {
+     "body": "Phil guessed it was seven hours, which was close, but not right.",
+     "gram": "Phil guessed <span class=\"b3\">［</span>it was seven hours<span class=\"b3\">］</span>, <span class=\"sl\">/</span> <span class=\"b1\">〈</span>which was close, but not right<span class=\"b1\">〉</span>.",
+     "ja": "フィルは7時間と答えたけど、惜しかったけど正解じゃないんだ。",
+     "voc": [],
+     "notes": [],
+     "len": 64
+    },
+    {
+     "body": "I&#x27;m afraid.",
+     "gram": "I&#x27;m afraid.",
+     "ja": "残念だけど。",
+     "voc": [],
+     "notes": [],
+     "len": 11
+    },
+    {
+     "body": "In fact, on average, we spend nine hours per day sitting down.",
+     "gram": "In fact, on average, we spend nine hours per day sitting down.",
+     "ja": "実は、私たちは平均で1日9時間座っているんです。",
+     "voc": [],
+     "notes": [],
+     "len": 62
+    },
+    {
+     "body": "That&#x27;s about sixty percent of our waking life.",
+     "gram": "That&#x27;s about sixty percent of our waking life.",
+     "ja": "起きている時間の約60％です。",
+     "voc": [],
+     "notes": [],
+     "len": 46
+    },
+    {
+     "body": "So, remember to take regular breaks, even just a minute or two.",
+     "gram": "So, <span class=\"g\">remember to take regular breaks<sup>42</sup></span>, <span class=\"sl\">/</span> even just a minute or two.",
+     "ja": "だから、1分か2分だけでも、こまめに休憩をとることを忘れないでね。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 42,
+       "title": "remember to do（忘れずに〜する）",
+       "expl": "remember to take regular breaks で「忘れずにこまめに休憩をとる」。remember -ing は「〜したことを覚えている」。",
+       "pattern": "remember to do",
+       "example": "Remember to lock the door."
+      }
+     ],
+     "len": 63
+    },
+    {
+     "body": "OK, let&#x27;s recap the vocabulary we&#x27;ve learnt.",
+     "gram": "OK, let&#x27;s recap the vocabulary we&#x27;ve learnt.",
+     "ja": "では、学んだ語彙をおさらいしましょう。",
+     "voc": [],
+     "notes": [],
+     "len": 44
+    }
+   ]
+  },
+  {
+   "t": 314,
+   "sents": [
+    {
+     "body": "Starting with to engineer something out, meaning to design or plan in such a way that something is no longer needed.",
+     "gram": "<span class=\"g\">Starting with to engineer something out<sup>43</sup></span>, <span class=\"sl\">/</span> meaning to design or plan in such a way <span class=\"b3\">［</span>that something is no longer needed<span class=\"b3\">］</span>.",
+     "ja": "まずは engineer something out、何かがもういらなくなるように設計したり計画したりすることです。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 43,
+       "title": "starting with A（Aから始めて）",
+       "expl": "Starting with to engineer something out で「engineer something out から始めて」。",
+       "pattern": "Starting with A, ...",
+       "example": "Starting with you, tell us your name."
+      }
+     ],
+     "len": 116
+    },
+    {
+     "body": "The phrase &#x27;this much&#x27; or &#x27;so much&#x27; means in such large amounts.",
+     "gram": "The phrase &#x27;this much&#x27; or &#x27;so much&#x27; means in such large amounts.",
+     "ja": "this much や so much は「こんなにたくさん」という意味です。",
+     "voc": [],
+     "notes": [],
+     "len": 64
+    },
+    {
+     "body": "Blood circulation is the movement of blood through the heart and blood vessels which carries oxygen around the body.",
+     "gram": "Blood circulation is the movement of blood through the heart and blood vessels which carries oxygen around the body.",
+     "ja": "blood circulation は、体じゅうに酸素を運ぶ、心臓と血管を通る血の流れです。",
+     "voc": [],
+     "notes": [],
+     "len": 116
+    },
+    {
+     "body": "If things are geared around a certain activity or purpose, they&#x27;re organised to support it.",
+     "gram": "If things are geared around a certain activity or purpose, they&#x27;re organised to support it.",
+     "ja": "物事がある活動や目的に geared around しているとは、それを支えるように整えられているということです。",
+     "voc": [],
+     "notes": [],
+     "len": 91
+    },
+    {
+     "body": "The idiom to swim against the tide means to not follow what most people are doing.",
+     "gram": "The idiom to swim against the tide means <span class=\"g\">to not follow<sup>44</sup></span> <span class=\"b3\">［</span>what most people are doing<span class=\"b3\">］</span>.",
+     "ja": "swim against the tide という慣用句は、ほとんどの人がしていることに従わないという意味です。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 44,
+       "title": "not to do（〜しないこと）",
+       "expl": "to not follow what most people are doing で「ほとんどの人がしていることに従わないこと」。ふつうは not to do の順だが、口語では to not do もある。",
+       "pattern": "not to do / to not do",
+       "example": "I decided not to go."
+      }
+     ],
+     "len": 82
+    },
+    {
+     "body": "And finally, to drive someone towards a new situation means to push them towards accepting it.",
+     "gram": "And finally, to drive someone towards a new situation means to push them towards accepting it.",
+     "ja": "そして最後に、drive someone towards a new situation は、人をそれを受け入れるように押しやることです。",
+     "voc": [],
+     "notes": [],
+     "len": 94
+    }
+   ]
+  },
+  {
+   "t": 347,
+   "sents": [
+    {
+     "body": "Once again, our six minutes are up.",
+     "gram": "Once again, our six minutes <span class=\"g\">are up<sup>45</sup></span>.",
+     "ja": "今回も6分が終わりました。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 45,
+       "title": "S is/are up（時間が終わる）",
+       "expl": "our six minutes are up で「6分が終わった」。",
+       "pattern": "time is up",
+       "example": "Time's up!"
+      }
+     ],
+     "len": 35
+    },
+    {
+     "body": "Remember to join us again next time for more topical discussion and useful vocabulary here at 6 Minute. English.",
+     "gram": "Remember to join us again next time for more topical discussion and useful vocabulary here at 6 Minute. English.",
+     "ja": "次回も、6ミニット・イングリッシュで旬の話題と役に立つ語彙を一緒に聞いてね。",
+     "voc": [],
+     "notes": [],
+     "len": 112
+    },
+    {
+     "body": "Goodbye for now.",
+     "gram": "Goodbye for now.",
+     "ja": "それではまた。",
+     "voc": [],
+     "notes": [],
+     "len": 16
+    },
+    {
+     "body": "Bye.",
+     "gram": "Bye.",
+     "ja": "バイバイ。",
+     "voc": [],
+     "notes": [],
+     "len": 4
+    }
+   ]
+  }
+ ]
+}
