@@ -1,0 +1,1140 @@
+{
+ "id": "dgFm7A8pyzo",
+ "title": "Living with debt",
+ "source": "BBC 6 Minute English",
+ "duration": 375,
+ "ted": "https://www.bbc.co.uk/learningenglish/english/features/6-minute-english",
+ "linkLabel": "BBCのページ",
+ "slug": "living-with-debt",
+ "added": "2026-12-22",
+ "minutes": 6,
+ "paras": [
+  {
+   "t": 8,
+   "sents": [
+    {
+     "body": "Hello, this is 6 Minute English from BBC Learning English.",
+     "gram": "Hello, this is 6 Minute English from BBC Learning English.",
+     "ja": "こんにちは、BBCラーニング・イングリッシュの「6ミニット・イングリッシュ」です。",
+     "voc": [],
+     "notes": [],
+     "len": 58
+    },
+    {
+     "body": "I&#x27;m Neil.",
+     "gram": "I&#x27;m Neil.",
+     "ja": "ニールです。",
+     "voc": [],
+     "notes": [],
+     "len": 9
+    },
+    {
+     "body": "And I&#x27;m Pippa.",
+     "gram": "And I&#x27;m Pippa.",
+     "ja": "ピッパです。",
+     "voc": [],
+     "notes": [],
+     "len": 14
+    },
+    {
+     "body": "Are you good at saving money, Neil?",
+     "gram": "Are you <span class=\"g\">good at saving money<sup>1</sup></span>, Neil?",
+     "ja": "ニール、お金をためるのは得意？",
+     "voc": [],
+     "notes": [
+      {
+       "no": 1,
+       "title": "be good at -ing（〜するのが得意だ）",
+       "expl": "good at saving money で「お金をためるのが得意」。at の後ろは名詞か -ing。",
+       "pattern": "be good at -ing",
+       "example": "She's good at cooking."
+      }
+     ],
+     "len": 35
+    }
+   ]
+  },
+  {
+   "t": 15,
+   "sents": [
+    {
+     "body": "Or do you like to spend it?",
+     "gram": "Or do you like to spend it?",
+     "ja": "それとも使うほうが好き？",
+     "voc": [],
+     "notes": [],
+     "len": 27
+    },
+    {
+     "body": "Well, actually, a bit of both.",
+     "gram": "Well, actually, <span class=\"g\">a bit of both<sup>2</sup></span>.",
+     "ja": "うーん、実はどっちも少しずつかな。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 2,
+       "title": "a bit of both（両方少しずつ）",
+       "expl": "どちらか聞かれて「どっちも少し」と答える決まった言い方。",
+       "pattern": "A bit of both.",
+       "example": "Work or fun? A bit of both."
+      }
+     ],
+     "len": 30
+    },
+    {
+     "body": "I like to spend money on nice things, but I also try to save, mainly because I&#x27;ve got children.",
+     "gram": "I like to <span class=\"g\">spend money on nice things<sup>3</sup></span>, <span class=\"sl\">/</span> but I also try to save, <span class=\"sl\">/</span> mainly <span class=\"b2\">（</span>because I&#x27;ve got children<span class=\"b2\">）</span>.",
+     "ja": "いいものにお金を使うのは好きだけど、ためようともしてる。主に子どもがいるからね。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 3,
+       "title": "spend money on A（Aにお金を使う）",
+       "expl": "spend money on nice things で「いいものにお金を使う」。",
+       "pattern": "spend money on A",
+       "example": "I spend a lot on books."
+      }
+     ],
+     "len": 95
+    },
+    {
+     "body": "How about you?",
+     "gram": "How about you?",
+     "ja": "きみは？",
+     "voc": [],
+     "notes": [],
+     "len": 14
+    }
+   ]
+  },
+  {
+   "t": 28,
+   "sents": [
+    {
+     "body": "Yeah, I&#x27;m the same.",
+     "gram": "Yeah, I&#x27;m the same.",
+     "ja": "うん、わたしも同じ。",
+     "voc": [],
+     "notes": [],
+     "len": 19
+    },
+    {
+     "body": "I like to save money, or I try to, for the future.",
+     "gram": "I like to save money, <span class=\"sl\">/</span> or I <span class=\"g\">try to<sup>4</sup></span>, for the future.",
+     "ja": "将来のためにお金をためるのが好き、というか、ためようとしてる。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 4,
+       "title": "代不定詞 try to（〜しようとする）",
+       "expl": "I try to の後ろに save money が省略されている。to だけで前の動詞をくり返さずにすむ。",
+       "pattern": "S try to.",
+       "example": "I don't always exercise, but I try to."
+      }
+     ],
+     "len": 50
+    },
+    {
+     "body": "But I also do spend it.",
+     "gram": "But I also <span class=\"g\">do spend it<sup>5</sup></span>.",
+     "ja": "でも、使うこともちゃんと使うよ。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 5,
+       "title": "強調の do（本当に〜する）",
+       "expl": "I also do spend it で「使うことも実際に使う」。",
+       "pattern": "S do 動詞の原形",
+       "example": "I do like it!"
+      }
+     ],
+     "len": 23
+    },
+    {
+     "body": "I don&#x27;t count every penny that I spend and save every single penny that I earn.",
+     "gram": "I don&#x27;t count <span class=\"ante\" data-a=\"a1\">every penny</span> <span class=\"b1 rel\" data-a=\"a1\"><span class=\"b1\">〈</span></span>that I spend<span class=\"b1\">〉</span> <span class=\"sl\">/</span> and save <span class=\"ante\" data-a=\"a2\">every single penny</span> <span class=\"b1 rel\" data-a=\"a2\"><span class=\"b1\">〈</span></span>that I earn<span class=\"b1\">〉</span>.",
+     "ja": "使うお金を1ペニーずつ数えたり、かせいだお金を1ペニー残らずためたりはしないな。",
+     "voc": [],
+     "notes": [],
+     "len": 79
+    }
+   ]
+  },
+  {
+   "t": 42,
+   "sents": [
+    {
+     "body": "Mmm. Well, whether you&#x27;re a saver or a spender, being in <span class=\"w\" data-m=\"借金\">debt</span> is common in the UK.",
+     "gram": "Mmm. Well, <span class=\"b2\">（</span><span class=\"g\">whether you&#x27;re a saver or a spender<sup>6</sup></span><span class=\"b2\">）</span>, <span class=\"sl\">/</span> <span class=\"g\">being in debt<sup>7</sup></span> is common in the UK.",
+     "ja": "うーん、ためる派でも使う派でも、イギリスでは借金があるのはよくあることなんだ。",
+     "voc": [
+      [
+       "debt",
+       "借金",
+       "det"
+      ]
+     ],
+     "notes": [
+      {
+       "no": 6,
+       "title": "whether A or B（AであろうとBであろうと）",
+       "expl": "whether you're a saver or a spender で「ためる人でも使う人でも」。",
+       "pattern": "Whether A or B, S V",
+       "example": "Whether you like it or not, it's true."
+      },
+      {
+       "no": 7,
+       "title": "動名詞の主語（-ing が主語）",
+       "expl": "being in debt / being in arrears が主語。「借金があること」「滞納していること」。",
+       "pattern": "-ing ... is ...",
+       "example": "Being late is rude."
+      }
+     ],
+     "len": 82
+    },
+    {
+     "body": "Debt refers to money a person has borrowed to buy something and which they have to pay back, usually to a bank, a credit card company, or another person.",
+     "gram": "Debt <span class=\"g\">refers to<sup>8</sup></span> <span class=\"ante\" data-a=\"a3\">money</span> <span class=\"b1 rel\" data-a=\"a3\"><span class=\"b1\">〈</span></span>a person has borrowed to buy something<span class=\"b1\">〉</span> and <span class=\"b1\">〈</span>which they have to <span class=\"g\">pay back<sup>9</sup></span><span class=\"b1\">〉</span>, <span class=\"sl\">/</span> usually to a bank, a credit card company, or another person.",
+     "ja": "debt とは、何かを買うために借りて、ふつうは銀行やクレジットカード会社、ほかの人に返さなければならないお金のことです。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 8,
+       "title": "refer to A（Aを指す）",
+       "expl": "Debt refers to money ... で「debt とは…のお金を指す」。money を2つの関係詞節（a person has borrowed ... / which they have to pay back）が説明している。",
+       "pattern": "S refers to A",
+       "example": "The word refers to a type of bird."
+      },
+      {
+       "no": 9,
+       "title": "pay back A / pay A back（Aを返す）",
+       "expl": "借りたお金を返す。pay it back のように代名詞は間に入れる。",
+       "pattern": "pay A back",
+       "example": "I'll pay you back tomorrow."
+      }
+     ],
+     "len": 153
+    },
+    {
+     "body": "Many people avoid talking about debt, but it affects us all.",
+     "gram": "Many people <span class=\"g\">avoid talking about debt<sup>10</sup></span>, <span class=\"sl\">/</span> but it affects us all.",
+     "ja": "多くの人は借金の話を避けますが、借金は私たちみんなに関わることです。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 10,
+       "title": "avoid -ing（〜するのを避ける）",
+       "expl": "avoid talking about debt で「借金の話を避ける」。avoid の後ろは -ing（to do は不可）。",
+       "pattern": "avoid -ing",
+       "example": "Avoid eating late at night."
+      }
+     ],
+     "len": 60
+    },
+    {
+     "body": "In 2025, over 1,000 people contacted the UK Citizens Advice Bureau every single day of the year for help with their debt.",
+     "gram": "In 2025, <span class=\"sl\">/</span> over 1,000 people contacted the UK Citizens Advice Bureau <span class=\"sl\">/</span> <span class=\"g\">every single day of the year<sup>11</sup></span> <span class=\"sl\">/</span> for help with their debt.",
+     "ja": "2025年には、1年間毎日、1000人を超える人が借金の相談でイギリスの市民相談所に連絡しました。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 11,
+       "title": "every single 名詞（ひとつ残らず毎〜）",
+       "expl": "every single day で「1日も欠かさず毎日」。single が every を強める。",
+       "pattern": "every single 名詞",
+       "example": "I read every single page."
+      }
+     ],
+     "len": 121
+    },
+    {
+     "body": "And when debt gets out of control, it causes stress and worry.",
+     "gram": "And <span class=\"b2\">（</span>when debt <span class=\"g\">gets out of control<sup>12</sup></span><span class=\"b2\">）</span>, <span class=\"sl\">/</span> it causes stress and worry.",
+     "ja": "そして借金が手に負えなくなると、ストレスや不安のもとになります。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 12,
+       "title": "get out of control（手に負えなくなる）",
+       "expl": "when debt gets out of control で「借金が手に負えなくなると」。",
+       "pattern": "get out of control",
+       "example": "The fire got out of control."
+      }
+     ],
+     "len": 62
+    }
+   ]
+  },
+  {
+   "t": 76,
+   "sents": [
+    {
+     "body": "BBC Radio 4 programme Thinking Allowed interviewed one young man, Jason, about his debt.",
+     "gram": "BBC Radio 4 programme Thinking Allowed interviewed one young man, Jason, about his debt.",
+     "ja": "BBCラジオ4の番組「シンキング・アラウド」は、若い男性ジェイソンに借金について話を聞きました。",
+     "voc": [],
+     "notes": [],
+     "len": 88
+    },
+    {
+     "body": "Whatever jobs there are aren&#x27;t enough to provide for a family.",
+     "gram": "<span class=\"b3\">［</span><span class=\"g\">Whatever jobs there are<sup>13</sup></span><span class=\"b3\">］</span> aren&#x27;t enough to <span class=\"g\">provide for a family<sup>14</sup></span>.",
+     "ja": "あるどんな仕事でも、家族を養うには足りないんです。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 13,
+       "title": "whatever 名詞 there are（あるどんな〜でも）",
+       "expl": "Whatever jobs there are で「ある仕事は何でも」。全体が主語で、動詞は aren't。",
+       "pattern": "Whatever 名詞 S V, ...",
+       "example": "Whatever money I have is yours."
+      },
+      {
+       "no": 14,
+       "title": "provide for A（Aを養う）",
+       "expl": "provide for a family で「家族を養う」。",
+       "pattern": "provide for A",
+       "example": "He works hard to provide for his kids."
+      }
+     ],
+     "len": 62
+    },
+    {
+     "body": "Sometimes you need to take out <span class=\"w\" data-m=\"ローン・借入金\">loans</span>.",
+     "gram": "Sometimes you need to <span class=\"g\">take out loans<sup>15</sup></span>.",
+     "ja": "ときにはローンを組まないといけない。",
+     "voc": [
+      [
+       "loans",
+       "ローン・借入金",
+       "loʊnz"
+      ]
+     ],
+     "notes": [
+      {
+       "no": 15,
+       "title": "take out a loan（ローンを組む・借金をする）",
+       "expl": "take out は「（保険やローンの）契約をする」。",
+       "pattern": "take out a loan / insurance",
+       "example": "We took out a loan to buy a car."
+      }
+     ],
+     "len": 37
+    },
+    {
+     "body": "I&#x27;ve done it a few times, but you can&#x27;t ever pay it back.",
+     "gram": "I&#x27;ve done it a few times, <span class=\"sl\">/</span> but you <span class=\"g\">can&#x27;t ever pay it back<sup>16</sup></span>.",
+     "ja": "何度か借りたけど、返せたためしがないんです。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 16,
+       "title": "can't ever（決して〜できない）",
+       "expl": "you can't ever pay it back で「決して返せない」。never と同じ意味。",
+       "pattern": "S can't ever do",
+       "example": "I can't ever remember his name."
+      }
+     ],
+     "len": 57
+    },
+    {
+     "body": "You can&#x27;t see a way out, other than winning the <span class=\"w\" data-m=\"宝くじ\">lottery</span> or something.",
+     "gram": "You can&#x27;t see a way out, <span class=\"sl\">/</span> <span class=\"g\">other than winning the lottery<sup>17</sup></span> or something.",
+     "ja": "宝くじでも当たらないかぎり、抜け出す道が見えない。",
+     "voc": [
+      [
+       "lottery",
+       "宝くじ",
+       "ˈlɑːtəri"
+      ]
+     ],
+     "notes": [
+      {
+       "no": 17,
+       "title": "other than A（A以外に）",
+       "expl": "other than winning the lottery で「宝くじに当たる以外に」。",
+       "pattern": "other than A",
+       "example": "I have no plans other than sleeping."
+      }
+     ],
+     "len": 69
+    },
+    {
+     "body": "I&#x27;d like to think I could <span class=\"w\" data-m=\"（借金を）完済する\">clear</span> them all one day, even if it means, like, five years paying them off.",
+     "gram": "<span class=\"g\">I&#x27;d like to think<sup>18</sup></span> <span class=\"b3\">［</span>I could clear them all one day<span class=\"b3\">］</span>, <span class=\"sl\">/</span> <span class=\"b2\">（</span>even if it means, like, five years <span class=\"g\">paying them off<sup>19</sup></span><span class=\"b2\">）</span>.",
+     "ja": "いつか全部返せると思いたいです。たとえ返すのに5年くらいかかるとしても。",
+     "voc": [
+      [
+       "clear",
+       "（借金を）完済する",
+       "klɪr"
+      ]
+     ],
+     "notes": [
+      {
+       "no": 18,
+       "title": "I'd like to think ...（〜だと思いたい）",
+       "expl": "望みをこめて控えめに言う。",
+       "pattern": "I'd like to think (that) S V",
+       "example": "I'd like to think I'm a good friend."
+      },
+      {
+       "no": 19,
+       "title": "pay off A（Aを完済する）",
+       "expl": "paying them off で「それらを返し終えること」。off に「すっかり」の感じがある。",
+       "pattern": "pay A off / pay off A",
+       "example": "I paid off my student loan."
+      }
+     ],
+     "len": 101
+    }
+   ]
+  },
+  {
+   "t": 97,
+   "sents": [
+    {
+     "body": "Jason uses three phrases, pay back, pay off, and clear debt, all of which mean the same thing – to give back the money you&#x27;ve borrowed.",
+     "gram": "Jason uses three phrases, pay back, pay off, and clear debt, <span class=\"sl\">/</span> <span class=\"g\">all of which mean the same thing<sup>20</sup></span> – <span class=\"sl\">/</span> to give back <span class=\"ante\" data-a=\"a4\">the money</span> <span class=\"b1 rel\" data-a=\"a4\"><span class=\"b1\">〈</span></span>you&#x27;ve borrowed<span class=\"b1\">〉</span>.",
+     "ja": "ジェイソンは pay back、pay off、clear debt という3つの表現を使っていますが、どれも同じ、借りたお金を返すという意味です。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 20,
+       "title": "..., all of which ...（そのすべてが〜）",
+       "expl": "three phrases ..., all of which mean the same thing で「3つの表現は、そのすべてが同じ意味だ」。",
+       "pattern": "名詞, all of which V",
+       "example": "I have three cats, all of which are black."
+      }
+     ],
+     "len": 135
+    },
+    {
+     "body": "In this episode, we&#x27;ll hear more about living with debt by learning some useful new words and phrases.",
+     "gram": "In this episode, <span class=\"sl\">/</span> we&#x27;ll hear more about living with debt <span class=\"sl\">/</span> <span class=\"g\">by learning some useful new words and phrases<sup>21</sup></span>.",
+     "ja": "今回は、役に立つ新しい単語や表現を学びながら、借金とともに暮らすことについてもっと聞いていきます。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 21,
+       "title": "by -ing（〜することで）",
+       "expl": "by learning some useful new words で「役に立つ新しい単語を学ぶことで」。",
+       "pattern": "by -ing",
+       "example": "You get better by practising."
+      }
+     ],
+     "len": 102
+    },
+    {
+     "body": "And remember, you&#x27;ll find all the vocabulary used, plus a quiz and worksheet, on our website, bbclearningenglish.com.",
+     "gram": "And remember, <span class=\"sl\">/</span> you&#x27;ll find all the vocabulary <span class=\"g\">used<sup>22</sup></span>, <span class=\"sl\">/</span> <span class=\"g\">plus a quiz and worksheet<sup>23</sup></span>, <span class=\"sl\">/</span> on our website, bbclearningenglish.com.",
+     "ja": "そして、今回使った語彙はすべて、クイズやワークシートと一緒にウェブサイト bbclearningenglish.com にあります。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 22,
+       "title": "名詞 ＋ 過去分詞（〜された名詞）",
+       "expl": "all the vocabulary used で「使われた語彙すべて」。stress caused by ... は「…によって生じたストレス」。",
+       "pattern": "名詞 過去分詞",
+       "example": "the language used in the news"
+      },
+      {
+       "no": 23,
+       "title": "plus A（それに加えてA）",
+       "expl": "plus a quiz and worksheet で「それに加えてクイズとワークシートも」。",
+       "pattern": "A, plus B",
+       "example": "You get a room, plus breakfast."
+      }
+     ],
+     "len": 117
+    }
+   ]
+  },
+  {
+   "t": 122,
+   "sents": [
+    {
+     "body": "But first, I have a question for you, Pippa.",
+     "gram": "But first, I have a question for you, Pippa.",
+     "ja": "でもまずは、クイズだよ、ピッパ。",
+     "voc": [],
+     "notes": [],
+     "len": 44
+    },
+    {
+     "body": "According to debt support group The Money Charity, roughly how much is the average British adult in debt through credit cards, <span class=\"w\" data-m=\"当座貸越（口座残高を超えた借り越し）\">overdrafts</span> and personal loans?",
+     "gram": "<span class=\"g\">According to debt support group The Money Charity<sup>24</sup></span>, <span class=\"sl\">/</span> roughly <span class=\"g\">how much is the average British adult in debt<sup>25</sup></span> <span class=\"sl\">/</span> through credit cards, overdrafts and personal loans?",
+     "ja": "借金の相談団体マネー・チャリティによると、イギリスの大人は平均で、クレジットカードや口座の借り越し、個人ローンでおよそいくらの借金をしているでしょう？",
+     "voc": [
+      [
+       "overdrafts",
+       "当座貸越（口座残高を超えた借り越し）",
+       "ˈoʊvərdræfts"
+      ]
+     ],
+     "notes": [
+      {
+       "no": 24,
+       "title": "according to A（Aによると）",
+       "expl": "According to debt support group The Money Charity で「借金の支援団体マネー・チャリティによると」。",
+       "pattern": "according to A",
+       "example": "According to the news, ..."
+      },
+      {
+       "no": 25,
+       "title": "How much is S in debt?（Sはいくら借金があるか）",
+       "expl": "be in debt で「借金がある」。how much が借金の額をたずねる。",
+       "pattern": "How much is S in debt?",
+       "example": "How much is the company in debt?"
+      }
+     ],
+     "len": 157
+    },
+    {
+     "body": "Is it: a) £2,200, b) £4,200, or c) £6,200?",
+     "gram": "Is it: a) £2,200, b) £4,200, or c) £6,200?",
+     "ja": "a) 2200ポンド、b) 4200ポンド、c) 6200ポンド、どれでしょう？",
+     "voc": [],
+     "notes": [],
+     "len": 42
+    }
+   ]
+  },
+  {
+   "t": 146,
+   "sents": [
+    {
+     "body": "Hmm. I&#x27;m not sure.",
+     "gram": "Hmm. I&#x27;m not sure.",
+     "ja": "うーん、わからないな。",
+     "voc": [],
+     "notes": [],
+     "len": 18
+    },
+    {
+     "body": "I&#x27;ll say £2,200.",
+     "gram": "I&#x27;ll say £2,200.",
+     "ja": "2200ポンドにしておく。",
+     "voc": [],
+     "notes": [],
+     "len": 16
+    },
+    {
+     "body": "OK. Well, we will find out the answer later in the programme.",
+     "gram": "OK. Well, we will find out the answer later in the programme.",
+     "ja": "わかった。答えは番組の後半でわかるよ。",
+     "voc": [],
+     "notes": [],
+     "len": 61
+    }
+   ]
+  },
+  {
+   "t": 154,
+   "sents": [
+    {
+     "body": "Jason&#x27;s story features in a new book by <span class=\"w\" data-m=\"社会学者\">sociologist</span> Ryan Davey.",
+     "gram": "Jason&#x27;s story <span class=\"g\">features in a new book<sup>26</sup></span> by sociologist Ryan Davey.",
+     "ja": "ジェイソンの話は、社会学者ライアン・デイビーの新しい本に出てきます。",
+     "voc": [
+      [
+       "sociologist",
+       "社会学者",
+       "ˌsoʊsiˈɑːlədʒɪst"
+      ]
+     ],
+     "notes": [
+      {
+       "no": 26,
+       "title": "feature in A（Aに登場する）",
+       "expl": "Jason's story features in a new book で「ジェイソンの話が新しい本に出てくる」。",
+       "pattern": "S features in A",
+       "example": "The hotel features in the film."
+      }
+     ],
+     "len": 63
+    },
+    {
+     "body": "Ryan spent months living in a low-income <span class=\"w\" data-m=\"団地・公営住宅地\">housing estate</span>, which he gave the fictional name Woldham.",
+     "gram": "Ryan <span class=\"g\">spent months living in a low-income housing estate<sup>27</sup></span>, <span class=\"sl\">/</span> <span class=\"b1\">〈</span>which he <span class=\"g\">gave the fictional name Woldham<sup>28</sup></span><span class=\"b1\">〉</span>.",
+     "ja": "ライアンは何か月も低所得者向けの団地に住み、そこにウォルダムという仮の名前をつけました。",
+     "voc": [
+      [
+       "housing estate",
+       "団地・公営住宅地",
+       "ˈhaʊzɪŋ ɪˈsteɪt"
+      ]
+     ],
+     "notes": [
+      {
+       "no": 27,
+       "title": "spend 時間 -ing（〜して時間を過ごす）",
+       "expl": "spent months living in a ... housing estate で「団地に住んで何か月も過ごした」。",
+       "pattern": "spend 時間 -ing",
+       "example": "I spent a year working in Tokyo."
+      },
+      {
+       "no": 28,
+       "title": "give A the name B（AにBという名前をつける）",
+       "expl": "which he gave the fictional name Woldham で「彼がウォルダムという仮の名前をつけた（団地）」。which は give の目的語（A）。",
+       "pattern": "give A the name B",
+       "example": "They gave the dog the name Max."
+      }
+     ],
+     "len": 98
+    },
+    {
+     "body": "He talked with residents and listened to their money worries.",
+     "gram": "He talked with residents and listened to their money worries.",
+     "ja": "彼は住民と話し、お金の悩みに耳を傾けました。",
+     "voc": [],
+     "notes": [],
+     "len": 61
+    },
+    {
+     "body": "Here, Ryan explains more to BBC Radio 4&#x27;s Thinking Allowed:",
+     "gram": "Here, Ryan explains more to BBC Radio 4&#x27;s Thinking Allowed:",
+     "ja": "ここでライアンが、BBCラジオ4の「シンキング・アラウド」でくわしく説明しています。",
+     "voc": [],
+     "notes": [],
+     "len": 59
+    }
+   ]
+  },
+  {
+   "t": 168,
+   "sents": [
+    {
+     "body": "My approach was to let people know that I was interested in learning about their lives and how they were making ends meet, so I did some interviews with residents, and I paid attention to where debt came up in everyday conversations.",
+     "gram": "My approach was <span class=\"g\">to let people know<sup>29</sup></span> <span class=\"b3\">［</span>that I was <span class=\"g\">interested in learning<sup>30</sup></span> about their lives and <span class=\"b3\">［</span>how they were <span class=\"g\">making ends meet<sup>31</sup></span><span class=\"b3\">］</span><span class=\"b3\">］</span>, <span class=\"sl\">/</span> so I did some interviews with residents, <span class=\"sl\">/</span> and I paid attention to <span class=\"b3\">［</span>where debt <span class=\"g\">came up<sup>32</sup></span> in everyday conversations<span class=\"b3\">］</span>.",
+     "ja": "私のやり方は、住民の暮らしや、どうやってやりくりしているのかを知りたいと伝えることでした。住民にインタビューをして、ふだんの会話のどこで借金の話が出てくるかに注意を払いました。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 29,
+       "title": "補語の to do（〜することだ）",
+       "expl": "My approach was to let people know ... で「私のやり方は…を知ってもらうことだった」。let O know は「Oに知らせる」。",
+       "pattern": "S is/was to do",
+       "example": "My plan is to travel."
+      },
+      {
+       "no": 30,
+       "title": "be interested in -ing（〜することに興味がある）",
+       "expl": "interested in learning about their lives で「彼らの暮らしを知ることに興味がある」。",
+       "pattern": "be interested in -ing",
+       "example": "I'm interested in learning Spanish."
+      },
+      {
+       "no": 31,
+       "title": "make ends meet（なんとかやりくりする）",
+       "expl": "収入と支出の「両端（ends）」を合わせる、から。",
+       "pattern": "make ends meet",
+       "example": "It's hard to make ends meet."
+      },
+      {
+       "no": 32,
+       "title": "come up（話題に出る）",
+       "expl": "where debt came up in everyday conversations で「ふだんの会話のどこで借金の話が出たか」。",
+       "pattern": "S comes up",
+       "example": "Your name came up at the meeting."
+      }
+     ],
+     "len": 233
+    },
+    {
+     "body": "For many people in Woldham, Jason included, debt was an ordinary feature of daily life.",
+     "gram": "For many people in Woldham, <span class=\"sl\">/</span> <span class=\"g\">Jason included<sup>33</sup></span>, <span class=\"sl\">/</span> debt was an ordinary feature of daily life.",
+     "ja": "ジェイソンも含め、ウォルダムの多くの人にとって、借金は日常のありふれた一部でした。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 33,
+       "title": "A included（Aも含めて）",
+       "expl": "Jason included で「ジェイソンも含めて」。including Jason と同じ。",
+       "pattern": "名詞 included",
+       "example": "Everyone, me included, was tired."
+      }
+     ],
+     "len": 87
+    },
+    {
+     "body": "And beyond that, being in <span class=\"w\" data-m=\"（支払いの）滞納\">arrears</span> – so, being behind with one or more monthly payment commitments – was part of daily life.",
+     "gram": "And beyond that, <span class=\"sl\">/</span> <span class=\"g\">being in arrears<sup>7</sup></span> – <span class=\"sl\">/</span> so, <span class=\"g\">being behind with one or more monthly payment commitments<sup>34</sup></span> – <span class=\"sl\">/</span> was part of daily life.",
+     "ja": "それ以上に、滞納していること、つまり毎月の支払いのうち1つ以上が遅れていることも、日常の一部だったんです。",
+     "voc": [
+      [
+       "arrears",
+       "（支払いの）滞納",
+       "əˈrɪrz"
+      ]
+     ],
+     "notes": [
+      {
+       "no": 34,
+       "title": "be behind with A（Aが遅れている）",
+       "expl": "being behind with ... payment commitments で「支払いの約束が遅れていること」。",
+       "pattern": "be behind with A",
+       "example": "I'm behind with my rent."
+      }
+     ],
+     "len": 123
+    }
+   ]
+  },
+  {
+   "t": 198,
+   "sents": [
+    {
+     "body": "The people of Woldham were making ends meet.",
+     "gram": "The people of Woldham were making ends meet.",
+     "ja": "ウォルダムの人たちは、なんとかやりくりしていました。",
+     "voc": [],
+     "notes": [],
+     "len": 44
+    },
+    {
+     "body": "To make ends meet means having just enough money to pay for basic living expenses like food, bills and rent.",
+     "gram": "<span class=\"g\">To make ends meet<sup>35</sup></span> means having <span class=\"g\">just enough money to pay<sup>36</sup></span> for basic living expenses <span class=\"sl\">/</span> like food, bills and rent.",
+     "ja": "make ends meet とは、食費や光熱費、家賃といった基本的な生活費をちょうど払えるだけのお金があることです。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 35,
+       "title": "to do が主語（〜することは）",
+       "expl": "To make ends meet means ... で「make ends meet とは…という意味だ」。",
+       "pattern": "To do means ...",
+       "example": "To recap means to summarise."
+      },
+      {
+       "no": 36,
+       "title": "just enough A to do（〜するのにちょうど足りるA）",
+       "expl": "just enough money to pay for ... で「…を払うのにぎりぎり足りるお金」。",
+       "pattern": "just enough 名詞 to do",
+       "example": "We had just enough time to eat."
+      }
+     ],
+     "len": 108
+    },
+    {
+     "body": "Ryan found that many residents were in arrears, a phrase meaning to still owe money that should have already been repaid.",
+     "gram": "Ryan found <span class=\"b3\">［</span>that many residents were in arrears<span class=\"b3\">］</span>, <span class=\"sl\">/</span> a phrase meaning to still <span class=\"g\">owe money<sup>37</sup></span> <span class=\"b1\">〈</span>that <span class=\"g\">should have already been repaid<sup>38</sup></span><span class=\"b1\">〉</span>.",
+     "ja": "ライアンは、多くの住民が in arrears だとわかりました。本来もう返しているはずのお金をまだ借りたままだ、という意味の表現です。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 37,
+       "title": "owe money（借金がある・お金を借りている）",
+       "expl": "still owe money で「まだお金を借りたままだ」。",
+       "pattern": "owe (A) money",
+       "example": "I owe my brother £20."
+      },
+      {
+       "no": 38,
+       "title": "should have been 過去分詞（〜されているはずだった）",
+       "expl": "money that should have already been repaid で「もう返されているはずのお金」。",
+       "pattern": "should have been 過去分詞",
+       "example": "The work should have been finished."
+      }
+     ],
+     "len": 121
+    },
+    {
+     "body": "For most residents, debt was a normal part of daily life.",
+     "gram": "For most residents, debt was a normal part of daily life.",
+     "ja": "ほとんどの住民にとって、借金は日常の当たり前の一部でした。",
+     "voc": [],
+     "notes": [],
+     "len": 57
+    }
+   ]
+  },
+  {
+   "t": 221,
+   "sents": [
+    {
+     "body": "With a regular income, debt can be managed, but for those who are unemployed or on low incomes, it can cause serious <span class=\"w\" data-m=\"苦痛・苦しみ\">distress</span>.",
+     "gram": "<span class=\"g\">With a regular income<sup>39</sup></span>, <span class=\"sl\">/</span> debt <span class=\"g\">can be managed<sup>40</sup></span>, <span class=\"sl\">/</span> but for <span class=\"ante\" data-a=\"a5\">those</span> <span class=\"b1 rel\" data-a=\"a5\"><span class=\"b1\">〈</span></span>who are unemployed or on low incomes<span class=\"b1\">〉</span>, <span class=\"sl\">/</span> it can cause serious distress.",
+     "ja": "定期的な収入があれば借金はなんとかできますが、仕事がない人や収入が少ない人にとっては、深刻な苦しみのもとになりえます。",
+     "voc": [
+      [
+       "distress",
+       "苦痛・苦しみ",
+       "dɪˈstres"
+      ]
+     ],
+     "notes": [
+      {
+       "no": 39,
+       "title": "with A,（Aがあれば）",
+       "expl": "With a regular income で「定期的な収入があれば」。条件を表す。",
+       "pattern": "With A, S V",
+       "example": "With your help, we can do it."
+      },
+      {
+       "no": 40,
+       "title": "can be 過去分詞（〜されうる）",
+       "expl": "debt can be managed で「借金はなんとかできる」。",
+       "pattern": "can be 過去分詞",
+       "example": "This can be fixed."
+      }
+     ],
+     "len": 126
+    },
+    {
+     "body": "Here, Ryan discusses how the residents he met felt about their debt with BBC Radio 4&#x27;s Thinking Allowed:",
+     "gram": "Here, Ryan discusses <span class=\"b3\">［</span>how <span class=\"ante\" data-a=\"a6\">the residents</span> <span class=\"b1 rel\" data-a=\"a6\"><span class=\"b1\">〈</span></span>he met<span class=\"b1\">〉</span> felt about their debt<span class=\"b3\">］</span> <span class=\"sl\">/</span> with BBC Radio 4&#x27;s Thinking Allowed:",
+     "ja": "ここでライアンが、BBCラジオ4の「シンキング・アラウド」で、出会った住民が借金をどう感じていたかを話しています。",
+     "voc": [],
+     "notes": [],
+     "len": 104
+    }
+   ]
+  },
+  {
+   "t": 237,
+   "sents": [
+    {
+     "body": "Jason actually <span class=\"w\" data-m=\"揺れ動いた\">fluctuated</span> between wanting to clear all of his debts on the one hand, and on the other what he described as living on the never-never, and actually questioning the supposed moral <span class=\"w\" data-m=\"義務\">obligation</span> to pay his debts.",
+     "gram": "Jason actually fluctuated <span class=\"g\">between wanting to clear all of his debts<sup>41</sup></span> <span class=\"g\">on the one hand<sup>42</sup></span>, <span class=\"sl\">/</span> and on the other <span class=\"b3\">［</span>what he <span class=\"g\">described as living on the never-never<sup>43</sup></span><span class=\"b3\">］</span>, <span class=\"sl\">/</span> and actually questioning the supposed moral obligation to pay his debts.",
+     "ja": "ジェイソンは、一方では借金を全部返したいと思いながら、もう一方では、彼の言う「ネバーネバー」で暮らすこと、つまり借金を返すべきだという道徳的な義務そのものを疑うことの間で、実は揺れ動いていました。",
+     "voc": [
+      [
+       "fluctuated",
+       "揺れ動いた",
+       "ˈflʌktʃueɪtɪd"
+      ],
+      [
+       "obligation",
+       "義務",
+       "ˌɑːblɪˈɡeɪʃn"
+      ]
+     ],
+     "notes": [
+      {
+       "no": 41,
+       "title": "fluctuate between A and B（AとBの間で揺れ動く）",
+       "expl": "between wanting to clear ... on the one hand, and on the other what he described as ... で「一方では…したい気持ちと、もう一方では…との間で」。",
+       "pattern": "between A and B",
+       "example": "Prices fluctuate between $10 and $15."
+      },
+      {
+       "no": 42,
+       "title": "on the one hand ..., on the other ...（一方では…、他方では…）",
+       "expl": "2つの考えを比べるときの決まった言い方。",
+       "pattern": "On the one hand, ... On the other (hand), ...",
+       "example": "On the one hand it's cheap; on the other, it's slow."
+      },
+      {
+       "no": 43,
+       "title": "describe A as B（AをBと表現する）",
+       "expl": "what he described as living on the never-never で「彼が『ネバーネバーで暮らす』と表現したもの」。",
+       "pattern": "describe A as B",
+       "example": "She described it as a dream."
+      }
+     ],
+     "len": 222
+    },
+    {
+     "body": "Over the months that I knew him, the financial <span class=\"w\" data-m=\"重圧・負担\">strain</span> on him and his partner increased.",
+     "gram": "<span class=\"g\">Over<sup>44</sup></span> <span class=\"ante\" data-a=\"a7\">the months</span> <span class=\"b1 rel\" data-a=\"a7\"><span class=\"b1\">〈</span></span>that I knew him<span class=\"b1\">〉</span>, <span class=\"sl\">/</span> the financial strain on him and his partner increased.",
+     "ja": "私が彼と知り合っていた数か月の間に、彼とパートナーにかかるお金の重圧は増していきました。",
+     "voc": [
+      [
+       "strain",
+       "重圧・負担",
+       "streɪn"
+      ]
+     ],
+     "notes": [
+      {
+       "no": 44,
+       "title": "over 期間（〜の間に）",
+       "expl": "Over the months that I knew him で「彼と知り合っていた数か月の間に」。",
+       "pattern": "over 期間",
+       "example": "Over the years, things changed."
+      }
+     ],
+     "len": 87
+    },
+    {
+     "body": "They missed some of their bills.",
+     "gram": "They <span class=\"g\">missed some of their bills<sup>45</sup></span>.",
+     "ja": "いくつかの支払いができなくなりました。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 45,
+       "title": "miss a bill / payment（支払いをし損ねる）",
+       "expl": "missed some of their bills で「いくつかの請求を払えなかった」。",
+       "pattern": "miss a payment",
+       "example": "Don't miss a payment."
+      }
+     ],
+     "len": 32
+    },
+    {
+     "body": "Their internet was disconnected.",
+     "gram": "Their internet was disconnected.",
+     "ja": "インターネットも止められました。",
+     "voc": [],
+     "notes": [],
+     "len": 32
+    }
+   ]
+  },
+  {
+   "t": 262,
+   "sents": [
+    {
+     "body": "Jason was living on the <span class=\"w\" data-m=\"（俗）分割払い・借金暮らし\">never-never</span>, an informal phrase for buying the things you need by making regular small payments over a long time.",
+     "gram": "Jason was living on the never-never, <span class=\"sl\">/</span> an informal phrase for buying <span class=\"ante\" data-a=\"a8\">the things</span> <span class=\"b1 rel\" data-a=\"a8\"><span class=\"b1\">〈</span></span>you need<span class=\"b1\">〉</span> <span class=\"sl\">/</span> by making regular small payments over a long time.",
+     "ja": "ジェイソンは living on the never-never の状態でした。必要なものを、長い期間にわたって少しずつ定期的に払って買うことを表すくだけた言い方です。",
+     "voc": [
+      [
+       "never-never",
+       "（俗）分割払い・借金暮らし",
+       "ˈnevər ˈnevər"
+      ]
+     ],
+     "notes": [],
+     "len": 137
+    },
+    {
+     "body": "It&#x27;s called the never-never because it seems the debt will never be repaid.",
+     "gram": "It&#x27;s <span class=\"g\">called the never-never<sup>46</sup></span> <span class=\"b2\">（</span>because it seems <span class=\"b3\">［</span>the debt will never be repaid<span class=\"b3\">］</span><span class=\"b2\">）</span>.",
+     "ja": "借金がいつまでも返し終わらないように思えるので、ネバーネバー（決してない）と呼ばれるんです。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 46,
+       "title": "be called A（Aと呼ばれる）",
+       "expl": "It's called the never-never で「それはネバーネバーと呼ばれる」。",
+       "pattern": "S is called A",
+       "example": "This dish is called sushi."
+      }
+     ],
+     "len": 75
+    },
+    {
+     "body": "Jason experienced financial strain – emotional stress caused by a lack of money to meet his basic needs or to repay his debt.",
+     "gram": "Jason experienced financial strain – <span class=\"sl\">/</span> emotional stress <span class=\"g\">caused by a lack of money<sup>22</sup></span> <span class=\"sl\">/</span> to <span class=\"g\">meet his basic needs<sup>47</sup></span> or to repay his debt.",
+     "ja": "ジェイソンは financial strain、つまり基本的な暮らしに必要なものをまかなったり借金を返したりするお金が足りないことによる、心のストレスを経験していました。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 47,
+       "title": "meet one's needs（必要を満たす）",
+       "expl": "meet his basic needs で「基本的な生活に必要なものをまかなう」。",
+       "pattern": "meet A's needs",
+       "example": "The plan meets everyone's needs."
+      }
+     ],
+     "len": 125
+    }
+   ]
+  },
+  {
+   "t": 285,
+   "sents": [
+    {
+     "body": "Debt is a serious issue.",
+     "gram": "Debt is a serious issue.",
+     "ja": "借金は深刻な問題です。",
+     "voc": [],
+     "notes": [],
+     "len": 24
+    },
+    {
+     "body": "It affects many people and there are support groups who can help if you need it.",
+     "gram": "It affects many people <span class=\"sl\">/</span> and there are <span class=\"ante\" data-a=\"a9\">support groups</span> <span class=\"b1 rel\" data-a=\"a9\"><span class=\"b1\">〈</span></span>who can help <span class=\"b2\">（</span>if you need it<span class=\"b2\">）</span><span class=\"b1\">〉</span>.",
+     "ja": "多くの人に関わることで、必要なら助けてくれる支援団体もあります。",
+     "voc": [],
+     "notes": [],
+     "len": 80
+    },
+    {
+     "body": "OK. Neil, what was the answer to your question?",
+     "gram": "OK. Neil, what was the answer to your question?",
+     "ja": "じゃあニール、クイズの答えは？",
+     "voc": [],
+     "notes": [],
+     "len": 47
+    }
+   ]
+  },
+  {
+   "t": 294,
+   "sents": [
+    {
+     "body": "I asked what the average amount of debt a British adult has through credit cards, overdrafts and personal loans.",
+     "gram": "I asked <span class=\"b3\">［</span>what the average amount of debt <span class=\"b1\">〈</span>a British adult has<span class=\"b1\">〉</span> through credit cards, overdrafts and personal loans<span class=\"b3\">］</span>.",
+     "ja": "イギリスの大人がクレジットカードや借り越し、個人ローンで抱えている借金の平均額はいくらか、と聞いたね。",
+     "voc": [],
+     "notes": [],
+     "len": 112
+    },
+    {
+     "body": "I said it was around £2,200.",
+     "gram": "I said it was around £2,200.",
+     "ja": "わたしは2200ポンドくらいって答えた。",
+     "voc": [],
+     "notes": [],
+     "len": 28
+    },
+    {
+     "body": "I&#x27;m afraid that&#x27;s not the right answer.",
+     "gram": "<span class=\"g\">I&#x27;m afraid<sup>48</sup></span> that&#x27;s not the right answer.",
+     "ja": "残念だけど、それは正解じゃないんだ。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 48,
+       "title": "I'm afraid ...（残念ながら〜）",
+       "expl": "言いにくいことを丁寧に伝える前置き。",
+       "pattern": "I'm afraid (that) S V",
+       "example": "I'm afraid I can't come."
+      }
+     ],
+     "len": 39
+    },
+    {
+     "body": "In fact, it&#x27;s £4,232.",
+     "gram": "In fact, it&#x27;s £4,232.",
+     "ja": "実は4232ポンドなんだ。",
+     "voc": [],
+     "notes": [],
+     "len": 21
+    },
+    {
+     "body": "OK.",
+     "gram": "OK.",
+     "ja": "なるほど。",
+     "voc": [],
+     "notes": [],
+     "len": 3
+    }
+   ]
+  },
+  {
+   "t": 313,
+   "sents": [
+    {
+     "body": "Let&#x27;s recap the vocabulary we&#x27;ve learned, starting with debt – money a person has borrowed and needs to give back.",
+     "gram": "Let&#x27;s recap <span class=\"ante\" data-a=\"a10\">the vocabulary</span> <span class=\"b1 rel\" data-a=\"a10\"><span class=\"b1\">〈</span></span>we&#x27;ve learned<span class=\"b1\">〉</span>, <span class=\"sl\">/</span> <span class=\"g\">starting with debt<sup>49</sup></span> – <span class=\"sl\">/</span> money <span class=\"b1\">〈</span>a person has borrowed and needs to give back<span class=\"b1\">〉</span>.",
+     "ja": "では、学んだ語彙をおさらいしましょう。まずは debt、人が借りていて返す必要があるお金。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 49,
+       "title": "starting with A（Aから始めて）",
+       "expl": "starting with debt で「debt から始めて」。",
+       "pattern": "..., starting with A",
+       "example": "Let's start with you."
+      }
+     ],
+     "len": 114
+    },
+    {
+     "body": "The phrases to pay back, to pay off, and to clear a debt all mean to give back money you have borrowed.",
+     "gram": "The phrases to pay back, to pay off, and to clear a debt <span class=\"sl\">/</span> <span class=\"g\">all mean<sup>50</sup></span> to give back money <span class=\"b1\">〈</span>you have borrowed<span class=\"b1\">〉</span>.",
+     "ja": "pay back、pay off、clear a debt という表現は、どれも借りたお金を返すという意味です。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 50,
+       "title": "A, B, and C all mean ...（A、B、Cはどれも〜という意味だ）",
+       "expl": "all が主語のあとで「みんな」。",
+       "pattern": "S all 動詞",
+       "example": "They all agree."
+      }
+     ],
+     "len": 103
+    },
+    {
+     "body": "If someone is making ends meet, they have just enough money to pay for basic living expenses.",
+     "gram": "If someone is making ends meet, they have just enough money to pay for basic living expenses.",
+     "ja": "誰かが making ends meet なら、基本的な生活費を払えるだけのお金がちょうどあるということです。",
+     "voc": [],
+     "notes": [],
+     "len": 93
+    },
+    {
+     "body": "And if they are in arrears, they still owe money that should have been repaid already.",
+     "gram": "And <span class=\"b2\">（</span>if they are in arrears<span class=\"b2\">）</span>, <span class=\"sl\">/</span> they still owe <span class=\"ante\" data-a=\"a11\">money</span> <span class=\"b1 rel\" data-a=\"a11\"><span class=\"b1\">〈</span></span>that should have been repaid already<span class=\"b1\">〉</span>.",
+     "ja": "そして in arrears なら、もう返しているはずのお金をまだ借りたままだということです。",
+     "voc": [],
+     "notes": [],
+     "len": 86
+    },
+    {
+     "body": "If you buy something on the never-never, you buy it by making small regular payments over a long period.",
+     "gram": "If you buy something on the never-never, you buy it by making small regular payments over a long period.",
+     "ja": "何かを on the never-never で買うとは、長い期間にわたって少しずつ定期的に払って買うことです。",
+     "voc": [],
+     "notes": [],
+     "len": 104
+    },
+    {
+     "body": "And finally, financial strain is emotional stress caused by a lack of money to meet your basic needs.",
+     "gram": "And finally, financial strain is emotional stress caused by a lack of money to meet your basic needs.",
+     "ja": "そして最後に、financial strain は、基本的な暮らしに必要なものをまかなうお金が足りないことによる、心のストレスです。",
+     "voc": [],
+     "notes": [],
+     "len": 101
+    }
+   ]
+  },
+  {
+   "t": 351,
+   "sents": [
+    {
+     "body": "Once again, our six minutes are up, but if you&#x27;d like to know how debt is spelled and all the other words from this episode, visit our website, bbclearningenglish.com, to find a full vocabulary list.",
+     "gram": "Once again, our six minutes <span class=\"g\">are up<sup>51</sup></span>, <span class=\"sl\">/</span> but <span class=\"b2\">（</span>if you&#x27;d like to know <span class=\"b3\">［</span>how debt is spelled<span class=\"b3\">］</span> and all the other words from this episode<span class=\"b2\">）</span>, <span class=\"sl\">/</span> visit our website, bbclearningenglish.com, <span class=\"sl\">/</span> <span class=\"g\">to find a full vocabulary list<sup>52</sup></span>.",
+     "ja": "今回も6分が終わりました。debt のつづりや今回のほかの単語を知りたいなら、ウェブサイト bbclearningenglish.com で語彙リストを見てね。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 51,
+       "title": "S is/are up（時間が終わる）",
+       "expl": "our six minutes are up で「6分が終わった」。",
+       "pattern": "time is up",
+       "example": "Time's up!"
+      },
+      {
+       "no": 52,
+       "title": "目的の to do（〜するために）",
+       "expl": "visit our website ... to find a full vocabulary list で「語彙リストを見つけるためにサイトに来て」。",
+       "pattern": "動詞 ... to do",
+       "example": "I went out to buy milk."
+      }
+     ],
+     "len": 199
+    },
+    {
+     "body": "See you again soon.",
+     "gram": "See you again soon.",
+     "ja": "またすぐに会いましょう。",
+     "voc": [],
+     "notes": [],
+     "len": 19
+    },
+    {
+     "body": "But for now, it&#x27;s goodbye.",
+     "gram": "But for now, it&#x27;s goodbye.",
+     "ja": "今日はこれでさようなら。",
+     "voc": [],
+     "notes": [],
+     "len": 26
+    },
+    {
+     "body": "Bye!",
+     "gram": "Bye!",
+     "ja": "バイバイ！",
+     "voc": [],
+     "notes": [],
+     "len": 4
+    }
+   ]
+  }
+ ]
+}

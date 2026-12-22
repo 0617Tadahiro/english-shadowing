@@ -160,7 +160,7 @@ PARAS = [
    gram="It's... it's virtual, it's online, it disappears, / {{whereas:whereas gold is something solid}}, something dependable / and, you know, maybe something a little bit old fashioned.",
    ja="仮想的で、オンラインで、消えてしまう。それに対して金は、しっかりしていて頼りになるもので、まあ、ちょっと古風なものかもしれません。"),
  D(body="And maybe it's a [[hankering|強い欲求・あこがれ|ˈhæŋkərɪŋ]] for traditional values rather than what is super modern and super changeable.",
-   gram="And maybe it's a hankering for traditional values / {{ratherthan:rather than ［what is super modern and super changeable］}}.",
+   gram="And maybe it's a hankering for traditional values / {{ratherthan:rather than}} ［what is super modern and super changeable］.",
    ja="そして、ものすごく現代的でころころ変わるものよりも、昔ながらの価値を強く求める気持ちなのかもしれません。"),
 ],
 [

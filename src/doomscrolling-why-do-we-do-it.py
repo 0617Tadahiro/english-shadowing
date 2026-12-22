@@ -99,7 +99,7 @@ PARAS = [
    gram="There's another theory: / way back in human history, （when we lived in caves）, / {{itseemed:it seemed everything could kill us}}, / {{fromto:from wild animals to eating the wrong mushroom}}.",
    ja="もう1つの説はこうです。人類の歴史のずっと昔、洞窟に住んでいたころは、野生動物から間違ったキノコを食べることまで、あらゆるものが命取りになりそうでした。"),
  D(body="Knowing what the dangers were, and how to avoid them, was [[vital|欠かせない|ˈvaɪtl]] to our survival, and from an evolutionary [[perspective|観点|pərˈspektɪv]], survival is everything.",
-   gram="{{gerundsubj:Knowing ［what the dangers were］, and ［how to avoid them］}}, / was vital to our survival, / and {{fromperspective:from an evolutionary perspective}}, survival is everything.",
+   gram="{{gerundsubj:Knowing}} ［what the dangers were］, and ［how to avoid them］, / was vital to our survival, / and {{fromperspective:from an evolutionary perspective}}, survival is everything.",
    ja="何が危険で、それをどう避けるかを知ることは生き残るために欠かせず、進化の観点からすれば、生き残ることがすべてなんです。"),
 ],
 [
@@ -107,7 +107,7 @@ PARAS = [
    gram="{{asaresult:As a result}}, / we humans naturally {{payattention:pay attention to the negative stuff}}, / «something» 〈Ella {{calloc:calls 'negativity bias'}}〉.",
    ja="その結果、私たち人間は自然と悪いことに目を向けます。エラはこれを「ネガティビティ・バイアス」と呼んでいます。"),
  D(body="But while cavemen only knew what was happening in their local area, nowadays we know the bad news from all over the world.",
-   gram="But （{{whilecontrast:while cavemen only knew ［what was happening in their local area］}}）, / nowadays we know the bad news from all over the world.",
+   gram="But （{{whilecontrast:while cavemen only knew}} ［what was happening in their local area］）, / nowadays we know the bad news from all over the world.",
    ja="でも、洞窟に住んでいた人たちが自分の住む地域で起きていることしか知らなかったのに対して、今では世界中の悪いニュースがわかります。"),
  D(body="Here's Ella again, discussing this with her friend, TV presenter, Clara Amfo, for BBC Radio 4 programme, Why Do We Do That?",
    ja="こちらは再びエラが、友人でテレビ司会者のクララ・アンフォと、BBCラジオ4の番組「ホワイ・ドゥー・ウィー・ドゥー・ザット？」でこのことを話しているところです。"),

@@ -608,7 +608,7 @@
     },
     {
      "body": "Knowing what the dangers were, and how to avoid them, was <span class=\"w\" data-m=\"欠かせない\">vital</span> to our survival, and from an evolutionary <span class=\"w\" data-m=\"観点\">perspective</span>, survival is everything.",
-     "gram": "<span class=\"g\">Knowing <span class=\"b3\">［</span>what the dangers were<span class=\"b3\">］</span>, and <span class=\"b3\">［</span>how to avoid them<span class=\"b3\">］</span><sup>22</sup></span>, <span class=\"sl\">/</span> was vital to our survival, <span class=\"sl\">/</span> and <span class=\"g\">from an evolutionary perspective<sup>32</sup></span>, survival is everything.",
+     "gram": "<span class=\"g\">Knowing<sup>22</sup></span> <span class=\"b3\">［</span>what the dangers were<span class=\"b3\">］</span>, and <span class=\"b3\">［</span>how to avoid them<span class=\"b3\">］</span>, <span class=\"sl\">/</span> was vital to our survival, <span class=\"sl\">/</span> and <span class=\"g\">from an evolutionary perspective<sup>32</sup></span>, survival is everything.",
      "ja": "何が危険で、それをどう避けるかを知ることは生き残るために欠かせず、進化の観点からすれば、生き残ることがすべてなんです。",
      "voc": [
       [
@@ -670,7 +670,7 @@
     },
     {
      "body": "But while cavemen only knew what was happening in their local area, nowadays we know the bad news from all over the world.",
-     "gram": "But <span class=\"b2\">（</span><span class=\"g\">while cavemen only knew <span class=\"b3\">［</span>what was happening in their local area<span class=\"b3\">］</span><sup>36</sup></span><span class=\"b2\">）</span>, <span class=\"sl\">/</span> nowadays we know the bad news from all over the world.",
+     "gram": "But <span class=\"b2\">（</span><span class=\"g\">while cavemen only knew<sup>36</sup></span> <span class=\"b3\">［</span>what was happening in their local area<span class=\"b3\">］</span><span class=\"b2\">）</span>, <span class=\"sl\">/</span> nowadays we know the bad news from all over the world.",
      "ja": "でも、洞窟に住んでいた人たちが自分の住む地域で起きていることしか知らなかったのに対して、今では世界中の悪いニュースがわかります。",
      "voc": [],
      "notes": [

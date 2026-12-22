@@ -1,5 +1,5 @@
 {
- "current": "why-gold-is-so-valuable",
+ "current": "living-with-debt",
  "lessons": [
   {
    "slug": "is-it-normal-to-talk-to-yourself",
@@ -180,6 +180,16 @@
    "added": "2026-12-22",
    "words": 19,
    "sents": 66
+  },
+  {
+   "slug": "living-with-debt",
+   "title": "Living with debt",
+   "source": "BBC 6 Minute English",
+   "minutes": 6,
+   "id": "dgFm7A8pyzo",
+   "added": "2026-12-22",
+   "words": 13,
+   "sents": 70
   }
  ]
 }
