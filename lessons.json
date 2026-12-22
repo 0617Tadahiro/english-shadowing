@@ -1,5 +1,5 @@
 {
- "current": "is-this-the-end-of-british-drinking-culture",
+ "current": "is-gen-z-getting-less-intelligent",
  "lessons": [
   {
    "slug": "is-it-normal-to-talk-to-yourself",
@@ -140,6 +140,36 @@
    "added": "2026-12-20",
    "words": 9,
    "sents": 87
+  },
+  {
+   "slug": "the-benefits-of-doing-nothing",
+   "title": "The benefits of doing nothing",
+   "source": "BBC 6 Minute English",
+   "minutes": 6,
+   "id": "Y681hXWwhQY",
+   "added": "2026-12-22",
+   "words": 30,
+   "sents": 58
+  },
+  {
+   "slug": "doomscrolling-why-do-we-do-it",
+   "title": "Doomscrolling: Why do we do it?",
+   "source": "BBC 6 Minute English",
+   "minutes": 6,
+   "id": "WsKg6HsoDaw",
+   "added": "2026-12-22",
+   "words": 26,
+   "sents": 60
+  },
+  {
+   "slug": "is-gen-z-getting-less-intelligent",
+   "title": "Is Gen Z getting less intelligent?",
+   "source": "BBC 6 Minute English",
+   "minutes": 6,
+   "id": "Q0Cgk4kKDfQ",
+   "added": "2026-12-22",
+   "words": 12,
+   "sents": 64
   }
  ]
 }

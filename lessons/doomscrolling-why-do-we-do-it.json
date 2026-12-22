@@ -1,0 +1,1184 @@
+{
+ "id": "WsKg6HsoDaw",
+ "title": "Doomscrolling: Why do we do it?",
+ "source": "BBC 6 Minute English",
+ "duration": 381,
+ "ted": "https://www.bbc.co.uk/learningenglish/english/features/6-minute-english_2023",
+ "linkLabel": "BBCのページ",
+ "slug": "doomscrolling-why-do-we-do-it",
+ "added": "2026-12-22",
+ "minutes": 6,
+ "paras": [
+  {
+   "t": 6,
+   "sents": [
+    {
+     "body": "Hello. This is 6 Minute English from BBC Learning English.",
+     "gram": "Hello. This is 6 Minute English from BBC Learning English.",
+     "ja": "こんにちは。BBCラーニング・イングリッシュの「6ミニット・イングリッシュ」です。",
+     "voc": [],
+     "notes": [],
+     "len": 58
+    },
+    {
+     "body": "I&#x27;m Sam.",
+     "gram": "I&#x27;m Sam.",
+     "ja": "サムです。",
+     "voc": [],
+     "notes": [],
+     "len": 8
+    },
+    {
+     "body": "And I&#x27;m Neil.",
+     "gram": "And I&#x27;m Neil.",
+     "ja": "ニールです。",
+     "voc": [],
+     "notes": [],
+     "len": 13
+    }
+   ]
+  },
+  {
+   "t": 11,
+   "sents": [
+    {
+     "body": "Have you heard the expression <span class=\"w\" data-m=\"ドゥームスクロール（暗いニュースを延々と見続けること）\">doomscrolling</span>, Neil?",
+     "gram": "<span class=\"g\">Have you heard<sup>1</sup></span> the expression doomscrolling, Neil?",
+     "ja": "ドゥームスクロールという言葉を聞いたことある、ニール？",
+     "voc": [
+      [
+       "doomscrolling",
+       "ドゥームスクロール（暗いニュースを延々と見続けること）",
+       "ˈduːmskroʊlɪŋ"
+      ]
+     ],
+     "notes": [
+      {
+       "no": 1,
+       "title": "現在完了の経験 Have you heard ...?",
+       "expl": "「〜を聞いたことがある？」と今までの経験をたずねる。",
+       "pattern": "Have you heard (of) A?",
+       "example": "Have you heard of this band?"
+      }
+     ],
+     "len": 50
+    },
+    {
+     "body": "It&#x27;s when people spend a lot of time reading, or &#x27;scrolling&#x27;, a mobile phone or computer screen in order to read negative news stories – stories full of <span class=\"w\" data-m=\"破滅・暗い運命\">doom</span>.",
+     "gram": "<span class=\"g\">It&#x27;s when<sup>2</sup></span> people <span class=\"g\">spend a lot of time reading<sup>3</sup></span>, or &#x27;scrolling&#x27;, a mobile phone or computer screen <span class=\"sl\">/</span> <span class=\"g\">in order to read<sup>4</sup></span> negative news stories – <span class=\"sl\">/</span> stories <span class=\"g\">full of doom<sup>5</sup></span>.",
+     "ja": "スマホやパソコンの画面を読む、つまり「スクロール」することに長い時間を使って、悪いニュース、つまり暗い話ばかりの記事を読むことだよ。",
+     "voc": [
+      [
+       "doom",
+       "破滅・暗い運命",
+       "duːm"
+      ]
+     ],
+     "notes": [
+      {
+       "no": 2,
+       "title": "It's when S V（それは〜するときのことだ）",
+       "expl": "言葉の意味を説明するときの口語的な言い方。",
+       "pattern": "It's when S V",
+       "example": "Jet lag? It's when your body clock is wrong."
+      },
+      {
+       "no": 3,
+       "title": "spend 時間 -ing（〜して時間を過ごす）",
+       "expl": "spend a lot of time reading で「読むことに長い時間を使う」。",
+       "pattern": "spend 時間 -ing",
+       "example": "I spend an hour reading every night."
+      },
+      {
+       "no": 4,
+       "title": "in order to do（〜するために）",
+       "expl": "目的をはっきり言う形。to do だけより改まった感じ。",
+       "pattern": "in order to do",
+       "example": "I left early in order to catch the train."
+      },
+      {
+       "no": 5,
+       "title": "full of A（Aでいっぱいの）",
+       "expl": "stories full of doom で「暗いことでいっぱいの記事」。名詞を後ろから説明している。",
+       "pattern": "名詞 full of A",
+       "example": "a box full of toys"
+      }
+     ],
+     "len": 158
+    }
+   ]
+  },
+  {
+   "t": 25,
+   "sents": [
+    {
+     "body": "I hate to admit it, but I do sometimes doomscroll.",
+     "gram": "<span class=\"g\">I hate to admit it<sup>6</sup></span>, <span class=\"sl\">/</span> but I <span class=\"g\">do sometimes doomscroll<sup>7</sup></span>.",
+     "ja": "認めたくないけど、ぼくも時々ドゥームスクロールしてるよ。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 6,
+       "title": "I hate to admit it, but ...（認めたくないけど〜）",
+       "expl": "言いにくいことを打ち明けるときの前置き。",
+       "pattern": "I hate to admit it, but S V",
+       "example": "I hate to admit it, but you're right."
+      },
+      {
+       "no": 7,
+       "title": "強調の do（本当に〜する）",
+       "expl": "I do sometimes doomscroll / we do hear の do は動詞を強める。「実際に〜する」。",
+       "pattern": "S do 動詞の原形",
+       "example": "I do like it!"
+      }
+     ],
+     "len": 50
+    },
+    {
+     "body": "Well don&#x27;t feel too bad, Neil, because you&#x27;re not alone.",
+     "gram": "Well don&#x27;t feel too bad, Neil, because you&#x27;re not alone.",
+     "ja": "まあ、あまり気にしないで、ニール。あなただけじゃないから。",
+     "voc": [],
+     "notes": [],
+     "len": 56
+    },
+    {
+     "body": "Research from the University of California found that people all over the world doomscroll, <span class=\"w\" data-m=\"〜に関係なく\">regardless of</span> culture.",
+     "gram": "Research from the University of California found <span class=\"b3\">［</span>that people all over the world doomscroll, <span class=\"sl\">/</span> <span class=\"g\">regardless of culture<sup>8</sup></span><span class=\"b3\">］</span>.",
+     "ja": "カリフォルニア大学の研究によると、文化に関係なく、世界中の人がドゥームスクロールしているんです。",
+     "voc": [
+      [
+       "regardless of",
+       "〜に関係なく",
+       "rɪˈɡɑːrdləs əv"
+      ]
+     ],
+     "notes": [
+      {
+       "no": 8,
+       "title": "regardless of A（Aに関係なく）",
+       "expl": "regardless of culture で「文化に関係なく」。",
+       "pattern": "regardless of A",
+       "example": "Anyone can join, regardless of age."
+      }
+     ],
+     "len": 114
+    },
+    {
+     "body": "What&#x27;s more, there may even be <span class=\"w\" data-m=\"進化の\">evolutionary</span> reasons why we&#x27;re attracted to bad news.",
+     "gram": "<span class=\"g\">What&#x27;s more<sup>9</sup></span>, <span class=\"sl\">/</span> there may even be evolutionary <span class=\"ante\" data-a=\"a1\">reasons</span> <span class=\"b1 rel\" data-a=\"a1\"><span class=\"b1\">〈</span></span><span class=\"g\">why<sup>10</sup></span> we&#x27;re <span class=\"g\">attracted to bad news<sup>11</sup></span><span class=\"b1\">〉</span>.",
+     "ja": "さらに、私たちが悪いニュースに引きつけられるのには、進化上の理由まであるかもしれません。",
+     "voc": [
+      [
+       "evolutionary",
+       "進化の",
+       "ˌevəˈluːʃəneri"
+      ]
+     ],
+     "notes": [
+      {
+       "no": 9,
+       "title": "What's more,（さらに・そのうえ）",
+       "expl": "前の内容に、もっと強い情報を足すときに使う。",
+       "pattern": "What's more, S V",
+       "example": "It's cheap. What's more, it's fast."
+      },
+      {
+       "no": 10,
+       "title": "関係副詞 why（〜する理由）",
+       "expl": "reasons why we're attracted to bad news で「私たちが悪いニュースに引きつけられる理由」。",
+       "pattern": "reason(s) why S V",
+       "example": "That's the reason why I came."
+      },
+      {
+       "no": 11,
+       "title": "be attracted to A（Aに引きつけられる）",
+       "expl": "受け身の形で「Aにひかれる」。",
+       "pattern": "be attracted to A",
+       "example": "Bees are attracted to bright colours."
+      }
+     ],
+     "len": 84
+    }
+   ]
+  },
+  {
+   "t": 44,
+   "sents": [
+    {
+     "body": "In this programme, we&#x27;ll be investigating why we feel <span class=\"w\" data-m=\"（〜せずに）いられない\">compelled</span> to look at, and even <span class=\"w\" data-m=\"探し求める\">seek out</span>, bad news.",
+     "gram": "In this programme, <span class=\"sl\">/</span> we&#x27;ll be investigating <span class=\"b3\">［</span>why we <span class=\"g\">feel compelled to look at<sup>12</sup></span>, and even seek out, bad news<span class=\"b3\">］</span>.",
+     "ja": "この番組では、私たちがなぜ悪いニュースを見ずにはいられず、さらには自分から探しにいってしまうのかを調べます。",
+     "voc": [
+      [
+       "compelled",
+       "（〜せずに）いられない",
+       "kəmˈpeld"
+      ],
+      [
+       "seek out",
+       "探し求める",
+       "siːk aʊt"
+      ]
+     ],
+     "notes": [
+      {
+       "no": 12,
+       "title": "feel compelled to do（〜せずにはいられない）",
+       "expl": "feel compelled to look at, and even seek out, bad news で「悪いニュースを見ずにはいられず、探しにさえ行く」。look at と seek out が bad news を共有している。",
+       "pattern": "feel compelled to do",
+       "example": "I felt compelled to say something."
+      }
+     ],
+     "len": 104
+    },
+    {
+     "body": "And, as usual, we&#x27;ll be learning some new vocabulary, as well.",
+     "gram": "And, as usual, we&#x27;ll be learning some new vocabulary, as well.",
+     "ja": "そして、いつものように新しい語彙も学びます。",
+     "voc": [],
+     "notes": [],
+     "len": 62
+    }
+   ]
+  },
+  {
+   "t": 55,
+   "sents": [
+    {
+     "body": "But before that I have a question for you, Neil.",
+     "gram": "But before that I have a question for you, Neil.",
+     "ja": "でもその前に、クイズがあるよ、ニール。",
+     "voc": [],
+     "notes": [],
+     "len": 48
+    },
+    {
+     "body": "Doomscrolling is a very modern idea which is only possible with the 24/7, non-stop cycle of news reporting.",
+     "gram": "Doomscrolling is <span class=\"ante\" data-a=\"a2\">a very modern idea</span> <span class=\"b1 rel\" data-a=\"a2\"><span class=\"b1\">〈</span></span>which is only possible with the 24/7, non-stop cycle of news reporting<span class=\"b1\">〉</span>.",
+     "ja": "ドゥームスクロールは、24時間年中無休でとぎれないニュース報道の流れがあってこそできる、とても現代的なものです。",
+     "voc": [],
+     "notes": [],
+     "len": 107
+    },
+    {
+     "body": "So, according to international news agency, Reuters, what has been the top global news story of 2023 so far?",
+     "gram": "So, <span class=\"sl\">/</span> <span class=\"g\">according to international news agency, Reuters<sup>13</sup></span>, <span class=\"sl\">/</span> what <span class=\"g\">has been the top global news story of 2023 so far<sup>14</sup></span>?",
+     "ja": "では、国際通信社ロイターによると、2023年これまでの世界のトップニュースは何だったでしょう？",
+     "voc": [],
+     "notes": [
+      {
+       "no": 13,
+       "title": "according to A（Aによると）",
+       "expl": "according to international news agency, Reuters で「国際通信社ロイターによると」。",
+       "pattern": "according to A",
+       "example": "According to the report, sales fell."
+      },
+      {
+       "no": 14,
+       "title": "現在完了 has been ... so far（これまでのところ〜だ）",
+       "expl": "so far と合わせて「今までのところ」。",
+       "pattern": "has been A so far",
+       "example": "It has been a good year so far."
+      }
+     ],
+     "len": 108
+    },
+    {
+     "body": "Is it: a) The war in Ukraine? b) Increasing prices and <span class=\"w\" data-m=\"インフレ（物価上昇）\">inflation</span>?, or, c) Prince Harry&#x27;s <span class=\"w\" data-m=\"自伝\">autobiography</span>?",
+     "gram": "Is it: a) The war in Ukraine? b) Increasing prices and inflation?, or, c) Prince Harry&#x27;s autobiography?",
+     "ja": "a) ウクライナでの戦争、b) 物価の上昇とインフレ、c) ヘンリー王子の自伝、どれでしょう？",
+     "voc": [
+      [
+       "inflation",
+       "インフレ（物価上昇）",
+       "ɪnˈfleɪʃn"
+      ],
+      [
+       "autobiography",
+       "自伝",
+       "ˌɔːtəbaɪˈɑːɡrəfi"
+      ]
+     ],
+     "notes": [],
+     "len": 103
+    },
+    {
+     "body": "I think the answer is an issue that&#x27;s affecting everyone – inflation.",
+     "gram": "I think <span class=\"b3\">［</span>the answer is <span class=\"ante\" data-a=\"a3\">an issue</span> <span class=\"b1 rel\" data-a=\"a3\"><span class=\"b1\">〈</span></span>that&#x27;s affecting everyone<span class=\"b1\">〉</span> – inflation<span class=\"b3\">］</span>.",
+     "ja": "答えは、みんなに影響している問題、インフレだと思うな。",
+     "voc": [],
+     "notes": [],
+     "len": 69
+    }
+   ]
+  },
+  {
+   "t": 86,
+   "sents": [
+    {
+     "body": "OK, Neil. I&#x27;ll reveal the answer at the end of the programme.",
+     "gram": "OK, Neil. I&#x27;ll reveal the answer at the end of the programme.",
+     "ja": "わかった、ニール。答えは番組の最後に発表するね。",
+     "voc": [],
+     "notes": [],
+     "len": 61
+    }
+   ]
+  },
+  {
+   "t": 89,
+   "sents": [
+    {
+     "body": "Now, it might be true that the non-stop news cycle makes doomscrolling possible, but that doesn&#x27;t explain why we do it.",
+     "gram": "Now, <span class=\"g\">it might be true that<sup>15</sup></span> the non-stop news cycle <span class=\"g\">makes doomscrolling possible<sup>16</sup></span>, <span class=\"sl\">/</span> but that doesn&#x27;t explain <span class=\"b3\">［</span>why we do it<span class=\"b3\">］</span>.",
+     "ja": "さて、とぎれないニュースの流れがドゥームスクロールを可能にしているのは本当かもしれませんが、それでは私たちがなぜそれをするのかは説明できません。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 15,
+       "title": "it might be true that ..., but ...（〜は本当かもしれないが…）",
+       "expl": "相手の意見をいったん認めてから反論する形。",
+       "pattern": "It might be true that S V, but ...",
+       "example": "It might be true that it's expensive, but it's worth it."
+      },
+      {
+       "no": 16,
+       "title": "make O C（OをCにする）",
+       "expl": "makes doomscrolling possible で「ドゥームスクロールを可能にする」。makes you stronger も同じ形。",
+       "pattern": "make O 形容詞",
+       "example": "Music makes me happy."
+      }
+     ],
+     "len": 119
+    },
+    {
+     "body": "<span class=\"w\" data-m=\"人類学者\">Anthropologist</span> Ella al-Shamahi thinks the answer may <span class=\"w\" data-m=\"〜にある\">lie in</span> human evolution.",
+     "gram": "Anthropologist Ella al-Shamahi thinks <span class=\"b3\">［</span>the answer <span class=\"g\">may lie in human evolution<sup>17</sup></span><span class=\"b3\">］</span>.",
+     "ja": "人類学者のエラ・アル＝シャマヒは、その答えは人類の進化にあるかもしれないと考えています。",
+     "voc": [
+      [
+       "Anthropologist",
+       "人類学者",
+       "ˌænθrəˈpɑːlədʒɪst"
+      ],
+      [
+       "lie in",
+       "〜にある",
+       "laɪ ɪn"
+      ]
+     ],
+     "notes": [
+      {
+       "no": 17,
+       "title": "lie in A（Aにある）",
+       "expl": "the answer may lie in human evolution で「答えは人類の進化にあるかもしれない」。lie は「横たわる」から「ある」。",
+       "pattern": "S lies in A",
+       "example": "The problem lies in the design."
+      }
+     ],
+     "len": 76
+    },
+    {
+     "body": "Here she <span class=\"w\" data-m=\"ざっと説明する\">outlines</span> the problem for BBC Radio 4 programme, Why Do We Do That?",
+     "gram": "Here she outlines the problem for BBC Radio 4 programme, Why Do We Do That?",
+     "ja": "こちらは、BBCラジオ4の番組「ホワイ・ドゥー・ウィー・ドゥー・ザット？」で彼女がその問題を説明しているところです。",
+     "voc": [
+      [
+       "outlines",
+       "ざっと説明する",
+       "ˈaʊtlaɪnz"
+      ]
+     ],
+     "notes": [],
+     "len": 75
+    }
+   ]
+  },
+  {
+   "t": 107,
+   "sents": [
+    {
+     "body": "We go searching out for bad news, looking for things that will make us feel <span class=\"w\" data-m=\"気持ち悪い\">ick</span> inside.",
+     "gram": "We <span class=\"g\">go searching out for bad news<sup>18</sup></span>, <span class=\"sl\">/</span> looking for <span class=\"ante\" data-a=\"a4\">things</span> <span class=\"b1 rel\" data-a=\"a4\"><span class=\"b1\">〈</span></span>that will <span class=\"g\">make us feel ick<sup>19</sup></span> inside<span class=\"b1\">〉</span>.",
+     "ja": "私たちは悪いニュースを探しに行って、心の中で気分が悪くなるようなものを探すんです。",
+     "voc": [
+      [
+       "ick",
+       "気持ち悪い",
+       "ɪk"
+      ]
+     ],
+     "notes": [
+      {
+       "no": 18,
+       "title": "go -ing（〜しに行く）",
+       "expl": "go searching out for bad news で「悪いニュースを探しに行く」。go shopping と同じ形。",
+       "pattern": "go -ing",
+       "example": "Let's go swimming."
+      },
+      {
+       "no": 19,
+       "title": "make O feel 形容詞（Oを〜な気分にさせる）",
+       "expl": "make us feel ick で「私たちを気持ち悪い気分にさせる」。make は使役。",
+       "pattern": "make O 動詞の原形",
+       "example": "That film made me cry."
+      }
+     ],
+     "len": 87
+    },
+    {
+     "body": "And so many of us do it.",
+     "gram": "And so many of us do it.",
+     "ja": "しかも、ものすごく多くの人がそれをしています。",
+     "voc": [],
+     "notes": [],
+     "len": 24
+    },
+    {
+     "body": "Is it a result of 24/7 doom <span class=\"w\" data-m=\"いつでも手に入る\">on tap</span> on our phones?",
+     "gram": "Is it <span class=\"g\">a result of 24/7 doom on tap<sup>20</sup></span> on our phones?",
+     "ja": "それは、スマホでいつでも暗いニュースが手に入ることの結果なのでしょうか？",
+     "voc": [
+      [
+       "on tap",
+       "いつでも手に入る",
+       "ɑːn tæp"
+      ]
+     ],
+     "notes": [
+      {
+       "no": 20,
+       "title": "a result of A（Aの結果）",
+       "expl": "Is it a result of ...? で「それは…の結果なのか？」。",
+       "pattern": "S is a result of A",
+       "example": "The delay was a result of the storm."
+      }
+     ],
+     "len": 49
+    },
+    {
+     "body": "Or, is it some kind of <span class=\"w\" data-m=\"（抑えられない）衝動\">compulsion</span> that comes from somewhere way, way back?",
+     "gram": "Or, is it <span class=\"ante\" data-a=\"a5\">some kind of compulsion</span> <span class=\"b1 rel\" data-a=\"a5\"><span class=\"b1\">〈</span></span>that comes from somewhere <span class=\"g\">way, way back<sup>21</sup></span><span class=\"b1\">〉</span>?",
+     "ja": "それとも、ずっとずっと昔のどこかから来ている、ある種の衝動なのでしょうか？",
+     "voc": [
+      [
+       "compulsion",
+       "（抑えられない）衝動",
+       "kəmˈpʌlʃn"
+      ]
+     ],
+     "notes": [
+      {
+       "no": 21,
+       "title": "way back（ずっと昔に）",
+       "expl": "way は「ずっと」と強める副詞。way, way back と重ねてさらに強調。",
+       "pattern": "way back (in 年代)",
+       "example": "Way back in 1990, ..."
+      }
+     ],
+     "len": 74
+    }
+   ]
+  },
+  {
+   "t": 127,
+   "sents": [
+    {
+     "body": "Reading bad news stories makes us feel ick – an informal American phrase which means feel sick, often because of something <span class=\"w\" data-m=\"むかつくような\">disgusting</span> or <span class=\"w\" data-m=\"心をかき乱す\">disturbing</span>.",
+     "gram": "<span class=\"g\">Reading bad news stories<sup>22</sup></span> <span class=\"g\">makes us feel ick<sup>19</sup></span> – <span class=\"sl\">/</span> <span class=\"ante\" data-a=\"a6\">an informal American phrase</span> <span class=\"b1 rel\" data-a=\"a6\"><span class=\"b1\">〈</span></span>which means feel sick<span class=\"b1\">〉</span>, <span class=\"sl\">/</span> often <span class=\"g\">because of something disgusting or disturbing<sup>23</sup></span>.",
+     "ja": "悪いニュースを読むと feel ick になります。これはアメリカのくだけた言い方で、むかつくようなことや心をかき乱すことのせいで、気分が悪くなるという意味です。",
+     "voc": [
+      [
+       "disgusting",
+       "むかつくような",
+       "dɪsˈɡʌstɪŋ"
+      ],
+      [
+       "disturbing",
+       "心をかき乱す",
+       "dɪˈstɜːrbɪŋ"
+      ]
+     ],
+     "notes": [
+      {
+       "no": 22,
+       "title": "動名詞の主語（-ing が主語）",
+       "expl": "Reading bad news stories / Knowing what ... が文の主語。「〜することは」。",
+       "pattern": "-ing ... is / makes ...",
+       "example": "Knowing the rules is important."
+      },
+      {
+       "no": 23,
+       "title": "because of A（Aのせいで）",
+       "expl": "because の後ろは文、because of の後ろは名詞。",
+       "pattern": "because of 名詞",
+       "example": "The game was stopped because of rain."
+      }
+     ],
+     "len": 148
+    },
+    {
+     "body": "It&#x27;s a feeling caused by the fact that, thanks to the internet, now we have the news on tap – easily available so that you can have as much of it as you want, whenever you want.",
+     "gram": "It&#x27;s a feeling <span class=\"g\">caused by the fact<sup>24</sup></span> <span class=\"b3\">［</span>that, <span class=\"g\">thanks to the internet<sup>25</sup></span>, now we have the news on tap<span class=\"b3\">］</span> – <span class=\"sl\">/</span> easily available <span class=\"g\">so that you can have<sup>26</sup></span> <span class=\"g\">as much of it as you want<sup>27</sup></span>, <span class=\"sl\">/</span> <span class=\"g\">whenever you want<sup>28</sup></span>.",
+     "ja": "これは、インターネットのおかげで今やニュースが on tap、つまり好きなときに好きなだけ手に入る、という事実から生まれる感覚です。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 24,
+       "title": "名詞 ＋ 過去分詞（〜によって生じた名詞）",
+       "expl": "a feeling caused by the fact that ... で「…という事実から生じる感覚」。",
+       "pattern": "名詞 過去分詞 by A",
+       "example": "damage caused by the storm"
+      },
+      {
+       "no": 25,
+       "title": "thanks to A（Aのおかげで）",
+       "expl": "良いことにも悪いことにも使える。",
+       "pattern": "thanks to A",
+       "example": "Thanks to you, we won."
+      },
+      {
+       "no": 26,
+       "title": "so that S can ...（〜できるように）",
+       "expl": "easily available so that you can have ... で「…できるように簡単に手に入る」。",
+       "pattern": "so that S can do",
+       "example": "Speak slowly so that everyone can understand."
+      },
+      {
+       "no": 27,
+       "title": "as much of it as you want（好きなだけ）",
+       "expl": "as much as 〜 で「〜と同じだけ」。of it は the news を指す。",
+       "pattern": "as much (of A) as you want",
+       "example": "Take as much as you like."
+      },
+      {
+       "no": 28,
+       "title": "whenever S V（〜するときはいつでも）",
+       "expl": "whenever you want で「好きなときにいつでも」。",
+       "pattern": "whenever S V",
+       "example": "Call me whenever you need help."
+      }
+     ],
+     "len": 177
+    },
+    {
+     "body": "But Ella thinks that&#x27;s not the whole story.",
+     "gram": "But Ella thinks <span class=\"b3\">［</span>that&#x27;s <span class=\"g\">not the whole story<sup>29</sup></span><span class=\"b3\">］</span>.",
+     "ja": "でもエラは、それだけでは話は終わらないと考えています。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 29,
+       "title": "not the whole story（それだけではない）",
+       "expl": "「話の全部ではない」から「ほかにも理由がある」。",
+       "pattern": "That's not the whole story.",
+       "example": "Price matters, but that's not the whole story."
+      }
+     ],
+     "len": 43
+    }
+   ]
+  },
+  {
+   "t": 150,
+   "sents": [
+    {
+     "body": "There&#x27;s another theory: way back in human history, when we lived in caves, it seemed everything could kill us, from wild animals to eating the wrong mushroom.",
+     "gram": "There&#x27;s another theory: <span class=\"sl\">/</span> way back in human history, <span class=\"b2\">（</span>when we lived in caves<span class=\"b2\">）</span>, <span class=\"sl\">/</span> <span class=\"g\">it seemed everything could kill us<sup>30</sup></span>, <span class=\"sl\">/</span> <span class=\"g\">from wild animals to eating the wrong mushroom<sup>31</sup></span>.",
+     "ja": "もう1つの説はこうです。人類の歴史のずっと昔、洞窟に住んでいたころは、野生動物から間違ったキノコを食べることまで、あらゆるものが命取りになりそうでした。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 30,
+       "title": "it seemed (that) S V（〜のように思えた）",
+       "expl": "it seemed everything could kill us で「何もかもが命取りになりそうに思えた」。that は省略。",
+       "pattern": "It seemed (that) S V",
+       "example": "It seemed nobody was home."
+      },
+      {
+       "no": 31,
+       "title": "from A to B（AからBまで）",
+       "expl": "from wild animals to eating the wrong mushroom で「野生動物から、間違ったキノコを食べることまで」。範囲の広さを表す。",
+       "pattern": "from A to B",
+       "example": "from children to adults"
+      }
+     ],
+     "len": 158
+    },
+    {
+     "body": "Knowing what the dangers were, and how to avoid them, was <span class=\"w\" data-m=\"欠かせない\">vital</span> to our survival, and from an evolutionary <span class=\"w\" data-m=\"観点\">perspective</span>, survival is everything.",
+     "gram": "<span class=\"g\">Knowing <span class=\"b3\">［</span>what the dangers were<span class=\"b3\">］</span>, and <span class=\"b3\">［</span>how to avoid them<span class=\"b3\">］</span><sup>22</sup></span>, <span class=\"sl\">/</span> was vital to our survival, <span class=\"sl\">/</span> and <span class=\"g\">from an evolutionary perspective<sup>32</sup></span>, survival is everything.",
+     "ja": "何が危険で、それをどう避けるかを知ることは生き残るために欠かせず、進化の観点からすれば、生き残ることがすべてなんです。",
+     "voc": [
+      [
+       "vital",
+       "欠かせない",
+       "ˈvaɪtl"
+      ],
+      [
+       "perspective",
+       "観点",
+       "pərˈspektɪv"
+      ]
+     ],
+     "notes": [
+      {
+       "no": 32,
+       "title": "from a ... perspective（〜の観点からすると）",
+       "expl": "from an evolutionary perspective で「進化の観点から見ると」。",
+       "pattern": "from a 形容詞 perspective",
+       "example": "From a business perspective, it's risky."
+      }
+     ],
+     "len": 142
+    }
+   ]
+  },
+  {
+   "t": 170,
+   "sents": [
+    {
+     "body": "As a result, we humans naturally pay attention to the negative stuff, something Ella calls &#x27;negativity bias&#x27;.",
+     "gram": "<span class=\"g\">As a result<sup>33</sup></span>, <span class=\"sl\">/</span> we humans naturally <span class=\"g\">pay attention to the negative stuff<sup>34</sup></span>, <span class=\"sl\">/</span> <span class=\"ante\" data-a=\"a7\">something</span> <span class=\"b1 rel\" data-a=\"a7\"><span class=\"b1\">〈</span></span>Ella <span class=\"g\">calls &#x27;negativity bias&#x27;<sup>35</sup></span><span class=\"b1\">〉</span>.",
+     "ja": "その結果、私たち人間は自然と悪いことに目を向けます。エラはこれを「ネガティビティ・バイアス」と呼んでいます。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 33,
+       "title": "As a result,（その結果）",
+       "expl": "前の内容が原因で、後ろが結果。",
+       "pattern": "As a result, S V",
+       "example": "He trained hard. As a result, he won."
+      },
+      {
+       "no": 34,
+       "title": "pay attention to A（Aに注意を払う）",
+       "expl": "pay attention to the negative stuff で「悪いことに目を向ける」。stuff は「もの・こと」のくだけた言い方。",
+       "pattern": "pay attention to A",
+       "example": "Please pay attention to the signs."
+      },
+      {
+       "no": 35,
+       "title": "call O C（OをCと呼ぶ）",
+       "expl": "something Ella calls 'negativity bias' で「エラが『ネガティビティ・バイアス』と呼ぶもの」。something の後ろに関係詞が省略されている。",
+       "pattern": "call O C",
+       "example": "We call him Ken."
+      }
+     ],
+     "len": 109
+    },
+    {
+     "body": "But while cavemen only knew what was happening in their local area, nowadays we know the bad news from all over the world.",
+     "gram": "But <span class=\"b2\">（</span><span class=\"g\">while cavemen only knew <span class=\"b3\">［</span>what was happening in their local area<span class=\"b3\">］</span><sup>36</sup></span><span class=\"b2\">）</span>, <span class=\"sl\">/</span> nowadays we know the bad news from all over the world.",
+     "ja": "でも、洞窟に住んでいた人たちが自分の住む地域で起きていることしか知らなかったのに対して、今では世界中の悪いニュースがわかります。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 36,
+       "title": "while（〜である一方で）",
+       "expl": "while cavemen only knew ... で「洞窟の人たちは…しか知らなかったのに対し」。対比の while。",
+       "pattern": "While S V, S V",
+       "example": "While I like tea, my wife likes coffee."
+      }
+     ],
+     "len": 122
+    },
+    {
+     "body": "Here&#x27;s Ella again, discussing this with her friend, TV presenter, Clara Amfo, for BBC Radio 4 programme, Why Do We Do That?",
+     "gram": "Here&#x27;s Ella again, discussing this with her friend, TV presenter, Clara Amfo, for BBC Radio 4 programme, Why Do We Do That?",
+     "ja": "こちらは再びエラが、友人でテレビ司会者のクララ・アンフォと、BBCラジオ4の番組「ホワイ・ドゥー・ウィー・ドゥー・ザット？」でこのことを話しているところです。",
+     "voc": [],
+     "notes": [],
+     "len": 123
+    }
+   ]
+  },
+  {
+   "t": 195,
+   "sents": [
+    {
+     "body": "Before it would be like, I don&#x27;t know, I&#x27;m assuming you&#x27;d go to the neighbour&#x27;s cave and they&#x27;d only know... the bad news from... that particular mountain.",
+     "gram": "Before <span class=\"g\">it would be like<sup>37</sup></span>, I don&#x27;t know, <span class=\"sl\">/</span> I&#x27;m assuming <span class=\"b3\">［</span>you&#x27;d go to the neighbour&#x27;s cave <span class=\"sl\">/</span> and they&#x27;d only know... the bad news from... that particular mountain<span class=\"b3\">］</span>.",
+     "ja": "昔なら、たぶんだけど、近所の洞窟に行っても、その人たちが知っているのは…あの山の…悪い知らせくらいだったと思うの。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 37,
+       "title": "it would be like ...（〜という感じだっただろう）",
+       "expl": "過去を想像して話すときの口語。like の後ろに具体例が続く。",
+       "pattern": "It would be like ...",
+       "example": "Back then, it would be like a week's walk."
+      }
+     ],
+     "len": 155
+    },
+    {
+     "body": "Whereas now, it&#x27;s like, &#x27;Let me tell you about the really bad information and situation that&#x27;s going on in some island somewhere...&#x27;.",
+     "gram": "<span class=\"g\">Whereas now<sup>38</sup></span>, it&#x27;s like, <span class=\"sl\">/</span> &#x27;Let me tell you about <span class=\"ante\" data-a=\"a8\">the really bad information and situation</span> <span class=\"b1 rel\" data-a=\"a8\"><span class=\"b1\">〈</span></span>that&#x27;s going on in some island somewhere<span class=\"b1\">〉</span>...&#x27;.",
+     "ja": "それが今だと、「どこかの島で起きている、本当にひどい情報や状況について教えてあげる…」って感じよね。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 38,
+       "title": "whereas（それに対して）",
+       "expl": "Whereas now, ... で「それに対して今は」。前の内容との対比。",
+       "pattern": "whereas S V / Whereas now, ...",
+       "example": "I like summer, whereas my sister likes winter."
+      }
+     ],
+     "len": 133
+    },
+    {
+     "body": "It&#x27;s just the good news doesn&#x27;t <span class=\"w\" data-m=\"埋め合わせる\">make up for</span> it...",
+     "gram": "It&#x27;s just <span class=\"b3\">［</span>the good news <span class=\"g\">doesn&#x27;t make up for it<sup>39</sup></span><span class=\"b3\">］</span>...",
+     "ja": "ただ、いいニュースではその埋め合わせにならないのよね…。",
+     "voc": [
+      [
+       "make up for",
+       "埋め合わせる",
+       "meɪk ʌp fɔːr"
+      ]
+     ],
+     "notes": [
+      {
+       "no": 39,
+       "title": "make up for A（Aを埋め合わせる）",
+       "expl": "the good news doesn't make up for it で「いいニュースではその埋め合わせにならない」。",
+       "pattern": "make up for A",
+       "example": "Nothing can make up for lost time."
+      }
+     ],
+     "len": 49
+    },
+    {
+     "body": "It really doesn&#x27;t, and I think trauma&#x27;s <span class=\"w\" data-m=\"美化された\">romanticised</span>, really.",
+     "gram": "It really doesn&#x27;t, <span class=\"sl\">/</span> and I think <span class=\"b3\">［</span>trauma&#x27;s romanticised<span class=\"b3\">］</span>, really.",
+     "ja": "本当にそう。それに、トラウマって美化されていると思う。",
+     "voc": [
+      [
+       "romanticised",
+       "美化された",
+       "roʊˈmæntɪsaɪzd"
+      ]
+     ],
+     "notes": [],
+     "len": 61
+    },
+    {
+     "body": "&#x27;What doesn&#x27;t kill you makes you stronger&#x27;, &#x27;this is a test&#x27;.",
+     "gram": "&#x27;<span class=\"g\">What doesn&#x27;t kill you<sup>40</sup></span> <span class=\"g\">makes you stronger<sup>16</sup></span>&#x27;, &#x27;this is a test&#x27;.",
+     "ja": "「死ななければ強くなれる」とか「これは試練だ」とかね。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 40,
+       "title": "what 節が主語（〜するもの）",
+       "expl": "What doesn't kill you で「あなたを殺さないもの」。全体で「死ななければ強くなれる」ということわざ。",
+       "pattern": "What S V 動詞 ...",
+       "example": "What you see is what you get."
+      }
+     ],
+     "len": 61
+    },
+    {
+     "body": "I think we&#x27;re <span class=\"w\" data-m=\"（〜するように）すり込まれている\">conditioned</span> to believe that negative experiences shape us more than <span class=\"w\" data-m=\"喜びに満ちた\">joyous</span> ones.",
+     "gram": "I think <span class=\"b3\">［</span>we&#x27;re <span class=\"g\">conditioned to believe<sup>41</sup></span> <span class=\"b3\">［</span>that negative experiences shape us <span class=\"g\">more than joyous ones<sup>42</sup></span><span class=\"b3\">］</span><span class=\"b3\">］</span>.",
+     "ja": "私たちは、悪い経験のほうが楽しい経験よりも自分をつくる、と信じるようにすり込まれていると思うの。",
+     "voc": [
+      [
+       "conditioned",
+       "（〜するように）すり込まれている",
+       "kənˈdɪʃnd"
+      ],
+      [
+       "joyous",
+       "喜びに満ちた",
+       "ˈdʒɔɪəs"
+      ]
+     ],
+     "notes": [
+      {
+       "no": 41,
+       "title": "be conditioned to do（〜するようにすり込まれている）",
+       "expl": "we're conditioned to believe ... で「…と信じるようにすり込まれている」。",
+       "pattern": "be conditioned to do",
+       "example": "We're conditioned to check our phones."
+      },
+      {
+       "no": 42,
+       "title": "more than A（Aよりも多く）",
+       "expl": "shape us more than joyous ones で「楽しい経験よりも私たちをかたちづくる」。ones は experiences。",
+       "pattern": "動詞 O more than A",
+       "example": "I like dogs more than cats."
+      }
+     ],
+     "len": 94
+    }
+   ]
+  },
+  {
+   "t": 227,
+   "sents": [
+    {
+     "body": "Reading bad news from around the world can depress us, and Ella thinks that the little good news we do hear doesn&#x27;t make up for the depressing news.",
+     "gram": "<span class=\"g\">Reading bad news from around the world<sup>22</sup></span> can depress us, <span class=\"sl\">/</span> and Ella thinks <span class=\"b3\">［</span>that <span class=\"ante\" data-a=\"a9\">the little good news</span> <span class=\"b1 rel\" data-a=\"a9\"><span class=\"b1\">〈</span></span>we <span class=\"g\">do hear<sup>7</sup></span><span class=\"b1\">〉</span> doesn&#x27;t make up for the depressing news<span class=\"b3\">］</span>.",
+     "ja": "世界中の悪いニュースを読むと気分が沈むことがあり、エラは、私たちが実際に耳にするわずかないいニュースでは、気がめいるニュースの埋め合わせにならないと考えています。",
+     "voc": [],
+     "notes": [],
+     "len": 148
+    },
+    {
+     "body": "To make up for something means to <span class=\"w\" data-m=\"埋め合わせる・補う\">compensate</span> for something bad with something good.",
+     "gram": "<span class=\"g\">To make up for something<sup>43</sup></span> means to compensate for something bad <span class=\"sl\">/</span> with something good.",
+     "ja": "make up for something は、悪いことを良いことで埋め合わせる、という意味です。",
+     "voc": [
+      [
+       "compensate",
+       "埋め合わせる・補う",
+       "ˈkɑːmpenseɪt"
+      ]
+     ],
+     "notes": [
+      {
+       "no": 43,
+       "title": "to do が主語（〜することは）",
+       "expl": "To make up for something means ... で「make up for something とは…という意味だ」。語句の説明の形。",
+       "pattern": "To do means ...",
+       "example": "To recap means to repeat the main points."
+      }
+     ],
+     "len": 83
+    },
+    {
+     "body": "Good news is hard to find.",
+     "gram": "Good news is <span class=\"g\">hard to find<sup>44</sup></span>.",
+     "ja": "いいニュースはなかなか見つかりません。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 44,
+       "title": "形容詞 ＋ to do（〜するのが…だ）",
+       "expl": "hard to find で「見つけるのが難しい」。主語が to find の目的語になっている。",
+       "pattern": "S is hard to do",
+       "example": "This book is easy to read."
+      }
+     ],
+     "len": 26
+    },
+    {
+     "body": "In fact, Clara thinks society has romanticised bad, <span class=\"w\" data-m=\"心に傷を残すような\">traumatic</span> news.",
+     "gram": "In fact, Clara thinks <span class=\"b3\">［</span>society <span class=\"g\">has romanticised<sup>45</sup></span> bad, traumatic news<span class=\"b3\">］</span>.",
+     "ja": "実際クララは、社会がつらく心に傷を残すようなニュースを美化してきたと考えています。",
+     "voc": [
+      [
+       "traumatic",
+       "心に傷を残すような",
+       "trɔːˈmætɪk"
+      ]
+     ],
+     "notes": [
+      {
+       "no": 45,
+       "title": "現在完了 has done（〜してきた）",
+       "expl": "society has romanticised ... で「社会が…を美化してきた」。今まで続いてきたこと。",
+       "pattern": "S has done",
+       "example": "Prices have gone up."
+      }
+     ],
+     "len": 67
+    },
+    {
+     "body": "If you romanticise something, you talk about it in a way that makes it sound better than it really is.",
+     "gram": "<span class=\"b2\">（</span>If you romanticise something<span class=\"b2\">）</span>, <span class=\"sl\">/</span> you talk about it in <span class=\"ante\" data-a=\"a10\">a way</span> <span class=\"b1 rel\" data-a=\"a10\"><span class=\"b1\">〈</span></span>that <span class=\"g\">makes it sound better than it really is<sup>46</sup></span><span class=\"b1\">〉</span>.",
+     "ja": "何かを romanticise するとは、それを実際よりよく聞こえるように話すことです。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 46,
+       "title": "make O sound 比較級 than ...（Oを〜より…に聞こえさせる）",
+       "expl": "makes it sound better than it really is で「実際よりよく聞こえるようにする」。",
+       "pattern": "make O sound 形容詞",
+       "example": "He made it sound easy."
+      }
+     ],
+     "len": 102
+    }
+   ]
+  },
+  {
+   "t": 255,
+   "sents": [
+    {
+     "body": "Connected to this is the saying, &#x27;What doesn&#x27;t kill you makes you stronger&#x27;, meaning that by going through difficult experiences in life, people build up strength and <span class=\"w\" data-m=\"立ち直る力\">resilience</span> for the future.",
+     "gram": "<span class=\"g\">Connected to this is the saying<sup>47</sup></span>, &#x27;What doesn&#x27;t kill you makes you stronger&#x27;, <span class=\"sl\">/</span> meaning <span class=\"b3\">［</span>that <span class=\"g\">by going through difficult experiences in life<sup>48</sup></span>, <span class=\"sl\">/</span> people <span class=\"g\">build up strength and resilience<sup>49</sup></span> for the future<span class=\"b3\">］</span>.",
+     "ja": "これと関係があるのが「死ななければ強くなれる」ということわざで、人生でつらい経験をくぐり抜けることで、人は将来に向けて強さや立ち直る力をつける、という意味です。",
+     "voc": [
+      [
+       "resilience",
+       "立ち直る力",
+       "rɪˈzɪliəns"
+      ]
+     ],
+     "notes": [
+      {
+       "no": 47,
+       "title": "倒置 過去分詞 ＋ is ＋ 主語",
+       "expl": "Connected to this is the saying ... で「これと関係があるのは…ということわざだ」。主語が長いので後ろに回している。",
+       "pattern": "過去分詞 ... is S",
+       "example": "Included in the price is breakfast."
+      },
+      {
+       "no": 48,
+       "title": "by -ing（〜することによって）",
+       "expl": "by going through difficult experiences で「つらい経験をくぐり抜けることで」。go through は「経験する・くぐり抜ける」。",
+       "pattern": "by -ing",
+       "example": "You learn by doing."
+      },
+      {
+       "no": 49,
+       "title": "build up A（Aを少しずつつける）",
+       "expl": "build up strength and resilience で「強さや立ち直る力をつけていく」。",
+       "pattern": "build up A",
+       "example": "Build up your stamina slowly."
+      }
+     ],
+     "len": 193
+    },
+    {
+     "body": "Maybe it&#x27;s best to stop doomscrolling altogether, but with so much bad news pouring into our mobile phones every day, it&#x27;s not easy.",
+     "gram": "Maybe <span class=\"g\">it&#x27;s best to stop doomscrolling altogether<sup>50</sup></span>, <span class=\"sl\">/</span> but <span class=\"g\">with so much bad news pouring into our mobile phones<sup>51</sup></span> every day, <span class=\"sl\">/</span> it&#x27;s not easy.",
+     "ja": "いっそドゥームスクロールをすっかりやめるのがいちばんかもしれませんが、毎日これほど多くの悪いニュースがスマホに流れ込んでくると、簡単ではありません。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 50,
+       "title": "it's best to do（〜するのがいちばんだ）",
+       "expl": "it's best to stop doomscrolling altogether で「ドゥームスクロールをすっかりやめるのがいちばん」。altogether は「完全に」。",
+       "pattern": "It's best to do",
+       "example": "It's best to leave early."
+      },
+      {
+       "no": 51,
+       "title": "with O -ing（Oが〜している状況で）",
+       "expl": "with so much bad news pouring into our phones で「これほど多くの悪いニュースがスマホに流れ込んでくる中で」。",
+       "pattern": "with O -ing",
+       "example": "With prices rising, people spend less."
+      }
+     ],
+     "len": 132
+    }
+   ]
+  },
+  {
+   "t": 274,
+   "sents": [
+    {
+     "body": "OK, it&#x27;s time to reveal the answer to my question, Neil.",
+     "gram": "OK, <span class=\"g\">it&#x27;s time to reveal<sup>52</sup></span> the answer to my question, Neil.",
+     "ja": "では、クイズの答えを発表する時間だよ、ニール。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 52,
+       "title": "it's time to do（〜する時間だ）",
+       "expl": "it's time to reveal the answer で「答えを発表する時間だ」。",
+       "pattern": "It's time to do",
+       "example": "It's time to go."
+      }
+     ],
+     "len": 56
+    },
+    {
+     "body": "I asked you what news agency, Reuters, considers the top news story of 2023 so far.",
+     "gram": "I asked you <span class=\"b3\">［</span>what news agency, Reuters, <span class=\"g\">considers the top news story<sup>53</sup></span> of 2023 so far<span class=\"b3\">］</span>.",
+     "ja": "通信社のロイターが、2023年これまでのトップニュースだと考えているのは何か、と聞いたね。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 53,
+       "title": "consider O (to be) C（OをCと考える）",
+       "expl": "what Reuters considers the top news story で「ロイターがトップニュースと考えているもの」。what が O にあたる。",
+       "pattern": "consider O C",
+       "example": "I consider him a friend."
+      }
+     ],
+     "len": 83
+    },
+    {
+     "body": "And I guessed it was b) inflation.",
+     "gram": "And I guessed it was b) inflation.",
+     "ja": "ぼくは b) インフレだと答えた。",
+     "voc": [],
+     "notes": [],
+     "len": 34
+    },
+    {
+     "body": "Which was... the correct answer, although there&#x27;s still plenty of time for 2023 to bring us more doom, hopefully along with a little positivity too.",
+     "gram": "Which was... the correct answer, <span class=\"sl\">/</span> <span class=\"b2\">（</span><span class=\"g\">although there&#x27;s still plenty of time for 2023 to bring us more doom<sup>54</sup></span><span class=\"b2\">）</span>, <span class=\"sl\">/</span> hopefully <span class=\"g\">along with a little positivity<sup>55</sup></span> too.",
+     "ja": "それが…正解！ とはいえ、2023年はまだたっぷり時間があるから、もっと暗いニュースも来るかもしれないけど、少しは明るいニュースもあるといいね。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 54,
+       "title": "although（〜だけれども）",
+       "expl": "although there's still plenty of time ... で「まだたっぷり時間はあるけれども」。",
+       "pattern": "although S V",
+       "example": "Although it was late, we kept talking."
+      },
+      {
+       "no": 55,
+       "title": "along with A（Aと一緒に）",
+       "expl": "more doom, hopefully along with a little positivity で「暗いニュースと一緒に、少しの明るいニュースも」。",
+       "pattern": "along with A",
+       "example": "Breakfast comes along with the room."
+      }
+     ],
+     "len": 148
+    }
+   ]
+  },
+  {
+   "t": 297,
+   "sents": [
+    {
+     "body": "OK, let&#x27;s recap the vocabulary we&#x27;ve learned from this programme about doomscrolling – spending lots of time reading bad news stories on your phone.",
+     "gram": "OK, let&#x27;s recap <span class=\"ante\" data-a=\"a11\">the vocabulary</span> <span class=\"b1 rel\" data-a=\"a11\"><span class=\"b1\">〈</span></span>we&#x27;ve learned from this programme<span class=\"b1\">〉</span> about doomscrolling – <span class=\"sl\">/</span> spending lots of time reading bad news stories on your phone.",
+     "ja": "では、この番組で学んだ語彙をおさらいしましょう。まずは doomscrolling、スマホで悪いニュースを読むことに長い時間を使うこと。",
+     "voc": [],
+     "notes": [],
+     "len": 148
+    },
+    {
+     "body": "Feeling ick is American <span class=\"w\" data-m=\"俗語\">slang</span> for feeling sick, often because of something disgusting or disturbing.",
+     "gram": "Feeling ick is American slang for feeling sick, often because of something disgusting or disturbing.",
+     "ja": "feeling ick は、むかつくようなことや心をかき乱すことのせいで気分が悪くなることを表す、アメリカの俗語です。",
+     "voc": [
+      [
+       "slang",
+       "俗語",
+       "slæŋ"
+      ]
+     ],
+     "notes": [],
+     "len": 100
+    },
+    {
+     "body": "When something is on tap, it&#x27;s easily available so that you can have of much of it as you want.",
+     "gram": "When something is on tap, it&#x27;s easily available so that you can have of much of it as you want.",
+     "ja": "何かが on tap だというのは、好きなだけ手に入るように簡単に利用できることです。",
+     "voc": [],
+     "notes": [],
+     "len": 95
+    },
+    {
+     "body": "The phrasal verb to make up for something means to compensate for something bad with something good.",
+     "gram": "The phrasal verb to make up for something means to compensate for something bad with something good.",
+     "ja": "句動詞の make up for something は、悪いことを良いことで埋め合わせる、という意味です。",
+     "voc": [],
+     "notes": [],
+     "len": 100
+    },
+    {
+     "body": "When we romanticise something, we make it sound better than it is.",
+     "gram": "<span class=\"b2\">（</span>When we romanticise something<span class=\"b2\">）</span>, <span class=\"sl\">/</span> we <span class=\"g\">make it sound better than it is<sup>46</sup></span>.",
+     "ja": "何かを romanticise するとは、それを実際よりよく聞こえるようにすることです。",
+     "voc": [],
+     "notes": [],
+     "len": 66
+    },
+    {
+     "body": "And finally, the saying &#x27;what doesn&#x27;t kill you makes you stronger&#x27; means that by going through difficult life experiences, people build up strength for the future.",
+     "gram": "And finally, <span class=\"sl\">/</span> the saying &#x27;what doesn&#x27;t kill you makes you stronger&#x27; means <span class=\"b3\">［</span>that by going through difficult life experiences, <span class=\"sl\">/</span> people build up strength for the future<span class=\"b3\">］</span>.",
+     "ja": "そして最後に、「死ななければ強くなれる」ということわざは、人生のつらい経験をくぐり抜けることで、人は将来に向けて強さをつける、という意味です。",
+     "voc": [],
+     "notes": [],
+     "len": 163
+    }
+   ]
+  },
+  {
+   "t": 338,
+   "sents": [
+    {
+     "body": "Once again our six minutes are up, but if doomscrolling&#x27;s not for you, remember you can find lots of positive news stories to build your vocabulary here at 6 Minute English.",
+     "gram": "Once again our six minutes <span class=\"g\">are up<sup>56</sup></span>, <span class=\"sl\">/</span> but <span class=\"b2\">（</span>if doomscrolling&#x27;s <span class=\"g\">not for you<sup>57</sup></span><span class=\"b2\">）</span>, <span class=\"sl\">/</span> remember <span class=\"b3\">［</span>you can find lots of positive news stories <span class=\"g\">to build your vocabulary<sup>58</sup></span> here at 6 Minute English<span class=\"b3\">］</span>.",
+     "ja": "今回も6分が終わりました。でもドゥームスクロールが合わないなら、ここ6ミニット・イングリッシュで、語彙を増やせる明るいニュースがたくさん見つかることを覚えておいてね。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 56,
+       "title": "S is/are up（時間が終わる）",
+       "expl": "our six minutes are up で「6分が終わった」。",
+       "pattern": "time is up",
+       "example": "Time's up!"
+      },
+      {
+       "no": 57,
+       "title": "A is not for you（Aはあなた向きではない）",
+       "expl": "if doomscrolling's not for you で「ドゥームスクロールが合わないなら」。",
+       "pattern": "A is not for me",
+       "example": "Horror films are not for me."
+      },
+      {
+       "no": 58,
+       "title": "目的の to do（〜するために）",
+       "expl": "news stories to build your vocabulary で「語彙を増やすための記事」。",
+       "pattern": "名詞 to do",
+       "example": "books to help you sleep"
+      }
+     ],
+     "len": 173
+    },
+    {
+     "body": "Don’t forget that there is more to BBC Learning English than 6 Minute English.",
+     "gram": "Don’t forget <span class=\"b3\">［</span>that <span class=\"g\">there is more to BBC Learning English than 6 Minute English<sup>59</sup></span><span class=\"b3\">］</span>.",
+     "ja": "BBCラーニング・イングリッシュには6ミニット・イングリッシュ以外にもいろいろあることを忘れないでね。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 59,
+       "title": "there is more to A than B（AにはB以外にもいろいろある）",
+       "expl": "there is more to BBC Learning English than 6 Minute English で「BBCラーニング・イングリッシュには6ミニット・イングリッシュ以外のものもある」。",
+       "pattern": "There's more to A than B",
+       "example": "There's more to life than work."
+      }
+     ],
+     "len": 78
+    },
+    {
+     "body": "Why not try to improve your vocabulary through the language in news headlines.",
+     "gram": "<span class=\"g\">Why not try to improve<sup>60</sup></span> your vocabulary <span class=\"sl\">/</span> through the language in news headlines.",
+     "ja": "ニュースの見出しの言葉で語彙を増やしてみてはどうでしょう。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 60,
+       "title": "Why not do?（〜してはどう？）",
+       "expl": "Why not try to improve ... で「…を伸ばしてみてはどう？」。提案の言い方。",
+       "pattern": "Why not do?",
+       "example": "Why not ask her?"
+      }
+     ],
+     "len": 78
+    },
+    {
+     "body": "Try the News Review video on our website or download the podcast.",
+     "gram": "Try the News Review video on our website or download the podcast.",
+     "ja": "ウェブサイトの「ニュース・レビュー」の動画を見るか、ポッドキャストをダウンロードしてみてね。",
+     "voc": [],
+     "notes": [],
+     "len": 65
+    },
+    {
+     "body": "But that&#x27;s bye for now! Bye!",
+     "gram": "But that&#x27;s bye for now! Bye!",
+     "ja": "それではまた！ バイバイ！",
+     "voc": [],
+     "notes": [],
+     "len": 28
+    }
+   ]
+  }
+ ]
+}

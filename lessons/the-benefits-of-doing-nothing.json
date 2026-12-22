@@ -1,0 +1,1127 @@
+{
+ "id": "Y681hXWwhQY",
+ "title": "The benefits of doing nothing",
+ "source": "BBC 6 Minute English",
+ "duration": 379,
+ "ted": "https://www.bbc.co.uk/learningenglish/english/features/6-minute-english_2023",
+ "linkLabel": "BBCのページ",
+ "slug": "the-benefits-of-doing-nothing",
+ "added": "2026-12-22",
+ "minutes": 6,
+ "paras": [
+  {
+   "t": 9,
+   "sents": [
+    {
+     "body": "Hello. This is 6 Minute English from BBC Learning English.",
+     "gram": "Hello. This is 6 Minute English from BBC Learning English.",
+     "ja": "こんにちは。BBCラーニング・イングリッシュの「6ミニット・イングリッシュ」です。",
+     "voc": [],
+     "notes": [],
+     "len": 58
+    },
+    {
+     "body": "I’m Beth.",
+     "gram": "I’m Beth.",
+     "ja": "ベスです。",
+     "voc": [],
+     "notes": [],
+     "len": 9
+    },
+    {
+     "body": "And I’m Neil.",
+     "gram": "And I’m Neil.",
+     "ja": "ニールです。",
+     "voc": [],
+     "notes": [],
+     "len": 13
+    },
+    {
+     "body": "Phew! I&#x27;ve spent all day in meetings, then shopping, then collecting the kids from school - I&#x27;m exhausted, Beth!",
+     "gram": "Phew! <span class=\"g\">I&#x27;ve spent all day in meetings, then shopping, then collecting<sup>1</sup></span> the kids from school - <span class=\"sl\">/</span> I&#x27;m exhausted, Beth!",
+     "ja": "ふう！ 一日じゅう会議で、そのあと買い物、そのあと子どもたちを学校に迎えに行って、もうくたくただよ、ベス！",
+     "voc": [],
+     "notes": [
+      {
+       "no": 1,
+       "title": "spend 時間 (in) 名詞 / -ing",
+       "expl": "spend all day in meetings, then shopping, then collecting ... で「一日を会議で、そのあと買い物、そのあと迎えに行くことに使った」。spend の後ろに in 名詞 や -ing を並べられる。",
+       "pattern": "spend 時間 -ing",
+       "example": "I spent the weekend cleaning my room."
+      }
+     ],
+     "len": 112
+    },
+    {
+     "body": "What have you been doing today?",
+     "gram": "<span class=\"g\">What have you been doing<sup>2</sup></span> today?",
+     "ja": "きみは今日は何をしてたの？",
+     "voc": [],
+     "notes": [
+      {
+       "no": 2,
+       "title": "現在完了進行形 have been -ing",
+       "expl": "What have you been doing today? で「今日はずっと何をしていたの？」。少し前から今まで続いていた動作。",
+       "pattern": "have been -ing",
+       "example": "I've been waiting for an hour."
+      }
+     ],
+     "len": 31
+    }
+   ]
+  },
+  {
+   "t": 23,
+   "sents": [
+    {
+     "body": "Oh, not much, just sitting around doing nothing… relaxing and <span class=\"w\" data-m=\"くつろぐ・のんびりする\">kicking back</span>!",
+     "gram": "Oh, not much, <span class=\"sl\">/</span> just <span class=\"g\">sitting around doing nothing<sup>3</sup></span>… <span class=\"sl\">/</span> relaxing and kicking back!",
+     "ja": "ああ、たいしたことは何も。ただ座って何もせずに…のんびりくつろいでたよ！",
+     "voc": [
+      [
+       "kicking back",
+       "くつろぐ・のんびりする",
+       "ˈkɪkɪŋ bæk"
+      ]
+     ],
+     "notes": [
+      {
+       "no": 3,
+       "title": "sit around -ing（何もせずに座って〜している）",
+       "expl": "sitting around doing nothing で「何もせずにぼーっと座っている」。around は「あてもなく」の感じ。",
+       "pattern": "sit around -ing",
+       "example": "We just sat around talking."
+      }
+     ],
+     "len": 75
+    },
+    {
+     "body": "Lucky you!",
+     "gram": "Lucky you!",
+     "ja": "いいなあ！",
+     "voc": [],
+     "notes": [],
+     "len": 10
+    },
+    {
+     "body": "Don’t you have work to do?",
+     "gram": "<span class=\"g\">Don’t you have<sup>4</sup></span> <span class=\"g\">work to do<sup>5</sup></span>?",
+     "ja": "やらなきゃいけない仕事はないの？",
+     "voc": [],
+     "notes": [
+      {
+       "no": 4,
+       "title": "否定の疑問文 Don't you ...?",
+       "expl": "「〜しないの？」と少し驚きや確認の気持ちを込めた疑問。",
+       "pattern": "Don't you 動詞 ...?",
+       "example": "Don't you like coffee?"
+      },
+      {
+       "no": 5,
+       "title": "名詞 ＋ to do（〜すべき名詞）",
+       "expl": "work to do で「やるべき仕事」。to do が前の名詞を説明する。",
+       "pattern": "名詞 to do",
+       "example": "I have a lot of homework to do."
+      }
+     ],
+     "len": 26
+    },
+    {
+     "body": "It may not look it, Neil, but I’m actually as busy as a bee!",
+     "gram": "<span class=\"g\">It may not look it<sup>6</sup></span>, Neil, <span class=\"sl\">/</span> but I’m actually <span class=\"g\">as busy as a bee<sup>7</sup></span>!",
+     "ja": "そうは見えないかもしれないけど、ニール、実はハチみたいに大忙しなんだよ！",
+     "voc": [],
+     "notes": [
+      {
+       "no": 6,
+       "title": "It may not look it（そうは見えないかもしれない）",
+       "expl": "look it の it は前の内容（忙しいこと）。「見た目ではそう見えない」の口語表現。",
+       "pattern": "S may not look it, but ...",
+       "example": "She may not look it, but she's 60."
+      },
+      {
+       "no": 7,
+       "title": "as 形容詞 as A（Aと同じくらい〜）",
+       "expl": "as busy as a bee は「ハチのように忙しい＝大忙し」の決まった言い方。",
+       "pattern": "as 形容詞 as A",
+       "example": "He's as busy as a bee before exams."
+      }
+     ],
+     "len": 60
+    },
+    {
+     "body": "If you’ve seen nature documentaries about worker bees flying from flower to flower, you probably think animals are always <span class=\"w\" data-m=\"動き回っている\">on the move</span>.",
+     "gram": "<span class=\"b2\">（</span>If you’ve seen nature documentaries about worker bees <span class=\"g\">flying from flower to flower<sup>8</sup></span><span class=\"b2\">）</span>, <span class=\"sl\">/</span> you probably think <span class=\"b3\">［</span>animals are always on the move<span class=\"b3\">］</span>.",
+     "ja": "働きバチが花から花へ飛び回る自然ドキュメンタリーを見たことがあれば、動物はいつも動き回っていると思うでしょう。",
+     "voc": [
+      [
+       "on the move",
+       "動き回っている",
+       "ɑːn ðə muːv"
+      ]
+     ],
+     "notes": [
+      {
+       "no": 8,
+       "title": "名詞 ＋ -ing（〜している名詞）",
+       "expl": "worker bees flying from flower to flower で「花から花へ飛んでいる働きバチ」。-ing が後ろから名詞を説明する。",
+       "pattern": "名詞 -ing ...",
+       "example": "Look at the boy running in the park."
+      }
+     ],
+     "len": 134
+    }
+   ]
+  },
+  {
+   "t": 44,
+   "sents": [
+    {
+     "body": "But the surprising truth is, away from the cameras, most animals spend most of the time doing absolutely nothing at all.",
+     "gram": "But <span class=\"g\">the surprising truth is<sup>9</sup></span>, <span class=\"sl\">/</span> away from the cameras, <span class=\"sl\">/</span> most animals <span class=\"g\">spend most of the time doing<sup>10</sup></span> absolutely <span class=\"g\">nothing at all<sup>11</sup></span>.",
+     "ja": "でも意外なことに、カメラのないところでは、ほとんどの動物は大半の時間をまったく何もせずに過ごしているんです。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 9,
+       "title": "the truth is, ...（実は〜だ）",
+       "expl": "the surprising truth is で「意外な事実は〜だ」。後ろに文がそのまま続く。",
+       "pattern": "The truth is (that) S V",
+       "example": "The truth is, I forgot."
+      },
+      {
+       "no": 10,
+       "title": "spend time -ing（〜して時間を過ごす）",
+       "expl": "spend most of the time doing nothing で「大半の時間を何もせずに過ごす」。",
+       "pattern": "spend 時間 -ing",
+       "example": "Cats spend most of the day sleeping."
+      },
+      {
+       "no": 11,
+       "title": "nothing at all（まったく何も〜ない）",
+       "expl": "at all が否定を強める。absolutely も強調。",
+       "pattern": "nothing at all / not ... at all",
+       "example": "I know nothing at all about it."
+      }
+     ],
+     "len": 120
+    },
+    {
+     "body": "In the natural world where finding food and <span class=\"w\" data-m=\"すみか・身を守る場所\">shelter</span> is hard work, why have some animals <span class=\"w\" data-m=\"進化した\">evolved</span> to do nothing?",
+     "gram": "In <span class=\"ante\" data-a=\"a1\">the natural world</span> <span class=\"b1 rel\" data-a=\"a1\"><span class=\"b1\">〈</span></span><span class=\"g\">where<sup>12</sup></span> <span class=\"g\">finding food and shelter<sup>13</sup></span> is hard work<span class=\"b1\">〉</span>, <span class=\"sl\">/</span> why have some animals evolved to do nothing?",
+     "ja": "食べ物やすみかを見つけるのが大変な自然界で、なぜ何もしないように進化した動物がいるのでしょうか？",
+     "voc": [
+      [
+       "shelter",
+       "すみか・身を守る場所",
+       "ˈʃeltər"
+      ],
+      [
+       "evolved",
+       "進化した",
+       "ɪˈvɑːlvd"
+      ]
+     ],
+     "notes": [
+      {
+       "no": 12,
+       "title": "関係副詞 where",
+       "expl": "the natural world where finding food ... is hard work で「食べ物を見つけるのが大変な自然界」。where 以下が場所を説明する。",
+       "pattern": "場所 where S V",
+       "example": "a town where everyone knows each other"
+      },
+      {
+       "no": 13,
+       "title": "動名詞の主語（-ing が主語）",
+       "expl": "finding food and shelter / being lazy / switching off / slowing down が文の主語。「〜すること」。",
+       "pattern": "-ing ... is / helps ...",
+       "example": "Walking every day is good for you."
+      }
+     ],
+     "len": 110
+    },
+    {
+     "body": "And if it’s good enough for animals, would being lazy work for humans too?",
+     "gram": "And <span class=\"b2\">（</span>if it’s <span class=\"g\">good enough for animals<sup>14</sup></span><span class=\"b2\">）</span>, <span class=\"sl\">/</span> would <span class=\"g\">being lazy<sup>13</sup></span> work for humans too?",
+     "ja": "そして、動物にとってそれでいいのなら、なまけることは人間にもうまくいくのでしょうか？",
+     "voc": [],
+     "notes": [
+      {
+       "no": 14,
+       "title": "good enough for A（Aにとって十分よい）",
+       "expl": "if it's good enough for animals で「動物にとってそれで十分なら」。",
+       "pattern": "形容詞 enough for A",
+       "example": "This room is big enough for us."
+      }
+     ],
+     "len": 74
+    },
+    {
+     "body": "That’s what we will be discussing in this programme, and as usual, we’ll be learning some useful new vocabulary as well.",
+     "gram": "<span class=\"g\">That’s what we will be discussing<sup>15</sup></span> in this programme, <span class=\"sl\">/</span> and as usual, <span class=\"sl\">/</span> we’ll be learning some useful new vocabulary as well.",
+     "ja": "それがこの番組で話し合うことです。いつものように、役に立つ新しい語彙も学びます。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 15,
+       "title": "That's what S V（それが〜すること）",
+       "expl": "That's what we will be discussing で「それがこれから話し合うことだ」。what は「こと」。",
+       "pattern": "That's what S V",
+       "example": "That's what I want to know."
+      }
+     ],
+     "len": 120
+    }
+   ]
+  },
+  {
+   "t": 67,
+   "sents": [
+    {
+     "body": "But first, let me <span class=\"w\" data-m=\"気力をふりしぼる\">work up the energy</span> to ask you a question, Neil.",
+     "gram": "But first, <span class=\"sl\">/</span> <span class=\"g\">let me work up the energy<sup>16</sup></span> to ask you a question, Neil.",
+     "ja": "でもまずは、気力をふりしぼって、きみにクイズを出させてね、ニール。",
+     "voc": [
+      [
+       "work up the energy",
+       "気力をふりしぼる",
+       "wɜːrk ʌp ði ˈenərdʒi"
+      ]
+     ],
+     "notes": [
+      {
+       "no": 16,
+       "title": "let me do（〜させて）",
+       "expl": "let me work up the energy to ask you で「気力をふりしぼってきみに聞かせて」。work up は「（気力などを）ふるい起こす」。",
+       "pattern": "let me do",
+       "example": "Let me think about it."
+      }
+     ],
+     "len": 65
+    },
+    {
+     "body": "Of course, some animals have a <span class=\"w\" data-m=\"評判\">reputation</span> for <span class=\"w\" data-m=\"だらだら過ごす\">lounging about</span> – lions, for example, can sleep up to twenty hours a day!",
+     "gram": "Of course, <span class=\"sl\">/</span> some animals <span class=\"g\">have a reputation for lounging about<sup>17</sup></span> – <span class=\"sl\">/</span> lions, for example, can sleep <span class=\"g\">up to twenty hours<sup>18</sup></span> a day!",
+     "ja": "もちろん、だらだら過ごすことで知られる動物もいます。たとえばライオンは1日に最大20時間も眠ることがあるんです！",
+     "voc": [
+      [
+       "reputation",
+       "評判",
+       "ˌrepjuˈteɪʃn"
+      ],
+      [
+       "lounging about",
+       "だらだら過ごす",
+       "ˈlaʊndʒɪŋ əˈbaʊt"
+      ]
+     ],
+     "notes": [
+      {
+       "no": 17,
+       "title": "have a reputation for A（Aで知られている）",
+       "expl": "have a reputation for lounging about で「だらだら過ごすことで知られている」。for の後ろは名詞か -ing。",
+       "pattern": "have a reputation for 名詞/-ing",
+       "example": "The shop has a reputation for good service."
+      },
+      {
+       "no": 18,
+       "title": "up to 数（最大〜まで）",
+       "expl": "up to twenty hours で「最大20時間」。",
+       "pattern": "up to 数",
+       "example": "The hall holds up to 500 people."
+      }
+     ],
+     "len": 118
+    },
+    {
+     "body": "But what is the slowest moving animal on Earth?",
+     "gram": "But what is the slowest moving animal on Earth?",
+     "ja": "では、地球上でいちばん動きの遅い動物は何でしょう？",
+     "voc": [],
+     "notes": [],
+     "len": 47
+    },
+    {
+     "body": "Is it: a) the giant <span class=\"w\" data-m=\"リクガメ\">tortoise</span> b) the three-toed <span class=\"w\" data-m=\"ナマケモノ\">sloth</span> or c) the koala?",
+     "gram": "Is it: a) the giant tortoise b) the three-toed sloth or c) the koala?",
+     "ja": "a) ゾウガメ、b) ミユビナマケモノ、c) コアラ、どれでしょう？",
+     "voc": [
+      [
+       "tortoise",
+       "リクガメ",
+       "ˈtɔːrtəs"
+      ],
+      [
+       "sloth",
+       "ナマケモノ",
+       "slɔːθ"
+      ]
+     ],
+     "notes": [],
+     "len": 69
+    },
+    {
+     "body": "Well, I think it’s the three-toed sloth.",
+     "gram": "Well, I think it’s the three-toed sloth.",
+     "ja": "うーん、ミユビナマケモノだと思う。",
+     "voc": [],
+     "notes": [],
+     "len": 40
+    }
+   ]
+  },
+  {
+   "t": 101,
+   "sents": [
+    {
+     "body": "OK, Neil. I’ll <span class=\"w\" data-m=\"明かす\">reveal</span> the correct answer at the end of the programme.",
+     "gram": "OK, Neil. I’ll reveal the correct answer at the end of the programme.",
+     "ja": "わかった、ニール。正解は番組の最後に発表するね。",
+     "voc": [
+      [
+       "reveal",
+       "明かす",
+       "rɪˈviːl"
+      ]
+     ],
+     "notes": [],
+     "len": 69
+    },
+    {
+     "body": "Now it’s no surprise that lazy lions love relaxing, but even animals with reputations for being busy spend time doing nothing.",
+     "gram": "Now <span class=\"g\">it’s no surprise that<sup>19</sup></span> lazy lions love relaxing, <span class=\"sl\">/</span> but even animals with reputations for being busy <span class=\"sl\">/</span> spend time doing nothing.",
+     "ja": "なまけ者のライオンがのんびりするのが好きなのは驚くことではありませんが、働き者で知られる動物でさえ、何もせずに過ごす時間があるんです。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 19,
+       "title": "it's no surprise that ...（〜なのは驚くことではない）",
+       "expl": "形式主語 it が that 以下を指す。",
+       "pattern": "It's no surprise that S V",
+       "example": "It's no surprise that he won."
+      }
+     ],
+     "len": 126
+    },
+    {
+     "body": "Look carefully into an ant&#x27;s nest and you’ll see around half of them just sitting there <span class=\"w\" data-m=\"じっと動かない\">motionless</span>.",
+     "gram": "<span class=\"g\">Look carefully into an ant&#x27;s nest and<sup>20</sup></span> you’ll <span class=\"g\">see around half of them just sitting<sup>21</sup></span> there motionless.",
+     "ja": "アリの巣をよく見てみると、およそ半分がただじっと動かずにいるのがわかります。",
+     "voc": [
+      [
+       "motionless",
+       "じっと動かない",
+       "ˈmoʊʃənləs"
+      ]
+     ],
+     "notes": [
+      {
+       "no": 20,
+       "title": "命令文 ＋ and ...（〜すれば…）",
+       "expl": "Look carefully ... and you'll see ... で「よく見てみれば…が見える」。",
+       "pattern": "命令文, and S will ...",
+       "example": "Try it and you'll like it."
+      },
+      {
+       "no": 21,
+       "title": "see O -ing（Oが〜しているのを見る）",
+       "expl": "see around half of them just sitting there で「半分ほどがただそこにいるのが見える」。",
+       "pattern": "see O -ing",
+       "example": "I saw him waiting outside."
+      }
+     ],
+     "len": 99
+    }
+   ]
+  },
+  {
+   "t": 124,
+   "sents": [
+    {
+     "body": "Here’s Professor Dan Charbonneau, an expert in insect behaviour, discussing the lazy rock ant with Emily Knight, presenter of BBC Radio 4 programme, Naturebang.",
+     "gram": "<span class=\"g\">Here’s Professor Dan Charbonneau<sup>22</sup></span>, <span class=\"sl\">/</span> an expert in insect behaviour, <span class=\"sl\">/</span> discussing the lazy rock ant with Emily Knight, <span class=\"sl\">/</span> presenter of BBC Radio 4 programme, Naturebang.",
+     "ja": "こちらは昆虫の行動の専門家ダン・シャルボノー教授が、BBCラジオ4の番組「ネイチャーバン」の司会者エミリー・ナイトと、なまけ者のロックアントについて話しているところです。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 22,
+       "title": "Here's A（こちらがAです）",
+       "expl": "番組でクリップを紹介するときの決まり文句。後ろの discussing ... がAの様子を説明する。",
+       "pattern": "Here's A -ing ...",
+       "example": "Here's our reporter talking to fans."
+      }
+     ],
+     "len": 160
+    }
+   ]
+  },
+  {
+   "t": 138,
+   "sents": [
+    {
+     "body": "Dan’s research has focused on ant <span class=\"w\" data-m=\"（アリなどの）集団・コロニー\">colonies</span>, a species called temnothorax rugatulus or the rock ant.",
+     "gram": "Dan’s research <span class=\"g\">has focused on<sup>23</sup></span> ant colonies, <span class=\"sl\">/</span> a species <span class=\"g\">called temnothorax rugatulus<sup>24</sup></span> or the rock ant.",
+     "ja": "ダンの研究は、テムノトラクス・ルガトゥルス、つまりロックアントという種のアリのコロニーを中心にしてきました。",
+     "voc": [
+      [
+       "colonies",
+       "（アリなどの）集団・コロニー",
+       "ˈkɑːləniz"
+      ]
+     ],
+     "notes": [
+      {
+       "no": 23,
+       "title": "focus on A（Aに焦点を当てる）",
+       "expl": "has focused on ant colonies で「アリのコロニーを中心に研究してきた」。現在完了で今まで続いていること。",
+       "pattern": "have focused on A",
+       "example": "The study has focused on young people."
+      },
+      {
+       "no": 24,
+       "title": "名詞 ＋ 過去分詞（〜と呼ばれる・〜された名詞）",
+       "expl": "a species called ... で「…と呼ばれる種」。given to a group ... は「…につけられた（名前）」。",
+       "pattern": "名詞 過去分詞 ...",
+       "example": "a dog called Max"
+      }
+     ],
+     "len": 99
+    },
+    {
+     "body": "I think ants are a symbol of <span class=\"w\" data-m=\"勤勉さ\">industriousness</span>, you know, they have this whole tiny little society going on that&#x27;s kind of similar to ours… some <span class=\"w\" data-m=\"理想化された\">idealised</span> version what humans might be if we could only <span class=\"w\" data-m=\"しっかりまとまる\">pull it together</span> and all work together we could be as industrious as the ants, but then when you look at it, roughly about half the colony is <span class=\"w\" data-m=\"活動していない\">inactive</span> at any given time.",
+     "gram": "I think <span class=\"b3\">［</span>ants are a symbol of industriousness<span class=\"b3\">］</span>, you know, <span class=\"sl\">/</span> they have this whole tiny little society <span class=\"g\">going on<sup>25</sup></span> <span class=\"b1\">〈</span>that&#x27;s kind of similar to ours<span class=\"b1\">〉</span>… <span class=\"sl\">/</span> some idealised version <span class=\"b3\">［</span>what humans might be<span class=\"b3\">］</span> <span class=\"sl\">/</span> <span class=\"b2\">（</span>if we could only pull it together and all work together<span class=\"b2\">）</span> <span class=\"sl\">/</span> we could be as industrious as the ants, <span class=\"sl\">/</span> but then <span class=\"b2\">（</span>when you look at it<span class=\"b2\">）</span>, <span class=\"sl\">/</span> roughly about half the colony is inactive <span class=\"g\">at any given time<sup>26</sup></span>.",
+     "ja": "アリは勤勉さの象徴だと思うんです。私たちの社会に少し似た、小さな社会がまるごとそこにある…私たちがしっかりまとまって、みんなで一緒に働けさえすれば、アリと同じくらい勤勉になれる、という人間の理想像のようなものですね。でも実際に見てみると、どの時点でもコロニーのおよそ半分は活動していないんです。",
+     "voc": [
+      [
+       "industriousness",
+       "勤勉さ",
+       "ɪnˈdʌstriəsnəs"
+      ],
+      [
+       "idealised",
+       "理想化された",
+       "aɪˈdiːəlaɪzd"
+      ],
+      [
+       "pull it together",
+       "しっかりまとまる",
+       "pʊl ɪt təˈɡeðər"
+      ],
+      [
+       "inactive",
+       "活動していない",
+       "ɪnˈæktɪv"
+      ]
+     ],
+     "notes": [
+      {
+       "no": 25,
+       "title": "名詞 ＋ going on（〜が行われている・存在している）",
+       "expl": "this whole tiny little society going on で「小さな社会がまるごとそこで営まれている」。",
+       "pattern": "名詞 going on",
+       "example": "There's a lot going on today."
+      },
+      {
+       "no": 26,
+       "title": "at any given time（どの時点でも）",
+       "expl": "「いつ見ても」という意味の決まった言い方。",
+       "pattern": "at any given time",
+       "example": "About 100 people work here at any given time."
+      }
+     ],
+     "len": 368
+    }
+   ]
+  },
+  {
+   "t": 160,
+   "sents": [
+    {
+     "body": "We think ants are <span class=\"w\" data-m=\"勤勉な\">industrious</span>, or hard-working.",
+     "gram": "We think ants are industrious, or hard-working.",
+     "ja": "私たちはアリを industrious、つまり働き者だと思っています。",
+     "voc": [
+      [
+       "industrious",
+       "勤勉な",
+       "ɪnˈdʌstriəs"
+      ]
+     ],
+     "notes": [],
+     "len": 47
+    },
+    {
+     "body": "Groups of ants, called colonies, seem tiny, perfect societies where everyone works hard for the good of the group.",
+     "gram": "Groups of ants, <span class=\"g\">called colonies<sup>24</sup></span>, <span class=\"sl\">/</span> seem tiny, perfect <span class=\"ante\" data-a=\"a2\">societies</span> <span class=\"b1 rel\" data-a=\"a2\"><span class=\"b1\">〈</span></span>where everyone works hard <span class=\"g\">for the good of the group<sup>27</sup></span><span class=\"b1\">〉</span>.",
+     "ja": "コロニーと呼ばれるアリの集団は、全員が集団のために懸命に働く、小さくて完璧な社会のように見えます。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 27,
+       "title": "for the good of A（Aのために）",
+       "expl": "for the good of the group で「集団のために」。",
+       "pattern": "for the good of A",
+       "example": "for the good of the team"
+      }
+     ],
+     "len": 114
+    },
+    {
+     "body": "Then why are so many of them inactive?",
+     "gram": "Then why are so many of them inactive?",
+     "ja": "では、なぜそんなに多くのアリが活動していないのでしょう？",
+     "voc": [],
+     "notes": [],
+     "len": 38
+    },
+    {
+     "body": "One possible answer is that they’re <span class=\"w\" data-m=\"予備の・控えの\">reserve</span> ants, ready to <span class=\"w\" data-m=\"代わりに入る\">step in</span> if disease or disaster strike.",
+     "gram": "One possible answer is <span class=\"b3\">［</span>that they’re reserve ants<span class=\"b3\">］</span>, <span class=\"sl\">/</span> <span class=\"g\">ready to step in<sup>28</sup></span> <span class=\"b2\">（</span>if disease or disaster strike<span class=\"b2\">）</span>.",
+     "ja": "考えられる答えの1つは、病気や災害が起きたときに代わりに入れるよう待機している、控えのアリだということです。",
+     "voc": [
+      [
+       "reserve",
+       "予備の・控えの",
+       "rɪˈzɜːrv"
+      ],
+      [
+       "step in",
+       "代わりに入る",
+       "step ɪn"
+      ]
+     ],
+     "notes": [
+      {
+       "no": 28,
+       "title": "ready to do（いつでも〜できる）",
+       "expl": "ready to step in で「いつでも代わりに入れる」。step in は「（困ったときに）出てきて手を貸す・代わりをする」。",
+       "pattern": "ready to do",
+       "example": "I'm ready to help."
+      }
+     ],
+     "len": 97
+    },
+    {
+     "body": "But could it simply be that they don’t work because they don’t need to.",
+     "gram": "But could it simply be <span class=\"b3\">［</span>that they don’t work <span class=\"b2\">（</span>because they <span class=\"g\">don’t need to<sup>29</sup></span><span class=\"b2\">）</span><span class=\"b3\">］</span>.",
+     "ja": "でも、単に働く必要がないから働かない、ということもありえるのでは。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 29,
+       "title": "don't need to（〜する必要がない）",
+       "expl": "because they don't need to の後ろには work が省略されている。",
+       "pattern": "S don't need to (do)",
+       "example": "You don't need to come."
+      }
+     ],
+     "len": 71
+    },
+    {
+     "body": "Would you get out of bed on Monday morning if you didn’t have to?",
+     "gram": "<span class=\"g\">Would you get out of bed<sup>30</sup></span> on Monday morning <span class=\"sl\">/</span> <span class=\"b2\">（</span>if you didn’t have to<span class=\"b2\">）</span>?",
+     "ja": "もしその必要がなかったら、月曜の朝にベッドから出ますか？",
+     "voc": [],
+     "notes": [
+      {
+       "no": 30,
+       "title": "仮定法過去 Would you ... if you didn't ...?",
+       "expl": "「もし〜でなかったら…しますか？」と今の事実と違うことを想像する。didn't have to の後ろに get out of bed が省略。",
+       "pattern": "Would S 動詞 if S 過去形?",
+       "example": "Would you work if you didn't have to?"
+      }
+     ],
+     "len": 65
+    },
+    {
+     "body": "Maybe the ants can teach us a thing or two about relaxing.",
+     "gram": "Maybe the ants can teach us <span class=\"g\">a thing or two<sup>31</sup></span> about relaxing.",
+     "ja": "くつろぐことについて、アリから少し学べるかもしれません。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 31,
+       "title": "a thing or two（少しのこと・いくつかのこと）",
+       "expl": "teach us a thing or two about A で「Aについていくつか教えてくれる」。控えめな言い方。",
+       "pattern": "know/teach a thing or two about A",
+       "example": "She knows a thing or two about cooking."
+      }
+     ],
+     "len": 58
+    },
+    {
+     "body": "But wouldn&#x27;t it get boring just sitting around all day?",
+     "gram": "But <span class=\"g\">wouldn&#x27;t it get boring<sup>32</sup></span> just sitting around all day?",
+     "ja": "でも、一日じゅうただ座っていたら退屈になりませんか？",
+     "voc": [],
+     "notes": [
+      {
+       "no": 32,
+       "title": "Wouldn't it ...?（〜じゃないかな？）",
+       "expl": "wouldn't it get boring で「退屈にならないかな？」と相手に同意を求める疑問。",
+       "pattern": "Wouldn't it 動詞 ...?",
+       "example": "Wouldn't it be nice to live by the sea?"
+      }
+     ],
+     "len": 55
+    },
+    {
+     "body": "Not according to psychologist, Dr Sandi Mann.",
+     "gram": "Not <span class=\"g\">according to psychologist, Dr Sandi Mann<sup>33</sup></span>.",
+     "ja": "心理学者のサンディ・マン博士によれば、そうではないそうです。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 33,
+       "title": "according to A（Aによれば）",
+       "expl": "Not according to A で「Aによればそうではない」。前の質問への答え。",
+       "pattern": "according to A",
+       "example": "According to the news, it will rain."
+      }
+     ],
+     "len": 45
+    }
+   ]
+  },
+  {
+   "t": 206,
+   "sents": [
+    {
+     "body": "She thinks being <span class=\"w\" data-m=\"生産的な\">productive</span> – working to produce a lot for the amount of resources we use, is <span class=\"w\" data-m=\"過大評価されている\">overrated</span>.",
+     "gram": "She thinks <span class=\"b3\">［</span><span class=\"g\">being productive<sup>13</sup></span> – working to produce a lot <span class=\"g\">for the amount of resources<sup>34</sup></span> we use, <span class=\"sl\">/</span> is overrated<span class=\"b3\">］</span>.",
+     "ja": "彼女は、生産的であること、つまり使う資源の量に対してたくさん生み出すように働くことは、過大評価されていると考えています。",
+     "voc": [
+      [
+       "productive",
+       "生産的な",
+       "prəˈdʌktɪv"
+      ],
+      [
+       "overrated",
+       "過大評価されている",
+       "ˌoʊvərˈreɪtɪd"
+      ]
+     ],
+     "notes": [
+      {
+       "no": 34,
+       "title": "for the amount of A（Aの量に対して）",
+       "expl": "produce a lot for the amount of resources we use で「使う資源の量のわりにたくさん生み出す」。",
+       "pattern": "for the amount of A",
+       "example": "It's cheap for the amount of food you get."
+      }
+     ],
+     "len": 104
+    },
+    {
+     "body": "Boredom has its benefits too, as she explains to BBC Radio 4 programme, Naturebang.",
+     "gram": "Boredom has its benefits too, <span class=\"sl\">/</span> <span class=\"g\">as she explains<sup>35</sup></span> to BBC Radio 4 programme, Naturebang.",
+     "ja": "BBCラジオ4の番組「ネイチャーバン」で彼女が説明するように、退屈にもよいところがあるんです。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 35,
+       "title": "as S explains（Sが説明するように）",
+       "expl": "as は「〜のように」。as she explains to ... で「…で彼女が説明しているように」。",
+       "pattern": "as S V",
+       "example": "As I said, it's free."
+      }
+     ],
+     "len": 83
+    }
+   ]
+  },
+  {
+   "t": 216,
+   "sents": [
+    {
+     "body": "Would humans have invented bread or beer or fire, you know, if we hadn&#x27;t been bored and were wondering, ‘what on earth would happen if we mix this with this?’, you know.",
+     "gram": "<span class=\"g\">Would humans have invented bread or beer or fire<sup>36</sup></span>, you know, <span class=\"sl\">/</span> <span class=\"b2\">（</span>if we hadn&#x27;t been bored and were wondering, <span class=\"sl\">/</span> ‘<span class=\"g\">what on earth<sup>37</sup></span> would happen if we mix this with this?’<span class=\"b2\">）</span>, you know.",
+     "ja": "もし人間が退屈していなくて、「これとこれを混ぜたらいったい何が起きるんだろう？」と考えていなかったら、パンやビールや火を発明していたでしょうか。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 36,
+       "title": "仮定法過去完了 Would S have done ... if S hadn't ...?",
+       "expl": "「もし〜していなかったら…しただろうか？」と過去の事実と違うことを想像する。",
+       "pattern": "would have done ... if S had(n't) done",
+       "example": "Would we have met if you hadn't come?"
+      },
+      {
+       "no": 37,
+       "title": "what on earth（いったい何が）",
+       "expl": "on earth が疑問詞を強める。",
+       "pattern": "what/why on earth ...?",
+       "example": "What on earth are you doing?"
+      }
+     ],
+     "len": 169
+    },
+    {
+     "body": "Are all these sorts of inventions the mother of boredom?",
+     "gram": "Are all these sorts of inventions the mother of boredom?",
+     "ja": "こうした発明はみんな、退屈が生みの親なのでは？",
+     "voc": [],
+     "notes": [],
+     "len": 56
+    },
+    {
+     "body": "But in this world of constant <span class=\"w\" data-m=\"刺激\">stimulation</span> switching off is harder than it&#x27;s ever been.",
+     "gram": "But in this world of constant stimulation <span class=\"sl\">/</span> <span class=\"g\">switching off<sup>13</sup></span> is <span class=\"g\">harder than it&#x27;s ever been<sup>38</sup></span>.",
+     "ja": "でも、刺激が絶えないこの世の中では、頭のスイッチを切るのがこれまでになく難しくなっています。",
+     "voc": [
+      [
+       "stimulation",
+       "刺激",
+       "ˌstɪmjuˈleɪʃn"
+      ]
+     ],
+     "notes": [
+      {
+       "no": 38,
+       "title": "比較級 than it's ever been（これまでで最も〜）",
+       "expl": "harder than it's ever been で「今までになく難しい」。",
+       "pattern": "比較級 than ever (before)",
+       "example": "Prices are higher than they've ever been."
+      }
+     ],
+     "len": 86
+    },
+    {
+     "body": "That&#x27;s why we&#x27;re constantly <span class=\"w\" data-m=\"（画面を）スワイプする\">swiping</span> and scrolling and looking for the next big thing, and the new thing and we bored of things very quickly… so it&#x27;s a kind of <span class=\"w\" data-m=\"逆説\">paradox</span> to get rid of this unpleasant state of boredom is actually to allow more boredom into your life.",
+     "gram": "<span class=\"g\">That&#x27;s why<sup>39</sup></span> we&#x27;re constantly swiping and scrolling <span class=\"sl\">/</span> and looking for the next big thing, and the new thing <span class=\"sl\">/</span> and we bored of things very quickly… <span class=\"sl\">/</span> so it&#x27;s a kind of paradox <span class=\"sl\">/</span> <span class=\"g\">to get rid of this unpleasant state of boredom<sup>40</sup></span> is actually to allow more boredom into your life.",
+     "ja": "だから私たちはいつもスワイプしたりスクロールしたりして、次の話題や新しいものを探し、すぐに飽きてしまうんです…だから一種の逆説ですが、この不快な退屈から抜け出すには、実は生活にもっと退屈を取り入れることなんです。",
+     "voc": [
+      [
+       "swiping",
+       "（画面を）スワイプする",
+       "ˈswaɪpɪŋ"
+      ],
+      [
+       "paradox",
+       "逆説",
+       "ˈpærədɑːks"
+      ]
+     ],
+     "notes": [
+      {
+       "no": 39,
+       "title": "That's why S V（だから〜なのだ）",
+       "expl": "前の内容が理由で、後ろが結果。",
+       "pattern": "That's why S V",
+       "example": "I was tired. That's why I went to bed early."
+      },
+      {
+       "no": 40,
+       "title": "不定詞の主語 To do ... is to do ...",
+       "expl": "to get rid of this ... boredom is actually to allow more boredom ... で「この退屈をなくすには、実はもっと退屈を取り入れることだ」。",
+       "pattern": "To do ... is to do ...",
+       "example": "To learn is to grow."
+      }
+     ],
+     "len": 263
+    }
+   ]
+  },
+  {
+   "t": 252,
+   "sents": [
+    {
+     "body": "Dr Mann doubts humans would have invented things without the <span class=\"w\" data-m=\"好奇心\">curiosity</span> that comes from being bored.",
+     "gram": "Dr Mann doubts <span class=\"b3\">［</span>humans <span class=\"g\">would have invented things<sup>41</sup></span> without <span class=\"ante\" data-a=\"a3\">the curiosity</span> <span class=\"b1 rel\" data-a=\"a3\"><span class=\"b1\">〈</span></span>that comes from being bored<span class=\"b1\">〉</span><span class=\"b3\">］</span>.",
+     "ja": "マン博士は、退屈から生まれる好奇心がなければ、人間はものを発明していなかっただろうと考えています。",
+     "voc": [
+      [
+       "curiosity",
+       "好奇心",
+       "ˌkjʊriˈɑːsəti"
+      ]
+     ],
+     "notes": [
+      {
+       "no": 41,
+       "title": "would have done（〜していただろう）",
+       "expl": "humans would have invented things without ... で「…がなかったら人間はものを発明していただろうか」。without が if の代わり。",
+       "pattern": "would have done without A",
+       "example": "I wouldn't have passed without your help."
+      }
+     ],
+     "len": 99
+    },
+    {
+     "body": "Boredom is the mother of invention, an idea based on the famous <span class=\"w\" data-m=\"ことわざ\">proverb</span>, <span class=\"w\" data-m=\"必要\">necessity</span> is the mother of invention, an <span class=\"w\" data-m=\"慣用句\">idiom</span> meaning that if you really need to do something, you will think of a way of doing it.",
+     "gram": "Boredom is the mother of invention, <span class=\"sl\">/</span> an idea <span class=\"g\">based on the famous proverb<sup>42</sup></span>, <span class=\"sl\">/</span> necessity is the mother of invention, <span class=\"sl\">/</span> an idiom <span class=\"g\">meaning that<sup>43</sup></span> <span class=\"b2\">（</span>if you really need to do something<span class=\"b2\">）</span>, you will think of a way of doing it.",
+     "ja": "「退屈は発明の母」。これは有名なことわざ「必要は発明の母」をもとにした考えです。本当に何かをする必要があれば、そのやり方を思いつく、という意味の慣用句です。",
+     "voc": [
+      [
+       "proverb",
+       "ことわざ",
+       "ˈprɑːvɜːrb"
+      ],
+      [
+       "necessity",
+       "必要",
+       "nəˈsesəti"
+      ],
+      [
+       "idiom",
+       "慣用句",
+       "ˈɪdiəm"
+      ]
+     ],
+     "notes": [
+      {
+       "no": 42,
+       "title": "based on A（Aにもとづいた）",
+       "expl": "an idea based on the famous proverb で「有名なことわざをもとにした考え」。",
+       "pattern": "名詞 based on A",
+       "example": "a film based on a true story"
+      },
+      {
+       "no": 43,
+       "title": "名詞 ＋ meaning that ...（〜という意味の名詞）",
+       "expl": "an idiom meaning that ... で「…という意味の慣用句」。",
+       "pattern": "名詞 meaning (that) S V",
+       "example": "a sign meaning 'stop'"
+      }
+     ],
+     "len": 205
+    },
+    {
+     "body": "Instead of fearing boredom we can open up to its benefits by switching off - stopping worrying or thinking about something and relaxing.",
+     "gram": "<span class=\"g\">Instead of fearing boredom<sup>44</sup></span> <span class=\"sl\">/</span> we can <span class=\"g\">open up to its benefits<sup>45</sup></span> <span class=\"sl\">/</span> <span class=\"g\">by switching off<sup>46</sup></span> - stopping worrying or thinking about something and relaxing.",
+     "ja": "退屈を恐れる代わりに、頭のスイッチを切る、つまり何かを心配したり考えたりするのをやめてくつろぐことで、退屈のよさを受け入れられます。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 44,
+       "title": "instead of -ing（〜する代わりに）",
+       "expl": "Instead of fearing boredom で「退屈を恐れる代わりに」。",
+       "pattern": "instead of -ing",
+       "example": "Instead of driving, I walked."
+      },
+      {
+       "no": 45,
+       "title": "open up to A（Aを受け入れる）",
+       "expl": "open up to its benefits で「そのよさを受け入れる」。",
+       "pattern": "open up to A",
+       "example": "Try to open up to new ideas."
+      },
+      {
+       "no": 46,
+       "title": "by -ing（〜することによって）",
+       "expl": "by switching off で「頭のスイッチを切ることで」。",
+       "pattern": "by -ing",
+       "example": "You can improve by practising every day."
+      }
+     ],
+     "len": 136
+    },
+    {
+     "body": "Slowing down helps too - something we can definitely learn from our animal cousins.",
+     "gram": "<span class=\"g\">Slowing down<sup>13</sup></span> helps too - <span class=\"sl\">/</span> <span class=\"ante\" data-a=\"a4\">something</span> <span class=\"b1 rel\" data-a=\"a4\"><span class=\"b1\">〈</span></span>we can definitely learn from our animal cousins<span class=\"b1\">〉</span>.",
+     "ja": "ペースを落とすことも役に立ちます。これは仲間の動物たちから、きっと学べることですね。",
+     "voc": [],
+     "notes": [],
+     "len": 83
+    }
+   ]
+  },
+  {
+   "t": 286,
+   "sents": [
+    {
+     "body": "I think now’s a good time to reveal the answer to my question, since we have nothing else to do.",
+     "gram": "I think <span class=\"b3\">［</span>now’s <span class=\"g\">a good time to reveal<sup>47</sup></span> the answer to my question<span class=\"b3\">］</span>, <span class=\"sl\">/</span> <span class=\"b2\">（</span><span class=\"g\">since we have nothing else to do<sup>48</sup></span><span class=\"b2\">）</span>.",
+     "ja": "ほかにすることもないし、そろそろクイズの答えを発表するのにいいころだね。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 47,
+       "title": "a good time to do（〜するのにいいころ）",
+       "expl": "now's a good time to reveal ... で「今が…を発表するのにいいタイミングだ」。",
+       "pattern": "It's a good time to do",
+       "example": "Now's a good time to start."
+      },
+      {
+       "no": 48,
+       "title": "since（〜だから）",
+       "expl": "since we have nothing else to do で「ほかにすることもないので」。時の since（〜以来）とは別。",
+       "pattern": "since S V",
+       "example": "Since it's raining, let's stay in."
+      }
+     ],
+     "len": 96
+    },
+    {
+     "body": "You asked me to name the world’s slowest animal and I guessed it was the three-toed sloth.",
+     "gram": "You <span class=\"g\">asked me to name<sup>49</sup></span> the world’s slowest animal <span class=\"sl\">/</span> and I guessed <span class=\"b3\">［</span>it was the three-toed sloth<span class=\"b3\">］</span>.",
+     "ja": "世界でいちばん遅い動物を答えてと言われて、ぼくはミユビナマケモノだと答えた。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 49,
+       "title": "ask O to do（Oに〜するよう頼む）",
+       "expl": "You asked me to name ... で「…を答えるよう私に言った」。name は動詞で「名前を挙げる」。",
+       "pattern": "ask O to do",
+       "example": "She asked me to help."
+      }
+     ],
+     "len": 90
+    },
+    {
+     "body": "Was I right?",
+     "gram": "Was I right?",
+     "ja": "合ってた？",
+     "voc": [],
+     "notes": [],
+     "len": 12
+    },
+    {
+     "body": "That was the correct answer!",
+     "gram": "That was the correct answer!",
+     "ja": "正解でした！",
+     "voc": [],
+     "notes": [],
+     "len": 28
+    },
+    {
+     "body": "With a top speed of 30 centimetres per minute, three-toed sloths move so slowly that <span class=\"w\" data-m=\"藻\">algae</span> grow on their coats!",
+     "gram": "With a top speed of 30 centimetres per minute, <span class=\"sl\">/</span> three-toed sloths move <span class=\"g\">so slowly that<sup>50</sup></span> algae grow on their coats!",
+     "ja": "最高速度が1分あたり30センチのミユビナマケモノは、動きがあまりに遅いので、毛に藻が生えるんです！",
+     "voc": [
+      [
+       "algae",
+       "藻",
+       "ˈældʒiː"
+      ]
+     ],
+     "notes": [
+      {
+       "no": 50,
+       "title": "so 形容詞/副詞 that ...（とても〜なので…）",
+       "expl": "move so slowly that algae grow on their coats で「とても遅く動くので毛に藻が生える」。",
+       "pattern": "so 副詞 that S V",
+       "example": "He spoke so fast that I couldn't follow."
+      }
+     ],
+     "len": 111
+    }
+   ]
+  },
+  {
+   "t": 316,
+   "sents": [
+    {
+     "body": "OK, let&#x27;s <span class=\"w\" data-m=\"おさらいする\">recap</span> the vocabulary that we&#x27;ve learned from this programme starting with the phrase kicking back – stop doing things and relax completely.",
+     "gram": "OK, let&#x27;s recap <span class=\"ante\" data-a=\"a5\">the vocabulary</span> <span class=\"b1 rel\" data-a=\"a5\"><span class=\"b1\">〈</span></span>that we&#x27;ve learned from this programme<span class=\"b1\">〉</span> <span class=\"sl\">/</span> <span class=\"g\">starting with the phrase kicking back<sup>51</sup></span> – stop doing things and relax completely.",
+     "ja": "では、この番組で学んだ語彙をおさらいしましょう。まずは kicking back、「何かをするのをやめて完全にくつろぐ」。",
+     "voc": [
+      [
+       "recap",
+       "おさらいする",
+       "ˈriːkæp"
+      ]
+     ],
+     "notes": [
+      {
+       "no": 51,
+       "title": "starting with A（Aから始めて）",
+       "expl": "starting with the phrase kicking back で「kicking back という表現から始めて」。",
+       "pattern": "..., starting with A",
+       "example": "Let's go around, starting with you."
+      }
+     ],
+     "len": 149
+    },
+    {
+     "body": "The adjective industrious means hard-working.",
+     "gram": "The adjective industrious means hard-working.",
+     "ja": "形容詞の industrious は「働き者の」という意味です。",
+     "voc": [],
+     "notes": [],
+     "len": 45
+    },
+    {
+     "body": "A colony is the name given to a group of certain animals including ants and some seabirds.",
+     "gram": "A colony is the name <span class=\"g\">given to a group of certain animals<sup>24</sup></span> <span class=\"sl\">/</span> including ants and some seabirds.",
+     "ja": "colony は、アリや一部の海鳥など、ある種の動物の集団につけられる名前です。",
+     "voc": [],
+     "notes": [],
+     "len": 90
+    },
+    {
+     "body": "Someone who is productive is able to produce a lot for the amount of resources they use.",
+     "gram": "<span class=\"ante\" data-a=\"a6\">Someone</span> <span class=\"b1 rel\" data-a=\"a6\"><span class=\"b1\">〈</span></span>who is productive<span class=\"b1\">〉</span> is able to produce a lot <span class=\"sl\">/</span> for the amount of resources they use.",
+     "ja": "productive な人は、使う資源の量に対してたくさんのものを生み出せます。",
+     "voc": [],
+     "notes": [],
+     "len": 88
+    },
+    {
+     "body": "The proverb necessity is the mother of invention, means that if you really need to do something, you will think of a way of doing it.",
+     "gram": "The proverb necessity is the mother of invention, <span class=\"sl\">/</span> means <span class=\"b3\">［</span>that <span class=\"b2\">（</span>if you really need to do something<span class=\"b2\">）</span>, you will think of a way of doing it<span class=\"b3\">］</span>.",
+     "ja": "ことわざの necessity is the mother of invention は、本当に何かをする必要があれば、そのやり方を思いつく、という意味です。",
+     "voc": [],
+     "notes": [],
+     "len": 133
+    },
+    {
+     "body": "And finally, to switch off means to stop worrying or thinking about something and relax.",
+     "gram": "And finally, <span class=\"sl\">/</span> <span class=\"g\">to switch off<sup>52</sup></span> means to stop worrying or thinking about something and relax.",
+     "ja": "そして最後に、switch off は、何かを心配したり考えたりするのをやめてくつろぐ、という意味です。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 52,
+       "title": "to do が主語（〜することは）",
+       "expl": "to switch off means ... で「switch off とは…という意味だ」。語句を説明するときの形。",
+       "pattern": "To do means ...",
+       "example": "To recap means to repeat the main points."
+      }
+     ],
+     "len": 88
+    },
+    {
+     "body": "Once again, our six minutes are up – it must be time to sit down, close your eyes, and just do nothing!",
+     "gram": "Once again, <span class=\"sl\">/</span> our six minutes <span class=\"g\">are up<sup>53</sup></span> – <span class=\"sl\">/</span> it <span class=\"g\">must be time to sit down<sup>54</sup></span>, close your eyes, and just do nothing!",
+     "ja": "今回も6分が終わりました。さあ、座って目を閉じて、ただ何もしない時間ですね！",
+     "voc": [],
+     "notes": [
+      {
+       "no": 53,
+       "title": "S is/are up（時間が終わる）",
+       "expl": "our six minutes are up で「6分が終わった」。",
+       "pattern": "time is up",
+       "example": "Time's up!"
+      },
+      {
+       "no": 54,
+       "title": "must be（〜にちがいない）",
+       "expl": "it must be time to sit down で「座る時間にちがいない＝さあ座る時間だ」。",
+       "pattern": "It must be time to do",
+       "example": "It must be time for lunch."
+      }
+     ],
+     "len": 103
+    },
+    {
+     "body": "Goodbye for now!",
+     "gram": "Goodbye for now!",
+     "ja": "それではまた！",
+     "voc": [],
+     "notes": [],
+     "len": 16
+    },
+    {
+     "body": "Bye!",
+     "gram": "Bye!",
+     "ja": "バイバイ！",
+     "voc": [],
+     "notes": [],
+     "len": 4
+    }
+   ]
+  }
+ ]
+}

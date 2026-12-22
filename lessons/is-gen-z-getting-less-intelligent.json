@@ -1,0 +1,1115 @@
+{
+ "id": "Q0Cgk4kKDfQ",
+ "title": "Is Gen Z getting less intelligent?",
+ "source": "BBC 6 Minute English",
+ "duration": 387,
+ "ted": "https://www.bbc.co.uk/learningenglish/english/features/6-minute-english",
+ "linkLabel": "BBCのページ",
+ "slug": "is-gen-z-getting-less-intelligent",
+ "added": "2026-12-22",
+ "minutes": 6,
+ "paras": [
+  {
+   "t": 0,
+   "sents": [
+    {
+     "body": "Hi Phil.",
+     "gram": "Hi Phil.",
+     "ja": "こんにちは、フィル。",
+     "voc": [],
+     "notes": [],
+     "len": 8
+    },
+    {
+     "body": "Hi Georgie.",
+     "gram": "Hi Georgie.",
+     "ja": "こんにちは、ジョージー。",
+     "voc": [],
+     "notes": [],
+     "len": 11
+    },
+    {
+     "body": "Georgie, how do you find tests and exams?",
+     "gram": "Georgie, <span class=\"g\">how do you find tests and exams<sup>1</sup></span>?",
+     "ja": "ジョージー、テストや試験ってどう思う？",
+     "voc": [],
+     "notes": [
+      {
+       "no": 1,
+       "title": "How do you find A?（Aをどう思う？）",
+       "expl": "find は「（使ってみて）〜と思う」。感想をたずねる言い方。",
+       "pattern": "How do you find A?",
+       "example": "How do you find your new job?"
+      }
+     ],
+     "len": 41
+    },
+    {
+     "body": "Well, it&#x27;s been a while since I&#x27;ve taken an exam, but when I was at school I was a bit of a <span class=\"w\" data-m=\"ガリ勉・オタク\">nerd</span>, so I actually quite enjoyed exams.",
+     "gram": "Well, <span class=\"g\">it&#x27;s been a while since I&#x27;ve taken an exam<sup>2</sup></span>, <span class=\"sl\">/</span> but <span class=\"b2\">（</span>when I was at school<span class=\"b2\">）</span> I was <span class=\"g\">a bit of a nerd<sup>3</sup></span>, <span class=\"sl\">/</span> so I actually quite enjoyed exams.",
+     "ja": "うーん、試験を受けたのはだいぶ前だけど、学生のころはちょっとガリ勉だったから、実は試験はけっこう好きだったよ。",
+     "voc": [
+      [
+       "nerd",
+       "ガリ勉・オタク",
+       "nɜːrd"
+      ]
+     ],
+     "notes": [
+      {
+       "no": 2,
+       "title": "it's been a while since ...（〜してからしばらくたつ）",
+       "expl": "it's been a while since I've taken an exam で「試験を受けてからだいぶたつ」。",
+       "pattern": "It's been a while since S V",
+       "example": "It's been a while since we met."
+      },
+      {
+       "no": 3,
+       "title": "a bit of a 名詞（ちょっとした〜）",
+       "expl": "a bit of a nerd で「ちょっとガリ勉」。言い方を和らげる。",
+       "pattern": "a bit of a 名詞",
+       "example": "It was a bit of a problem."
+      }
+     ],
+     "len": 132
+    }
+   ]
+  },
+  {
+   "t": 14,
+   "sents": [
+    {
+     "body": "You know what? Me too.",
+     "gram": "<span class=\"g\">You know what<sup>4</sup></span>? Me too.",
+     "ja": "実はね、ぼくもなんだ。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 4,
+       "title": "You know what?（実はね）",
+       "expl": "相手の注意を引いて、言いたいことを切り出す口語。",
+       "pattern": "You know what? S V",
+       "example": "You know what? I agree."
+      }
+     ],
+     "len": 22
+    },
+    {
+     "body": "But let&#x27;s talk about Gen Z.",
+     "gram": "But let&#x27;s talk about Gen Z.",
+     "ja": "でも、Z世代について話そう。",
+     "voc": [],
+     "notes": [],
+     "len": 27
+    },
+    {
+     "body": "Something is going on with Gen Z&#x27;s test scores.",
+     "gram": "Something <span class=\"g\">is going on with Gen Z&#x27;s test scores<sup>5</sup></span>.",
+     "ja": "Z世代のテストの点数に、何かが起きているんだ。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 5,
+       "title": "something is going on with A（Aに何かが起きている）",
+       "expl": "go on は「起こる」。",
+       "pattern": "Something is going on with A",
+       "example": "What's going on with you?"
+      }
+     ],
+     "len": 47
+    },
+    {
+     "body": "Since 2012, when this generation were at school, results of a big international test of 15-year-olds have got worse.",
+     "gram": "Since 2012, <span class=\"sl\">/</span> <span class=\"b2\">（</span>when this generation were at school<span class=\"b2\">）</span>, <span class=\"sl\">/</span> results of a big international test of 15-year-olds <span class=\"g\">have got worse<sup>6</sup></span>.",
+     "ja": "この世代が学校に通っていた2012年以降、15歳を対象にした大きな国際テストの結果が悪くなっているんだ。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 6,
+       "title": "have got 比較級（〜になってきた）",
+       "expl": "have got worse で「悪くなってきた」。get worse の現在完了。",
+       "pattern": "have got 比較級",
+       "example": "Prices have got higher."
+      }
+     ],
+     "len": 116
+    }
+   ]
+  },
+  {
+   "t": 32,
+   "sents": [
+    {
+     "body": "Today on 6 Minute English, we&#x27;ll be hearing about some reasons why test scores are falling and asking, &#x27;Is Gen Z getting less intelligent?&#x27;",
+     "gram": "Today on 6 Minute English, <span class=\"sl\">/</span> we&#x27;ll be hearing about some <span class=\"ante\" data-a=\"a1\">reasons</span> <span class=\"b1 rel\" data-a=\"a1\"><span class=\"b1\">〈</span></span><span class=\"g\">why<sup>7</sup></span> test scores are falling<span class=\"b1\">〉</span> <span class=\"sl\">/</span> and asking, &#x27;Is Gen Z <span class=\"g\">getting less intelligent<sup>8</sup></span>?&#x27;",
+     "ja": "今日の6ミニット・イングリッシュでは、テストの点数が下がっている理由を聞いて、「Z世代は頭が悪くなっているのか？」を考えます。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 7,
+       "title": "関係副詞 why（〜する理由）",
+       "expl": "reasons why test scores are falling で「点数が下がっている理由」。",
+       "pattern": "reason(s) why S V",
+       "example": "That's the reason why I left."
+      },
+      {
+       "no": 8,
+       "title": "get 比較級（だんだん〜になる）",
+       "expl": "getting less intelligent で「頭が悪くなりつつある」。less 形容詞 は「より〜でない」。",
+       "pattern": "be getting 比較級",
+       "example": "It's getting colder."
+      }
+     ],
+     "len": 139
+    },
+    {
+     "body": "Well, speaking of tests, we&#x27;ll start with our quiz question.",
+     "gram": "Well, <span class=\"g\">speaking of tests<sup>9</sup></span>, <span class=\"sl\">/</span> we&#x27;ll start with our quiz question.",
+     "ja": "さて、テストといえば、まずはクイズから始めましょう。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 9,
+       "title": "speaking of A（Aといえば）",
+       "expl": "話題をつなげるときの言い方。",
+       "pattern": "Speaking of A, ...",
+       "example": "Speaking of food, are you hungry?"
+      }
+     ],
+     "len": 60
+    }
+   ]
+  },
+  {
+   "t": 49,
+   "sents": [
+    {
+     "body": "We&#x27;re looking at some data from the Programme for International Students Assessment, or PISA, but how many 15-year-olds around the world take this <span class=\"w\" data-m=\"評価・調査テスト\">assessment</span>?",
+     "gram": "We&#x27;re looking at some data from the Programme for International Students Assessment, or PISA, <span class=\"sl\">/</span> but <span class=\"g\">how many 15-year-olds<sup>10</sup></span> around the world take this assessment?",
+     "ja": "今回は「生徒の学習到達度調査」、つまりPISAのデータを見ていますが、世界で何人の15歳がこのテストを受けているでしょう？",
+     "voc": [
+      [
+       "assessment",
+       "評価・調査テスト",
+       "əˈsesmənt"
+      ]
+     ],
+     "notes": [
+      {
+       "no": 10,
+       "title": "how many 名詞（いくつの〜）",
+       "expl": "how many 15-year-olds ... take this assessment で「何人の15歳がこのテストを受けるか」。how many 名詞 が主語。",
+       "pattern": "How many 名詞 V ...?",
+       "example": "How many people came?"
+      }
+     ],
+     "len": 158
+    },
+    {
+     "body": "Is it: a) 250,000, b) 500,000, or c) 750,000?",
+     "gram": "Is it: a) 250,000, b) 500,000, or c) 750,000?",
+     "ja": "a) 25万人、b) 50万人、c) 75万人、どれでしょう？",
+     "voc": [],
+     "notes": [],
+     "len": 45
+    }
+   ]
+  },
+  {
+   "t": 74,
+   "sents": [
+    {
+     "body": "Phil, I&#x27;m not feeling too confident about this one.",
+     "gram": "Phil, I&#x27;m not feeling too <span class=\"g\">confident about this one<sup>11</sup></span>.",
+     "ja": "フィル、これはあまり自信がないな。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 11,
+       "title": "be confident about A（Aに自信がある）",
+       "expl": "not too confident about this one で「これはあまり自信がない」。one は question のこと。",
+       "pattern": "be confident about A",
+       "example": "I'm confident about the test."
+      }
+     ],
+     "len": 51
+    },
+    {
+     "body": "I might fail.",
+     "gram": "I might fail.",
+     "ja": "落ちちゃうかも。",
+     "voc": [],
+     "notes": [],
+     "len": 13
+    },
+    {
+     "body": "I&#x27;m going to go with b) 500,000.",
+     "gram": "I&#x27;m going to <span class=\"g\">go with b) 500,000<sup>12</sup></span>.",
+     "ja": "b) の50万人にするよ。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 12,
+       "title": "go with A（Aにする・Aを選ぶ）",
+       "expl": "I'm going to go with b) で「b) にする」。",
+       "pattern": "go with A",
+       "example": "I'll go with the blue one."
+      }
+     ],
+     "len": 32
+    },
+    {
+     "body": "Well, we&#x27;ll find out at the end of the programme.",
+     "gram": "Well, we&#x27;ll <span class=\"g\">find out<sup>13</sup></span> at the end of the programme.",
+     "ja": "では、番組の最後にわかります。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 13,
+       "title": "find out（わかる・調べてわかる）",
+       "expl": "we'll find out で「（答えが）わかる」。",
+       "pattern": "find out (A)",
+       "example": "Let's find out."
+      }
+     ],
+     "len": 49
+    }
+   ]
+  },
+  {
+   "t": 83,
+   "sents": [
+    {
+     "body": "OK Phil. So, you said that Gen Z&#x27;s test scores have been falling.",
+     "gram": "OK Phil. So, you said <span class=\"b3\">［</span>that Gen Z&#x27;s test scores <span class=\"g\">have been falling<sup>14</sup></span><span class=\"b3\">］</span>.",
+     "ja": "じゃあフィル、Z世代のテストの点数がずっと下がっていると言ったよね。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 14,
+       "title": "現在完了進行形 have been -ing",
+       "expl": "have been falling で「ずっと下がり続けている」。have been doing it since ... は「…からずっとやっている」。",
+       "pattern": "have been -ing",
+       "example": "It has been raining all day."
+      }
+     ],
+     "len": 65
+    },
+    {
+     "body": "Can you explain a bit more?",
+     "gram": "Can you explain a bit more?",
+     "ja": "もう少し説明してくれる？",
+     "voc": [],
+     "notes": [],
+     "len": 27
+    }
+   ]
+  },
+  {
+   "t": 89,
+   "sents": [
+    {
+     "body": "OK. So, every three years, 15-year-olds around the world take tests in reading, maths and science.",
+     "gram": "OK. So, <span class=\"g\">every three years<sup>15</sup></span>, <span class=\"sl\">/</span> 15-year-olds around the world take tests in reading, maths and science.",
+     "ja": "わかった。3年ごとに、世界中の15歳が読解、数学、科学のテストを受けるんだ。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 15,
+       "title": "every 数 years（〜年ごとに）",
+       "expl": "every three years で「3年ごとに」。",
+       "pattern": "every 数 名詞(複数)",
+       "example": "The bus comes every ten minutes."
+      }
+     ],
+     "len": 98
+    },
+    {
+     "body": "And the PISA tests started 25 years ago.",
+     "gram": "And the PISA tests started 25 years ago.",
+     "ja": "PISAのテストは25年前に始まった。",
+     "voc": [],
+     "notes": [],
+     "len": 40
+    },
+    {
+     "body": "And if you look at the average scores across the 30 countries that have been doing it since the beginning, they&#x27;re all going down.",
+     "gram": "And <span class=\"b2\">（</span>if you look at the average scores across <span class=\"ante\" data-a=\"a2\">the 30 countries</span> <span class=\"b1 rel\" data-a=\"a2\"><span class=\"b1\">〈</span></span>that <span class=\"g\">have been doing it<sup>14</sup></span> since the beginning<span class=\"b1\">〉</span><span class=\"b2\">）</span>, <span class=\"sl\">/</span> they&#x27;re all going down.",
+     "ja": "そして、最初からずっと参加している30か国の平均点を見ると、どれも下がっているんだ。",
+     "voc": [],
+     "notes": [],
+     "len": 130
+    }
+   ]
+  },
+  {
+   "t": 112,
+   "sents": [
+    {
+     "body": "OK. So, what is going on?",
+     "gram": "OK. So, what is going on?",
+     "ja": "なるほど。じゃあ、何が起きているの？",
+     "voc": [],
+     "notes": [],
+     "len": 25
+    },
+    {
+     "body": "Why are the test scores going down?",
+     "gram": "Why are the test scores going down?",
+     "ja": "なぜテストの点数は下がっているの？",
+     "voc": [],
+     "notes": [],
+     "len": 35
+    },
+    {
+     "body": "Well, the reasons behind the scores are complicated, but one <span class=\"w\" data-m=\"要因\">factor</span> that many experts point to is Covid.",
+     "gram": "Well, the reasons behind the scores are complicated, <span class=\"sl\">/</span> but <span class=\"ante\" data-a=\"a3\">one factor</span> <span class=\"b1 rel\" data-a=\"a3\"><span class=\"b1\">〈</span></span>that many experts <span class=\"g\">point to<sup>16</sup></span><span class=\"b1\">〉</span> is Covid.",
+     "ja": "点数の裏にある理由は複雑なんだけど、多くの専門家が挙げる要因の1つが新型コロナなんだ。",
+     "voc": [
+      [
+       "factor",
+       "要因",
+       "ˈfæktər"
+      ]
+     ],
+     "notes": [
+      {
+       "no": 16,
+       "title": "point to A（Aを指摘する・挙げる）",
+       "expl": "one factor that many experts point to で「多くの専門家が挙げる要因の1つ」。that の後ろで to の目的語が抜けている。",
+       "pattern": "point to A (as ...)",
+       "example": "Many point to the weather as the cause."
+      }
+     ],
+     "len": 104
+    },
+    {
+     "body": "Professor Amy Orben from the University of Cambridge explained more to the BBC World Service.",
+     "gram": "Professor Amy Orben from the University of Cambridge explained more to the BBC World Service.",
+     "ja": "ケンブリッジ大学のエイミー・オーベン教授が、BBCワールド・サービスにくわしく説明しました。",
+     "voc": [],
+     "notes": [],
+     "len": 93
+    }
+   ]
+  },
+  {
+   "t": 132,
+   "sents": [
+    {
+     "body": "Covid was a massive <span class=\"w\" data-m=\"混乱・中断\">disruption</span> in our children&#x27;s lives, with school closures as well as, just, disruptions in both the family and society.",
+     "gram": "Covid was a massive disruption in our children&#x27;s lives, <span class=\"sl\">/</span> <span class=\"g\">with school closures<sup>17</sup></span> <span class=\"g\">as well as<sup>18</sup></span>, just, disruptions in <span class=\"g\">both the family and society<sup>19</sup></span>.",
+     "ja": "コロナは子どもたちの生活を大きく乱しました。休校もあったし、家庭でも社会でもいろいろなことが乱れました。",
+     "voc": [
+      [
+       "disruption",
+       "混乱・中断",
+       "dɪsˈrʌpʃn"
+      ]
+     ],
+     "notes": [
+      {
+       "no": 17,
+       "title": "with 名詞（〜があって・〜を伴って）",
+       "expl": "with school closures で「休校もあって」。前の内容の具体例を足している。",
+       "pattern": "..., with 名詞",
+       "example": "It was a hard year, with many job losses."
+      },
+      {
+       "no": 18,
+       "title": "A as well as B（BだけでなくAも）",
+       "expl": "school closures as well as disruptions in ... で「…の混乱だけでなく休校も」。",
+       "pattern": "A as well as B",
+       "example": "She speaks French as well as English."
+      },
+      {
+       "no": 19,
+       "title": "both A and B（AもBも）",
+       "expl": "both the family and society で「家庭でも社会でも」。",
+       "pattern": "both A and B",
+       "example": "Both Tom and Ken came."
+      }
+     ],
+     "len": 138
+    }
+   ]
+  },
+  {
+   "t": 141,
+   "sents": [
+    {
+     "body": "Amy reminds us that Covid was a big disruption for school children.",
+     "gram": "Amy <span class=\"g\">reminds us that<sup>20</sup></span> Covid was a big disruption for school children.",
+     "ja": "エイミーは、コロナが学校に通う子どもたちにとって大きな disruption だったことを思い出させてくれます。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 20,
+       "title": "remind O that ...（Oに〜を思い出させる）",
+       "expl": "Amy reminds us that ... で「エイミーは…ということを思い出させる」。",
+       "pattern": "remind O that S V",
+       "example": "He reminded me that it was late."
+      }
+     ],
+     "len": 67
+    },
+    {
+     "body": "A disruption is something which stops someone from doing what they normally do.",
+     "gram": "A disruption is <span class=\"ante\" data-a=\"a4\">something</span> <span class=\"b1 rel\" data-a=\"a4\"><span class=\"b1\">〈</span></span>which <span class=\"g\">stops someone from doing<sup>21</sup></span> <span class=\"b3\">［</span>what they normally do<span class=\"b3\">］</span><span class=\"b1\">〉</span>.",
+     "ja": "disruption とは、人がふだんしていることをできなくさせるもののことです。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 21,
+       "title": "stop O from -ing（Oが〜するのを止める）",
+       "expl": "stops someone from doing what they normally do で「人がふだんしていることをできなくさせる」。",
+       "pattern": "stop O from -ing",
+       "example": "The rain stopped us from going out."
+      }
+     ],
+     "len": 79
+    }
+   ]
+  },
+  {
+   "t": 150,
+   "sents": [
+    {
+     "body": "OK. So, Covid has likely <span class=\"w\" data-m=\"影響を与えた\">impacted</span> test scores, but you mentioned that the scores have been lower since 2012, several years before Covid.",
+     "gram": "OK. So, Covid <span class=\"g\">has likely impacted<sup>22</sup></span> test scores, <span class=\"sl\">/</span> but you mentioned <span class=\"b3\">［</span>that the scores have been lower <span class=\"g\">since 2012<sup>23</sup></span>, several years before Covid<span class=\"b3\">］</span>.",
+     "ja": "なるほど。コロナはたぶんテストの点数に影響したんだね。でも、点数はコロナの何年も前の2012年から下がっているって言ってたよね。",
+     "voc": [
+      [
+       "impacted",
+       "影響を与えた",
+       "ɪmˈpæktɪd"
+      ]
+     ],
+     "notes": [
+      {
+       "no": 22,
+       "title": "likely（たぶん）",
+       "expl": "has likely impacted で「たぶん影響した」。副詞の likely は助動詞・have のあとに置く。",
+       "pattern": "S has likely done",
+       "example": "He will likely be late."
+      },
+      {
+       "no": 23,
+       "title": "since 時点（〜から今まで）",
+       "expl": "have been lower since 2012 で「2012年からずっと低い」。現在完了と一緒に使う。",
+       "pattern": "have been ... since 年",
+       "example": "I've lived here since 2020."
+      }
+     ],
+     "len": 136
+    },
+    {
+     "body": "So, are there any other reasons for the fall in test scores?",
+     "gram": "So, are there any other reasons for the fall in test scores?",
+     "ja": "じゃあ、点数が下がったほかの理由はあるの？",
+     "voc": [],
+     "notes": [],
+     "len": 60
+    }
+   ]
+  },
+  {
+   "t": 162,
+   "sents": [
+    {
+     "body": "Well, there&#x27;s been another big change impacting schoolchildren in that time, and that&#x27;s the use of technology.",
+     "gram": "Well, <span class=\"g\">there&#x27;s been another big change<sup>24</sup></span> <span class=\"g\">impacting schoolchildren<sup>25</sup></span> in that time, <span class=\"sl\">/</span> and that&#x27;s the use of technology.",
+     "ja": "うん、その間に子どもたちに影響したもう1つの大きな変化があって、それがテクノロジーの使用なんだ。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 24,
+       "title": "there's been（〜があった）",
+       "expl": "there has been の短縮。今に影響する最近の出来事。",
+       "pattern": "There's been 名詞",
+       "example": "There's been an accident."
+      },
+      {
+       "no": 25,
+       "title": "名詞 ＋ -ing（〜している名詞）",
+       "expl": "another big change impacting schoolchildren で「子どもたちに影響しているもう1つの大きな変化」。",
+       "pattern": "名詞 -ing ...",
+       "example": "a problem affecting many people"
+      }
+     ],
+     "len": 110
+    },
+    {
+     "body": "The theory is that replacing textbooks and notebooks with laptops and tablets in schools... it can directly affect test scores.",
+     "gram": "The theory is <span class=\"b3\">［</span>that <span class=\"g\">replacing textbooks and notebooks with laptops and tablets<sup>26</sup></span> in schools... <span class=\"sl\">/</span> it can directly affect test scores<span class=\"b3\">］</span>.",
+     "ja": "考えられているのは、学校で教科書やノートをノートパソコンやタブレットに置き換えると…それがテストの点数に直接影響しうる、ということなんだ。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 26,
+       "title": "replace A with B（AをBに置き換える）",
+       "expl": "replacing textbooks and notebooks with laptops and tablets で「教科書とノートをパソコンとタブレットに置き換えること」。",
+       "pattern": "replace A with B",
+       "example": "We replaced the old sofa with a new one."
+      }
+     ],
+     "len": 127
+    },
+    {
+     "body": "Andreas Schleicher is the head of the PISA study, and he thinks we may be seeing the impact of tech in the test results.",
+     "gram": "Andreas Schleicher is the head of the PISA study, <span class=\"sl\">/</span> and he thinks <span class=\"b3\">［</span>we <span class=\"g\">may be seeing the impact of tech<sup>27</sup></span> in the test results<span class=\"b3\">］</span>.",
+     "ja": "アンドレアス・シュライヒャーはPISA調査の責任者で、テストの結果にテクノロジーの影響が表れているのかもしれないと考えています。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 27,
+       "title": "may be -ing（〜しているのかもしれない）",
+       "expl": "we may be seeing the impact of tech で「テクノロジーの影響を見ているのかもしれない」。",
+       "pattern": "may be -ing",
+       "example": "She may be sleeping."
+      }
+     ],
+     "len": 120
+    }
+   ]
+  },
+  {
+   "t": 189,
+   "sents": [
+    {
+     "body": "The <span class=\"w\" data-m=\"みんな気づいているのに誰も触れない問題\">elephant in the room</span> is technology itself.",
+     "gram": "The elephant in the room is <span class=\"g\">technology itself<sup>28</sup></span>.",
+     "ja": "誰もが気づいているのに触れない問題は、テクノロジーそのものです。",
+     "voc": [
+      [
+       "elephant in the room",
+       "みんな気づいているのに誰も触れない問題",
+       "ˈelɪfənt ɪn ðə ruːm"
+      ]
+     ],
+     "notes": [
+      {
+       "no": 28,
+       "title": "名詞 ＋ itself（〜そのもの）",
+       "expl": "technology itself で「テクノロジーそのもの」。強調。",
+       "pattern": "名詞 itself",
+       "example": "The idea itself is good."
+      }
+     ],
+     "len": 46
+    },
+    {
+     "body": "If we were to see the same <span class=\"w\" data-m=\"低下\">decline</span> in all subject areas, you might say, Well, education is <span class=\"w\" data-m=\"悪化している\">deteriorating</span>, but that&#x27;s not the case.",
+     "gram": "<span class=\"b2\">（</span><span class=\"g\">If we were to see the same decline in all subject areas<sup>29</sup></span><span class=\"b2\">）</span>, <span class=\"sl\">/</span> you might say, Well, education is deteriorating, <span class=\"sl\">/</span> but <span class=\"g\">that&#x27;s not the case<sup>30</sup></span>.",
+     "ja": "もしすべての教科で同じように下がっていたら、教育そのものが悪くなっていると言えるかもしれませんが、そうではないんです。",
+     "voc": [
+      [
+       "decline",
+       "低下",
+       "dɪˈklaɪn"
+      ],
+      [
+       "deteriorating",
+       "悪化している",
+       "dɪˈtɪriəreɪtɪŋ"
+      ]
+     ],
+     "notes": [
+      {
+       "no": 29,
+       "title": "If S were to do（仮に〜するとしたら）",
+       "expl": "If we were to see the same decline ... で「仮に同じ低下が見られたとしたら」。ありえない・仮定の話。",
+       "pattern": "If S were to do, S would/might ...",
+       "example": "If you were to win, what would you do?"
+      },
+      {
+       "no": 30,
+       "title": "that's not the case（実際はそうではない）",
+       "expl": "前の仮定を否定する決まった言い方。",
+       "pattern": "That's not the case.",
+       "example": "People think it's easy, but that's not the case."
+      }
+     ],
+     "len": 130
+    },
+    {
+     "body": "The <span class=\"w\" data-m=\"急な落ち込み\">steep drop</span> really is in reading, and this steep drop is along those lines that actually, you know, mark the digital world.",
+     "gram": "The steep drop really is in reading, <span class=\"sl\">/</span> and this steep drop is <span class=\"g\">along those lines<sup>31</sup></span> <span class=\"b1\">〈</span>that actually, you know, mark the digital world<span class=\"b1\">〉</span>.",
+     "ja": "大きく落ち込んでいるのはまさに読解で、その落ち込みはデジタルの世界を特徴づける線にそっているんです。",
+     "voc": [
+      [
+       "steep drop",
+       "急な落ち込み",
+       "stiːp drɑːp"
+      ]
+     ],
+     "notes": [
+      {
+       "no": 31,
+       "title": "along those lines（その線にそって）",
+       "expl": "this steep drop is along those lines that ... mark the digital world で「落ち込みはデジタルの世界を特徴づける線にそっている」。lines を that 以下が説明。",
+       "pattern": "along (the) lines (of A)",
+       "example": "Something along those lines."
+      }
+     ],
+     "len": 126
+    }
+   ]
+  },
+  {
+   "t": 208,
+   "sents": [
+    {
+     "body": "Andreas calls technology the elephant in the room, meaning the obvious thing that people don&#x27;t want to talk about.",
+     "gram": "Andreas <span class=\"g\">calls technology the elephant in the room<sup>32</sup></span>, <span class=\"sl\">/</span> meaning <span class=\"ante\" data-a=\"a5\">the obvious thing</span> <span class=\"b1 rel\" data-a=\"a5\"><span class=\"b1\">〈</span></span>that people don&#x27;t want to talk about<span class=\"b1\">〉</span>.",
+     "ja": "アンドレアスはテクノロジーを the elephant in the room、つまり明らかなのに誰も話したがらないもの、と呼んでいます。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 32,
+       "title": "call O C（OをCと呼ぶ）",
+       "expl": "calls technology the elephant in the room で「テクノロジーを『部屋の中のゾウ』と呼ぶ」。",
+       "pattern": "call O C",
+       "example": "They call it a success."
+      }
+     ],
+     "len": 114
+    },
+    {
+     "body": "Right. Andreas says that it&#x27;s not true that all education is deteriorating or getting worse.",
+     "gram": "Right. Andreas says <span class=\"b3\">［</span>that <span class=\"g\">it&#x27;s not true that<sup>33</sup></span> all education is deteriorating or getting worse<span class=\"b3\">］</span>.",
+     "ja": "そうだね。アンドレアスは、教育全体が deteriorating、つまり悪くなっているわけではないと言っている。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 33,
+       "title": "it's not true that ...（〜というのは本当ではない）",
+       "expl": "形式主語 it が that 以下を指す。",
+       "pattern": "It's not true that S V",
+       "example": "It's not true that he quit."
+      }
+     ],
+     "len": 92
+    },
+    {
+     "body": "Andreas says there has been a steep drop, which means a big fall, in reading test scores in particular.",
+     "gram": "Andreas says <span class=\"b3\">［</span>there has been a steep drop, <span class=\"sl\">/</span> <span class=\"g\">which means a big fall<sup>34</sup></span>, <span class=\"sl\">/</span> in reading test scores <span class=\"g\">in particular<sup>35</sup></span><span class=\"b3\">］</span>.",
+     "ja": "アンドレアスは、特に読解の点数で steep drop、つまり大きな落ち込みがあったと言っています。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 34,
+       "title": "..., which means ...（それは〜という意味だ）",
+       "expl": "which が前の内容を受けて説明を足す。",
+       "pattern": "..., which means S V",
+       "example": "It's a holiday, which means the shops are closed."
+      },
+      {
+       "no": 35,
+       "title": "in particular（特に）",
+       "expl": "in reading test scores in particular で「特に読解の点数で」。",
+       "pattern": "A in particular",
+       "example": "I like fruit, apples in particular."
+      }
+     ],
+     "len": 103
+    },
+    {
+     "body": "And he believes this suggests that learning through screens could be behind the scores.",
+     "gram": "And he believes <span class=\"b3\">［</span>this suggests <span class=\"b3\">［</span>that <span class=\"g\">learning through screens<sup>36</sup></span> <span class=\"g\">could be behind the scores<sup>37</sup></span><span class=\"b3\">］</span><span class=\"b3\">］</span>.",
+     "ja": "そして、これは画面を通して学ぶことが点数の背景にあるかもしれないことを示している、と考えているんだ。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 36,
+       "title": "動名詞の主語（-ing が主語）",
+       "expl": "learning through screens が that 節の主語。「画面を通して学ぶこと」。",
+       "pattern": "-ing ... could be ...",
+       "example": "Learning online can be hard."
+      },
+      {
+       "no": 37,
+       "title": "be behind A（Aの原因になっている）",
+       "expl": "could be behind the scores で「点数の原因かもしれない」。",
+       "pattern": "S is behind A",
+       "example": "Who is behind this idea?"
+      }
+     ],
+     "len": 87
+    },
+    {
+     "body": "So, Phil, do experts believe that we should stop using technology in schools?",
+     "gram": "So, Phil, do experts believe <span class=\"b3\">［</span>that we should <span class=\"g\">stop using technology<sup>38</sup></span> in schools<span class=\"b3\">］</span>?",
+     "ja": "じゃあフィル、専門家は学校でテクノロジーを使うのをやめるべきだと考えているの？",
+     "voc": [],
+     "notes": [
+      {
+       "no": 38,
+       "title": "stop -ing（〜するのをやめる）",
+       "expl": "stop using technology で「テクノロジーを使うのをやめる」。stop to do は「〜するために立ち止まる」で別の意味。",
+       "pattern": "stop -ing",
+       "example": "Stop talking, please."
+      }
+     ],
+     "len": 77
+    }
+   ]
+  },
+  {
+   "t": 240,
+   "sents": [
+    {
+     "body": "Well, it&#x27;s complicated.",
+     "gram": "Well, it&#x27;s complicated.",
+     "ja": "うーん、複雑なんだ。",
+     "voc": [],
+     "notes": [],
+     "len": 23
+    },
+    {
+     "body": "Other <span class=\"w\" data-m=\"証拠\">evidence</span> suggests that screens aren&#x27;t the problem.",
+     "gram": "Other evidence suggests that screens aren&#x27;t the problem.",
+     "ja": "ほかの証拠からは、画面が問題ではないこともうかがえるんだ。",
+     "voc": [
+      [
+       "evidence",
+       "証拠",
+       "ˈevɪdəns"
+      ]
+     ],
+     "notes": [],
+     "len": 56
+    },
+    {
+     "body": "If we look at Singapore, students there have some of the best test scores in all subjects, but they also say they use technology in class more than almost anyone else.",
+     "gram": "<span class=\"b2\">（</span>If we look at Singapore<span class=\"b2\">）</span>, <span class=\"sl\">/</span> students there have <span class=\"g\">some of the best test scores<sup>39</sup></span> in all subjects, <span class=\"sl\">/</span> but they also say <span class=\"b3\">［</span>they use technology in class <span class=\"g\">more than almost anyone else<sup>40</sup></span><span class=\"b3\">］</span>.",
+     "ja": "シンガポールを見ると、生徒たちはすべての教科でトップクラスの点数を取っているけど、授業でテクノロジーを使う量もほぼ誰よりも多いと言っているんだ。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 39,
+       "title": "some of the 最上級（トップクラスの〜）",
+       "expl": "some of the best test scores で「最高クラスの点数」。",
+       "pattern": "some of the 最上級 名詞",
+       "example": "They have some of the best beaches in Asia."
+      },
+      {
+       "no": 40,
+       "title": "more than almost anyone else（ほぼ誰よりも多く）",
+       "expl": "比較の対象を「ほかのほぼ全員」にして強調している。",
+       "pattern": "more than anyone else",
+       "example": "She works more than anyone else."
+      }
+     ],
+     "len": 167
+    },
+    {
+     "body": "And of course, 15-year-olds don&#x27;t just use technology in schools.",
+     "gram": "And of course, 15-year-olds <span class=\"g\">don&#x27;t just use technology<sup>41</sup></span> in schools.",
+     "ja": "それにもちろん、15歳がテクノロジーを使うのは学校だけじゃない。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 41,
+       "title": "not just（〜だけではない）",
+       "expl": "don't just use technology in schools で「学校でだけテクノロジーを使うわけではない」。",
+       "pattern": "S don't just 動詞",
+       "example": "It's not just about money."
+      }
+     ],
+     "len": 65
+    },
+    {
+     "body": "Let&#x27;s hear from Jade Bowler, an education <span class=\"w\" data-m=\"コンテンツ制作者\">content creator</span>.",
+     "gram": "Let&#x27;s <span class=\"g\">hear from Jade Bowler<sup>42</sup></span>, an education content creator.",
+     "ja": "教育系のコンテンツクリエイター、ジェイド・ボウラーの話を聞いてみましょう。",
+     "voc": [
+      [
+       "content creator",
+       "コンテンツ制作者",
+       "ˈkɑːntent kriˈeɪtər"
+      ]
+     ],
+     "notes": [
+      {
+       "no": 42,
+       "title": "hear from A（Aの話を聞く）",
+       "expl": "Let's hear from Jade Bowler で「ジェイド・ボウラーの話を聞こう」。",
+       "pattern": "hear from A",
+       "example": "We'd love to hear from you."
+      }
+     ],
+     "len": 58
+    }
+   ]
+  },
+  {
+   "t": 268,
+   "sents": [
+    {
+     "body": "Even if you were to just put a <span class=\"w\" data-m=\"全面禁止\">blanket ban</span> on technology at schools, they will come home to environments where they can go on their phone for as long as they like, if they want to.",
+     "gram": "<span class=\"b2\">（</span><span class=\"g\">Even if you were to just put a blanket ban on technology<sup>43</sup></span> at schools<span class=\"b2\">）</span>, <span class=\"sl\">/</span> they will come home to <span class=\"ante\" data-a=\"a6\">environments</span> <span class=\"b1 rel\" data-a=\"a6\"><span class=\"b1\">〈</span></span>where they can go on their phone <span class=\"g\">for as long as they like<sup>44</sup></span><span class=\"b1\">〉</span>, <span class=\"sl\">/</span> if they want to.",
+     "ja": "たとえ学校でテクノロジーを全面禁止にしたとしても、家に帰れば、好きなだけスマホを使える環境があるんです。",
+     "voc": [
+      [
+       "blanket ban",
+       "全面禁止",
+       "ˈblæŋkɪt bæn"
+      ]
+     ],
+     "notes": [
+      {
+       "no": 43,
+       "title": "Even if S were to do（たとえ〜したとしても）",
+       "expl": "Even if you were to just put a blanket ban ... で「たとえ全面禁止にしたとしても」。",
+       "pattern": "Even if S were to do, ...",
+       "example": "Even if it were to rain, we'd go."
+      },
+      {
+       "no": 44,
+       "title": "for as long as S like（好きなだけ長く）",
+       "expl": "go on their phone for as long as they like で「好きなだけスマホを使う」。",
+       "pattern": "for as long as S like",
+       "example": "Stay for as long as you like."
+      }
+     ],
+     "len": 180
+    },
+    {
+     "body": "You know, they could literally come home after a day of not using tech and scroll for the next eight hours if they wanted to.",
+     "gram": "You know, they could <span class=\"g\">literally come home<sup>45</sup></span> after a day of <span class=\"g\">not using tech<sup>46</sup></span> <span class=\"sl\">/</span> and scroll for the next eight hours <span class=\"b2\">（</span>if they wanted to<span class=\"b2\">）</span>.",
+     "ja": "だって、テクノロジーを使わない1日を過ごして帰ってきたら、その気になれば文字どおりそれから8時間スクロールし続けられるんですから。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 45,
+       "title": "literally（文字どおり・本当に）",
+       "expl": "could literally come home and scroll ... で「本当に帰ってから…スクロールできる」。強調でよく使う。",
+       "pattern": "S literally 動詞",
+       "example": "I literally ran all the way."
+      },
+      {
+       "no": 46,
+       "title": "not -ing（〜しないこと）",
+       "expl": "a day of not using tech で「テクノロジーを使わない1日」。動名詞の否定は not を前に置く。",
+       "pattern": "not -ing",
+       "example": "Thank you for not smoking."
+      }
+     ],
+     "len": 125
+    }
+   ]
+  },
+  {
+   "t": 288,
+   "sents": [
+    {
+     "body": "Jade talks about what might happen if there was a blanket ban on technology in schools.",
+     "gram": "Jade talks about <span class=\"b3\">［</span>what might happen <span class=\"b2\">（</span>if there was a blanket ban on technology in schools<span class=\"b2\">）</span><span class=\"b3\">］</span>.",
+     "ja": "ジェイドは、もし学校でテクノロジーが全面禁止になったら何が起きるかについて話しています。",
+     "voc": [],
+     "notes": [],
+     "len": 87
+    },
+    {
+     "body": "A blanket ban is completely stopping people from doing something.",
+     "gram": "A blanket ban is <span class=\"g\">completely stopping people from doing something<sup>47</sup></span>.",
+     "ja": "blanket ban は、人が何かをするのを完全にやめさせることです。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 47,
+       "title": "動名詞の補語（〜することだ）",
+       "expl": "A blanket ban is completely stopping people from doing something で「全面禁止とは、人が何かをするのを完全に止めることだ」。",
+       "pattern": "S is -ing",
+       "example": "My hobby is collecting stamps."
+      }
+     ],
+     "len": 65
+    },
+    {
+     "body": "Yes, and Jade points out that if technology in schools was banned, teenagers could scroll outside school, meaning they could look at the internet with no limits or end.",
+     "gram": "Yes, and Jade <span class=\"g\">points out<sup>48</sup></span> <span class=\"b3\">［</span>that <span class=\"b2\">（</span>if technology in schools was banned<span class=\"b2\">）</span>, teenagers could scroll outside school<span class=\"b3\">］</span>, <span class=\"sl\">/</span> meaning <span class=\"b3\">［</span>they could look at the internet with no limits or end<span class=\"b3\">］</span>.",
+     "ja": "そうだね。ジェイドは、もし学校でテクノロジーが禁止されても、10代は学校の外でスクロールできる、つまり際限なくネットを見られると指摘しているね。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 48,
+       "title": "point out that ...（〜と指摘する）",
+       "expl": "Jade points out that ... で「ジェイドは…と指摘している」。",
+       "pattern": "point out that S V",
+       "example": "He pointed out that it was wrong."
+      }
+     ],
+     "len": 168
+    },
+    {
+     "body": "So, are Gen Z getting less intelligent?",
+     "gram": "So, are Gen Z getting less intelligent?",
+     "ja": "で、Z世代は頭が悪くなっているの？",
+     "voc": [],
+     "notes": [],
+     "len": 39
+    },
+    {
+     "body": "Well, their PISA test scores have got worse, but as we&#x27;ve heard, their education has been impacted by some big changes.",
+     "gram": "Well, their PISA test scores have got worse, <span class=\"sl\">/</span> but <span class=\"g\">as we&#x27;ve heard<sup>49</sup></span>, <span class=\"sl\">/</span> their education <span class=\"g\">has been impacted<sup>50</sup></span> by some big changes.",
+     "ja": "うーん、PISAの点数は下がったけど、聞いてきたように、彼らの教育はいくつかの大きな変化の影響を受けてきたんだ。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 49,
+       "title": "as we've heard（聞いてきたように）",
+       "expl": "as は「〜のように」。",
+       "pattern": "as S have heard/seen",
+       "example": "As we've seen, it works."
+      },
+      {
+       "no": 50,
+       "title": "現在完了の受け身 has been done（〜されてきた）",
+       "expl": "has been impacted by some big changes で「いくつかの大きな変化の影響を受けてきた」。",
+       "pattern": "S has been 過去分詞",
+       "example": "The road has been closed."
+      }
+     ],
+     "len": 119
+    }
+   ]
+  },
+  {
+   "t": 324,
+   "sents": [
+    {
+     "body": "OK. Phil, I think it&#x27;s time we revealed whether I have failed this week&#x27;s quiz question.",
+     "gram": "OK. Phil, I think <span class=\"b3\">［</span><span class=\"g\">it&#x27;s time we revealed<sup>51</sup></span> <span class=\"b3\">［</span>whether I have failed this week&#x27;s quiz question<span class=\"b3\">］</span><span class=\"b3\">］</span>.",
+     "ja": "じゃあフィル、今週のクイズでわたしが落ちたかどうか、発表する時間だね。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 51,
+       "title": "it's time S 過去形（そろそろ〜する時間だ）",
+       "expl": "it's time we revealed ... で「そろそろ…を発表する時間だ」。time の後ろの文は過去形にする。",
+       "pattern": "It's time S 過去形",
+       "example": "It's time we went home."
+      }
+     ],
+     "len": 88
+    },
+    {
+     "body": "Well, yes. I asked you how many people take the PISA assessment and you said it was b) 500,000, which means you failed because it&#x27;s c) 750,000.",
+     "gram": "Well, yes. I asked you <span class=\"b3\">［</span>how many people take the PISA assessment<span class=\"b3\">］</span> <span class=\"sl\">/</span> and you said <span class=\"b3\">［</span>it was b) 500,000<span class=\"b3\">］</span>, <span class=\"sl\">/</span> <span class=\"g\">which means you failed<sup>34</sup></span> <span class=\"b2\">（</span>because it&#x27;s c) 750,000<span class=\"b2\">）</span>.",
+     "ja": "そうだね。PISAのテストを何人が受けているか聞いたら、きみは b) 50万人と答えた。正解は c) 75万人だから、不合格だね。",
+     "voc": [],
+     "notes": [],
+     "len": 143
+    }
+   ]
+  },
+  {
+   "t": 344,
+   "sents": [
+    {
+     "body": "OK. It&#x27;s time to recap the vocabulary we learned in this programme, starting with &#x27;disruption&#x27;, which means stopping people doing what they normally do.",
+     "gram": "OK. It&#x27;s time to recap <span class=\"ante\" data-a=\"a7\">the vocabulary</span> <span class=\"b1 rel\" data-a=\"a7\"><span class=\"b1\">〈</span></span>we learned in this programme<span class=\"b1\">〉</span>, <span class=\"sl\">/</span> <span class=\"g\">starting with &#x27;disruption&#x27;<sup>52</sup></span>, <span class=\"sl\">/</span> which means stopping people doing <span class=\"b3\">［</span>what they normally do<span class=\"b3\">］</span>.",
+     "ja": "では、この番組で学んだ語彙をおさらいしましょう。まずは disruption、人がふだんしていることをできなくさせること。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 52,
+       "title": "starting with A（Aから始めて）",
+       "expl": "starting with 'disruption' で「disruption から始めて」。",
+       "pattern": "..., starting with A",
+       "example": "Let's start with you."
+      }
+     ],
+     "len": 152
+    },
+    {
+     "body": "The expression &#x27;the elephant in the room&#x27; is used to refer to something that&#x27;s obvious, but nobody is talking about.",
+     "gram": "The expression &#x27;the elephant in the room&#x27; <span class=\"g\">is used to refer to<sup>53</sup></span> <span class=\"ante\" data-a=\"a8\">something</span> <span class=\"b1 rel\" data-a=\"a8\"><span class=\"b1\">〈</span></span>that&#x27;s obvious, but nobody is talking about<span class=\"b1\">〉</span>.",
+     "ja": "the elephant in the room という表現は、明らかなのに誰も話題にしないことを指すのに使います。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 53,
+       "title": "be used to do（〜するのに使われる）",
+       "expl": "is used to refer to something ... で「…を指すのに使われる」。used to do（以前は〜した）とは別。",
+       "pattern": "be used to do",
+       "example": "This tool is used to cut wood."
+      }
+     ],
+     "len": 116
+    },
+    {
+     "body": "If something deteriorates, it gets worse.",
+     "gram": "If something deteriorates, it gets worse.",
+     "ja": "何かが deteriorate するとは、悪くなることです。",
+     "voc": [],
+     "notes": [],
+     "len": 41
+    },
+    {
+     "body": "A &#x27;steep drop&#x27; is a big fall.",
+     "gram": "A &#x27;steep drop&#x27; is a big fall.",
+     "ja": "steep drop は大きな落ち込みです。",
+     "voc": [],
+     "notes": [],
+     "len": 29
+    },
+    {
+     "body": "A &#x27;blanket ban&#x27; means completely stopping someone from doing something.",
+     "gram": "A &#x27;blanket ban&#x27; means completely stopping someone from doing something.",
+     "ja": "blanket ban は、人が何かをするのを完全にやめさせることです。",
+     "voc": [],
+     "notes": [],
+     "len": 71
+    },
+    {
+     "body": "And if someone scrolls, they look at the internet with no limits or end.",
+     "gram": "And if someone scrolls, they look at the internet with no limits or end.",
+     "ja": "そして、scroll するとは、際限なくネットを見ることです。",
+     "voc": [],
+     "notes": [],
+     "len": 72
+    }
+   ]
+  },
+  {
+   "t": 377,
+   "sents": [
+    {
+     "body": "Once again, our six minutes are up.",
+     "gram": "Once again, our six minutes <span class=\"g\">are up<sup>54</sup></span>.",
+     "ja": "今回も6分が終わりました。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 54,
+       "title": "S is/are up（時間が終わる）",
+       "expl": "our six minutes are up で「6分が終わった」。",
+       "pattern": "time is up",
+       "example": "Time's up!"
+      }
+     ],
+     "len": 35
+    },
+    {
+     "body": "Thanks for joining us and goodbye.",
+     "gram": "Thanks for joining us and goodbye.",
+     "ja": "聞いてくれてありがとう。さようなら。",
+     "voc": [],
+     "notes": [],
+     "len": 34
+    },
+    {
+     "body": "Goodbye!",
+     "gram": "Goodbye!",
+     "ja": "さようなら！",
+     "voc": [],
+     "notes": [],
+     "len": 8
+    }
+   ]
+  }
+ ]
+}
