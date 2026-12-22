@@ -1,0 +1,1040 @@
+{
+ "id": "-idY8F7LOSE",
+ "title": "Stress-free family meals",
+ "source": "BBC 6 Minute English",
+ "duration": 376,
+ "ted": "https://www.bbc.co.uk/learningenglish/english/features/6-minute-english",
+ "linkLabel": "BBCのページ",
+ "slug": "stress-free-family-meals",
+ "added": "2026-12-22",
+ "minutes": 6,
+ "paras": [
+  {
+   "t": 7,
+   "sents": [
+    {
+     "body": "Hello, this is 6 Minute English from BBC Learning English.",
+     "gram": "Hello, this is 6 Minute English from BBC Learning English.",
+     "ja": "こんにちは、BBCラーニング・イングリッシュの「6ミニット・イングリッシュ」です。",
+     "voc": [],
+     "notes": [],
+     "len": 58
+    },
+    {
+     "body": "I&#x27;m Neil.",
+     "gram": "I&#x27;m Neil.",
+     "ja": "ニールです。",
+     "voc": [],
+     "notes": [],
+     "len": 9
+    },
+    {
+     "body": "And I&#x27;m Georgie.",
+     "gram": "And I&#x27;m Georgie.",
+     "ja": "ジョージーです。",
+     "voc": [],
+     "notes": [],
+     "len": 16
+    },
+    {
+     "body": "Some kids hate eating broccoli.",
+     "gram": "Some kids <span class=\"g\">hate eating broccoli<sup>1</sup></span>.",
+     "ja": "ブロッコリーを食べるのが大嫌いな子もいます。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 1,
+       "title": "hate -ing（〜するのが大嫌い）",
+       "expl": "hate eating broccoli で「ブロッコリーを食べるのが大嫌い」。",
+       "pattern": "hate -ing",
+       "example": "I hate waiting."
+      }
+     ],
+     "len": 31
+    },
+    {
+     "body": "For others, it&#x27;s mushrooms.",
+     "gram": "For others, it&#x27;s mushrooms.",
+     "ja": "ほかの子にとってはキノコです。",
+     "voc": [],
+     "notes": [],
+     "len": 27
+    },
+    {
+     "body": "And worst of all, of course, are <span class=\"w\" data-m=\"芽キャベツ\">Brussels sprouts</span>!",
+     "gram": "And <span class=\"g\">worst of all<sup>2</sup></span>, of course, are Brussels sprouts!",
+     "ja": "そしていちばん嫌われているのは、もちろん芽キャベツ！",
+     "voc": [
+      [
+       "Brussels sprouts",
+       "芽キャベツ",
+       "ˌbrʌslz ˈspraʊts"
+      ]
+     ],
+     "notes": [
+      {
+       "no": 2,
+       "title": "worst of all（いちばんひどいのは）",
+       "expl": "And worst of all ... are Brussels sprouts で「いちばん嫌われているのは芽キャベツ」。主語と動詞が倒置されている。",
+       "pattern": "Worst of all, S V",
+       "example": "Worst of all, it rained."
+      }
+     ],
+     "len": 50
+    },
+    {
+     "body": "Every parent of young children knows what food they will and won&#x27;t eat.",
+     "gram": "Every parent of young children knows <span class=\"b3\">［</span>what food they will and won&#x27;t eat<span class=\"b3\">］</span>.",
+     "ja": "小さな子の親なら誰でも、子どもがどの食べ物を食べて、どれを食べないかを知っています。",
+     "voc": [],
+     "notes": [],
+     "len": 71
+    },
+    {
+     "body": "What food did you dislike as a child, Georgie?",
+     "gram": "What food did you dislike as a child, Georgie?",
+     "ja": "ジョージー、子どものころ嫌いだった食べ物は？",
+     "voc": [],
+     "notes": [],
+     "len": 46
+    },
+    {
+     "body": "Ooh, when I was little, I used to absolutely hate nuts and avocados.",
+     "gram": "Ooh, <span class=\"b2\">（</span>when I was little<span class=\"b2\">）</span>, I <span class=\"g\">used to absolutely hate nuts and avocados<sup>3</sup></span>.",
+     "ja": "うーん、小さいころはナッツとアボカドが本当に大嫌いだったな。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 3,
+       "title": "used to do（以前は〜したものだ）",
+       "expl": "I used to absolutely hate nuts and avocados で「以前はナッツとアボカドが本当に大嫌いだった」。",
+       "pattern": "used to do",
+       "example": "I used to walk to school."
+      }
+     ],
+     "len": 68
+    },
+    {
+     "body": "But now, as an adult, I absolutely love both of those things.",
+     "gram": "But now, as an adult, I absolutely love both of those things.",
+     "ja": "でも大人になった今は、どちらも大好き。",
+     "voc": [],
+     "notes": [],
+     "len": 61
+    },
+    {
+     "body": "I&#x27;m not surprised – they&#x27;re delicious!",
+     "gram": "I&#x27;m not surprised – they&#x27;re delicious!",
+     "ja": "それはそうだよね、おいしいもの！",
+     "voc": [],
+     "notes": [],
+     "len": 38
+    },
+    {
+     "body": "What about you, Neil?",
+     "gram": "What about you, Neil?",
+     "ja": "あなたは、ニール？",
+     "voc": [],
+     "notes": [],
+     "len": 21
+    },
+    {
+     "body": "Did you dislike any foods?",
+     "gram": "Did you dislike any foods?",
+     "ja": "嫌いな食べ物はあった？",
+     "voc": [],
+     "notes": [],
+     "len": 26
+    },
+    {
+     "body": "Do you know what?",
+     "gram": "<span class=\"g\">Do you know what<sup>4</sup></span>?",
+     "ja": "それがね。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 4,
+       "title": "Do you know what?（それがね・実はね）",
+       "expl": "話を切り出すときの会話表現。",
+       "pattern": "Do you know what? S V",
+       "example": "Do you know what? I'm tired."
+      }
+     ],
+     "len": 17
+    },
+    {
+     "body": "I think I liked most things.",
+     "gram": "I think I liked most things.",
+     "ja": "たいていのものは好きだったと思う。",
+     "voc": [],
+     "notes": [],
+     "len": 28
+    }
+   ]
+  },
+  {
+   "t": 48,
+   "sents": [
+    {
+     "body": "Family dinner time can be fun – a chance to reconnect, hear about everyone&#x27;s day and share a meal.",
+     "gram": "Family dinner time can be fun – <span class=\"sl\">/</span> <span class=\"g\">a chance to reconnect, hear about everyone&#x27;s day and share a meal<sup>5</sup></span>.",
+     "ja": "家族の夕食の時間は楽しいものになります。つながりを取り戻し、みんなの1日の話を聞き、食事を分け合う機会です。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 5,
+       "title": "a chance to do（〜する機会）",
+       "expl": "a chance to reconnect, hear about everyone's day and share a meal で「つながりを取り戻し、みんなの1日の話を聞き、食事を分け合う機会」。",
+       "pattern": "a chance to do",
+       "example": "a chance to win"
+      }
+     ],
+     "len": 98
+    },
+    {
+     "body": "But when children refuse to eat the food that&#x27;s been cooked, the result is often conflict rather than family fun.",
+     "gram": "But <span class=\"b2\">（</span>when children <span class=\"g\">refuse to eat<sup>6</sup></span> <span class=\"ante\" data-a=\"a1\">the food</span> <span class=\"b1 rel\" data-a=\"a1\"><span class=\"b1\">〈</span></span>that&#x27;s been cooked<span class=\"b1\">〉</span><span class=\"b2\">）</span>, <span class=\"sl\">/</span> the result is often conflict <span class=\"g\">rather than family fun<sup>7</sup></span>.",
+     "ja": "でも子どもが作った料理を食べようとしないと、家族の楽しみどころか、けんかになることが多いのです。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 6,
+       "title": "refuse to do（〜するのを拒む）",
+       "expl": "refuse to eat the food で「料理を食べようとしない」。",
+       "pattern": "refuse to do",
+       "example": "He refused to help."
+      },
+      {
+       "no": 7,
+       "title": "A rather than B（BではなくA）",
+       "expl": "conflict rather than family fun で「家族の楽しみではなくけんか」。",
+       "pattern": "A rather than B",
+       "example": "tea rather than coffee"
+      }
+     ],
+     "len": 113
+    },
+    {
+     "body": "BBC Radio 4 programme The Food Chain asked child nutritionist and mother of two Charlotte Stirling-Reed whether her kids eat everything she gives them.",
+     "gram": "BBC Radio 4 programme The Food Chain asked child nutritionist and mother of two Charlotte Stirling-Reed <span class=\"sl\">/</span> <span class=\"b3\">［</span><span class=\"g\">whether<sup>8</sup></span> her kids eat <span class=\"ante\" data-a=\"a2\">everything</span> <span class=\"b1 rel\" data-a=\"a2\"><span class=\"b1\">〈</span></span>she gives them<span class=\"b1\">〉</span><span class=\"b3\">］</span>.",
+     "ja": "BBCラジオ4の番組「フード・チェーン」は、子どもの栄養の専門家で2児の母のシャーロット・スターリング＝リードに、子どもたちは出したものを全部食べるかと尋ねました。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 8,
+       "title": "whether S V（〜かどうか）",
+       "expl": "whether her kids eat everything she gives them で「子どもたちが出したものを全部食べるかどうか」。",
+       "pattern": "ask whether S V",
+       "example": "I asked whether he was OK."
+      }
+     ],
+     "len": 151
+    },
+    {
+     "body": "They definitely don&#x27;t.",
+     "gram": "They definitely don&#x27;t.",
+     "ja": "まったく食べませんね。",
+     "voc": [],
+     "notes": [],
+     "len": 22
+    },
+    {
+     "body": "We go through multiple periods of ups and downs where their appetite is much lower, and then all of a sudden it comes right back.",
+     "gram": "We <span class=\"g\">go through multiple periods of<sup>9</sup></span> <span class=\"g\">ups and downs<sup>10</sup></span> <span class=\"b1\">〈</span>where their appetite is much lower<span class=\"b1\">〉</span>, <span class=\"sl\">/</span> and then <span class=\"g\">all of a sudden<sup>11</sup></span> it <span class=\"g\">comes right back<sup>12</sup></span>.",
+     "ja": "食欲がずっと落ちる時期が何度もあって、良いときも悪いときもあり、それから急に戻ってくるんです。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 9,
+       "title": "go through A（Aを経験する）",
+       "expl": "go through multiple periods of ups and downs で「良いときも悪いときもある時期を何度も経験する」。",
+       "pattern": "go through A",
+       "example": "We went through a hard time."
+      },
+      {
+       "no": 10,
+       "title": "ups and downs（良いときも悪いときも）",
+       "expl": "良いことと悪いことが入りまじること。",
+       "pattern": "have ups and downs",
+       "example": "Life has its ups and downs."
+      },
+      {
+       "no": 11,
+       "title": "all of a sudden（急に）",
+       "expl": "all of a sudden it comes right back で「急に戻ってくる」。suddenly と同じ。",
+       "pattern": "All of a sudden, S V",
+       "example": "All of a sudden, it went dark."
+      },
+      {
+       "no": 12,
+       "title": "come back（戻ってくる）",
+       "expl": "it comes right back で「すぐに戻ってくる」。right で強めている。",
+       "pattern": "S comes back",
+       "example": "My cold came back."
+      }
+     ],
+     "len": 129
+    },
+    {
+     "body": "It depends on the weather, what they&#x27;ve been doing that day.",
+     "gram": "It <span class=\"g\">depends on the weather<sup>13</sup></span>, <span class=\"b3\">［</span>what they&#x27;ve been doing that day<span class=\"b3\">］</span>.",
+     "ja": "天気や、その日に何をしていたかによります。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 13,
+       "title": "depend on A（Aによる）",
+       "expl": "It depends on the weather で「天気による」。",
+       "pattern": "It depends on A",
+       "example": "It depends on you."
+      }
+     ],
+     "len": 60
+    },
+    {
+     "body": "It can depend on their mood.",
+     "gram": "It can depend on their mood.",
+     "ja": "気分によることもあります。",
+     "voc": [],
+     "notes": [],
+     "len": 28
+    }
+   ]
+  },
+  {
+   "t": 82,
+   "sents": [
+    {
+     "body": "At dinner time, Charlotte&#x27;s children go through ups and downs, a phrase meaning that a mixture of good and bad things happen to them.",
+     "gram": "At dinner time, Charlotte&#x27;s children go through ups and downs, <span class=\"sl\">/</span> a phrase <span class=\"g\">meaning that a mixture of good and bad things happen to them<sup>14</sup></span>.",
+     "ja": "夕食のとき、シャーロットの子どもたちには ups and downs があります。良いことと悪いことが入りまじって起こる、という意味の言い方です。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 14,
+       "title": "名詞 ＋ meaning that S V（〜という意味の名詞）",
+       "expl": "a phrase meaning that a mixture of good and bad things happen to them で「良いことと悪いことが入りまじって起こるという意味の言い方」。",
+       "pattern": "a phrase meaning ...",
+       "example": "a word meaning 'sad'"
+      }
+     ],
+     "len": 133
+    },
+    {
+     "body": "Sometimes they eat everything happily.",
+     "gram": "Sometimes they eat everything happily.",
+     "ja": "何でも喜んで食べるときもあれば、",
+     "voc": [],
+     "notes": [],
+     "len": 38
+    },
+    {
+     "body": "Other times they don&#x27;t.",
+     "gram": "Other times they don&#x27;t.",
+     "ja": "食べないときもあります。",
+     "voc": [],
+     "notes": [],
+     "len": 23
+    },
+    {
+     "body": "It depends on many things, including their day, the weather and their mood.",
+     "gram": "It depends on many things, including their day, the weather and their mood.",
+     "ja": "その日のことや天気、気分など、いろいろなことによります。",
+     "voc": [],
+     "notes": [],
+     "len": 75
+    },
+    {
+     "body": "A person&#x27;s mood is the way they are feeling at a particular time.",
+     "gram": "A person&#x27;s mood is the way they are feeling at a particular time.",
+     "ja": "mood とは、ある時点でのその人の気持ちのことです。",
+     "voc": [],
+     "notes": [],
+     "len": 65
+    },
+    {
+     "body": "So, how can parents make dinnertime something everyone enjoys?",
+     "gram": "So, how can parents <span class=\"g\">make dinnertime<sup>15</sup></span> <span class=\"ante\" data-a=\"a3\">something</span> <span class=\"b1 rel\" data-a=\"a3\"><span class=\"b1\">〈</span></span>everyone enjoys<span class=\"b1\">〉</span>?",
+     "ja": "では、親はどうすれば夕食の時間をみんなが楽しめるものにできるのでしょう？",
+     "voc": [],
+     "notes": [
+      {
+       "no": 15,
+       "title": "make O C（OをCにする）",
+       "expl": "make dinnertime something everyone enjoys で「夕食の時間をみんなが楽しめるものにする」。",
+       "pattern": "make O C",
+       "example": "Music makes the party fun."
+      }
+     ],
+     "len": 62
+    }
+   ]
+  },
+  {
+   "t": 121,
+   "sents": [
+    {
+     "body": "In this episode, we&#x27;ll be hearing from three experts on young children&#x27;s eating habits and learning some useful new words and phrases too.",
+     "gram": "In this episode, we&#x27;ll be <span class=\"g\">hearing from three experts<sup>16</sup></span> on young children&#x27;s eating habits <span class=\"sl\">/</span> and learning some useful new words and phrases too.",
+     "ja": "今回は、小さな子どもの食習慣について3人の専門家の話を聞き、役に立つ新しい単語や表現も学びます。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 16,
+       "title": "hear from A（Aから話を聞く）",
+       "expl": "hearing from three experts で「3人の専門家の話を聞く」。",
+       "pattern": "hear from A",
+       "example": "We'll hear from the winner."
+      }
+     ],
+     "len": 138
+    },
+    {
+     "body": "And remember, you&#x27;ll find all the vocabulary from this episode, along with a quiz and worksheet, on our website, bbclearningenglish.com.",
+     "gram": "And remember, you&#x27;ll find all the vocabulary from this episode, along with a quiz and worksheet, on our website, bbclearningenglish.com.",
+     "ja": "それから、この回の語彙はすべて、クイズやワークシートと一緒にウェブサイト bbclearningenglish.com にあります。",
+     "voc": [],
+     "notes": [],
+     "len": 136
+    },
+    {
+     "body": "But first of course, Georgie, I have a question for you.",
+     "gram": "But first of course, Georgie, I have a question for you.",
+     "ja": "でももちろんまずはクイズだよ、ジョージー。",
+     "voc": [],
+     "notes": [],
+     "len": 56
+    }
+   ]
+  },
+  {
+   "t": 161,
+   "sents": [
+    {
+     "body": "Charlotte Stirling-Reed is a child nutritionist and she has some tips for stress-free family meals.",
+     "gram": "Charlotte Stirling-Reed is a child nutritionist <span class=\"sl\">/</span> and she has some <span class=\"g\">tips for stress-free family meals<sup>17</sup></span>.",
+     "ja": "シャーロット・スターリング＝リードは子どもの栄養の専門家で、ストレスのない家族の食事のためのコツを持っています。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 17,
+       "title": "tips for A（Aのためのコツ）",
+       "expl": "some tips for stress-free family meals で「ストレスのない家族の食事のためのコツ」。",
+       "pattern": "tips for A",
+       "example": "tips for saving money"
+      }
+     ],
+     "len": 99
+    },
+    {
+     "body": "Which of these do you think she recommends?",
+     "gram": "Which of these <span class=\"g\">do you think<sup>18</sup></span> she recommends?",
+     "ja": "彼女がすすめているのは次のうちどれだと思う？",
+     "voc": [],
+     "notes": [
+      {
+       "no": 18,
+       "title": "疑問詞 do you think S V?（〜だと思う？）",
+       "expl": "Which of these do you think she recommends? で「彼女がすすめているのはどれだと思う？」。",
+       "pattern": "Wh- do you think S V?",
+       "example": "What do you think he said?"
+      }
+     ],
+     "len": 43
+    },
+    {
+     "body": "Is it: a) make sure your child eats five pieces of fruit and veg a day, b) don&#x27;t pressure your child to eat everything on the plate, or c) introduce your child to lots of new flavours quickly?",
+     "gram": "Is it: a) <span class=\"g\">make sure your child eats five pieces of fruit and veg a day<sup>19</sup></span>, <span class=\"sl\">/</span> b) don&#x27;t <span class=\"g\">pressure your child to eat everything<sup>20</sup></span> on the plate, <span class=\"sl\">/</span> or c) <span class=\"g\">introduce your child to lots of new flavours<sup>21</sup></span> quickly?",
+     "ja": "a) 子どもに1日5皿の果物と野菜を必ず食べさせる、b) お皿のものを全部食べるよう子どもに無理強いしない、c) 子どもにたくさんの新しい味を早く体験させる、どれでしょう？",
+     "voc": [],
+     "notes": [
+      {
+       "no": 19,
+       "title": "make sure S V（必ず〜するようにする）",
+       "expl": "make sure your child eats five pieces of fruit and veg a day で「子どもに1日5皿の果物と野菜を必ず食べさせる」。",
+       "pattern": "make sure S V",
+       "example": "Make sure you lock the door."
+      },
+      {
+       "no": 20,
+       "title": "pressure A to do（Aに〜するよう無理強いする）",
+       "expl": "don't pressure your child to eat everything で「子どもに全部食べるよう無理強いしない」。pressurise も同じ意味。",
+       "pattern": "pressure A to do",
+       "example": "Don't pressure him to decide."
+      },
+      {
+       "no": 21,
+       "title": "introduce A to B（AにBを体験させる・紹介する）",
+       "expl": "introduce your child to lots of new flavours で「子どもにたくさんの新しい味を体験させる」。",
+       "pattern": "introduce A to B",
+       "example": "She introduced me to jazz."
+      }
+     ],
+     "len": 192
+    },
+    {
+     "body": "That&#x27;s quite hard.",
+     "gram": "That&#x27;s quite hard.",
+     "ja": "けっこう難しいわね。",
+     "voc": [],
+     "notes": [],
+     "len": 18
+    },
+    {
+     "body": "They all seem like quite good tips.",
+     "gram": "They all seem like quite good tips.",
+     "ja": "どれもいいコツに思える。",
+     "voc": [],
+     "notes": [],
+     "len": 35
+    },
+    {
+     "body": "I&#x27;m going to go with c) introduce your child to lots of new flavours quickly.",
+     "gram": "I&#x27;m going to <span class=\"g\">go with c)<sup>22</sup></span> introduce your child to lots of new flavours quickly.",
+     "ja": "c) 子どもにたくさんの新しい味を早く体験させる、にするわ。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 22,
+       "title": "go with A（Aにする）",
+       "expl": "I'm going to go with c) で「c) にする」。",
+       "pattern": "go with A",
+       "example": "I'll go with the blue one."
+      }
+     ],
+     "len": 77
+    },
+    {
+     "body": "OK. We&#x27;ll find out the answer later in the programme.",
+     "gram": "OK. We&#x27;ll find out the answer later in the programme.",
+     "ja": "わかった。答えは番組の後半でわかるよ。",
+     "voc": [],
+     "notes": [],
+     "len": 53
+    }
+   ]
+  },
+  {
+   "t": 180,
+   "sents": [
+    {
+     "body": "Dr Anne Fishel is another expert in child nutrition.",
+     "gram": "Dr Anne Fishel is another expert in child nutrition.",
+     "ja": "アン・フィッシェル博士も、子どもの栄養の専門家です。",
+     "voc": [],
+     "notes": [],
+     "len": 52
+    },
+    {
+     "body": "She <span class=\"w\" data-m=\"共同で設立した\">co-founded</span> the Family Dinner Project, an organisation promoting children&#x27;s healthy eating in the US.",
+     "gram": "She co-founded the Family Dinner Project, <span class=\"sl\">/</span> an organisation <span class=\"g\">promoting children&#x27;s healthy eating<sup>23</sup></span> in the US.",
+     "ja": "彼女は、アメリカで子どもの健康的な食事を広める団体「ファミリー・ディナー・プロジェクト」を共同で設立しました。",
+     "voc": [
+      [
+       "co-founded",
+       "共同で設立した",
+       "ˌkoʊ ˈfaʊndɪd"
+      ]
+     ],
+     "notes": [
+      {
+       "no": 23,
+       "title": "名詞 ＋ -ing（〜している名詞）",
+       "expl": "an organisation promoting children's healthy eating で「子どもの健康的な食事を広める団体」。",
+       "pattern": "名詞 -ing",
+       "example": "a group helping the poor"
+      }
+     ],
+     "len": 104
+    },
+    {
+     "body": "Here, Anne explains one reason why mealtimes can become stressful, to Ruth Alexander for BBC World Service programme The Food Chain.",
+     "gram": "Here, Anne explains <span class=\"ante\" data-a=\"a4\">one reason</span> <span class=\"b1 rel\" data-a=\"a4\"><span class=\"b1\">〈</span></span><span class=\"g\">why<sup>24</sup></span> mealtimes can become stressful<span class=\"b1\">〉</span>, <span class=\"sl\">/</span> to Ruth Alexander for BBC World Service programme The Food Chain.",
+     "ja": "ここでアンが、BBCワールド・サービスの「フード・チェーン」のルース・アレクサンダーに、食事の時間がストレスになりうる理由の1つを説明します。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 24,
+       "title": "関係副詞 why（〜する理由）",
+       "expl": "one reason why mealtimes can become stressful で「食事の時間がストレスになりうる理由の1つ」。",
+       "pattern": "reason why S V",
+       "example": "the reason why I left"
+      }
+     ],
+     "len": 132
+    }
+   ]
+  },
+  {
+   "t": 205,
+   "sents": [
+    {
+     "body": "Many parents say dinnertime can become a <span class=\"w\" data-m=\"戦場\">battleground</span>, so why is it that what you&#x27;re eating can <span class=\"w\" data-m=\"引き起こす\">trigger</span> so much tension?",
+     "gram": "Many parents say <span class=\"b3\">［</span>dinnertime can become a battleground<span class=\"b3\">］</span>, <span class=\"sl\">/</span> so <span class=\"g\">why is it that<sup>25</sup></span> <span class=\"b3\">［</span>what you&#x27;re eating<span class=\"b3\">］</span> can trigger so much tension?",
+     "ja": "多くの親が、夕食の時間は戦場になりうると言います。では、なぜ何を食べるかがこんなにも緊張を引き起こすのでしょう？",
+     "voc": [
+      [
+       "battleground",
+       "戦場",
+       "ˈbætlɡraʊnd"
+      ],
+      [
+       "trigger",
+       "引き起こす",
+       "ˈtrɪɡər"
+      ]
+     ],
+     "notes": [
+      {
+       "no": 25,
+       "title": "why is it that S V?（いったいなぜ〜なのか）",
+       "expl": "why is it that what you're eating can trigger so much tension? で「なぜ何を食べるかがこんなにも緊張を引き起こすのか？」。why を強める言い方。",
+       "pattern": "Why is it that S V?",
+       "example": "Why is it that he's always late?"
+      }
+     ],
+     "len": 120
+    },
+    {
+     "body": "I think for small children it&#x27;s one of the few areas that they have control over.",
+     "gram": "I think <span class=\"b3\">［</span>for small children it&#x27;s one of <span class=\"ante\" data-a=\"a5\">the few areas</span> <span class=\"b1 rel\" data-a=\"a5\"><span class=\"b1\">〈</span></span>that they <span class=\"g\">have control over<sup>26</sup></span><span class=\"b1\">〉</span><span class=\"b3\">］</span>.",
+     "ja": "小さな子どもにとって、それは自分で決められる数少ないことの1つだからだと思います。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 26,
+       "title": "have control over A（Aを自分で決められる）",
+       "expl": "the few areas that they have control over で「自分で決められる数少ないこと」。over が後ろに残る。",
+       "pattern": "have control over A",
+       "example": "I have no control over it."
+      }
+     ],
+     "len": 81
+    },
+    {
+     "body": "I mean, parents can cook what they want and serve it when they want, but it&#x27;s up to kids to decide whether they&#x27;re going to eat it.",
+     "gram": "I mean, parents can cook <span class=\"b3\">［</span>what they want<span class=\"b3\">］</span> and serve it <span class=\"b2\">（</span>when they want<span class=\"b2\">）</span>, <span class=\"sl\">/</span> but <span class=\"g\">it&#x27;s up to kids to decide<sup>27</sup></span> <span class=\"b3\">［</span>whether they&#x27;re going to eat it<span class=\"b3\">］</span>.",
+     "ja": "つまり、親は作りたいものを作って、出したいときに出せますが、それを食べるかどうかを決めるのは子どもなんです。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 27,
+       "title": "it's up to A to do（〜するのはA次第だ）",
+       "expl": "it's up to kids to decide で「決めるのは子ども次第だ」。",
+       "pattern": "It's up to A to do",
+       "example": "It's up to you to choose."
+      }
+     ],
+     "len": 131
+    },
+    {
+     "body": "And for young kids, that&#x27;s a big deal.",
+     "gram": "And for young kids, that&#x27;s <span class=\"g\">a big deal<sup>28</sup></span>.",
+     "ja": "小さな子にとって、それは大ごとです。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 28,
+       "title": "a big deal（大ごと・大事なこと）",
+       "expl": "that's a big deal で「それは大ごとだ」。",
+       "pattern": "A is a big deal",
+       "example": "It's no big deal."
+      }
+     ],
+     "len": 38
+    },
+    {
+     "body": "They have some control.",
+     "gram": "They have some control.",
+     "ja": "自分で決められることがあるんですから。",
+     "voc": [],
+     "notes": [],
+     "len": 23
+    }
+   ]
+  },
+  {
+   "t": 241,
+   "sents": [
+    {
+     "body": "Dinnertime often becomes a battleground – a place where argument or conflict happens.",
+     "gram": "Dinnertime often becomes a battleground – a place where argument or conflict happens.",
+     "ja": "夕食の時間はよく battleground、つまり言い争いやけんかが起こる場所になります。",
+     "voc": [],
+     "notes": [],
+     "len": 85
+    },
+    {
+     "body": "Anne thinks that&#x27;s because it&#x27;s one of the few areas where children have control.",
+     "gram": "Anne thinks that&#x27;s because it&#x27;s one of the few areas where children have control.",
+     "ja": "アンは、それが子どもが自分で決められる数少ないことの1つだからだと考えています。",
+     "voc": [],
+     "notes": [],
+     "len": 81
+    },
+    {
+     "body": "For kids, controlling what they&#x27;re willing to eat is a big deal – something of special importance to them.",
+     "gram": "For kids, <span class=\"g\">controlling<sup>29</sup></span> <span class=\"b3\">［</span>what they&#x27;re <span class=\"g\">willing to eat<sup>30</sup></span><span class=\"b3\">］</span> is a big deal – <span class=\"sl\">/</span> something <span class=\"g\">of special importance<sup>31</sup></span> to them.",
+     "ja": "子どもにとって、何を食べるかを自分で決めるのは big deal、つまり特に大事なことなのです。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 29,
+       "title": "動名詞の主語（-ing が主語）",
+       "expl": "controlling what they're willing to eat が主語。「何を食べるか自分で決めること」。",
+       "pattern": "-ing ... is ...",
+       "example": "Choosing is hard."
+      },
+      {
+       "no": 30,
+       "title": "be willing to do（〜する気がある）",
+       "expl": "what they're willing to eat で「食べてもいいと思うもの」。",
+       "pattern": "be willing to do",
+       "example": "I'm willing to help."
+      },
+      {
+       "no": 31,
+       "title": "of 名詞（〜な性質の）",
+       "expl": "something of special importance で「特に大事なもの」。of importance = important。",
+       "pattern": "of importance",
+       "example": "a matter of great importance"
+      }
+     ],
+     "len": 106
+    },
+    {
+     "body": "If experts like Charlotte and Anne struggle at mealtimes, imagine how hard it could be if your child has a food <span class=\"w\" data-m=\"アレルギー\">allergy</span> – a condition where the body makes you sick after eating certain foods.",
+     "gram": "<span class=\"b2\">（</span>If experts like Charlotte and Anne struggle at mealtimes<span class=\"b2\">）</span>, <span class=\"sl\">/</span> imagine <span class=\"b3\">［</span>how hard it could be <span class=\"b2\">（</span>if your child has a food allergy<span class=\"b2\">）</span><span class=\"b3\">］</span> – <span class=\"sl\">/</span> <span class=\"ante\" data-a=\"a6\">a condition</span> <span class=\"b1 rel\" data-a=\"a6\"><span class=\"b1\">〈</span></span>where the body makes you sick after eating certain foods<span class=\"b1\">〉</span>.",
+     "ja": "シャーロットやアンのような専門家でも食事の時間に苦労するなら、子どもに食物アレルギー、つまり特定の食べ物を食べると体の具合が悪くなる状態があったら、どれだけ大変か想像してみてください。",
+     "voc": [
+      [
+       "allergy",
+       "アレルギー",
+       "ˈælərdʒi"
+      ]
+     ],
+     "notes": [],
+     "len": 191
+    }
+   ]
+  },
+  {
+   "t": 269,
+   "sents": [
+    {
+     "body": "That was the experience of Sharon Wee, a food writer from Singapore, who speaks here with BBC World Service programme The Food Chain.",
+     "gram": "That was the experience of <span class=\"ante\" data-a=\"a7\">Sharon Wee, a food writer from Singapore</span>, <span class=\"b1 rel\" data-a=\"a7\"><span class=\"b1\">〈</span></span>who speaks here with BBC World Service programme The Food Chain<span class=\"b1\">〉</span>.",
+     "ja": "それがシンガポール出身のフードライター、シャロン・ウィーの経験でした。ここで彼女がBBCワールド・サービスの「フード・チェーン」で話します。",
+     "voc": [],
+     "notes": [],
+     "len": 133
+    },
+    {
+     "body": "My daughter was born with allergies and it was quite a struggle at first.",
+     "gram": "My daughter <span class=\"g\">was born with allergies<sup>32</sup></span> and it was <span class=\"g\">quite a struggle<sup>33</sup></span> at first.",
+     "ja": "娘は生まれつきアレルギーがあって、最初はかなり大変でした。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 32,
+       "title": "be born with A（Aを持って生まれる）",
+       "expl": "My daughter was born with allergies で「娘は生まれつきアレルギーがあった」。",
+       "pattern": "be born with A",
+       "example": "He was born with a gift for music."
+      },
+      {
+       "no": 33,
+       "title": "quite a struggle（かなり大変なこと）",
+       "expl": "it was quite a struggle at first で「最初はかなり大変だった」。",
+       "pattern": "quite a A",
+       "example": "It was quite a surprise."
+      }
+     ],
+     "len": 73
+    },
+    {
+     "body": "And to be honest with you, we found the winning formula, which was rice and beans, and she grew up eating rice and beans probably for the first five years of her life.",
+     "gram": "And <span class=\"g\">to be honest with you<sup>34</sup></span>, we found <span class=\"ante\" data-a=\"a8\">the winning formula</span>, <span class=\"b1 rel\" data-a=\"a8\"><span class=\"b1\">〈</span></span>which was rice and beans<span class=\"b1\">〉</span>, <span class=\"sl\">/</span> and she <span class=\"g\">grew up eating rice and beans<sup>35</sup></span> probably for the first five years of her life.",
+     "ja": "正直に言うと、うまくいく方法を見つけたんです。それが米と豆で、娘はたぶん生まれてから5年くらい、米と豆を食べて育ちました。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 34,
+       "title": "to be honest (with you)（正直に言うと）",
+       "expl": "To be honest with you で「正直に言うと」。",
+       "pattern": "To be honest, S V",
+       "example": "To be honest, I forgot."
+      },
+      {
+       "no": 35,
+       "title": "grow up -ing（〜しながら育つ）",
+       "expl": "she grew up eating rice and beans で「米と豆を食べて育った」。",
+       "pattern": "grow up -ing",
+       "example": "He grew up playing football."
+      }
+     ],
+     "len": 167
+    },
+    {
+     "body": "Sharon&#x27;s daughter&#x27;s allergies restricted what she could eat, making cooking for the whole family a struggle.",
+     "gram": "Sharon&#x27;s daughter&#x27;s allergies <span class=\"g\">restricted<sup>36</sup></span> <span class=\"b3\">［</span>what she could eat<span class=\"b3\">］</span>, <span class=\"sl\">/</span> <span class=\"g\">making cooking for the whole family a struggle<sup>37</sup></span>.",
+     "ja": "シャロンの娘のアレルギーで食べられるものが限られ、家族みんなの料理を作るのが大変になりました。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 36,
+       "title": "restrict A（Aを制限する）",
+       "expl": "restricted what she could eat で「食べられるものを限った」。",
+       "pattern": "restrict A",
+       "example": "The law restricts smoking."
+      },
+      {
+       "no": 37,
+       "title": "分詞構文 making O C（その結果OをCにする）",
+       "expl": "making cooking for the whole family a struggle で「その結果、家族みんなの料理を大変なものにした」。",
+       "pattern": "S V, making O C",
+       "example": "It rained, making the road slippery."
+      }
+     ],
+     "len": 108
+    },
+    {
+     "body": "Luckily, Sharon discovered the winning formula – something her daughter could safely eat – rice and beans.",
+     "gram": "Luckily, Sharon discovered the winning formula – something her daughter could safely eat – rice and beans.",
+     "ja": "幸い、シャロンは winning formula、つまり娘が安心して食べられるもの、米と豆を見つけました。",
+     "voc": [],
+     "notes": [],
+     "len": 106
+    }
+   ]
+  },
+  {
+   "t": 297,
+   "sents": [
+    {
+     "body": "A winning formula is a method or strategy that produces successful results.",
+     "gram": "A <span class=\"g\">winning formula<sup>38</sup></span> is <span class=\"ante\" data-a=\"a9\">a method or strategy</span> <span class=\"b1 rel\" data-a=\"a9\"><span class=\"b1\">〈</span></span>that produces successful results<span class=\"b1\">〉</span>.",
+     "ja": "winning formula とは、うまくいく結果を生む方法や作戦のことです。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 38,
+       "title": "winning formula（うまくいく方法・必勝法）",
+       "expl": "うまくいく結果を生む方法や作戦。",
+       "pattern": "a winning formula",
+       "example": "They found a winning formula."
+      }
+     ],
+     "len": 75
+    },
+    {
+     "body": "So, Georgie, how can parents help their children develop good eating habits?",
+     "gram": "So, Georgie, how can parents <span class=\"g\">help their children develop good eating habits<sup>39</sup></span>?",
+     "ja": "ではジョージー、親はどうすれば子どもが良い食習慣を身につける手助けができるの？",
+     "voc": [],
+     "notes": [
+      {
+       "no": 39,
+       "title": "help A do（Aが〜するのを助ける）",
+       "expl": "help their children develop good eating habits で「子どもが良い食習慣を身につけるのを助ける」。",
+       "pattern": "help A do",
+       "example": "Help me carry this."
+      }
+     ],
+     "len": 76
+    },
+    {
+     "body": "Well, there are some things that our experts all agree upon.",
+     "gram": "Well, there are <span class=\"ante\" data-a=\"a10\">some things</span> <span class=\"b1 rel\" data-a=\"a10\"><span class=\"b1\">〈</span></span>that our experts all <span class=\"g\">agree upon<sup>40</sup></span><span class=\"b1\">〉</span>.",
+     "ja": "専門家たちがみんな賛成していることがいくつかあるわ。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 40,
+       "title": "agree upon A（Aに賛成する）",
+       "expl": "some things that our experts all agree upon で「専門家みんなが賛成していること」。upon は on のかたい形。",
+       "pattern": "agree on/upon A",
+       "example": "We agreed on a plan."
+      }
+     ],
+     "len": 60
+    },
+    {
+     "body": "For one, give children a choice – for example, by offering small, healthy snacks and dips before the meal.",
+     "gram": "<span class=\"g\">For one<sup>41</sup></span>, give children a choice – <span class=\"sl\">/</span> for example, by offering small, healthy snacks and dips before the meal.",
+     "ja": "1つは、子どもに選ばせること。たとえば、食事の前に小さくて健康的なおやつやディップを出すことで。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 41,
+       "title": "for one（1つには）",
+       "expl": "For one, give children a choice で「1つは、子どもに選ばせること」。",
+       "pattern": "For one, ...",
+       "example": "For one, it's too expensive."
+      }
+     ],
+     "len": 106
+    },
+    {
+     "body": "And most importantly of all, create a stress-free atmosphere by not pressurising kids to finish everything on their plate.",
+     "gram": "And <span class=\"g\">most importantly of all<sup>42</sup></span>, create a stress-free atmosphere <span class=\"sl\">/</span> <span class=\"g\">by not pressurising kids to finish everything<sup>43</sup></span> on their plate.",
+     "ja": "そして何より大事なのは、お皿のものを全部食べるよう子どもに無理強いしないことで、ストレスのない雰囲気を作ることです。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 42,
+       "title": "most importantly of all（何より大事なのは）",
+       "expl": "And most importantly of all, ... で「そして何より大事なのは…」。",
+       "pattern": "Most importantly, ...",
+       "example": "Most importantly, be kind."
+      },
+      {
+       "no": 43,
+       "title": "by not -ing（〜しないことによって）",
+       "expl": "by not pressurising kids to finish everything で「全部食べるよう子どもに無理強いしないことで」。not は -ing の前。",
+       "pattern": "by not -ing",
+       "example": "Save money by not eating out."
+      }
+     ],
+     "len": 122
+    }
+   ]
+  },
+  {
+   "t": 323,
+   "sents": [
+    {
+     "body": "Right. Well, that also helps with your quiz question, Neil, so why not go ahead and reveal the correct answer?",
+     "gram": "Right. Well, that also <span class=\"g\">helps with your quiz question<sup>44</sup></span>, Neil, <span class=\"sl\">/</span> so <span class=\"g\">why not go ahead and reveal the correct answer<sup>45</sup></span>?",
+     "ja": "そうね。それがクイズのヒントにもなるわ、ニール。さあ、正解を明かしてよ。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 44,
+       "title": "help with A（Aの助けになる）",
+       "expl": "that also helps with your quiz question で「それがクイズのヒントにもなる」。",
+       "pattern": "help with A",
+       "example": "Can you help with this?"
+      },
+      {
+       "no": 45,
+       "title": "why not go ahead and do?（さあ〜したら？）",
+       "expl": "why not go ahead and reveal the correct answer? で「さあ正解を明かしたら？」。go ahead and do は「遠慮なく〜する」。",
+       "pattern": "Why not go ahead and do?",
+       "example": "Why not go ahead and ask?"
+      }
+     ],
+     "len": 110
+    },
+    {
+     "body": "I asked you what child food nutritionist Charlotte Stirling-Reed recommends for stress-free family meals.",
+     "gram": "I asked you what child food nutritionist Charlotte Stirling-Reed recommends for stress-free family meals.",
+     "ja": "子どもの栄養の専門家シャーロット・スターリング＝リードが、ストレスのない家族の食事のために何をすすめているか、と聞いたね。",
+     "voc": [],
+     "notes": [],
+     "len": 105
+    },
+    {
+     "body": "Yes. I said c) introduce your child to lots of new flavours quickly.",
+     "gram": "Yes. I said c) introduce your child to lots of new flavours quickly.",
+     "ja": "ええ。私は c) 子どもにたくさんの新しい味を早く体験させる、と答えた。",
+     "voc": [],
+     "notes": [],
+     "len": 68
+    },
+    {
+     "body": "I&#x27;m afraid you were wrong, Georgie.",
+     "gram": "I&#x27;m afraid you were wrong, Georgie.",
+     "ja": "残念だけど不正解だよ、ジョージー。",
+     "voc": [],
+     "notes": [],
+     "len": 35
+    },
+    {
+     "body": "The answer is actually b) don&#x27;t pressure your child to eat everything on the plate.",
+     "gram": "The answer is actually b) don&#x27;t pressure your child to eat everything on the plate.",
+     "ja": "正解は b) お皿のものを全部食べるよう子どもに無理強いしない、でした。",
+     "voc": [],
+     "notes": [],
+     "len": 83
+    },
+    {
+     "body": "Ah.",
+     "gram": "Ah.",
+     "ja": "ああ。",
+     "voc": [],
+     "notes": [],
+     "len": 3
+    }
+   ]
+  },
+  {
+   "t": 354,
+   "sents": [
+    {
+     "body": "OK. Let&#x27;s recap the vocabulary we&#x27;ve learned, starting with ups and downs – a phrase describing the mixture of good and bad things that happen to someone.",
+     "gram": "OK. Let&#x27;s recap <span class=\"ante\" data-a=\"a11\">the vocabulary</span> <span class=\"b1 rel\" data-a=\"a11\"><span class=\"b1\">〈</span></span>we&#x27;ve learned<span class=\"b1\">〉</span>, <span class=\"sl\">/</span> <span class=\"g\">starting with ups and downs<sup>46</sup></span> – <span class=\"sl\">/</span> a phrase <span class=\"g\">describing the mixture of good and bad things<sup>47</sup></span> <span class=\"b1\">〈</span>that happen to someone<span class=\"b1\">〉</span>.",
+     "ja": "では、学んだ語彙をおさらいしましょう。まずは ups and downs、人に起こる良いことと悪いことが入りまじった状態を表す言い方です。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 46,
+       "title": "starting with A（Aから始めて）",
+       "expl": "starting with ups and downs で「ups and downs から始めて」。",
+       "pattern": "..., starting with A",
+       "example": "Let's start with you."
+      },
+      {
+       "no": 47,
+       "title": "名詞 ＋ describing A（Aを表す名詞）",
+       "expl": "a phrase describing the mixture of good and bad things で「良いことと悪いことの入りまじりを表す言い方」。",
+       "pattern": "a word describing A",
+       "example": "a word describing color"
+      }
+     ],
+     "len": 154
+    },
+    {
+     "body": "Your mood is how you feel at a particular time.",
+     "gram": "Your mood is how you feel at a particular time.",
+     "ja": "mood は、ある時点での気持ちのことです。",
+     "voc": [],
+     "notes": [],
+     "len": 47
+    },
+    {
+     "body": "A battleground is a place or situation where argument or conflict happens.",
+     "gram": "A battleground is a place or situation where argument or conflict happens.",
+     "ja": "battleground は、言い争いやけんかが起こる場所や状況です。",
+     "voc": [],
+     "notes": [],
+     "len": 74
+    },
+    {
+     "body": "If something is a big deal, it&#x27;s of special importance to you.",
+     "gram": "If something is a big deal, it&#x27;s of special importance to you.",
+     "ja": "何かが big deal なら、それはあなたにとって特に大事なことです。",
+     "voc": [],
+     "notes": [],
+     "len": 62
+    },
+    {
+     "body": "A food allergy is a medical condition where certain foods make your body sick.",
+     "gram": "A food allergy is a medical condition where certain foods make your body sick.",
+     "ja": "food allergy は、特定の食べ物で体の具合が悪くなる病気の状態です。",
+     "voc": [],
+     "notes": [],
+     "len": 78
+    },
+    {
+     "body": "And finally, a winning formula is a method or strategy that produces successful results.",
+     "gram": "And finally, a winning formula is a method or strategy that produces successful results.",
+     "ja": "そして最後に、winning formula は、うまくいく結果を生む方法や作戦です。",
+     "voc": [],
+     "notes": [],
+     "len": 88
+    }
+   ]
+  }
+ ]
+}

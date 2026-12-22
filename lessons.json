@@ -1,5 +1,5 @@
 {
- "current": "love-the-food-you-hate",
+ "current": "stress-free-family-meals",
  "lessons": [
   {
    "slug": "is-it-normal-to-talk-to-yourself",
@@ -339,6 +339,16 @@
    "id": "qI2LxF5sR2c",
    "added": "2026-12-22",
    "words": 8,
+   "sents": 72
+  },
+  {
+   "slug": "stress-free-family-meals",
+   "title": "Stress-free family meals",
+   "source": "BBC 6 Minute English",
+   "minutes": 6,
+   "id": "-idY8F7LOSE",
+   "added": "2026-12-22",
+   "words": 5,
    "sents": 72
   }
  ]
