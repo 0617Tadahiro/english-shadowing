@@ -1,0 +1,892 @@
+{
+ "id": "5kr5ADrMeYU",
+ "title": "Learning a new food culture",
+ "source": "BBC 6 Minute English",
+ "duration": 382,
+ "ted": "https://www.bbc.co.uk/learningenglish/english/features/6-minute-english",
+ "linkLabel": "BBCのページ",
+ "slug": "learning-a-new-food-culture",
+ "added": "2026-12-22",
+ "minutes": 6,
+ "paras": [
+  {
+   "t": 7,
+   "sents": [
+    {
+     "body": "Hello, this is 6 Minute English, from BBC Learning English.",
+     "gram": "Hello, this is 6 Minute English, from BBC Learning English.",
+     "ja": "こんにちは、BBCラーニング・イングリッシュの「6ミニット・イングリッシュ」です。",
+     "voc": [],
+     "notes": [],
+     "len": 59
+    },
+    {
+     "body": "I&#x27;m Neil.",
+     "gram": "I&#x27;m Neil.",
+     "ja": "ニールです。",
+     "voc": [],
+     "notes": [],
+     "len": 9
+    },
+    {
+     "body": "And I&#x27;m Beth.",
+     "gram": "And I&#x27;m Beth.",
+     "ja": "ベスです。",
+     "voc": [],
+     "notes": [],
+     "len": 13
+    },
+    {
+     "body": "Every country has its own favourite foods.",
+     "gram": "Every country has its own favourite foods.",
+     "ja": "どの国にも、その国ならではの好きな食べ物があります。",
+     "voc": [],
+     "notes": [],
+     "len": 42
+    },
+    {
+     "body": "So, when people leave home and move to a different country, getting used to the new food there can be a surprise.",
+     "gram": "So, <span class=\"b2\">（</span>when people leave home and move to a different country<span class=\"b2\">）</span>, <span class=\"sl\">/</span> <span class=\"g\">getting used to the new food there<sup>1</sup></span> can be a surprise.",
+     "ja": "だから、故郷を離れて別の国に移ると、そこの新しい食べ物に慣れることが驚きの連続になることがあります。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 1,
+       "title": "get used to A（Aに慣れる）",
+       "expl": "getting used to the new food there で「そこの新しい食べ物に慣れること」。to は前置詞なので後ろは名詞・-ing。",
+       "pattern": "get used to A / -ing",
+       "example": "I got used to the cold."
+      }
+     ],
+     "len": 113
+    },
+    {
+     "body": "Food can have strange sounding names.",
+     "gram": "Food can have strange sounding names.",
+     "ja": "食べ物には、変わった響きの名前が付いていることもあります。",
+     "voc": [],
+     "notes": [],
+     "len": 37
+    },
+    {
+     "body": "If you know what a toad is, it&#x27;s an animal, very similar to a frog, you might be surprised to hear that a famous English meal is toad-in-the-hole.",
+     "gram": "<span class=\"b2\">（</span>If you know <span class=\"b3\">［</span>what a toad is<span class=\"b3\">］</span><span class=\"b2\">）</span>, it&#x27;s an animal, <span class=\"g\">very similar to a frog<sup>2</sup></span>, <span class=\"sl\">/</span> you might <span class=\"g\">be surprised to hear<sup>3</sup></span> <span class=\"b3\">［</span>that a famous English meal is toad-in-the-hole<span class=\"b3\">］</span>.",
+     "ja": "toad が何か知っていれば――カエルによく似た動物ですが――有名なイギリス料理が「トード・イン・ザ・ホール（穴の中のヒキガエル）」だと聞いて驚くかもしれません。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 2,
+       "title": "be similar to A（Aに似ている）",
+       "expl": "very similar to a frog で「カエルによく似た」。",
+       "pattern": "similar to A",
+       "example": "Your bag is similar to mine."
+      },
+      {
+       "no": 3,
+       "title": "be surprised to do（〜して驚く）",
+       "expl": "be surprised to hear that ... で「…と聞いて驚く」。",
+       "pattern": "be surprised to do",
+       "example": "I was surprised to see him."
+      }
+     ],
+     "len": 146
+    },
+    {
+     "body": "Don&#x27;t worry though, it&#x27;s made with sausages, not toads.",
+     "gram": "Don&#x27;t worry <span class=\"g\">though<sup>4</sup></span>, it&#x27;s made with sausages, not toads.",
+     "ja": "でも心配しないで。ヒキガエルではなく、ソーセージで作るんです。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 4,
+       "title": "文末の though（でも）",
+       "expl": "Don't worry though で「でも心配しないで」。会話で前の内容と対比する。",
+       "pattern": "S V, though.",
+       "example": "It's cold. It's sunny, though."
+      }
+     ],
+     "len": 55
+    }
+   ]
+  },
+  {
+   "t": 38,
+   "sents": [
+    {
+     "body": "In this programme, we&#x27;re exploring people&#x27;s first impressions of a new culture through its food.",
+     "gram": "In this programme, we&#x27;re exploring people&#x27;s <span class=\"g\">first impressions of a new culture<sup>5</sup></span> <span class=\"sl\">/</span> through its food.",
+     "ja": "この番組では、食べ物を通して、新しい文化の第一印象を探ります。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 5,
+       "title": "first impression of A（Aの第一印象）",
+       "expl": "people's first impressions of a new culture で「新しい文化の第一印象」。",
+       "pattern": "first impression of A",
+       "example": "My first impression of Tokyo was great."
+      }
+     ],
+     "len": 96
+    },
+    {
+     "body": "We&#x27;ll be hearing how two women, one a <span class=\"w\" data-m=\"難民\">refugee</span>, the other a <span class=\"w\" data-m=\"栄養士\">dietitian</span>, adapted to the food of their new home.",
+     "gram": "We&#x27;ll be hearing <span class=\"b3\">［</span>how two women, <span class=\"g\">one a<sup>6</sup></span> refugee, the other a dietitian, <span class=\"g\">adapted to the food of their new home<sup>7</sup></span><span class=\"b3\">］</span>.",
+     "ja": "1人は難民、もう1人は栄養士という2人の女性が、新しい土地の食べ物にどう慣れていったかを聞きます。",
+     "voc": [
+      [
+       "refugee",
+       "難民",
+       "ˌrefjuˈdʒiː"
+      ],
+      [
+       "dietitian",
+       "栄養士",
+       "ˌdaɪəˈtɪʃn"
+      ]
+     ],
+     "notes": [
+      {
+       "no": 6,
+       "title": "one ..., the other ...（1人は…、もう1人は…）",
+       "expl": "one a refugee, the other a dietitian で「1人は難民、もう1人は栄養士」。2つのうちの残りは the other。",
+       "pattern": "one A, the other B",
+       "example": "I have two cats: one black, the other white."
+      },
+      {
+       "no": 7,
+       "title": "adapt to A（Aに適応する）",
+       "expl": "adapted to the food of their new home で「新しい土地の食べ物に慣れた」。",
+       "pattern": "adapt to A",
+       "example": "She adapted to the new job."
+      }
+     ],
+     "len": 108
+    },
+    {
+     "body": "And, as usual, we&#x27;ll be learning some useful new vocabulary too.",
+     "gram": "And, as usual, we&#x27;ll be learning some useful new vocabulary too.",
+     "ja": "そしていつものように、役に立つ新しい語彙も学びます。",
+     "voc": [],
+     "notes": [],
+     "len": 64
+    },
+    {
+     "body": "But first, I have a question for you, Neil.",
+     "gram": "But first, I have a question for you, Neil.",
+     "ja": "でもまずはクイズよ、ニール。",
+     "voc": [],
+     "notes": [],
+     "len": 43
+    }
+   ]
+  },
+  {
+   "t": 58,
+   "sents": [
+    {
+     "body": "A British summer wouldn&#x27;t be complete without a traditional &#x27;cream tea&#x27;- scones, cream, and jam eaten with a cup of tea.",
+     "gram": "A British summer <span class=\"g\">wouldn&#x27;t be complete without a traditional &#x27;cream tea&#x27;<sup>8</sup></span>- <span class=\"sl\">/</span> scones, cream, and jam <span class=\"g\">eaten with a cup of tea<sup>9</sup></span>.",
+     "ja": "イギリスの夏には、伝統的な「クリームティー」が欠かせません。スコーンとクリームとジャムを、紅茶と一緒に食べるものです。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 8,
+       "title": "A wouldn't be complete without B（Bがなければ A は完全でない）",
+       "expl": "A British summer wouldn't be complete without a traditional 'cream tea' で「イギリスの夏に伝統のクリームティーは欠かせない」。",
+       "pattern": "A wouldn't be complete without B",
+       "example": "No party would be complete without cake."
+      },
+      {
+       "no": 9,
+       "title": "名詞 ＋ 過去分詞 with A（Aと一緒に〜される名詞）",
+       "expl": "jam eaten with a cup of tea で「紅茶と一緒に食べるジャム」。",
+       "pattern": "名詞 eaten with A",
+       "example": "rice eaten with curry"
+      }
+     ],
+     "len": 120
+    },
+    {
+     "body": "It sounds lovely, but strangely there have been many arguments over cream teas.",
+     "gram": "It sounds lovely, <span class=\"sl\">/</span> but strangely there have been many <span class=\"g\">arguments over cream teas<sup>10</sup></span>.",
+     "ja": "すてきに聞こえますが、不思議なことに、クリームティーをめぐっては言い争いがたくさんあるんです。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 10,
+       "title": "arguments over A（Aをめぐる言い争い）",
+       "expl": "many arguments over cream teas で「クリームティーをめぐる多くの言い争い」。",
+       "pattern": "an argument over A",
+       "example": "an argument over money"
+      }
+     ],
+     "len": 79
+    },
+    {
+     "body": "So, is the cream tea debate about: a) whether to drink tea or coffee?",
+     "gram": "So, is the cream tea debate about: a) <span class=\"g\">whether to drink tea or coffee<sup>11</sup></span>?",
+     "ja": "では、クリームティーの論争は何についてでしょう？ a) 紅茶とコーヒーのどちらを飲むか？",
+     "voc": [],
+     "notes": [
+      {
+       "no": 11,
+       "title": "whether to do A or B（AするかBするか）",
+       "expl": "whether to drink tea or coffee で「紅茶とコーヒーのどちらを飲むか」。",
+       "pattern": "whether to do A or B",
+       "example": "I can't decide whether to stay or go."
+      }
+     ],
+     "len": 69
+    },
+    {
+     "body": "b) whether to put cream or jam onto the scone first?",
+     "gram": "b) whether to put cream or jam onto the scone first?",
+     "ja": "b) スコーンにクリームとジャムのどちらを先に塗るか？",
+     "voc": [],
+     "notes": [],
+     "len": 52
+    },
+    {
+     "body": "or c) whether strawberry or raspberry jam is better?",
+     "gram": "or c) whether strawberry or raspberry jam is better?",
+     "ja": "それとも c) いちごジャムとラズベリージャムのどちらがいいか？",
+     "voc": [],
+     "notes": [],
+     "len": 52
+    },
+    {
+     "body": "Well, I think the <span class=\"w\" data-m=\"論争\">controversy</span> is whether to add cream or jam first.",
+     "gram": "Well, I think <span class=\"b3\">［</span>the controversy is whether to add cream or jam first<span class=\"b3\">］</span>.",
+     "ja": "うーん、論争はクリームとジャムのどちらを先にのせるか、だと思うな。",
+     "voc": [
+      [
+       "controversy",
+       "論争",
+       "ˈkɑːntrəvɜːrsi"
+      ]
+     ],
+     "notes": [],
+     "len": 67
+    },
+    {
+     "body": "OK, Neil. I&#x27;ll reveal the correct answer later in the programme.",
+     "gram": "OK, Neil. I&#x27;ll reveal the correct answer later in the programme.",
+     "ja": "わかったわ、ニール。正しい答えは番組の後半で明かすね。",
+     "voc": [],
+     "notes": [],
+     "len": 64
+    }
+   ]
+  },
+  {
+   "t": 95,
+   "sents": [
+    {
+     "body": "Natalia Tkachenko arrived in the Netherlands after leaving her home in Ukraine, following the Russian invasion.",
+     "gram": "Natalia Tkachenko arrived in the Netherlands <span class=\"g\">after leaving her home in Ukraine<sup>12</sup></span>, <span class=\"sl\">/</span> <span class=\"g\">following the Russian invasion<sup>13</sup></span>.",
+     "ja": "ナタリア・トカチェンコは、ロシアの侵攻を受けてウクライナの家を離れ、オランダにやって来ました。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 12,
+       "title": "after -ing（〜したあとで）",
+       "expl": "after leaving her home in Ukraine で「ウクライナの家を離れたあとで」。",
+       "pattern": "after -ing",
+       "example": "After eating, we left."
+      },
+      {
+       "no": 13,
+       "title": "following A（Aを受けて・Aのあとで）",
+       "expl": "following the Russian invasion で「ロシアの侵攻を受けて」。前置詞として使う。",
+       "pattern": "following A",
+       "example": "following the meeting"
+      }
+     ],
+     "len": 111
+    },
+    {
+     "body": "She moved in with Weronika Groszewska, who&#x27;s originally from Poland, and her family, starting them on a journey to open their own restaurants, Natalia&#x27;s Kitchen.",
+     "gram": "She <span class=\"g\">moved in with<sup>14</sup></span> <span class=\"ante\" data-a=\"a1\">Weronika Groszewska</span>, <span class=\"b1 rel\" data-a=\"a1\"><span class=\"b1\">〈</span></span>who&#x27;s originally from Poland<span class=\"b1\">〉</span>, and her family, <span class=\"sl\">/</span> <span class=\"g\">starting them on a journey<sup>15</sup></span> to open their own restaurants, Natalia&#x27;s Kitchen.",
+     "ja": "彼女は、ポーランド出身のベロニカ・グロシェフスカとその家族のところに身を寄せ、それがきっかけで、自分たちのレストラン「ナタリアズ・キッチン」を開く道のりが始まりました。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 14,
+       "title": "move in with A（Aの家に移り住む）",
+       "expl": "moved in with Weronika Groszewska で「ベロニカ・グロシェフスカの家に身を寄せた」。",
+       "pattern": "move in with A",
+       "example": "He moved in with his friend."
+      },
+      {
+       "no": 15,
+       "title": "start A on B（AにBを始めさせる）",
+       "expl": "starting them on a journey to open their own restaurants で「彼らが自分たちのレストランを開く道のりを始めるきっかけになった」。",
+       "pattern": "start A on B",
+       "example": "That started me on a new hobby."
+      }
+     ],
+     "len": 161
+    }
+   ]
+  },
+  {
+   "t": 113,
+   "sents": [
+    {
+     "body": "Here&#x27;s Natalia talking with BBC World Service programme, &#x27;The Food Chain&#x27;: Of course, at first it felt like I am well out of, what they call, my comfort zone.",
+     "gram": "Here&#x27;s Natalia talking with BBC World Service programme, &#x27;The Food Chain&#x27;: <span class=\"sl\">/</span> Of course, at first it <span class=\"g\">felt like I am well out of<sup>16</sup></span>, what they call, my <span class=\"g\">comfort zone<sup>17</sup></span>.",
+     "ja": "ここで、BBCワールド・サービスの「フード・チェーン」で話すナタリアを聞きましょう。もちろん、最初はいわゆる居心地のいい場所からすっかり出てしまったように感じました。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 16,
+       "title": "feel like S V（〜のように感じる）",
+       "expl": "it felt like I am well out of ... my comfort zone で「居心地のいい場所からすっかり出てしまったように感じた」。well out of で「すっかり外に」。",
+       "pattern": "It felt like S V",
+       "example": "It felt like I was dreaming."
+      },
+      {
+       "no": 17,
+       "title": "comfort zone（居心地のいい場所・慣れた範囲）",
+       "expl": "安心して自分で何とかできる、なじんだ状況。out of one's comfort zone で「慣れた範囲の外で」。",
+       "pattern": "out of one's comfort zone",
+       "example": "Try to step out of your comfort zone."
+      }
+     ],
+     "len": 158
+    },
+    {
+     "body": "When you stay in a certain environment, you get used to it, but when you move to another country where you live and work, you experience difficulties, and you have to <span class=\"w\" data-m=\"適応する\">adapt</span> to get used to local foods.",
+     "gram": "<span class=\"b2\">（</span>When you stay in a certain environment<span class=\"b2\">）</span>, you get used to it, <span class=\"sl\">/</span> but <span class=\"b2\">（</span>when you move to <span class=\"ante\" data-a=\"a2\">another country</span> <span class=\"b1 rel\" data-a=\"a2\"><span class=\"b1\">〈</span></span>where you live and work<span class=\"b1\">〉</span><span class=\"b2\">）</span>, you experience difficulties, <span class=\"sl\">/</span> and you have to adapt to get used to local foods.",
+     "ja": "ある環境にいれば、それに慣れます。でも別の国に移って住み、働くと、苦労があって、地元の食べ物に慣れるために適応しなければなりません。",
+     "voc": [
+      [
+       "adapt",
+       "適応する",
+       "əˈdæpt"
+      ]
+     ],
+     "notes": [],
+     "len": 200
+    },
+    {
+     "body": "Here, they don&#x27;t have some of the <span class=\"w\" data-m=\"主要な食材\">staples</span> we had in Ukraine, ingredients are different, and so you start working with local foods, find replacements, cook with what you have.",
+     "gram": "Here, they don&#x27;t have some of <span class=\"ante\" data-a=\"a3\">the staples</span> <span class=\"b1 rel\" data-a=\"a3\"><span class=\"b1\">〈</span></span>we had in Ukraine<span class=\"b1\">〉</span>, <span class=\"sl\">/</span> ingredients are different, <span class=\"sl\">/</span> and so you start working with local foods, find replacements, <span class=\"sl\">/</span> <span class=\"g\">cook with<sup>18</sup></span> <span class=\"b3\">［</span>what you have<span class=\"b3\">］</span>.",
+     "ja": "ここには、ウクライナにあった基本の食材のいくつかがなく、材料も違います。だから地元の食材を使い始め、代わりを見つけ、あるもので料理するんです。",
+     "voc": [
+      [
+       "staples",
+       "主要な食材",
+       "ˈsteɪplz"
+      ]
+     ],
+     "notes": [
+      {
+       "no": 18,
+       "title": "cook with A（Aで料理する）",
+       "expl": "cook with what you have で「あるもので料理する」。",
+       "pattern": "cook with A",
+       "example": "I cook with olive oil."
+      }
+     ],
+     "len": 174
+    }
+   ]
+  },
+  {
+   "t": 149,
+   "sents": [
+    {
+     "body": "At first, Natalia felt out of her comfort zone, a familiar situation in which someone feels secure and in control.",
+     "gram": "At first, Natalia felt out of her comfort zone, <span class=\"sl\">/</span> <span class=\"ante\" data-a=\"a4\">a familiar situation</span> <span class=\"b1 rel\" data-a=\"a4\"><span class=\"b1\">〈</span></span><span class=\"g\">in which<sup>19</sup></span> someone feels secure and <span class=\"g\">in control<sup>20</sup></span><span class=\"b1\">〉</span>.",
+     "ja": "最初、ナタリアは comfort zone、つまり安心して自分で何とかできる、なじんだ状況の外にいると感じました。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 19,
+       "title": "前置詞 ＋ 関係代名詞 in which（その中で〜する）",
+       "expl": "a familiar situation in which someone feels secure で「人が安心できる、なじんだ状況」。",
+       "pattern": "名詞 in which S V",
+       "example": "the room in which we met"
+      },
+      {
+       "no": 20,
+       "title": "in control（自分で何とかできる・主導権を握って）",
+       "expl": "feels secure and in control で「安心して自分で何とかできると感じる」。",
+       "pattern": "be in control",
+       "example": "I like to be in control."
+      }
+     ],
+     "len": 114
+    },
+    {
+     "body": "She had to adapt to her new life in the Netherlands, she had to change in order to succeed in her new situation.",
+     "gram": "She had to adapt to her new life in the Netherlands, <span class=\"sl\">/</span> she had to change <span class=\"g\">in order to succeed<sup>21</sup></span> in her new situation.",
+     "ja": "彼女はオランダでの新しい生活に adapt しなければなりませんでした。新しい状況でうまくやるために変わらなければならなかったのです。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 21,
+       "title": "in order to do（〜するために）",
+       "expl": "in order to succeed で「うまくやるために」。",
+       "pattern": "in order to do",
+       "example": "I study in order to pass."
+      }
+     ],
+     "len": 112
+    },
+    {
+     "body": "Some of the staple ingredients Natalia used in Ukraine weren&#x27;t available in the Netherlands.",
+     "gram": "Some of <span class=\"ante\" data-a=\"a5\">the staple ingredients</span> <span class=\"b1 rel\" data-a=\"a5\"><span class=\"b1\">〈</span></span>Natalia used in Ukraine<span class=\"b1\">〉</span> weren&#x27;t available in the Netherlands.",
+     "ja": "ナタリアがウクライナで使っていた基本の材料のいくつかは、オランダでは手に入りませんでした。",
+     "voc": [],
+     "notes": [],
+     "len": 92
+    },
+    {
+     "body": "A staple is a basic and important type of food that is regularly eaten by a large portion of the population.",
+     "gram": "A staple is <span class=\"ante\" data-a=\"a6\">a basic and important type of food</span> <span class=\"b1 rel\" data-a=\"a6\"><span class=\"b1\">〈</span></span>that is regularly eaten by <span class=\"g\">a large portion of the population<sup>22</sup></span><span class=\"b1\">〉</span>.",
+     "ja": "staple とは、人口の大部分がふだん食べている、基本的で大事な種類の食べ物のことです。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 22,
+       "title": "a large portion of A（Aの大部分）",
+       "expl": "a large portion of the population で「人口の大部分」。",
+       "pattern": "a portion of A",
+       "example": "a large portion of the budget"
+      }
+     ],
+     "len": 108
+    },
+    {
+     "body": "So, Natalia adapted her recipes, replacing Ukrainian with Dutch ingredients to create a new kind of cooking which her customers loved.",
+     "gram": "So, Natalia adapted her recipes, <span class=\"sl\">/</span> <span class=\"g\">replacing Ukrainian with Dutch ingredients<sup>23</sup></span> <span class=\"sl\">/</span> to create <span class=\"ante\" data-a=\"a7\">a new kind of cooking</span> <span class=\"b1 rel\" data-a=\"a7\"><span class=\"b1\">〈</span></span>which her customers loved<span class=\"b1\">〉</span>.",
+     "ja": "そこでナタリアはレシピを作り変え、ウクライナの材料をオランダの材料に置き換えて、お客さんに大人気の新しい料理を生み出しました。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 23,
+       "title": "replace A with B（AをBに置き換える）",
+       "expl": "replacing Ukrainian with Dutch ingredients で「ウクライナの材料をオランダの材料に置き換えて」。",
+       "pattern": "replace A with B",
+       "example": "Replace sugar with honey."
+      }
+     ],
+     "len": 134
+    }
+   ]
+  },
+  {
+   "t": 188,
+   "sents": [
+    {
+     "body": "Our second story involves Rachel Winter-Roach, who left her home in England to work on the sunny island of Tobago, in the southern Caribbean.",
+     "gram": "Our second story <span class=\"g\">involves<sup>24</sup></span> <span class=\"ante\" data-a=\"a8\">Rachel Winter-Roach</span>, <span class=\"b1 rel\" data-a=\"a8\"><span class=\"b1\">〈</span></span>who left her home in England to work on the sunny island of Tobago, in the southern Caribbean<span class=\"b1\">〉</span>.",
+     "ja": "2つ目の話は、イギリスの家を離れ、カリブ海南部の日差しあふれるトバゴ島で働くことになったレイチェル・ウィンター＝ローチです。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 24,
+       "title": "involve A（Aに関わる・Aを含む）",
+       "expl": "Our second story involves Rachel Winter-Roach で「2つ目の話はレイチェル・ウィンター＝ローチのことだ」。",
+       "pattern": "S involves A",
+       "example": "The job involves travel."
+      }
+     ],
+     "len": 141
+    },
+    {
+     "body": "Here, Rachel explains some of the food challenges she faced to BBC World Service programme &#x27;The Food Chain&#x27;.",
+     "gram": "Here, Rachel explains some of <span class=\"ante\" data-a=\"a9\">the food challenges</span> <span class=\"b1 rel\" data-a=\"a9\"><span class=\"b1\">〈</span></span>she faced<span class=\"b1\">〉</span> to BBC World Service programme &#x27;The Food Chain&#x27;.",
+     "ja": "ここでレイチェルが、BBCワールド・サービスの「フード・チェーン」で、直面した食の苦労のいくつかを説明します。",
+     "voc": [],
+     "notes": [],
+     "len": 108
+    }
+   ]
+  },
+  {
+   "t": 205,
+   "sents": [
+    {
+     "body": "When I came out to the Caribbean, I was really in for a shock when it came to flavouring and <span class=\"w\" data-m=\"味付け・調味料\">seasoning</span> food, and seasoning is really, really an <span class=\"w\" data-m=\"欠かせない\">integral</span> part of food preparation here.",
+     "gram": "<span class=\"b2\">（</span>When I came out to the Caribbean<span class=\"b2\">）</span>, <span class=\"sl\">/</span> I was really <span class=\"g\">in for a shock<sup>25</sup></span> <span class=\"b2\">（</span><span class=\"g\">when it came to flavouring and seasoning food<sup>26</sup></span><span class=\"b2\">）</span>, <span class=\"sl\">/</span> and seasoning is really, really an integral part of food preparation here.",
+     "ja": "カリブ海に来たとき、料理の風味づけや味付けのことでは本当に驚かされました。ここでは味付けは料理に本当に、本当に欠かせない部分なんです。",
+     "voc": [
+      [
+       "seasoning",
+       "味付け・調味料",
+       "ˈsiːzənɪŋ"
+      ],
+      [
+       "integral",
+       "欠かせない",
+       "ˈɪntɪɡrəl"
+      ]
+     ],
+     "notes": [
+      {
+       "no": 25,
+       "title": "be in for A（Aを経験することになる）",
+       "expl": "I was really in for a shock で「本当に驚かされることになった」。",
+       "pattern": "be in for a shock / a surprise",
+       "example": "You're in for a treat!"
+      },
+      {
+       "no": 26,
+       "title": "when it comes to A（Aのことになると）",
+       "expl": "when it came to flavouring and seasoning food で「料理の風味づけや味付けのことになると」。to は前置詞なので -ing。",
+       "pattern": "when it comes to A",
+       "example": "When it comes to food, he's picky."
+      }
+     ],
+     "len": 183
+    },
+    {
+     "body": "Here the seasoning is multiple, multiple layers.",
+     "gram": "Here the seasoning is multiple, multiple layers.",
+     "ja": "ここの味付けは、何層にも何層にも重なっています。",
+     "voc": [],
+     "notes": [],
+     "len": 48
+    },
+    {
+     "body": "It took me a while to get used to it, because everybody has their own way of seasoning and their own little <span class=\"w\" data-m=\"微調整\">tweaks</span>, and there are no quantities, so it really takes a lot of practice, a lot of trial and error, and I think my family did not always appreciate the errors in the trials.",
+     "gram": "<span class=\"g\">It took me a while to get used to it<sup>27</sup></span>, <span class=\"sl\">/</span> <span class=\"b2\">（</span>because everybody has their own way of seasoning and their own little tweaks, and there are no quantities<span class=\"b2\">）</span>, <span class=\"sl\">/</span> so it really takes a lot of practice, a lot of <span class=\"g\">trial and error<sup>28</sup></span>, <span class=\"sl\">/</span> and I think <span class=\"b3\">［</span>my family <span class=\"g\">did not always appreciate the errors<sup>29</sup></span> in the trials<span class=\"b3\">］</span>.",
+     "ja": "慣れるまでしばらくかかりました。みんな自分なりの味付けや細かいアレンジがあって、分量もないんです。だから本当にたくさんの練習と試行錯誤が必要で、家族はその試行の中の失敗を、いつも喜んでくれたわけではなかったと思います。",
+     "voc": [
+      [
+       "tweaks",
+       "微調整",
+       "twiːks"
+      ]
+     ],
+     "notes": [
+      {
+       "no": 27,
+       "title": "It took me 時間 to do（〜するのに…かかった）",
+       "expl": "It took me a while to get used to it で「慣れるまでしばらくかかった」。",
+       "pattern": "It took me A to do",
+       "example": "It took me an hour to finish."
+      },
+      {
+       "no": 28,
+       "title": "trial and error（試行錯誤）",
+       "expl": "いろいろ試して、失敗から学ぶやり方。",
+       "pattern": "by trial and error",
+       "example": "I learned it by trial and error."
+      },
+      {
+       "no": 29,
+       "title": "not always（いつも〜とは限らない）",
+       "expl": "did not always appreciate the errors で「失敗をいつも喜んでくれたわけではない」。部分否定。",
+       "pattern": "not always 〜",
+       "example": "It's not always easy."
+      }
+     ],
+     "len": 282
+    }
+   ]
+  },
+  {
+   "t": 244,
+   "sents": [
+    {
+     "body": "When Rachel moved to Tobago, she was in for a shock.",
+     "gram": "When Rachel moved to Tobago, she was in for a shock.",
+     "ja": "トバゴに移ったとき、レイチェルは in for a shock でした。",
+     "voc": [],
+     "notes": [],
+     "len": 52
+    },
+    {
+     "body": "The phrase &#x27;to be in for a shock&#x27; means to be sure of experiencing a surprising or unpleasant situation.",
+     "gram": "The phrase &#x27;to be in for a shock&#x27; means to <span class=\"g\">be sure of experiencing a surprising or unpleasant situation<sup>30</sup></span>.",
+     "ja": "to be in for a shock は、驚くような、あるいはいやな状況を必ず経験することになる、という意味です。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 30,
+       "title": "be sure of -ing（必ず〜する）",
+       "expl": "be sure of experiencing a surprising or unpleasant situation で「驚くような、いやな状況を必ず経験する」。",
+       "pattern": "be sure of -ing",
+       "example": "You're sure of getting a seat."
+      }
+     ],
+     "len": 104
+    },
+    {
+     "body": "In Rachel&#x27;s case, the surprise involved seasoning - the salt, herbs and spices added to food to <span class=\"w\" data-m=\"高める\">enhance</span> the flavour.",
+     "gram": "<span class=\"g\">In Rachel&#x27;s case<sup>31</sup></span>, the surprise involved seasoning - <span class=\"sl\">/</span> the salt, herbs and spices <span class=\"g\">added to food<sup>32</sup></span> to enhance the flavour.",
+     "ja": "レイチェルの場合、驚きは seasoning、つまり風味を高めるために食べ物に加える塩やハーブやスパイスのことでした。",
+     "voc": [
+      [
+       "enhance",
+       "高める",
+       "ɪnˈhæns"
+      ]
+     ],
+     "notes": [
+      {
+       "no": 31,
+       "title": "in A's case（Aの場合）",
+       "expl": "In Rachel's case で「レイチェルの場合」。",
+       "pattern": "In A's case, S V",
+       "example": "In my case, I walk to work."
+      },
+      {
+       "no": 32,
+       "title": "名詞 ＋ added to A（Aに加えられた名詞）",
+       "expl": "the salt, herbs and spices added to food で「食べ物に加える塩やハーブやスパイス」。",
+       "pattern": "名詞 added to A",
+       "example": "sugar added to tea"
+      }
+     ],
+     "len": 116
+    },
+    {
+     "body": "In the Caribbean, seasoning is a big deal.",
+     "gram": "In the Caribbean, seasoning is <span class=\"g\">a big deal<sup>33</sup></span>.",
+     "ja": "カリブ海では、味付けはとても大事なことなんです。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 33,
+       "title": "a big deal（大ごと・大事なこと）",
+       "expl": "seasoning is a big deal で「味付けはとても大事なことだ」。It's no big deal は「大したことない」。",
+       "pattern": "A is a big deal",
+       "example": "Exams are a big deal here."
+      }
+     ],
+     "len": 42
+    },
+    {
+     "body": "Everyone has their own seasoning recipe, including little tweaks or small adjustments, which they have added themselves.",
+     "gram": "Everyone has their own seasoning recipe, <span class=\"sl\">/</span> including <span class=\"ante\" data-a=\"a10\">little tweaks or small adjustments</span>, <span class=\"b1 rel\" data-a=\"a10\"><span class=\"b1\">〈</span></span>which they have added themselves<span class=\"b1\">〉</span>.",
+     "ja": "みんな自分の味付けのレシピがあって、そこには自分で加えた tweaks、つまり小さな調整も入っています。",
+     "voc": [],
+     "notes": [],
+     "len": 120
+    },
+    {
+     "body": "It took time for Rachel to develop her seasoning skills, mainly through trial and error, a way of solving problems by trying a number of different methods and learning from the mistakes you make along the way.",
+     "gram": "<span class=\"g\">It took time for Rachel to develop her seasoning skills<sup>34</sup></span>, <span class=\"sl\">/</span> mainly through trial and error, <span class=\"sl\">/</span> a way of solving problems by trying <span class=\"g\">a number of different methods<sup>35</sup></span> <span class=\"sl\">/</span> and learning from <span class=\"ante\" data-a=\"a11\">the mistakes</span> <span class=\"b1 rel\" data-a=\"a11\"><span class=\"b1\">〈</span></span>you make along the way<span class=\"b1\">〉</span>.",
+     "ja": "レイチェルが味付けの腕を上げるには時間がかかりました。主に trial and error、つまりいろいろな方法を試して、途中でした失敗から学ぶという問題の解き方によってです。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 34,
+       "title": "It took time for A to do（Aが〜するのに時間がかかった）",
+       "expl": "It took time for Rachel to develop her seasoning skills で「レイチェルが味付けの腕を上げるには時間がかかった」。",
+       "pattern": "It took time for A to do",
+       "example": "It took time for him to relax."
+      },
+      {
+       "no": 35,
+       "title": "a number of A（いくつかの・多くのA）",
+       "expl": "a number of different methods で「いろいろな方法」。",
+       "pattern": "a number of 複数名詞",
+       "example": "a number of people"
+      }
+     ],
+     "len": 209
+    }
+   ]
+  },
+  {
+   "t": 287,
+   "sents": [
+    {
+     "body": "Whether you&#x27;re <span class=\"w\" data-m=\"逃れる\">fleeing</span> war, starting a new job, or enjoying a cream tea, it seems there&#x27;s lots to learn about a place from its food, including Britain.",
+     "gram": "<span class=\"b2\">（</span><span class=\"g\">Whether you&#x27;re<sup>36</sup></span> fleeing war, starting a new job, or enjoying a cream tea<span class=\"b2\">）</span>, <span class=\"sl\">/</span> it seems <span class=\"b3\">［</span>there&#x27;s <span class=\"g\">lots to learn about a place from its food<sup>37</sup></span>, including Britain<span class=\"b3\">］</span>.",
+     "ja": "戦争から逃れてきたにせよ、新しい仕事を始めたにせよ、クリームティーを楽しんでいるにせよ、イギリスも含めて、ある土地についてはその食べ物から学べることがたくさんあるようです。",
+     "voc": [
+      [
+       "fleeing",
+       "逃れる",
+       "ˈfliːɪŋ"
+      ]
+     ],
+     "notes": [
+      {
+       "no": 36,
+       "title": "whether A, B, or C（AにせよBにせよCにせよ）",
+       "expl": "Whether you're fleeing war, starting a new job, or enjoying a cream tea で「戦争から逃れてきたにせよ、新しい仕事を始めたにせよ、クリームティーを楽しんでいるにせよ」。",
+       "pattern": "Whether A or B, S V",
+       "example": "Whether you like it or not, it's true."
+      },
+      {
+       "no": 37,
+       "title": "lots to do（〜することがたくさん）",
+       "expl": "lots to learn about a place from its food で「ある土地についてその食べ物から学べることがたくさん」。",
+       "pattern": "lots to do",
+       "example": "There's lots to see."
+      }
+     ],
+     "len": 151
+    },
+    {
+     "body": "So, I think it&#x27;s time to reveal the answer to my question, Neil Why is the traditional British cream tea controversial?",
+     "gram": "So, I think it&#x27;s time to reveal the answer to my question, Neil Why is the traditional British cream tea controversial?",
+     "ja": "では、クイズの答えを明かす時間ね、ニール。伝統的なイギリスのクリームティーは、なぜ論争の的なのでしょう？",
+     "voc": [],
+     "notes": [],
+     "len": 119
+    },
+    {
+     "body": "Well, I guessed it was because people disagree about whether cream or jam should go on the scone first.",
+     "gram": "Well, I guessed <span class=\"b3\">［</span>it was because people disagree about <span class=\"b3\">［</span>whether cream or jam should go on the scone first<span class=\"b3\">］</span><span class=\"b3\">］</span>.",
+     "ja": "スコーンにクリームとジャムのどちらを先にのせるかで意見が分かれるから、と答えたね。",
+     "voc": [],
+     "notes": [],
+     "len": 103
+    },
+    {
+     "body": "Which was the correct answer.",
+     "gram": "Which was the correct answer.",
+     "ja": "それが正解でした。",
+     "voc": [],
+     "notes": [],
+     "len": 29
+    },
+    {
+     "body": "And anyone who says it&#x27;s jam first is just wrong!",
+     "gram": "And <span class=\"ante\" data-a=\"a12\">anyone</span> <span class=\"b1 rel\" data-a=\"a12\"><span class=\"b1\">〈</span></span>who says <span class=\"b3\">［</span>it&#x27;s jam first<span class=\"b3\">］</span><span class=\"b1\">〉</span> is just wrong!",
+     "ja": "それに、ジャムが先だと言う人は、とにかく間違っているからね！",
+     "voc": [],
+     "notes": [],
+     "len": 49
+    }
+   ]
+  },
+  {
+   "t": 317,
+   "sents": [
+    {
+     "body": "OK, let&#x27;s recap the vocabulary we&#x27;ve learned in this programme, starting with &#x27;comfort zone&#x27;, a situation in which you feel comfortable and in control.",
+     "gram": "OK, let&#x27;s recap <span class=\"ante\" data-a=\"a13\">the vocabulary</span> <span class=\"b1 rel\" data-a=\"a13\"><span class=\"b1\">〈</span></span>we&#x27;ve learned in this programme<span class=\"b1\">〉</span>, <span class=\"sl\">/</span> <span class=\"g\">starting with &#x27;comfort zone&#x27;<sup>38</sup></span>, <span class=\"sl\">/</span> <span class=\"ante\" data-a=\"a14\">a situation</span> <span class=\"b1 rel\" data-a=\"a14\"><span class=\"b1\">〈</span></span>in which you feel comfortable and in control<span class=\"b1\">〉</span>.",
+     "ja": "では、この番組で学んだ語彙をおさらいしましょう。まずは comfort zone、居心地がよく、自分で何とかできる状況です。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 38,
+       "title": "starting with A（Aから始めて）",
+       "expl": "starting with 'comfort zone' で「comfort zone から始めて」。",
+       "pattern": "..., starting with A",
+       "example": "Let's start with you."
+      }
+     ],
+     "len": 151
+    },
+    {
+     "body": "To adapt means to change so as to successfully fit in with a new situation.",
+     "gram": "To adapt means to change <span class=\"g\">so as to successfully<sup>39</sup></span> <span class=\"g\">fit in with a new situation<sup>40</sup></span>.",
+     "ja": "adapt とは、新しい状況にうまくなじむように変わることです。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 39,
+       "title": "so as to do（〜するように）",
+       "expl": "so as to successfully fit in with a new situation で「新しい状況にうまくなじむように」。in order to と同じ。",
+       "pattern": "so as to do",
+       "example": "Speak quietly so as not to wake him."
+      },
+      {
+       "no": 40,
+       "title": "fit in with A（Aになじむ）",
+       "expl": "fit in with a new situation で「新しい状況になじむ」。",
+       "pattern": "fit in with A",
+       "example": "She fits in well with the team."
+      }
+     ],
+     "len": 75
+    },
+    {
+     "body": "A staple is a basic and important type of food that is regularly eaten by a large portion of the population.",
+     "gram": "A staple is a basic and important type of food that is regularly eaten by a large portion of the population.",
+     "ja": "staple は、人口の大部分がふだん食べている、基本的で大事な種類の食べ物です。",
+     "voc": [],
+     "notes": [],
+     "len": 108
+    },
+    {
+     "body": "The phrase &#x27;to be in for a shock&#x27; means to be guaranteed to experience a surprising or unpleasant situation.",
+     "gram": "The phrase &#x27;to be in for a shock&#x27; means to <span class=\"g\">be guaranteed to experience a surprising or unpleasant situation<sup>41</sup></span>.",
+     "ja": "to be in for a shock は、驚くような、あるいはいやな状況を必ず経験することになる、という意味です。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 41,
+       "title": "be guaranteed to do（必ず〜する）",
+       "expl": "be guaranteed to experience ... で「必ず…を経験する」。",
+       "pattern": "be guaranteed to do",
+       "example": "This film is guaranteed to make you laugh."
+      }
+     ],
+     "len": 108
+    },
+    {
+     "body": "A tweak is a small adjustment to something in order to improve it.",
+     "gram": "A tweak is a small adjustment to something in order to improve it.",
+     "ja": "tweak は、何かを良くするための小さな調整です。",
+     "voc": [],
+     "notes": [],
+     "len": 66
+    },
+    {
+     "body": "And finally, if you solve a problem by trial and error, you try a number of different methods and learn from the mistakes you make.",
+     "gram": "And finally, if you solve a problem by trial and error, you try a number of different methods and learn from the mistakes you make.",
+     "ja": "そして最後に、trial and error で問題を解くとは、いろいろな方法を試して、した失敗から学ぶことです。",
+     "voc": [],
+     "notes": [],
+     "len": 131
+    }
+   ]
+  },
+  {
+   "t": 358,
+   "sents": [
+    {
+     "body": "Once again, our six minutes are up, but remember to join us again next time here at 6 Minute English.",
+     "gram": "Once again, our six minutes <span class=\"g\">are up<sup>42</sup></span>, <span class=\"sl\">/</span> but <span class=\"g\">remember to join us again<sup>43</sup></span> next time here at 6 Minute English.",
+     "ja": "今回も6分が終わりました。でも、次回もまた「6ミニット・イングリッシュ」に来てね。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 42,
+       "title": "S is/are up（時間が終わる）",
+       "expl": "our six minutes are up で「6分が終わった」。",
+       "pattern": "time is up",
+       "example": "Time's up!"
+      },
+      {
+       "no": 43,
+       "title": "remember to do（忘れずに〜する）",
+       "expl": "remember to join us again next time で「次回も忘れずに来てね」。remember -ing は「〜したことを覚えている」。",
+       "pattern": "remember to do",
+       "example": "Remember to lock the door."
+      }
+     ],
+     "len": 101
+    },
+    {
+     "body": "Goodbye for now.",
+     "gram": "Goodbye for now.",
+     "ja": "ではまた。",
+     "voc": [],
+     "notes": [],
+     "len": 16
+    },
+    {
+     "body": "Bye!",
+     "gram": "Bye!",
+     "ja": "バイバイ！",
+     "voc": [],
+     "notes": [],
+     "len": 4
+    }
+   ]
+  }
+ ]
+}
