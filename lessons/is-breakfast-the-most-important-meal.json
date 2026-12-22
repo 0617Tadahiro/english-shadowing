@@ -1,0 +1,1007 @@
+{
+ "id": "C830bmzNjDc",
+ "title": "Is breakfast the most important meal of the day?",
+ "source": "BBC 6 Minute English",
+ "duration": 372,
+ "ted": "https://www.bbc.co.uk/learningenglish/english/features/6-minute-english",
+ "linkLabel": "BBCのページ",
+ "slug": "is-breakfast-the-most-important-meal",
+ "added": "2026-12-22",
+ "minutes": 6,
+ "paras": [
+  {
+   "t": 8,
+   "sents": [
+    {
+     "body": "Hello, this is 6 Minute English from BBC Learning English.",
+     "gram": "Hello, this is 6 Minute English from BBC Learning English.",
+     "ja": "こんにちは、BBCラーニング・イングリッシュの「6ミニット・イングリッシュ」です。",
+     "voc": [],
+     "notes": [],
+     "len": 58
+    },
+    {
+     "body": "I&#x27;m Georgie.",
+     "gram": "I&#x27;m Georgie.",
+     "ja": "ジョージーです。",
+     "voc": [],
+     "notes": [],
+     "len": 12
+    },
+    {
+     "body": "And I&#x27;m Phil.",
+     "gram": "And I&#x27;m Phil.",
+     "ja": "フィルです。",
+     "voc": [],
+     "notes": [],
+     "len": 13
+    },
+    {
+     "body": "Did you have any breakfast today, Georgie, or did you skip it?",
+     "gram": "Did you have any breakfast today, Georgie, <span class=\"sl\">/</span> or did you <span class=\"g\">skip it<sup>1</sup></span>?",
+     "ja": "ジョージー、今日は朝ごはんを食べた？ それとも抜いた？",
+     "voc": [],
+     "notes": [
+      {
+       "no": 1,
+       "title": "skip A（Aを抜かす）",
+       "expl": "skip it（朝ごはんを抜く）。skip a meal / skip lessons のように使う。",
+       "pattern": "skip A",
+       "example": "Don't skip breakfast."
+      }
+     ],
+     "len": 62
+    }
+   ]
+  },
+  {
+   "t": 16,
+   "sents": [
+    {
+     "body": "I did have some breakfast.",
+     "gram": "I <span class=\"g\">did have some breakfast<sup>2</sup></span>.",
+     "ja": "ちゃんと食べたよ。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 2,
+       "title": "強調の did（ちゃんと〜した）",
+       "expl": "I did have some breakfast で「ちゃんと朝ごはんは食べた」。",
+       "pattern": "S did 動詞の原形",
+       "example": "I did call you!"
+      }
+     ],
+     "len": 26
+    },
+    {
+     "body": "On the way to the office, I got myself a <span class=\"w\" data-m=\"菓子パン\">pastry</span> and a coffee.",
+     "gram": "<span class=\"g\">On the way to the office<sup>3</sup></span>, <span class=\"sl\">/</span> I <span class=\"g\">got myself a pastry and a coffee<sup>4</sup></span>.",
+     "ja": "会社に来る途中で、菓子パンとコーヒーを買ったの。あなたは？",
+     "voc": [
+      [
+       "pastry",
+       "菓子パン",
+       "ˈpeɪstri"
+      ]
+     ],
+     "notes": [
+      {
+       "no": 3,
+       "title": "on the way to A（Aへ行く途中で）",
+       "expl": "On the way to the office で「会社に来る途中で」。",
+       "pattern": "on the way to A",
+       "example": "I bought it on the way home."
+      },
+      {
+       "no": 4,
+       "title": "get oneself A（自分にAを買う・手に入れる）",
+       "expl": "I got myself a pastry and a coffee で「菓子パンとコーヒーを買った」。",
+       "pattern": "get oneself A",
+       "example": "I got myself a new phone."
+      }
+     ],
+     "len": 61
+    },
+    {
+     "body": "What about you?",
+     "gram": "What about you?",
+     "ja": "あなたは？",
+     "voc": [],
+     "notes": [],
+     "len": 15
+    },
+    {
+     "body": "I had a big bowl of <span class=\"w\" data-m=\"オートミールのおかゆ\">porridge</span>, but it was at six o&#x27;clock this morning so I&#x27;m hungry again now.",
+     "gram": "I had a big bowl of porridge, but it was at six o&#x27;clock this morning so I&#x27;m hungry again now.",
+     "ja": "大きなお椀1杯のポリッジを食べたけど、朝6時だったから、もうお腹がすいてるよ。",
+     "voc": [
+      [
+       "porridge",
+       "オートミールのおかゆ",
+       "ˈpɔːrɪdʒ"
+      ]
+     ],
+     "notes": [],
+     "len": 93
+    }
+   ]
+  },
+  {
+   "t": 30,
+   "sents": [
+    {
+     "body": "And you might soon be hungry as well because we&#x27;re going to talk about breakfast.",
+     "gram": "And you might soon be hungry as well because we&#x27;re going to talk about breakfast.",
+     "ja": "あなたもすぐにお腹がすくかもしれません。今日は朝ごはんの話をするからです。",
+     "voc": [],
+     "notes": [],
+     "len": 81
+    },
+    {
+     "body": "How important is it?",
+     "gram": "How important is it?",
+     "ja": "朝ごはんはどれくらい大事なのでしょう？",
+     "voc": [],
+     "notes": [],
+     "len": 20
+    },
+    {
+     "body": "Let&#x27;s start by hearing from Professor Alexandra Johnstone, a <span class=\"w\" data-m=\"栄養\">nutrition</span> scientist who spoke to Ruth Alexander, host of BBC World Service programme The Food Chain.",
+     "gram": "Let&#x27;s <span class=\"g\">start by hearing from Professor Alexandra Johnstone<sup>5</sup></span>, <span class=\"sl\">/</span> <span class=\"ante\" data-a=\"a1\">a nutrition scientist</span> <span class=\"b1 rel\" data-a=\"a1\"><span class=\"b1\">〈</span></span>who spoke to Ruth Alexander, host of BBC World Service programme The Food Chain<span class=\"b1\">〉</span>.",
+     "ja": "まずは、BBCワールド・サービスの番組「フード・チェーン」の司会者ルース・アレクサンダーに話をした、栄養学者のアレクサンドラ・ジョンストン教授の話を聞きましょう。",
+     "voc": [
+      [
+       "nutrition",
+       "栄養",
+       "nuˈtrɪʃn"
+      ]
+     ],
+     "notes": [
+      {
+       "no": 5,
+       "title": "start by -ing（〜することから始める）",
+       "expl": "Let's start by hearing from ... で「…の話を聞くことから始めよう」。",
+       "pattern": "start by -ing",
+       "example": "Start by reading the question."
+      }
+     ],
+     "len": 161
+    }
+   ]
+  },
+  {
+   "t": 49,
+   "sents": [
+    {
+     "body": "I am supporting the <span class=\"w\" data-m=\"（広まった）言い回し\">meme</span>, breakfast like a king and dine like a <span class=\"w\" data-m=\"貧しい人\">pauper</span>.",
+     "gram": "I am supporting the meme, <span class=\"sl\">/</span> <span class=\"g\">breakfast like a king and dine like a pauper<sup>6</sup></span>.",
+     "ja": "私は「朝は王様のように、夕食は貧しい人のように」という言い回しを支持しています。",
+     "voc": [
+      [
+       "meme",
+       "（広まった）言い回し",
+       "miːm"
+      ],
+      [
+       "pauper",
+       "貧しい人",
+       "ˈpɔːpər"
+      ]
+     ],
+     "notes": [
+      {
+       "no": 6,
+       "title": "breakfast like a king, dine like a pauper",
+       "expl": "breakfast と dine が動詞として使われている。「朝は王様のように、夕食は貧しい人のように食べよ」ということわざ。",
+       "pattern": "動詞 like A（Aのように〜する）",
+       "example": "He eats like a horse."
+      }
+     ],
+     "len": 71
+    },
+    {
+     "body": "For you then, breakfast is the most important meal of the day.",
+     "gram": "For you then, breakfast is the most important meal of the day.",
+     "ja": "ではあなたにとって、朝ごはんは1日でいちばん大事な食事なんですね。",
+     "voc": [],
+     "notes": [],
+     "len": 62
+    },
+    {
+     "body": "I agree.",
+     "gram": "I agree.",
+     "ja": "そうです。",
+     "voc": [],
+     "notes": [],
+     "len": 8
+    },
+    {
+     "body": "So it&#x27;s really important, particularly for people who are trying to maintain a healthy weight and people who are trying to lose weight.",
+     "gram": "So it&#x27;s really important, <span class=\"sl\">/</span> <span class=\"g\">particularly for <span class=\"ante\" data-a=\"a2\">people</span> <span class=\"b1 rel\" data-a=\"a2\"><span class=\"b1\">〈</span></span>who are trying to maintain a healthy weight<span class=\"b1\">〉</span><sup>7</sup></span> and <span class=\"ante\" data-a=\"a3\">people</span> <span class=\"b1 rel\" data-a=\"a3\"><span class=\"b1\">〈</span></span>who are trying to lose weight<span class=\"b1\">〉</span>.",
+     "ja": "本当に大事なんです。特に、健康的な体重を保とうとしている人や、やせようとしている人にとってはね。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 7,
+       "title": "particularly for A（特にAにとって）",
+       "expl": "particularly for people who ... で「特に…する人にとって」。people を2つの関係詞節が説明している。",
+       "pattern": "particularly for A",
+       "example": "It's useful, particularly for beginners."
+      }
+     ],
+     "len": 135
+    }
+   ]
+  },
+  {
+   "t": 67,
+   "sents": [
+    {
+     "body": "Alexandra says that you should breakfast like a king and dine like a pauper.",
+     "gram": "Alexandra says that you should breakfast like a king and dine like a pauper.",
+     "ja": "アレクサンドラは、朝は王様のように、夕食は貧しい人のように食べるべきだと言っています。",
+     "voc": [],
+     "notes": [],
+     "len": 76
+    },
+    {
+     "body": "Pauper is an old-fashioned word for a very poor person.",
+     "gram": "Pauper is an old-fashioned word for a very poor person.",
+     "ja": "pauper は、とても貧しい人を表す古い言葉です。",
+     "voc": [],
+     "notes": [],
+     "len": 55
+    },
+    {
+     "body": "The expression means have a big breakfast and a small dinner.",
+     "gram": "The expression means have a big breakfast and a small dinner.",
+     "ja": "この表現は、朝ごはんをたっぷり、夕食を少なめにとる、という意味です。",
+     "voc": [],
+     "notes": [],
+     "len": 61
+    },
+    {
+     "body": "We&#x27;re going to find out some of the reasons that Alexandra and other experts recommend doing this.",
+     "gram": "We&#x27;re going to find out some of <span class=\"ante\" data-a=\"a4\">the reasons</span> <span class=\"b1 rel\" data-a=\"a4\"><span class=\"b1\">〈</span></span>that Alexandra and other experts <span class=\"g\">recommend doing this<sup>8</sup></span><span class=\"b1\">〉</span>.",
+     "ja": "アレクサンドラやほかの専門家がこうすることをすすめる理由を、いくつか見ていきます。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 8,
+       "title": "recommend -ing（〜することをすすめる）",
+       "expl": "recommend doing this で「こうすることをすすめる」。",
+       "pattern": "recommend -ing",
+       "example": "I recommend booking early."
+      }
+     ],
+     "len": 98
+    },
+    {
+     "body": "And as usual, we&#x27;ll learn some useful new words and phrases.",
+     "gram": "And as usual, we&#x27;ll learn some useful new words and phrases.",
+     "ja": "そしていつものように、役に立つ新しい単語や表現も学びます。",
+     "voc": [],
+     "notes": [],
+     "len": 60
+    },
+    {
+     "body": "And remember – you&#x27;ll find all the vocabulary and a quiz on our website, bbclearningenglish.com.",
+     "gram": "And remember – you&#x27;ll find all the vocabulary and a quiz on our website, bbclearningenglish.com.",
+     "ja": "それから、語彙とクイズはすべてウェブサイト bbclearningenglish.com にあることを覚えておいてね。",
+     "voc": [],
+     "notes": [],
+     "len": 96
+    }
+   ]
+  },
+  {
+   "t": 98,
+   "sents": [
+    {
+     "body": "OK. But first I have a question for you, Phil.",
+     "gram": "OK. But first I have a question for you, Phil.",
+     "ja": "じゃあ、まずはクイズよ、フィル。",
+     "voc": [],
+     "notes": [],
+     "len": 46
+    },
+    {
+     "body": "According to a recent survey, which of the following is the most popular breakfast in the UK?",
+     "gram": "<span class=\"g\">According to a recent survey<sup>9</sup></span>, <span class=\"sl\">/</span> <span class=\"g\">which of the following<sup>10</sup></span> is the most popular breakfast in the UK?",
+     "ja": "最近の調査によると、イギリスでいちばん人気の朝ごはんは次のうちどれでしょう？",
+     "voc": [],
+     "notes": [
+      {
+       "no": 9,
+       "title": "according to A（Aによると）",
+       "expl": "According to a recent survey で「最近の調査によると」。",
+       "pattern": "according to A",
+       "example": "According to the news, ..."
+      },
+      {
+       "no": 10,
+       "title": "which of the following（次のうちどれ）",
+       "expl": "クイズや試験でよく使う言い方。",
+       "pattern": "Which of the following is ...?",
+       "example": "Which of the following is true?"
+      }
+     ],
+     "len": 93
+    },
+    {
+     "body": "Is it: a) eggs, b) toast, or c) <span class=\"w\" data-m=\"シリアル\">cereal</span>?",
+     "gram": "Is it: a) eggs, b) toast, or c) cereal?",
+     "ja": "a) 卵、b) トースト、c) シリアル、どれでしょう？",
+     "voc": [
+      [
+       "cereal",
+       "シリアル",
+       "ˈsɪriəl"
+      ]
+     ],
+     "notes": [],
+     "len": 39
+    },
+    {
+     "body": "Well, I think people like to keep it simple so I&#x27;m going to say toast.",
+     "gram": "Well, I think <span class=\"b3\">［</span>people like to <span class=\"g\">keep it simple<sup>11</sup></span><span class=\"b3\">］</span> <span class=\"sl\">/</span> so I&#x27;m going to say toast.",
+     "ja": "うーん、みんなシンプルなのが好きだと思うから、トーストにするよ。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 11,
+       "title": "keep it simple（シンプルにしておく）",
+       "expl": "keep O C の形。",
+       "pattern": "keep it 形容詞",
+       "example": "Keep it short."
+      }
+     ],
+     "len": 70
+    }
+   ]
+  },
+  {
+   "t": 118,
+   "sents": [
+    {
+     "body": "OK. Well, we&#x27;ll find out the answer later in the programme.",
+     "gram": "OK. Well, we&#x27;ll find out the answer later in the programme.",
+     "ja": "わかった。答えは番組の後半でわかるよ。",
+     "voc": [],
+     "notes": [],
+     "len": 59
+    },
+    {
+     "body": "Let&#x27;s hear some reasons for why we should breakfast like a king or queen.",
+     "gram": "Let&#x27;s hear some reasons for why we should breakfast like a king or queen.",
+     "ja": "朝は王様や女王様のように食べるべき理由を聞いてみましょう。",
+     "voc": [],
+     "notes": [],
+     "len": 73
+    },
+    {
+     "body": "Courtney Peterson, who researches eating behaviours, explains how the time of day affects how our bodies process food, on BBC World Service programme The Food Chain.",
+     "gram": "<span class=\"ante\" data-a=\"a5\">Courtney Peterson</span>, <span class=\"b1 rel\" data-a=\"a5\"><span class=\"b1\">〈</span></span>who researches eating behaviours<span class=\"b1\">〉</span>, <span class=\"sl\">/</span> explains <span class=\"b3\">［</span>how the time of day affects <span class=\"b3\">［</span>how our bodies <span class=\"g\">process food<sup>12</sup></span><span class=\"b3\">］</span><span class=\"b3\">］</span>, <span class=\"sl\">/</span> on BBC World Service programme The Food Chain.",
+     "ja": "食べ方を研究しているコートニー・ピーターソンが、BBCワールド・サービスの「フード・チェーン」で、時間帯によって体の食べ物の処理のしかたがどう変わるかを説明しています。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 12,
+       "title": "process food（食べ物を処理する）",
+       "expl": "how our bodies process food で「体が食べ物をどう処理するか」。process は動詞。",
+       "pattern": "process A",
+       "example": "The body processes sugar quickly."
+      }
+     ],
+     "len": 165
+    }
+   ]
+  },
+  {
+   "t": 136,
+   "sents": [
+    {
+     "body": "And so, if you can eat a large breakfast in the morning, and/or I would even say a large lunch in the morning, your body&#x27;s going to be better at <span class=\"w\" data-m=\"代謝する\">metabolising</span> that food.",
+     "gram": "And so, <span class=\"b2\">（</span>if you can eat a large breakfast in the morning, <span class=\"sl\">/</span> and/or I would even say a large lunch in the morning<span class=\"b2\">）</span>, <span class=\"sl\">/</span> your body&#x27;s going to be <span class=\"g\">better at metabolising that food<sup>13</sup></span>.",
+     "ja": "朝にたっぷり朝ごはんを、あるいは午前中にたっぷり昼ごはんを食べられれば、体はその食べ物をうまく代謝できるんです。",
+     "voc": [
+      [
+       "metabolising",
+       "代謝する",
+       "məˈtæbəlaɪzɪŋ"
+      ]
+     ],
+     "notes": [
+      {
+       "no": 13,
+       "title": "be better at -ing（〜するのがより得意だ）",
+       "expl": "your body's going to be better at metabolising that food で「体はその食べ物をうまく代謝できる」。",
+       "pattern": "be good/better at -ing",
+       "example": "She's better at maths than me."
+      }
+     ],
+     "len": 168
+    },
+    {
+     "body": "And what that means is your body is going to actually... your blood sugar levels won&#x27;t <span class=\"w\" data-m=\"急に上がる\">spike</span> as high, you might burn slightly more fat, you might burn slightly more calories from eating earlier in the day.",
+     "gram": "And <span class=\"b3\">［</span><span class=\"g\">what that means<sup>14</sup></span><span class=\"b3\">］</span> is <span class=\"b3\">［</span>your body is going to actually... <span class=\"sl\">/</span> your blood sugar levels won&#x27;t spike as high, <span class=\"sl\">/</span> you might <span class=\"g\">burn slightly more fat<sup>15</sup></span>, <span class=\"sl\">/</span> you might burn slightly more calories from eating earlier in the day<span class=\"b3\">］</span>.",
+     "ja": "つまり、体が実際に…血糖値がそれほど急に上がらず、1日の早い時間に食べることで、脂肪やカロリーを少し多く燃やせるかもしれません。",
+     "voc": [
+      [
+       "spike",
+       "急に上がる",
+       "spaɪk"
+      ]
+     ],
+     "notes": [
+      {
+       "no": 14,
+       "title": "what 節が主語（〜すること）",
+       "expl": "what that means is ... で「それが意味するのは…だ」。",
+       "pattern": "What S V is ...",
+       "example": "What I mean is this."
+      },
+      {
+       "no": 15,
+       "title": "burn fat / calories（脂肪・カロリーを燃やす）",
+       "expl": "burn slightly more fat で「少し多く脂肪を燃やす」。",
+       "pattern": "burn calories",
+       "example": "Running burns a lot of calories."
+      }
+     ],
+     "len": 205
+    },
+    {
+     "body": "Whereas if you had... if you eat most of your food later in the day, your <span class=\"w\" data-m=\"代謝\">metabolism</span> is actually slower later in the day.",
+     "gram": "<span class=\"g\">Whereas<sup>16</sup></span> <span class=\"b2\">（</span>if you had... if you eat most of your food later in the day<span class=\"b2\">）</span>, <span class=\"sl\">/</span> your metabolism is actually slower later in the day.",
+     "ja": "それに対して、食べる量の大半を遅い時間にとると、遅い時間ほど代謝は実際に遅くなっているんです。",
+     "voc": [
+      [
+       "metabolism",
+       "代謝",
+       "məˈtæbəlɪzəm"
+      ]
+     ],
+     "notes": [
+      {
+       "no": 16,
+       "title": "whereas（それに対して）",
+       "expl": "Whereas if you eat most of your food later in the day, ... で「それに対して、遅い時間に多く食べると…」。",
+       "pattern": "Whereas S V, S V",
+       "example": "Whereas he likes tea, I like coffee."
+      }
+     ],
+     "len": 121
+    },
+    {
+     "body": "So, for instance, if you ate the same, I don&#x27;t know, bowl of ice cream in the morning, the afternoon and the evening, your blood sugar levels will spike significantly higher in the afternoon and the evening.",
+     "gram": "So, <span class=\"g\">for instance<sup>17</sup></span>, <span class=\"sl\">/</span> <span class=\"b2\">（</span>if you ate the same, I don&#x27;t know, bowl of ice cream in the morning, the afternoon and the evening<span class=\"b2\">）</span>, <span class=\"sl\">/</span> your blood sugar levels will spike <span class=\"g\">significantly higher<sup>18</sup></span> in the afternoon and the evening.",
+     "ja": "たとえば、同じお椀1杯のアイスクリームを朝・昼・夜に食べたとすると、昼と夜のほうが血糖値はずっと高く跳ね上がります。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 17,
+       "title": "for instance（たとえば）",
+       "expl": "for example と同じ意味。",
+       "pattern": "For instance, S V",
+       "example": "For instance, take this chair."
+      },
+      {
+       "no": 18,
+       "title": "significantly 比較級（ずっと〜）",
+       "expl": "significantly higher で「ずっと高い」。significantly が比較級を強める。",
+       "pattern": "significantly 比較級",
+       "example": "It's significantly cheaper."
+      }
+     ],
+     "len": 207
+    }
+   ]
+  },
+  {
+   "t": 172,
+   "sents": [
+    {
+     "body": "We heard the noun metabolism.",
+     "gram": "We heard the noun metabolism.",
+     "ja": "名詞の metabolism が出てきました。",
+     "voc": [],
+     "notes": [],
+     "len": 29
+    },
+    {
+     "body": "This is a word that refers to the chemical processes in your body, and we most often use it to talk about those that convert food into energy.",
+     "gram": "This is <span class=\"ante\" data-a=\"a6\">a word</span> <span class=\"b1 rel\" data-a=\"a6\"><span class=\"b1\">〈</span></span>that <span class=\"g\">refers to the chemical processes<sup>19</sup></span> in your body<span class=\"b1\">〉</span>, <span class=\"sl\">/</span> and we most often use it to talk about <span class=\"ante\" data-a=\"a7\">those</span> <span class=\"b1 rel\" data-a=\"a7\"><span class=\"b1\">〈</span></span>that <span class=\"g\">convert food into energy<sup>20</sup></span><span class=\"b1\">〉</span>.",
+     "ja": "これは体の中の化学的なはたらきを指す言葉で、たいていは食べ物をエネルギーに変えるはたらきの話に使います。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 19,
+       "title": "refer to A（Aを指す）",
+       "expl": "a word that refers to the chemical processes で「化学的なはたらきを指す言葉」。",
+       "pattern": "S refers to A",
+       "example": "The term refers to young people."
+      },
+      {
+       "no": 20,
+       "title": "convert A into B（AをBに変える）",
+       "expl": "those that convert food into energy で「食べ物をエネルギーに変えるもの」。those は processes。",
+       "pattern": "convert A into B",
+       "example": "Convert yen into dollars."
+      }
+     ],
+     "len": 142
+    },
+    {
+     "body": "And we also heard the verb form – metabolise.",
+     "gram": "And we also heard the verb form – metabolise.",
+     "ja": "動詞の形の metabolise も出てきました。",
+     "voc": [],
+     "notes": [],
+     "len": 45
+    },
+    {
+     "body": "Courtney talked about blood sugar levels spiking.",
+     "gram": "Courtney talked about <span class=\"g\">blood sugar levels spiking<sup>21</sup></span>.",
+     "ja": "コートニーは、血糖値が spike することについて話していました。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 21,
+       "title": "前置詞 ＋ 名詞 ＋ -ing（〜が…すること）",
+       "expl": "talked about blood sugar levels spiking で「血糖値が跳ね上がることについて話した」。blood sugar levels が spiking の意味上の主語。",
+       "pattern": "about A -ing",
+       "example": "I'm worried about him leaving."
+      }
+     ],
+     "len": 49
+    }
+   ]
+  },
+  {
+   "t": 190,
+   "sents": [
+    {
+     "body": "A spike is a sharp, pointed shape.",
+     "gram": "A spike is a sharp, pointed shape.",
+     "ja": "spike は、鋭くとがった形のことです。",
+     "voc": [],
+     "notes": [],
+     "len": 34
+    },
+    {
+     "body": "If you see it on a line graph, it means that something has increased very rapidly.",
+     "gram": "If you see it on a line graph, it means that something has increased very rapidly.",
+     "ja": "折れ線グラフでそれが見えたら、何かがとても急に増えたということです。",
+     "voc": [],
+     "notes": [],
+     "len": 82
+    },
+    {
+     "body": "We often use the noun spike to mean a sudden increase in a value that is being measured.",
+     "gram": "We often use the noun spike <span class=\"g\">to mean a sudden increase<sup>22</sup></span> in <span class=\"ante\" data-a=\"a8\">a value</span> <span class=\"b1 rel\" data-a=\"a8\"><span class=\"b1\">〈</span></span>that <span class=\"g\">is being measured<sup>23</sup></span><span class=\"b1\">〉</span>.",
+     "ja": "名詞の spike は、測っている値が急に増えることを表すのによく使います。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 22,
+       "title": "use A to mean B（AをBという意味で使う）",
+       "expl": "use the noun spike to mean a sudden increase で「名詞の spike を急な増加という意味で使う」。",
+       "pattern": "use A to mean B",
+       "example": "We use 'cool' to mean 'great'."
+      },
+      {
+       "no": 23,
+       "title": "進行形の受け身 is being 過去分詞（〜されているところだ）",
+       "expl": "a value that is being measured で「測られている値」。",
+       "pattern": "S is being 過去分詞",
+       "example": "The road is being repaired."
+      }
+     ],
+     "len": 88
+    },
+    {
+     "body": "The verb spike means to suddenly increase.",
+     "gram": "The verb spike means to suddenly increase.",
+     "ja": "動詞の spike は、急に増えるという意味です。",
+     "voc": [],
+     "notes": [],
+     "len": 42
+    },
+    {
+     "body": "We&#x27;ve heard that eating earlier in the day can be healthier for us.",
+     "gram": "We&#x27;ve heard <span class=\"b3\">［</span>that <span class=\"g\">eating earlier in the day<sup>24</sup></span> can be healthier for us<span class=\"b3\">］</span>.",
+     "ja": "1日の早い時間に食べるほうが体にいいかもしれない、と聞いてきました。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 24,
+       "title": "動名詞の主語（-ing が主語）",
+       "expl": "eating earlier in the day / having your largest meal ... が主語。「〜すること」。",
+       "pattern": "-ing ... can be / gives ...",
+       "example": "Eating slowly is good for you."
+      }
+     ],
+     "len": 67
+    }
+   ]
+  },
+  {
+   "t": 210,
+   "sents": [
+    {
+     "body": "Now, people often don&#x27;t eat breakfast, sometimes because they don&#x27;t have time and sometimes because they&#x27;re trying to save money.",
+     "gram": "Now, people often don&#x27;t eat breakfast, <span class=\"sl\">/</span> <span class=\"g\">sometimes because they don&#x27;t have time and sometimes because they&#x27;re trying to save money<sup>25</sup></span>.",
+     "ja": "さて、人はよく朝ごはんを食べません。時間がないからのこともあれば、お金を節約しようとしているからのこともあります。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 25,
+       "title": "sometimes because ... and sometimes because ...（〜のこともあれば…のこともある）",
+       "expl": "理由を2つ並べる言い方。",
+       "pattern": "sometimes because A and sometimes because B",
+       "example": "I walk, sometimes because it's nice and sometimes because I'm late."
+      }
+     ],
+     "len": 129
+    },
+    {
+     "body": "Let&#x27;s hear again from Professor Alexandra Johnstone, talking to BBC World Service&#x27;s The Food Chain.",
+     "gram": "Let&#x27;s hear again from Professor Alexandra Johnstone, talking to BBC World Service&#x27;s The Food Chain.",
+     "ja": "もう一度、BBCワールド・サービスの「フード・チェーン」で話すアレクサンドラ・ジョンストン教授の話を聞きましょう。",
+     "voc": [],
+     "notes": [],
+     "len": 99
+    }
+   ]
+  },
+  {
+   "t": 224,
+   "sents": [
+    {
+     "body": "Now, breakfast skipping is interesting because my own work would tend to suggest – and that sort of observational, large-scale, <span class=\"w\" data-m=\"疫学の\">epidemiological</span> studies would also support this – that people who have a regular breakfast are actually <span class=\"w\" data-m=\"（ぜい肉がなく）やせている\">leaner</span>.",
+     "gram": "Now, breakfast skipping is interesting <span class=\"sl\">/</span> <span class=\"b2\">（</span>because my own work <span class=\"g\">would tend to suggest<sup>26</sup></span> – <span class=\"sl\">/</span> and that sort of observational, large-scale, epidemiological studies would also support this – <span class=\"sl\">/</span> that <span class=\"ante\" data-a=\"a9\">people</span> <span class=\"b1 rel\" data-a=\"a9\"><span class=\"b1\">〈</span></span>who have a regular breakfast<span class=\"b1\">〉</span> are actually leaner<span class=\"b2\">）</span>.",
+     "ja": "朝食抜きはおもしろくて、私自身の研究からは――そして観察にもとづく大規模な疫学研究もこれを支持していますが――朝ごはんを規則正しく食べる人のほうが、実はやせていることがうかがえるんです。",
+     "voc": [
+      [
+       "epidemiological",
+       "疫学の",
+       "ˌepɪdiːmiəˈlɑːdʒɪkl"
+      ],
+      [
+       "leaner",
+       "（ぜい肉がなく）やせている",
+       "ˈliːnər"
+      ]
+     ],
+     "notes": [
+      {
+       "no": 26,
+       "title": "would tend to suggest（〜を示しているようだ）",
+       "expl": "tend to do は「〜する傾向がある」。would で控えめに言っている。",
+       "pattern": "would tend to suggest that S V",
+       "example": "The data would tend to suggest that it works."
+      }
+     ],
+     "len": 239
+    },
+    {
+     "body": "And my own work would tend to suggest that having your largest meal of the day in the morning period gives you a much better <span class=\"w\" data-m=\"食欲\">appetite</span> control, which then means it&#x27;s much easier to control food <span class=\"w\" data-m=\"摂取量\">intake</span> later in the day.",
+     "gram": "And my own work would tend to suggest <span class=\"b3\">［</span>that <span class=\"g\">having your largest meal of the day in the morning period<sup>24</sup></span> gives you a much better appetite control<span class=\"b3\">］</span>, <span class=\"sl\">/</span> <span class=\"b1\">〈</span>which then means <span class=\"b3\">［</span>it&#x27;s much easier to control food intake later in the day<span class=\"b3\">］</span><span class=\"b1\">〉</span>.",
+     "ja": "それに私の研究からは、1日でいちばん多い食事を朝にとると食欲をずっとうまく抑えられ、その結果、遅い時間に食べる量を抑えるのがずっと楽になることがうかがえます。",
+     "voc": [
+      [
+       "appetite",
+       "食欲",
+       "ˈæpɪtaɪt"
+      ],
+      [
+       "intake",
+       "摂取量",
+       "ˈɪnteɪk"
+      ]
+     ],
+     "notes": [],
+     "len": 217
+    }
+   ]
+  },
+  {
+   "t": 264,
+   "sents": [
+    {
+     "body": "Alexandra starts by mentioning breakfast skipping.",
+     "gram": "Alexandra <span class=\"g\">starts by mentioning breakfast skipping<sup>5</sup></span>.",
+     "ja": "アレクサンドラは、まず朝食抜きの話から始めています。",
+     "voc": [],
+     "notes": [],
+     "len": 50
+    },
+    {
+     "body": "If you skip something, then you don&#x27;t do it.",
+     "gram": "If you skip something, then you don&#x27;t do it.",
+     "ja": "何かを skip するとは、それをしないことです。",
+     "voc": [],
+     "notes": [],
+     "len": 44
+    },
+    {
+     "body": "Bad students might skip lessons – they don&#x27;t go to them.",
+     "gram": "Bad students might skip lessons – they don&#x27;t go to them.",
+     "ja": "悪い生徒は授業をサボるかもしれません。つまり授業に行かないんです。",
+     "voc": [],
+     "notes": [],
+     "len": 56
+    },
+    {
+     "body": "If you skip a meal, it means that you don&#x27;t eat it.",
+     "gram": "If you skip a meal, it means that you don&#x27;t eat it.",
+     "ja": "食事を skip するとは、それを食べないことです。",
+     "voc": [],
+     "notes": [],
+     "len": 51
+    },
+    {
+     "body": "We also heard that people who have a regular breakfast are leaner.",
+     "gram": "We also heard that people who have a regular breakfast are leaner.",
+     "ja": "朝ごはんを規則正しく食べる人のほうが lean だ、という話もありました。",
+     "voc": [],
+     "notes": [],
+     "len": 66
+    },
+    {
+     "body": "If someone is lean, then they&#x27;re not fat.",
+     "gram": "If someone is lean, then they&#x27;re not fat.",
+     "ja": "lean な人とは、太っていない人のことです。",
+     "voc": [],
+     "notes": [],
+     "len": 41
+    },
+    {
+     "body": "And one of the reasons given why people might be leaner is that they have better appetite control.",
+     "gram": "And one of <span class=\"ante\" data-a=\"a10\">the reasons</span> <span class=\"g\">given<sup>27</sup></span> <span class=\"b1 rel\" data-a=\"a10\"><span class=\"b1\">〈</span></span><span class=\"g\">why<sup>28</sup></span> people might be leaner<span class=\"b1\">〉</span> <span class=\"sl\">/</span> is <span class=\"b3\">［</span>that they have better appetite control<span class=\"b3\">］</span>.",
+     "ja": "そして、やせている理由の1つとして挙げられたのは、食欲をうまく抑えられるということです。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 27,
+       "title": "名詞 ＋ 過去分詞（〜された名詞）",
+       "expl": "the reasons given で「挙げられた理由」。given 1語が後ろから名詞を説明している。",
+       "pattern": "名詞 過去分詞",
+       "example": "the answer given"
+      },
+      {
+       "no": 28,
+       "title": "関係副詞 why（〜する理由）",
+       "expl": "the reasons ... why people might be leaner で「人がやせている理由」。",
+       "pattern": "reason(s) why S V",
+       "example": "the reason why I left"
+      }
+     ],
+     "len": 98
+    },
+    {
+     "body": "Appetite control is where your brain decides how much you should eat.",
+     "gram": "Appetite control is <span class=\"b3\">［</span>where your brain decides <span class=\"b3\">［</span>how much you should eat<span class=\"b3\">］</span><span class=\"b3\">］</span>.",
+     "ja": "appetite control とは、どれだけ食べるべきかを脳が決めるはたらきのことです。",
+     "voc": [],
+     "notes": [],
+     "len": 69
+    }
+   ]
+  },
+  {
+   "t": 293,
+   "sents": [
+    {
+     "body": "Thanks, Georgie.",
+     "gram": "Thanks, Georgie.",
+     "ja": "ありがとう、ジョージー。",
+     "voc": [],
+     "notes": [],
+     "len": 16
+    },
+    {
+     "body": "Now, I think it&#x27;s time that we heard the answer to your question.",
+     "gram": "Now, I think <span class=\"b3\">［</span><span class=\"g\">it&#x27;s time that we heard the answer<sup>29</sup></span> to your question<span class=\"b3\">］</span>.",
+     "ja": "さて、そろそろクイズの答えを聞く時間だと思うな。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 29,
+       "title": "it's time that S 過去形（そろそろ〜する時間だ）",
+       "expl": "it's time that we heard the answer で「そろそろ答えを聞く時間だ」。time の後ろの文は過去形。",
+       "pattern": "It's time (that) S 過去形",
+       "example": "It's time we left."
+      }
+     ],
+     "len": 65
+    },
+    {
+     "body": "Yes it is.",
+     "gram": "Yes it is.",
+     "ja": "そうね。",
+     "voc": [],
+     "notes": [],
+     "len": 10
+    },
+    {
+     "body": "OK. I asked: According to a recent survey, what is the most popular breakfast in the UK?",
+     "gram": "OK. I asked: According to a recent survey, what is the most popular breakfast in the UK?",
+     "ja": "最近の調査によると、イギリスでいちばん人気の朝ごはんは何か、と聞いたわね。",
+     "voc": [],
+     "notes": [],
+     "len": 88
+    },
+    {
+     "body": "And I said toast.",
+     "gram": "And I said toast.",
+     "ja": "ぼくはトーストと答えた。",
+     "voc": [],
+     "notes": [],
+     "len": 17
+    },
+    {
+     "body": "...which was the most popular in London, but the most popular in the country as a whole was cereal, and that&#x27;s according to a survey by a cereal manufacturer.",
+     "gram": "...<span class=\"b1\">〈</span>which was the most popular in London<span class=\"b1\">〉</span>, <span class=\"sl\">/</span> but the most popular in the country <span class=\"g\">as a whole<sup>30</sup></span> was cereal, <span class=\"sl\">/</span> and that&#x27;s according to a survey by a cereal manufacturer.",
+     "ja": "…それはロンドンではいちばん人気だったけど、国全体ではシリアルがいちばんだったの。シリアルのメーカーの調査によればね。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 30,
+       "title": "as a whole（全体として）",
+       "expl": "the country as a whole で「国全体では」。",
+       "pattern": "A as a whole",
+       "example": "The team as a whole did well."
+      }
+     ],
+     "len": 158
+    },
+    {
+     "body": "So, I&#x27;m afraid you got it wrong.",
+     "gram": "So, <span class=\"g\">I&#x27;m afraid<sup>31</sup></span> you <span class=\"g\">got it wrong<sup>32</sup></span>.",
+     "ja": "だから残念だけど、はずれね。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 31,
+       "title": "I'm afraid ...（残念ながら〜）",
+       "expl": "言いにくいことを丁寧に伝える前置き。",
+       "pattern": "I'm afraid S V",
+       "example": "I'm afraid I can't help."
+      },
+      {
+       "no": 32,
+       "title": "get it wrong（間違える）",
+       "expl": "you got it wrong で「はずれ」。反対は get it right。",
+       "pattern": "get it wrong / right",
+       "example": "Don't worry if you get it wrong."
+      }
+     ],
+     "len": 32
+    },
+    {
+     "body": "OK.",
+     "gram": "OK.",
+     "ja": "そうか。",
+     "voc": [],
+     "notes": [],
+     "len": 3
+    }
+   ]
+  },
+  {
+   "t": 321,
+   "sents": [
+    {
+     "body": "Let&#x27;s recap the vocabulary we&#x27;ve learned, starting with pauper, which is an old-fashioned word for a very poor person.",
+     "gram": "Let&#x27;s recap <span class=\"ante\" data-a=\"a11\">the vocabulary</span> <span class=\"b1 rel\" data-a=\"a11\"><span class=\"b1\">〈</span></span>we&#x27;ve learned<span class=\"b1\">〉</span>, <span class=\"sl\">/</span> <span class=\"g\">starting with pauper<sup>33</sup></span>, <span class=\"sl\">/</span> <span class=\"b1\">〈</span>which is an old-fashioned word for a very poor person<span class=\"b1\">〉</span>.",
+     "ja": "では、学んだ語彙をおさらいしましょう。まずは pauper、とても貧しい人を表す古い言葉です。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 33,
+       "title": "starting with A（Aから始めて）",
+       "expl": "starting with pauper で「pauper から始めて」。",
+       "pattern": "..., starting with A",
+       "example": "Let's start with you."
+      }
+     ],
+     "len": 118
+    },
+    {
+     "body": "When we&#x27;re talking about data, it spikes when it increases suddenly.",
+     "gram": "When we&#x27;re talking about data, it spikes when it increases suddenly.",
+     "ja": "データの話では、急に増えることを spike と言います。",
+     "voc": [],
+     "notes": [],
+     "len": 68
+    },
+    {
+     "body": "Metabolism refers to the chemical processes inside your body, especially those which process food.",
+     "gram": "Metabolism refers to the chemical processes inside your body, especially those which process food.",
+     "ja": "metabolism は体の中の化学的なはたらき、特に食べ物を処理するはたらきを指します。",
+     "voc": [],
+     "notes": [],
+     "len": 98
+    },
+    {
+     "body": "If you skip something, you miss it – you don&#x27;t do it.",
+     "gram": "If you skip something, you miss it – you don&#x27;t do it.",
+     "ja": "何かを skip するとは、それを抜かす、つまりしないことです。",
+     "voc": [],
+     "notes": [],
+     "len": 53
+    },
+    {
+     "body": "If someone is lean, then they are not fat.",
+     "gram": "If someone is lean, then they are not fat.",
+     "ja": "lean な人とは、太っていない人のことです。",
+     "voc": [],
+     "notes": [],
+     "len": 42
+    },
+    {
+     "body": "And finally, appetite control is how your brain decides how much you should eat.",
+     "gram": "And finally, appetite control is how your brain decides how much you should eat.",
+     "ja": "そして最後に、appetite control は、どれだけ食べるべきかを脳が決めるしくみです。",
+     "voc": [],
+     "notes": [],
+     "len": 80
+    }
+   ]
+  },
+  {
+   "t": 350,
+   "sents": [
+    {
+     "body": "Once again, our six minutes are up, but why not head over to our website, bbclearningenglish.com, to try the quiz and worksheet for this episode?",
+     "gram": "Once again, our six minutes <span class=\"g\">are up<sup>34</sup></span>, <span class=\"sl\">/</span> but <span class=\"g\">why not head over to our website<sup>35</sup></span>, bbclearningenglish.com, <span class=\"sl\">/</span> to try the quiz and worksheet for this episode?",
+     "ja": "今回も6分が終わりました。でも、ウェブサイト bbclearningenglish.com で、この回のクイズとワークシートをやってみませんか？",
+     "voc": [],
+     "notes": [
+      {
+       "no": 34,
+       "title": "S is/are up（時間が終わる）",
+       "expl": "our six minutes are up で「6分が終わった」。",
+       "pattern": "time is up",
+       "example": "Time's up!"
+      },
+      {
+       "no": 35,
+       "title": "why not do?（〜してはどう？）",
+       "expl": "why not head over to our website で「ウェブサイトに行ってみてはどう？」。head over to は「〜へ向かう」。",
+       "pattern": "Why not do?",
+       "example": "Why not try it?"
+      }
+     ],
+     "len": 145
+    },
+    {
+     "body": "See you again soon.",
+     "gram": "See you again soon.",
+     "ja": "またすぐに会いましょう。",
+     "voc": [],
+     "notes": [],
+     "len": 19
+    },
+    {
+     "body": "Goodbye!",
+     "gram": "Goodbye!",
+     "ja": "さようなら！",
+     "voc": [],
+     "notes": [],
+     "len": 8
+    },
+    {
+     "body": "Bye!",
+     "gram": "Bye!",
+     "ja": "バイバイ！",
+     "voc": [],
+     "notes": [],
+     "len": 4
+    }
+   ]
+  }
+ ]
+}
