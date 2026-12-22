@@ -1,0 +1,1142 @@
+{
+ "id": "CelIpn03m1w",
+ "title": "Why gold is so valuable",
+ "source": "BBC 6 Minute English",
+ "duration": 389,
+ "ted": "https://www.bbc.co.uk/learningenglish/english/features/6-minute-english",
+ "linkLabel": "BBCのページ",
+ "slug": "why-gold-is-so-valuable",
+ "added": "2026-12-22",
+ "minutes": 6,
+ "paras": [
+  {
+   "t": 0,
+   "sents": [
+    {
+     "body": "Hi Phil.",
+     "gram": "Hi Phil.",
+     "ja": "こんにちは、フィル。",
+     "voc": [],
+     "notes": [],
+     "len": 8
+    },
+    {
+     "body": "Hi Georgie.",
+     "gram": "Hi Georgie.",
+     "ja": "こんにちは、ジョージー。",
+     "voc": [],
+     "notes": [],
+     "len": 11
+    },
+    {
+     "body": "I&#x27;ve got a question for you.",
+     "gram": "<span class=\"g\">I&#x27;ve got a question<sup>1</sup></span> for you.",
+     "ja": "きみに質問があるんだ。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 1,
+       "title": "I've got A（Aがある・Aを持っている）",
+       "expl": "I have の口語的な言い方。",
+       "pattern": "I've got A",
+       "example": "I've got an idea."
+      }
+     ],
+     "len": 28
+    },
+    {
+     "body": "Do you own anything made of gold?",
+     "gram": "Do you own anything <span class=\"g\">made of gold<sup>2</sup></span>?",
+     "ja": "金でできたものを何か持ってる？",
+     "voc": [],
+     "notes": [
+      {
+       "no": 2,
+       "title": "made of A（Aでできた）",
+       "expl": "anything made of gold で「金でできた何か」。過去分詞が後ろから名詞を説明する。",
+       "pattern": "名詞 made of 材料",
+       "example": "a table made of wood"
+      }
+     ],
+     "len": 33
+    },
+    {
+     "body": "Well, at the moment I&#x27;m wearing a lot of gold-coloured <span class=\"w\" data-m=\"アクセサリー・宝飾品\">jewellery</span>, but I&#x27;m not sure exactly how much of it is made of gold.",
+     "gram": "Well, at the moment I&#x27;m wearing a lot of gold-coloured jewellery, <span class=\"sl\">/</span> but I&#x27;m not sure <span class=\"b3\">［</span>exactly <span class=\"g\">how much of it<sup>3</sup></span> is made of gold<span class=\"b3\">］</span>.",
+     "ja": "うーん、今は金色のアクセサリーをたくさん着けているけど、そのうちどれだけが本物の金かはよくわからないな。",
+     "voc": [
+      [
+       "jewellery",
+       "アクセサリー・宝飾品",
+       "ˈdʒuːəlri"
+      ]
+     ],
+     "notes": [
+      {
+       "no": 3,
+       "title": "how much of A（Aのうちどれくらい）",
+       "expl": "how much of it is made of gold で「そのうちどれだけが金でできているか」。",
+       "pattern": "how much of A",
+       "example": "How much of the cake is left?"
+      }
+     ],
+     "len": 122
+    }
+   ]
+  },
+  {
+   "t": 15,
+   "sents": [
+    {
+     "body": "OK. I don&#x27;t think I own anything made of gold.",
+     "gram": "OK. <span class=\"g\">I don&#x27;t think I own anything<sup>4</sup></span> made of gold.",
+     "ja": "そうか。ぼくは金でできたものは何も持っていないと思う。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 4,
+       "title": "I don't think S V（〜ではないと思う）",
+       "expl": "英語では「〜ではないと思う」を I think S don't ではなく I don't think S V と言うのがふつう。",
+       "pattern": "I don't think S V",
+       "example": "I don't think it will rain."
+      }
+     ],
+     "len": 46
+    },
+    {
+     "body": "Beyond jewellery and other personal items, gold is bought and sold by <span class=\"w\" data-m=\"投資家\">investors</span> and banks.",
+     "gram": "<span class=\"g\">Beyond jewellery and other personal items<sup>5</sup></span>, <span class=\"sl\">/</span> gold <span class=\"g\">is bought and sold by investors and banks<sup>6</sup></span>.",
+     "ja": "アクセサリーや身の回りの品だけでなく、金は投資家や銀行によって売り買いされています。",
+     "voc": [
+      [
+       "investors",
+       "投資家",
+       "ɪnˈvestərz"
+      ]
+     ],
+     "notes": [
+      {
+       "no": 5,
+       "title": "beyond A（Aのほかに・Aを超えて）",
+       "expl": "Beyond jewellery and other personal items で「アクセサリーや身の回りの品以外にも」。",
+       "pattern": "Beyond A, ...",
+       "example": "Beyond price, think about quality."
+      },
+      {
+       "no": 6,
+       "title": "受け身 is bought and sold by A（Aによって売り買いされる）",
+       "expl": "動詞を2つ並べて受け身にしている。",
+       "pattern": "be 過去分詞 by A",
+       "example": "These cars are made in Japan."
+      }
+     ],
+     "len": 90
+    },
+    {
+     "body": "The price of gold has always gone up and down, but in 2026 it reached its highest ever price.",
+     "gram": "The price of gold <span class=\"g\">has always gone up and down<sup>7</sup></span>, <span class=\"sl\">/</span> but in 2026 it reached its <span class=\"g\">highest ever price<sup>8</sup></span>.",
+     "ja": "金の値段はいつも上がったり下がったりしてきましたが、2026年には史上最高値をつけました。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 7,
+       "title": "go up and down（上がったり下がったりする）",
+       "expl": "has always gone up and down で「いつも上下してきた」。",
+       "pattern": "go up and down",
+       "example": "Prices go up and down."
+      },
+      {
+       "no": 8,
+       "title": "最上級 ＋ ever（史上最も〜）",
+       "expl": "its highest ever price で「史上最高値」。",
+       "pattern": "the 最上級 ever 名詞",
+       "example": "the best ever result"
+      }
+     ],
+     "len": 93
+    }
+   ]
+  },
+  {
+   "t": 33,
+   "sents": [
+    {
+     "body": "In this episode of 6 Minute English, we&#x27;ll be talking about how gold became a valuable investment and asking the question, why do people buy gold?",
+     "gram": "In this episode of 6 Minute English, <span class=\"sl\">/</span> we&#x27;ll be talking about <span class=\"b3\">［</span>how gold became a valuable investment<span class=\"b3\">］</span> <span class=\"sl\">/</span> and asking the question, why do people buy gold?",
+     "ja": "今回の6ミニット・イングリッシュでは、金がどのように価値ある投資先になったのかを話し、「人はなぜ金を買うのか？」を考えます。",
+     "voc": [],
+     "notes": [],
+     "len": 146
+    }
+   ]
+  },
+  {
+   "t": 45,
+   "sents": [
+    {
+     "body": "Let&#x27;s start with our quiz question, Georgie.",
+     "gram": "Let&#x27;s start with our quiz question, Georgie.",
+     "ja": "まずはクイズから始めよう、ジョージー。",
+     "voc": [],
+     "notes": [],
+     "len": 44
+    },
+    {
+     "body": "Gold is a metal that&#x27;s <span class=\"w\" data-m=\"採掘された・取り出された\">extracted</span> or dug up from under the ground in <span class=\"w\" data-m=\"鉱山\">mines</span>.",
+     "gram": "Gold is <span class=\"ante\" data-a=\"a1\">a metal</span> <span class=\"b1 rel\" data-a=\"a1\"><span class=\"b1\">〈</span></span>that&#x27;s extracted or <span class=\"g\">dug up<sup>9</sup></span> from under the ground in mines<span class=\"b1\">〉</span>.",
+     "ja": "金は、鉱山で地下から採掘される、つまり掘り出される金属です。",
+     "voc": [
+      [
+       "extracted",
+       "採掘された・取り出された",
+       "ɪkˈstræktɪd"
+      ],
+      [
+       "mines",
+       "鉱山",
+       "maɪnz"
+      ]
+     ],
+     "notes": [
+      {
+       "no": 9,
+       "title": "dig up A（Aを掘り出す）",
+       "expl": "dug は dig の過去分詞。extracted（取り出された）と並べている。",
+       "pattern": "dig up A",
+       "example": "They dug up an old coin."
+      }
+     ],
+     "len": 74
+    },
+    {
+     "body": "But how much gold has been extracted from the earth?",
+     "gram": "But <span class=\"g\">how much gold has been extracted<sup>10</sup></span> from the earth?",
+     "ja": "では、これまでに地球からどれだけの金が採掘されたでしょう？",
+     "voc": [],
+     "notes": [
+      {
+       "no": 10,
+       "title": "How much A has been 過去分詞?（どれだけのAが〜されたか）",
+       "expl": "現在完了の受け身。「今までに」の感じ。",
+       "pattern": "How much A has been 過去分詞?",
+       "example": "How much money has been spent?"
+      }
+     ],
+     "len": 52
+    },
+    {
+     "body": "Is it: a) over 50,000 tonnes, b) over 100,000 tonnes, or c) over 200,000 tonnes?",
+     "gram": "Is it: a) over 50,000 tonnes, b) over 100,000 tonnes, or c) over 200,000 tonnes?",
+     "ja": "a) 5万トン以上、b) 10万トン以上、c) 20万トン以上、どれでしょう？",
+     "voc": [],
+     "notes": [],
+     "len": 80
+    }
+   ]
+  },
+  {
+   "t": 73,
+   "sents": [
+    {
+     "body": "Phil, I have absolutely no idea, but I&#x27;m going to go with c) 200,000 tonnes.",
+     "gram": "Phil, I have <span class=\"g\">absolutely no idea<sup>11</sup></span>, <span class=\"sl\">/</span> but I&#x27;m going to <span class=\"g\">go with c) 200,000 tonnes<sup>12</sup></span>.",
+     "ja": "フィル、まったくわからないけど、c) の20万トンにするよ。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 11,
+       "title": "have no idea（まったくわからない）",
+       "expl": "absolutely で強めている。",
+       "pattern": "I have no idea (wh-節)",
+       "example": "I have no idea where he is."
+      },
+      {
+       "no": 12,
+       "title": "go with A（Aにする・Aを選ぶ）",
+       "expl": "I'm going to go with c) で「c) にする」。",
+       "pattern": "go with A",
+       "example": "I'll go with the chicken."
+      }
+     ],
+     "len": 76
+    },
+    {
+     "body": "OK. Well, we&#x27;ll give you the answer at the end of the programme.",
+     "gram": "OK. Well, we&#x27;ll give you the answer at the end of the programme.",
+     "ja": "わかった。答えは番組の最後に教えるね。",
+     "voc": [],
+     "notes": [],
+     "len": 64
+    }
+   ]
+  },
+  {
+   "t": 82,
+   "sents": [
+    {
+     "body": "OK Phil. So, we&#x27;ve been using gold for thousands of years, but why and how did it start?",
+     "gram": "OK Phil. So, <span class=\"g\">we&#x27;ve been using gold for thousands of years<sup>13</sup></span>, <span class=\"sl\">/</span> but why and how did it start?",
+     "ja": "じゃあフィル、私たちは何千年も金を使ってきたけど、それはなぜ、どうやって始まったの？",
+     "voc": [],
+     "notes": [
+      {
+       "no": 13,
+       "title": "現在完了進行形 have been -ing",
+       "expl": "we've been using gold for thousands of years で「何千年も金を使い続けてきた」。",
+       "pattern": "have been -ing for 期間",
+       "example": "I've been learning English for years."
+      }
+     ],
+     "len": 88
+    },
+    {
+     "body": "Well, before money was paper or plastic or just numbers in your bank account, a lot of it was actually gold.",
+     "gram": "Well, <span class=\"b2\">（</span>before money was paper or plastic or just numbers in your bank account<span class=\"b2\">）</span>, <span class=\"sl\">/</span> a lot of it was actually gold.",
+     "ja": "お金が紙やプラスチックや、ただの口座の数字になる前は、その多くが実は金だったんだ。",
+     "voc": [],
+     "notes": [],
+     "len": 108
+    },
+    {
+     "body": "And experts have discovered gold in coins that are thought to have been made in the 6th Century BC.",
+     "gram": "And experts have discovered gold in <span class=\"ante\" data-a=\"a2\">coins</span> <span class=\"b1 rel\" data-a=\"a2\"><span class=\"b1\">〈</span></span>that <span class=\"g\">are thought to have been made<sup>14</sup></span> in the 6th Century BC<span class=\"b1\">〉</span>.",
+     "ja": "専門家は、紀元前6世紀に作られたと考えられている硬貨から金を見つけています。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 14,
+       "title": "be thought to have been 過去分詞（〜されたと考えられている）",
+       "expl": "coins that are thought to have been made in ... で「…に作られたと考えられている硬貨」。have been で過去のことを表す。",
+       "pattern": "be thought to have done",
+       "example": "He is thought to have left the country."
+      }
+     ],
+     "len": 99
+    },
+    {
+     "body": "So, gold coins were made and they were used because the metal was much easier to carry and trade than things like <span class=\"w\" data-m=\"牛\">cattle</span> or <span class=\"w\" data-m=\"木材\">timber</span>.",
+     "gram": "So, gold coins were made and they were used <span class=\"sl\">/</span> <span class=\"b2\">（</span>because the metal was <span class=\"g\">much easier to carry and trade<sup>15</sup></span> than things like cattle or timber<span class=\"b2\">）</span>.",
+     "ja": "金の硬貨が作られて使われたのは、牛や木材のようなものより、持ち運んだり取引したりするのがずっと簡単だったからなんだ。",
+     "voc": [
+      [
+       "cattle",
+       "牛",
+       "ˈkætl"
+      ],
+      [
+       "timber",
+       "木材",
+       "ˈtɪmbər"
+      ]
+     ],
+     "notes": [
+      {
+       "no": 15,
+       "title": "much 比較級 to do（〜するのがずっと…だ）",
+       "expl": "much easier to carry and trade than ... で「…より運んだり取引したりするのがずっと簡単」。much が比較級を強める。",
+       "pattern": "much 比較級 than A",
+       "example": "This is much easier than I thought."
+      }
+     ],
+     "len": 131
+    }
+   ]
+  },
+  {
+   "t": 112,
+   "sents": [
+    {
+     "body": "OK. But now our money isn&#x27;t literally made of gold, so why is gold valuable?",
+     "gram": "OK. But now our money <span class=\"g\">isn&#x27;t literally made of gold<sup>16</sup></span>, <span class=\"sl\">/</span> so why is gold valuable?",
+     "ja": "なるほど。でも今のお金は文字どおり金でできているわけじゃない。じゃあ、なぜ金には価値があるの？",
+     "voc": [],
+     "notes": [
+      {
+       "no": 16,
+       "title": "literally（文字どおり）",
+       "expl": "isn't literally made of gold で「文字どおり金でできているわけではない」。",
+       "pattern": "S is literally ...",
+       "example": "It was literally freezing."
+      }
+     ],
+     "len": 76
+    },
+    {
+     "body": "It&#x27;s a good question, but even though it isn&#x27;t money, gold is still a financial <span class=\"w\" data-m=\"資産\">asset</span>, and an asset is something valuable that could be sold for money.",
+     "gram": "It&#x27;s a good question, <span class=\"sl\">/</span> but <span class=\"b2\">（</span><span class=\"g\">even though it isn&#x27;t money<sup>17</sup></span><span class=\"b2\">）</span>, gold is still a financial asset, <span class=\"sl\">/</span> and an asset is <span class=\"ante\" data-a=\"a3\">something valuable</span> <span class=\"b1 rel\" data-a=\"a3\"><span class=\"b1\">〈</span></span>that could be sold for money<span class=\"b1\">〉</span>.",
+     "ja": "いい質問だね。でも、お金ではなくても、金は今でも金融資産なんだ。資産とは、売ってお金にできる価値あるもののことだよ。",
+     "voc": [
+      [
+       "asset",
+       "資産",
+       "ˈæset"
+      ]
+     ],
+     "notes": [
+      {
+       "no": 17,
+       "title": "even though（〜だけれども）",
+       "expl": "even though it isn't money で「お金ではないけれども」。",
+       "pattern": "even though S V",
+       "example": "Even though I was tired, I went."
+      }
+     ],
+     "len": 151
+    },
+    {
+     "body": "And people buy gold in times of <span class=\"w\" data-m=\"危機\">crisis</span> because it&#x27;s thought of as a safe investment.",
+     "gram": "And people buy gold <span class=\"g\">in times of crisis<sup>18</sup></span> <span class=\"sl\">/</span> <span class=\"b2\">（</span>because it&#x27;s <span class=\"g\">thought of as a safe investment<sup>19</sup></span><span class=\"b2\">）</span>.",
+     "ja": "そして人は危機のときに金を買います。安全な投資先だと考えられているからです。",
+     "voc": [
+      [
+       "crisis",
+       "危機",
+       "ˈkraɪsɪs"
+      ]
+     ],
+     "notes": [
+      {
+       "no": 18,
+       "title": "in times of A（Aのときには）",
+       "expl": "in times of crisis で「危機のときには」。",
+       "pattern": "in times of 名詞",
+       "example": "in times of need"
+      },
+      {
+       "no": 19,
+       "title": "be thought of as A（Aと考えられている）",
+       "expl": "think of A as B（AをBと考える）の受け身。",
+       "pattern": "be thought of as A",
+       "example": "He is thought of as a hero."
+      }
+     ],
+     "len": 84
+    },
+    {
+     "body": "Let&#x27;s listen to expert Suki Cooper explaining more to the BBC World Service.",
+     "gram": "Let&#x27;s <span class=\"g\">listen to expert Suki Cooper explaining<sup>20</sup></span> more to the BBC World Service.",
+     "ja": "専門家のスキ・クーパーがBBCワールド・サービスでくわしく説明しているのを聞いてみましょう。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 20,
+       "title": "listen to O -ing（Oが〜しているのを聞く）",
+       "expl": "listen to expert Suki Cooper explaining more で「専門家のスキ・クーパーが説明しているのを聞く」。",
+       "pattern": "listen to O -ing",
+       "example": "I listened to her singing."
+      }
+     ],
+     "len": 76
+    }
+   ]
+  },
+  {
+   "t": 139,
+   "sents": [
+    {
+     "body": "Gold is a <span class=\"w\" data-m=\"安全な避難先\">safe haven</span> because it&#x27;s not connected to one particular government or one particular economy or one particular market, so the fact that it&#x27;s <span class=\"w\" data-m=\"中立の\">neutral</span> means it&#x27;s an asset that&#x27;s <span class=\"w\" data-m=\"〜とみなされる\">perceived</span> to be a store of value over a longer term.",
+     "gram": "Gold is a safe haven <span class=\"b2\">（</span>because it&#x27;s not <span class=\"g\">connected to one particular government<sup>21</sup></span> or one particular economy or one particular market<span class=\"b2\">）</span>, <span class=\"sl\">/</span> so <span class=\"g\">the fact that it&#x27;s neutral<sup>22</sup></span> means <span class=\"b3\">［</span>it&#x27;s <span class=\"ante\" data-a=\"a4\">an asset</span> <span class=\"b1 rel\" data-a=\"a4\"><span class=\"b1\">〈</span></span>that&#x27;s <span class=\"g\">perceived to be a store of value<sup>23</sup></span> over a longer term<span class=\"b1\">〉</span><span class=\"b3\">］</span>.",
+     "ja": "金が安全な避難先なのは、特定の政府や経済、市場とつながっていないからです。中立だということは、長い期間にわたって価値をたくわえておけるものとみなされる資産だ、ということなんです。",
+     "voc": [
+      [
+       "safe haven",
+       "安全な避難先",
+       "seɪf ˈheɪvn"
+      ],
+      [
+       "neutral",
+       "中立の",
+       "ˈnuːtrəl"
+      ],
+      [
+       "perceived",
+       "〜とみなされる",
+       "pərˈsiːvd"
+      ]
+     ],
+     "notes": [
+      {
+       "no": 21,
+       "title": "be connected to A（Aとつながっている）",
+       "expl": "it's not connected to one particular government で「特定の政府とつながっていない」。",
+       "pattern": "be connected to A",
+       "example": "The two rooms are connected."
+      },
+      {
+       "no": 22,
+       "title": "the fact that ...（〜という事実）",
+       "expl": "the fact that it's neutral means ... で「中立だという事実は…を意味する」。全体が主語。",
+       "pattern": "The fact that S V means ...",
+       "example": "The fact that he came means a lot."
+      },
+      {
+       "no": 23,
+       "title": "be perceived to be A（Aだとみなされる）",
+       "expl": "an asset that's perceived to be a store of value で「価値の保存手段とみなされる資産」。",
+       "pattern": "be perceived to be A",
+       "example": "She is perceived to be a leader."
+      }
+     ],
+     "len": 238
+    }
+   ]
+  },
+  {
+   "t": 153,
+   "sents": [
+    {
+     "body": "Suki describes gold as a safe haven, and a safe haven means something or somewhere that&#x27;s protected from harm or danger, or in financial terms, from a fall in value.",
+     "gram": "Suki <span class=\"g\">describes gold as a safe haven<sup>24</sup></span>, <span class=\"sl\">/</span> and a safe haven means <span class=\"ante\" data-a=\"a5\">something or somewhere</span> <span class=\"b1 rel\" data-a=\"a5\"><span class=\"b1\">〈</span></span>that&#x27;s protected from harm or danger, <span class=\"sl\">/</span> or <span class=\"g\">in financial terms<sup>25</sup></span>, from a fall in value<span class=\"b1\">〉</span>.",
+     "ja": "スキは金を safe haven と表現しています。safe haven とは、害や危険から、お金の話で言えば値下がりから守られているもの、または場所のことです。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 24,
+       "title": "describe A as B（AをBと表現する）",
+       "expl": "describes gold as a safe haven で「金を安全な避難先と表現する」。",
+       "pattern": "describe A as B",
+       "example": "He described the trip as amazing."
+      },
+      {
+       "no": 25,
+       "title": "in 形容詞 terms（〜の言い方で言えば・〜の面で）",
+       "expl": "in financial terms で「お金の面で言えば」。",
+       "pattern": "in 形容詞 terms",
+       "example": "In simple terms, it means yes."
+      }
+     ],
+     "len": 165
+    },
+    {
+     "body": "Yes, Suki explains that, unlike dollars or pounds for example, gold is not connected to a particular country.",
+     "gram": "Yes, Suki explains <span class=\"b3\">［</span>that, <span class=\"g\">unlike dollars or pounds<sup>26</sup></span> for example, <span class=\"sl\">/</span> gold is not connected to a particular country<span class=\"b3\">］</span>.",
+     "ja": "そう、スキが説明しているように、たとえばドルやポンドと違って、金は特定の国と結びついていない。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 26,
+       "title": "unlike A（Aと違って）",
+       "expl": "unlike dollars or pounds で「ドルやポンドと違って」。",
+       "pattern": "Unlike A, S V",
+       "example": "Unlike me, she loves sport."
+      }
+     ],
+     "len": 109
+    },
+    {
+     "body": "It&#x27;s neutral.",
+     "gram": "It&#x27;s neutral.",
+     "ja": "中立なんだね。",
+     "voc": [],
+     "notes": [],
+     "len": 13
+    }
+   ]
+  },
+  {
+   "t": 173,
+   "sents": [
+    {
+     "body": "And Georgie, because we get gold from mines, there&#x27;s more or less a fixed amount.",
+     "gram": "And Georgie, <span class=\"b2\">（</span>because we get gold from mines<span class=\"b2\">）</span>, <span class=\"sl\">/</span> there&#x27;s <span class=\"g\">more or less a fixed amount<sup>27</sup></span>.",
+     "ja": "それにジョージー、金は鉱山から採るものだから、量はほぼ決まっているんだ。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 27,
+       "title": "more or less（だいたい・ほぼ）",
+       "expl": "more or less a fixed amount で「ほぼ決まった量」。",
+       "pattern": "more or less",
+       "example": "I've more or less finished."
+      }
+     ],
+     "len": 81
+    },
+    {
+     "body": "Unlike paper money, you can&#x27;t just print more, as Catherine Schenk, professor of economic and social history, explains.",
+     "gram": "Unlike paper money, <span class=\"sl\">/</span> you can&#x27;t just print more, <span class=\"sl\">/</span> <span class=\"g\">as Catherine Schenk, professor of economic and social history, explains<sup>28</sup></span>.",
+     "ja": "経済社会史の教授キャサリン・シェンクが説明するように、紙のお金と違って、ただ刷って増やすことはできないんだ。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 28,
+       "title": "as S explains（Sが説明するように）",
+       "expl": "as Catherine Schenk ... explains で「キャサリン・シェンクが説明するように」。主語と動詞の間に肩書きが入っている。",
+       "pattern": "as S V",
+       "example": "As the teacher said, ..."
+      }
+     ],
+     "len": 119
+    }
+   ]
+  },
+  {
+   "t": 187,
+   "sents": [
+    {
+     "body": "It can&#x27;t be created and <span class=\"w\" data-m=\"作り出された\">fabricated</span> out of thin air through <span class=\"w\" data-m=\"錬金術\">alchemy</span>, and so this, sort of, controls the supply and <span class=\"w\" data-m=\"支える・保つ\">sustains</span> an underlying value behind the demand for gold.",
+     "gram": "It <span class=\"g\">can&#x27;t be created and fabricated<sup>29</sup></span> <span class=\"g\">out of thin air<sup>30</sup></span> through alchemy, <span class=\"sl\">/</span> and so this, sort of, controls the supply <span class=\"sl\">/</span> and sustains an underlying value behind the demand for gold.",
+     "ja": "錬金術で何もないところから作り出すことはできません。だからそれが供給を抑え、金を求める気持ちの裏にある、根っこの価値を支えているんです。",
+     "voc": [
+      [
+       "fabricated",
+       "作り出された",
+       "ˈfæbrɪkeɪtɪd"
+      ],
+      [
+       "alchemy",
+       "錬金術",
+       "ˈælkəmi"
+      ],
+      [
+       "sustains",
+       "支える・保つ",
+       "səˈsteɪnz"
+      ]
+     ],
+     "notes": [
+      {
+       "no": 29,
+       "title": "助動詞の受け身 can't be 過去分詞（〜されることはできない）",
+       "expl": "can't be created and fabricated で「作り出されることはない」。",
+       "pattern": "can't be 過去分詞",
+       "example": "This can't be done in a day."
+      },
+      {
+       "no": 30,
+       "title": "out of thin air（何もないところから）",
+       "expl": "make/create something out of thin air で「無から何かを生み出す」。",
+       "pattern": "out of thin air",
+       "example": "He seemed to appear out of thin air."
+      }
+     ],
+     "len": 170
+    }
+   ]
+  },
+  {
+   "t": 197,
+   "sents": [
+    {
+     "body": "Catherine explains that gold can&#x27;t be created out of thin air, an expression meaning making something from nothing.",
+     "gram": "Catherine explains <span class=\"b3\">［</span>that gold can&#x27;t be created out of thin air<span class=\"b3\">］</span>, <span class=\"sl\">/</span> an expression <span class=\"g\">meaning making something from nothing<sup>31</sup></span>.",
+     "ja": "キャサリンは、金は out of thin air、つまり何もないところからは作れないと説明しています。何もないところから何かを作るという意味の表現です。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 31,
+       "title": "名詞 ＋ meaning ...（〜という意味の名詞）",
+       "expl": "an expression meaning making something from nothing で「無から何かを作るという意味の表現」。",
+       "pattern": "名詞 meaning A",
+       "example": "a word meaning 'happy'"
+      }
+     ],
+     "len": 115
+    },
+    {
+     "body": "As Catherine says, we don&#x27;t make gold through alchemy.",
+     "gram": "As Catherine says, we don&#x27;t make gold through alchemy.",
+     "ja": "キャサリンが言うように、錬金術で金は作れません。",
+     "voc": [],
+     "notes": [],
+     "len": 54
+    },
+    {
+     "body": "Alchemy is an ancient kind of chemistry that attempted to do impossible things, like turn ordinary metals into gold.",
+     "gram": "Alchemy is <span class=\"ante\" data-a=\"a6\">an ancient kind of chemistry</span> <span class=\"b1 rel\" data-a=\"a6\"><span class=\"b1\">〈</span></span>that <span class=\"g\">attempted to do impossible things<sup>32</sup></span><span class=\"b1\">〉</span>, <span class=\"sl\">/</span> like <span class=\"g\">turn ordinary metals into gold<sup>33</sup></span>.",
+     "ja": "錬金術とは、ふつうの金属を金に変えるといった不可能なことをしようとした、古い化学のようなものです。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 32,
+       "title": "attempt to do（〜しようとする）",
+       "expl": "attempted to do impossible things で「不可能なことをしようとした」。try より改まった語。",
+       "pattern": "attempt to do",
+       "example": "He attempted to climb the wall."
+      },
+      {
+       "no": 33,
+       "title": "turn A into B（AをBに変える）",
+       "expl": "turn ordinary metals into gold で「ふつうの金属を金に変える」。",
+       "pattern": "turn A into B",
+       "example": "Heat turns water into steam."
+      }
+     ],
+     "len": 116
+    },
+    {
+     "body": "And because we can&#x27;t just magically make more gold, when lots of people want to buy gold, the price increases.",
+     "gram": "And <span class=\"b2\">（</span>because we can&#x27;t just magically make more gold<span class=\"b2\">）</span>, <span class=\"sl\">/</span> <span class=\"b2\">（</span>when lots of people want to buy gold<span class=\"b2\">）</span>, <span class=\"sl\">/</span> the price increases.",
+     "ja": "そして、魔法のように金を増やすことはできないので、多くの人が金を買いたがると、値段が上がるんです。",
+     "voc": [],
+     "notes": [],
+     "len": 110
+    },
+    {
+     "body": "OK. Understood.",
+     "gram": "OK. Understood.",
+     "ja": "なるほど。わかった。",
+     "voc": [],
+     "notes": [],
+     "len": 15
+    }
+   ]
+  },
+  {
+   "t": 227,
+   "sents": [
+    {
+     "body": "Now, Phil, at the start of this programme, you said that gold prices hit an all-time high in early 2026.",
+     "gram": "Now, Phil, at the start of this programme, <span class=\"sl\">/</span> you said <span class=\"b3\">［</span>that gold prices <span class=\"g\">hit an all-time high<sup>34</sup></span> in early 2026<span class=\"b3\">］</span>.",
+     "ja": "さてフィル、番組の最初に、金の値段が2026年の初めに史上最高値をつけたって言ってたよね。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 34,
+       "title": "hit an all-time high（史上最高を記録する）",
+       "expl": "hit は「（ある数値に）達する」。",
+       "pattern": "hit an all-time high/low",
+       "example": "Sales hit an all-time high."
+      }
+     ],
+     "len": 104
+    },
+    {
+     "body": "So, what&#x27;s going on?",
+     "gram": "So, what&#x27;s going on?",
+     "ja": "何が起きているの？",
+     "voc": [],
+     "notes": [],
+     "len": 20
+    },
+    {
+     "body": "Well, we mentioned that the price of gold increases in times of crisis because government banks want to buy more of it.",
+     "gram": "Well, we mentioned <span class=\"b3\">［</span>that the price of gold increases in times of crisis <span class=\"sl\">/</span> <span class=\"b2\">（</span>because government banks want to buy more of it<span class=\"b2\">）</span><span class=\"b3\">］</span>.",
+     "ja": "うん、危機のときには、国の銀行がもっと金を買いたがるから金の値段が上がる、という話をしたよね。",
+     "voc": [],
+     "notes": [],
+     "len": 119
+    },
+    {
+     "body": "And there has been a series of world events that have made government banks want to buy more gold, for example the wars in Ukraine and the Middle East, and in politics too, for example the US imposing <span class=\"w\" data-m=\"関税\">tariffs</span> on international products.",
+     "gram": "And there has been <span class=\"ante\" data-a=\"a7\">a series of world events</span> <span class=\"b1 rel\" data-a=\"a7\"><span class=\"b1\">〈</span></span>that have <span class=\"g\">made government banks want to buy<sup>35</sup></span> more gold<span class=\"b1\">〉</span>, <span class=\"sl\">/</span> for example the wars in Ukraine and the Middle East, <span class=\"sl\">/</span> and in politics too, <span class=\"sl\">/</span> for example <span class=\"g\">the US imposing tariffs<sup>36</sup></span> on international products.",
+     "ja": "そして、国の銀行がもっと金を買いたくなるような世界の出来事が続いてきた。たとえばウクライナや中東の戦争、それに政治でも、たとえばアメリカが海外の製品に関税をかけたことなどだね。",
+     "voc": [
+      [
+       "tariffs",
+       "関税",
+       "ˈtærɪfs"
+      ]
+     ],
+     "notes": [
+      {
+       "no": 35,
+       "title": "make O do（Oに〜させる）",
+       "expl": "events that have made government banks want to buy more gold で「国の銀行にもっと金を買いたいと思わせた出来事」。",
+       "pattern": "make O 動詞の原形",
+       "example": "The news made me laugh."
+      },
+      {
+       "no": 36,
+       "title": "名詞 ＋ -ing（Aが〜すること）",
+       "expl": "the US imposing tariffs on ... で「アメリカが…に関税をかけること」。impose A on B は「BにAを課す」。",
+       "pattern": "A -ing (A が〜すること)",
+       "example": "I don't like the idea of him leaving."
+      }
+     ],
+     "len": 235
+    },
+    {
+     "body": "But since that peak in January, the price has dropped a bit.",
+     "gram": "But <span class=\"g\">since that peak in January<sup>37</sup></span>, <span class=\"sl\">/</span> the price has dropped a bit.",
+     "ja": "でも1月にピークをつけてからは、値段は少し下がっているんだ。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 37,
+       "title": "since 名詞（〜以来）",
+       "expl": "since that peak in January で「1月のピーク以来」。現在完了 has dropped と一緒に。",
+       "pattern": "since 名詞, S have done",
+       "example": "Since the summer, things have changed."
+      }
+     ],
+     "len": 60
+    }
+   ]
+  },
+  {
+   "t": 263,
+   "sents": [
+    {
+     "body": "OK. And does the fall in the price of gold mean that people won&#x27;t want to invest in it in the future?",
+     "gram": "OK. And does the fall in the price of gold mean <span class=\"b3\">［</span>that people won&#x27;t want to <span class=\"g\">invest in it<sup>38</sup></span> in the future<span class=\"b3\">］</span>?",
+     "ja": "そうなんだ。じゃあ、金の値段が下がったということは、これから人は金に投資したがらなくなるってこと？",
+     "voc": [],
+     "notes": [
+      {
+       "no": 38,
+       "title": "invest in A（Aに投資する）",
+       "expl": "invest in it で「それ（金）に投資する」。",
+       "pattern": "invest in A",
+       "example": "She invested in a new company."
+      }
+     ],
+     "len": 101
+    },
+    {
+     "body": "No. It&#x27;s likely that the price will go up again.",
+     "gram": "No. <span class=\"g\">It&#x27;s likely that<sup>39</sup></span> the price will go up again.",
+     "ja": "いや。値段はまた上がる可能性が高いよ。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 39,
+       "title": "It's likely that ...（〜する可能性が高い）",
+       "expl": "形式主語 it が that 以下を指す。",
+       "pattern": "It's likely that S V",
+       "example": "It's likely that it will snow."
+      }
+     ],
+     "len": 48
+    },
+    {
+     "body": "Experts believe that gold will always be an attractive investment during uncertain times.",
+     "gram": "Experts believe <span class=\"b3\">［</span>that gold will always be an attractive investment <span class=\"g\">during uncertain times<sup>40</sup></span><span class=\"b3\">］</span>.",
+     "ja": "専門家は、先が見えない時代には、金はいつでも魅力的な投資先だと考えています。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 40,
+       "title": "during 名詞（〜の間に）",
+       "expl": "during uncertain times で「先が見えない時期に」。後ろは名詞。",
+       "pattern": "during 名詞",
+       "example": "during the summer"
+      }
+     ],
+     "len": 89
+    },
+    {
+     "body": "Let&#x27;s hear from market <span class=\"w\" data-m=\"ストラテジスト（市場の分析家）\">strategist</span> John Reade.",
+     "gram": "Let&#x27;s hear from market strategist John Reade.",
+     "ja": "市場ストラテジストのジョン・リードの話を聞きましょう。",
+     "voc": [
+      [
+       "strategist",
+       "ストラテジスト（市場の分析家）",
+       "ˈstrætədʒɪst"
+      ]
+     ],
+     "notes": [],
+     "len": 45
+    }
+   ]
+  },
+  {
+   "t": 283,
+   "sents": [
+    {
+     "body": "So much of the world we live in now is <span class=\"w\" data-m=\"実体のない・ふわっとした\">ethereal</span>.",
+     "gram": "<span class=\"g\">So much of the world<sup>41</sup></span> <span class=\"b1\">〈</span>we live in now<span class=\"b1\">〉</span> is ethereal.",
+     "ja": "私たちが今暮らしている世界の多くは、実体がないんです。",
+     "voc": [
+      [
+       "ethereal",
+       "実体のない・ふわっとした",
+       "ɪˈθɪriəl"
+      ]
+     ],
+     "notes": [
+      {
+       "no": 41,
+       "title": "so much of A（Aのこれほど多く）",
+       "expl": "So much of the world we live in now で「私たちが今住んでいる世界のこれほど多くの部分」。we live in は関係詞が省略された形。",
+       "pattern": "So much of A is ...",
+       "example": "So much of my time is spent online."
+      }
+     ],
+     "len": 48
+    },
+    {
+     "body": "It&#x27;s... it&#x27;s virtual, it&#x27;s online, it disappears, whereas gold is something solid, something <span class=\"w\" data-m=\"頼りになる\">dependable</span> and, you know, maybe something a little bit old fashioned.",
+     "gram": "It&#x27;s... it&#x27;s virtual, it&#x27;s online, it disappears, <span class=\"sl\">/</span> <span class=\"g\">whereas gold is something solid<sup>42</sup></span>, something dependable <span class=\"sl\">/</span> and, you know, maybe something a little bit old fashioned.",
+     "ja": "仮想的で、オンラインで、消えてしまう。それに対して金は、しっかりしていて頼りになるもので、まあ、ちょっと古風なものかもしれません。",
+     "voc": [
+      [
+       "dependable",
+       "頼りになる",
+       "dɪˈpendəbl"
+      ]
+     ],
+     "notes": [
+      {
+       "no": 42,
+       "title": "whereas（それに対して）",
+       "expl": "whereas gold is something solid で「それに対して金はしっかりしたものだ」。対比。",
+       "pattern": "S V, whereas S V",
+       "example": "I like tea, whereas he likes coffee."
+      }
+     ],
+     "len": 162
+    },
+    {
+     "body": "And maybe it&#x27;s a <span class=\"w\" data-m=\"強い欲求・あこがれ\">hankering</span> for traditional values rather than what is super modern and super changeable.",
+     "gram": "And maybe it&#x27;s a hankering for traditional values <span class=\"sl\">/</span> <span class=\"g\">rather than <span class=\"b3\">［</span>what is super modern and super changeable<span class=\"b3\">］</span><sup>43</sup></span>.",
+     "ja": "そして、ものすごく現代的でころころ変わるものよりも、昔ながらの価値を強く求める気持ちなのかもしれません。",
+     "voc": [
+      [
+       "hankering",
+       "強い欲求・あこがれ",
+       "ˈhæŋkərɪŋ"
+      ]
+     ],
+     "notes": [
+      {
+       "no": 43,
+       "title": "A rather than B（BよりむしろA）",
+       "expl": "a hankering for traditional values rather than what is super modern で「超現代的なものより、むしろ昔ながらの価値へのあこがれ」。",
+       "pattern": "A rather than B",
+       "example": "I'd walk rather than drive."
+      }
+     ],
+     "len": 104
+    }
+   ]
+  },
+  {
+   "t": 302,
+   "sents": [
+    {
+     "body": "John says that much of the modern world is ethereal, meaning it doesn&#x27;t seem real.",
+     "gram": "John says <span class=\"b3\">［</span>that much of the modern world is ethereal<span class=\"b3\">］</span>, <span class=\"sl\">/</span> meaning <span class=\"b3\">［</span>it doesn&#x27;t <span class=\"g\">seem real<sup>44</sup></span><span class=\"b3\">］</span>.",
+     "ja": "ジョンは、現代の世界の多くが ethereal、つまり現実のものに感じられないと言っています。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 44,
+       "title": "seem 形容詞（〜のように思える）",
+       "expl": "it doesn't seem real で「現実のものに思えない」。",
+       "pattern": "S seems 形容詞",
+       "example": "He seems tired."
+      }
+     ],
+     "len": 82
+    },
+    {
+     "body": "And in this ethereal world, people have a hankering for something that&#x27;s solid and real, like gold.",
+     "gram": "And in this ethereal world, <span class=\"sl\">/</span> people <span class=\"g\">have a hankering for<sup>45</sup></span> <span class=\"ante\" data-a=\"a8\">something</span> <span class=\"b1 rel\" data-a=\"a8\"><span class=\"b1\">〈</span></span>that&#x27;s solid and real<span class=\"b1\">〉</span>, like gold.",
+     "ja": "そして、この実体のない世界で、人は金のようにしっかりした本物を強く求めているんです。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 45,
+       "title": "have a hankering for A（Aを強く求める）",
+       "expl": "a hankering for something で「何かをしきりに欲しがる気持ち」。",
+       "pattern": "have a hankering for A",
+       "example": "I have a hankering for chocolate."
+      }
+     ],
+     "len": 99
+    },
+    {
+     "body": "And the expression &#x27;a hankering for&#x27; means a strong desire for something.",
+     "gram": "And the expression &#x27;a hankering for&#x27; means a strong desire for something.",
+     "ja": "a hankering for という表現は、何かを強く求める気持ちという意味です。",
+     "voc": [],
+     "notes": [],
+     "len": 73
+    },
+    {
+     "body": "OK. Phil, I think it&#x27;s time for the answer to your quiz question.",
+     "gram": "OK. Phil, I think <span class=\"b3\">［</span><span class=\"g\">it&#x27;s time for the answer<sup>46</sup></span> to your quiz question<span class=\"b3\">］</span>.",
+     "ja": "じゃあフィル、そろそろクイズの答えの時間だと思うな。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 46,
+       "title": "it's time for A（Aの時間だ）",
+       "expl": "it's time for the answer で「答えの時間だ」。for の後ろは名詞。",
+       "pattern": "It's time for 名詞",
+       "example": "It's time for lunch."
+      }
+     ],
+     "len": 65
+    }
+   ]
+  },
+  {
+   "t": 324,
+   "sents": [
+    {
+     "body": "OK. Well, I asked how much gold has been mined from the ground to date.",
+     "gram": "OK. Well, I asked <span class=\"b3\">［</span>how much gold has been mined from the ground <span class=\"g\">to date<sup>47</sup></span><span class=\"b3\">］</span>.",
+     "ja": "わかった。これまでに地面からどれだけの金が採掘されたか、と聞いたね。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 47,
+       "title": "to date（今までのところ）",
+       "expl": "how much gold has been mined ... to date で「これまでにどれだけの金が採掘されたか」。",
+       "pattern": "... to date",
+       "example": "It's our best result to date."
+      }
+     ],
+     "len": 71
+    },
+    {
+     "body": "I said 200,000 tonnes.",
+     "gram": "I said 200,000 tonnes.",
+     "ja": "答えは20万トンだったね。",
+     "voc": [],
+     "notes": [],
+     "len": 22
+    },
+    {
+     "body": "And that is the correct answer!",
+     "gram": "And that is the correct answer!",
+     "ja": "そして、それが正解！",
+     "voc": [],
+     "notes": [],
+     "len": 31
+    }
+   ]
+  },
+  {
+   "t": 335,
+   "sents": [
+    {
+     "body": "OK. Let&#x27;s recap the vocabulary we learnt in this programme, starting with &#x27;asset&#x27;.",
+     "gram": "OK. Let&#x27;s recap <span class=\"ante\" data-a=\"a9\">the vocabulary</span> <span class=\"b1 rel\" data-a=\"a9\"><span class=\"b1\">〈</span></span>we learnt in this programme<span class=\"b1\">〉</span>, <span class=\"sl\">/</span> <span class=\"g\">starting with &#x27;asset&#x27;<sup>48</sup></span>.",
+     "ja": "では、この番組で学んだ語彙をおさらいしましょう。まずは asset。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 48,
+       "title": "starting with A（Aから始めて）",
+       "expl": "starting with 'asset' で「asset から始めて」。",
+       "pattern": "..., starting with A",
+       "example": "Let's start with you."
+      }
+     ],
+     "len": 82
+    },
+    {
+     "body": "And an asset is something of financial value that can be sold for money.",
+     "gram": "And an asset is <span class=\"ante\" data-a=\"a10\">something of financial value</span> <span class=\"b1 rel\" data-a=\"a10\"><span class=\"b1\">〈</span></span>that can be sold for money<span class=\"b1\">〉</span>.",
+     "ja": "asset とは、売ってお金にできる、金銭的な価値のあるものです。",
+     "voc": [],
+     "notes": [],
+     "len": 72
+    },
+    {
+     "body": "A safe haven is something or somewhere protected from harm or loss.",
+     "gram": "A safe haven is something or somewhere <span class=\"g\">protected from harm or loss<sup>49</sup></span>.",
+     "ja": "safe haven は、害や損失から守られているもの、または場所です。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 49,
+       "title": "名詞 ＋ 過去分詞（〜された名詞）",
+       "expl": "something or somewhere protected from harm or loss で「害や損失から守られたもの・場所」。",
+       "pattern": "名詞 過去分詞 ...",
+       "example": "a house built in 1900"
+      }
+     ],
+     "len": 67
+    },
+    {
+     "body": "To make something out of thin air is an expression meaning to make something from nothing.",
+     "gram": "<span class=\"g\">To make something out of thin air<sup>50</sup></span> is an expression <span class=\"sl\">/</span> meaning to make something from nothing.",
+     "ja": "make something out of thin air は、何もないところから何かを作るという意味の表現です。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 50,
+       "title": "to do が主語（〜することは）",
+       "expl": "To make something out of thin air is an expression ... で「make something out of thin air は…という表現だ」。",
+       "pattern": "To do is ...",
+       "example": "To err is human."
+      }
+     ],
+     "len": 90
+    },
+    {
+     "body": "Alchemy is a kind of ancient chemistry that attempted to do impossible things, like making gold from ordinary metals.",
+     "gram": "Alchemy is <span class=\"ante\" data-a=\"a11\">a kind of ancient chemistry</span> <span class=\"b1 rel\" data-a=\"a11\"><span class=\"b1\">〈</span></span>that attempted to do impossible things<span class=\"b1\">〉</span>, <span class=\"sl\">/</span> like making gold from ordinary metals.",
+     "ja": "alchemy は、ふつうの金属から金を作るといった不可能なことをしようとした、古い化学のようなものです。",
+     "voc": [],
+     "notes": [],
+     "len": 117
+    },
+    {
+     "body": "If something is ethereal, it doesn&#x27;t seem real.",
+     "gram": "If something is ethereal, it doesn&#x27;t seem real.",
+     "ja": "何かが ethereal だというのは、現実のものに感じられないということです。",
+     "voc": [],
+     "notes": [],
+     "len": 47
+    },
+    {
+     "body": "And if you have a hankering for something, you have a strong desire for it.",
+     "gram": "And if you have a hankering for something, you have a strong desire for it.",
+     "ja": "そして、何かに hankering があるとは、それを強く求めているということです。",
+     "voc": [],
+     "notes": [],
+     "len": 75
+    }
+   ]
+  },
+  {
+   "t": 372,
+   "sents": [
+    {
+     "body": "Once again, our six minutes are up, and if you have a hankering for more practice, test what you&#x27;ve learned with the worksheet on our website.",
+     "gram": "Once again, our six minutes <span class=\"g\">are up<sup>51</sup></span>, <span class=\"sl\">/</span> and <span class=\"b2\">（</span>if you have a hankering for more practice<span class=\"b2\">）</span>, <span class=\"sl\">/</span> test <span class=\"b3\">［</span>what you&#x27;ve learned<span class=\"b3\">］</span> with the worksheet on our website.",
+     "ja": "今回も6分が終わりました。もっと練習したくてたまらないなら、ウェブサイトのワークシートで学んだことを試してみてね。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 51,
+       "title": "S is/are up（時間が終わる）",
+       "expl": "our six minutes are up で「6分が終わった」。",
+       "pattern": "time is up",
+       "example": "Time's up!"
+      }
+     ],
+     "len": 142
+    },
+    {
+     "body": "That&#x27;s bbclearningenglish.com.",
+     "gram": "That&#x27;s bbclearningenglish.com.",
+     "ja": "bbclearningenglish.com です。",
+     "voc": [],
+     "notes": [],
+     "len": 30
+    },
+    {
+     "body": "Thank you for joining us.",
+     "gram": "Thank you for joining us.",
+     "ja": "聞いてくれてありがとう。",
+     "voc": [],
+     "notes": [],
+     "len": 25
+    },
+    {
+     "body": "Goodbye.",
+     "gram": "Goodbye.",
+     "ja": "さようなら。",
+     "voc": [],
+     "notes": [],
+     "len": 8
+    },
+    {
+     "body": "Goodbye!",
+     "gram": "Goodbye!",
+     "ja": "さようなら！",
+     "voc": [],
+     "notes": [],
+     "len": 8
+    }
+   ]
+  }
+ ]
+}
