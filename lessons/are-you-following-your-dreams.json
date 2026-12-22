@@ -1,0 +1,996 @@
+{
+ "id": "26PrgjTboVQ",
+ "title": "Are you following your dreams?",
+ "source": "BBC 6 Minute English",
+ "duration": 379,
+ "ted": "https://www.bbc.co.uk/learningenglish/english/features/6-minute-english",
+ "linkLabel": "BBCのページ",
+ "slug": "are-you-following-your-dreams",
+ "added": "2026-12-22",
+ "minutes": 6,
+ "paras": [
+  {
+   "t": 7,
+   "sents": [
+    {
+     "body": "Hello.",
+     "gram": "Hello.",
+     "ja": "こんにちは。",
+     "voc": [],
+     "notes": [],
+     "len": 6
+    },
+    {
+     "body": "This is 6 Minute English from BBC Learning English.",
+     "gram": "This is 6 Minute English from BBC Learning English.",
+     "ja": "BBCラーニング・イングリッシュの「6ミニット・イングリッシュ」です。",
+     "voc": [],
+     "notes": [],
+     "len": 51
+    },
+    {
+     "body": "I’m Neil.",
+     "gram": "I’m Neil.",
+     "ja": "ニールです。",
+     "voc": [],
+     "notes": [],
+     "len": 9
+    },
+    {
+     "body": "And I’m Beth.",
+     "gram": "And I’m Beth.",
+     "ja": "ベスです。",
+     "voc": [],
+     "notes": [],
+     "len": 13
+    },
+    {
+     "body": "When I was a boy, I wanted to be a fireman when I grew up.",
+     "gram": "<span class=\"b2\">（</span>When I was a boy<span class=\"b2\">）</span>, <span class=\"sl\">/</span> I wanted to be a fireman <span class=\"b2\">（</span><span class=\"g\">when I grew up<sup>1</sup></span><span class=\"b2\">）</span>.",
+     "ja": "子どものころ、大きくなったら消防士になりたかったんだ。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 1,
+       "title": "when S grow up（大きくなったら）",
+       "expl": "when I grew up で「大きくなったら」。過去の話なので過去形。",
+       "pattern": "when S grow up",
+       "example": "I want to be a doctor when I grow up."
+      }
+     ],
+     "len": 58
+    },
+    {
+     "body": "How about you, Beth?",
+     "gram": "How about you, Beth?",
+     "ja": "きみはどう、ベス？",
+     "voc": [],
+     "notes": [],
+     "len": 20
+    },
+    {
+     "body": "Did you have any childhood dreams?",
+     "gram": "Did you have any childhood dreams?",
+     "ja": "子どものころの夢はあった？",
+     "voc": [],
+     "notes": [],
+     "len": 34
+    },
+    {
+     "body": "I wanted to be an astronaut and fly to the Moon…",
+     "gram": "I wanted to be an astronaut and fly to the Moon…",
+     "ja": "宇宙飛行士になって月に行きたかったな…",
+     "voc": [],
+     "notes": [],
+     "len": 48
+    }
+   ]
+  },
+  {
+   "t": 24,
+   "sents": [
+    {
+     "body": "When we’re young most of us have big dreams and plans for the future.",
+     "gram": "When we’re young most of us have big dreams and plans for the future.",
+     "ja": "若いころは、たいていの人が将来への大きな夢や計画を持っています。",
+     "voc": [],
+     "notes": [],
+     "len": 69
+    },
+    {
+     "body": "Unfortunately, as we grow up these childhood dreams often get lost in the adult world of jobs, money, families and careers.",
+     "gram": "Unfortunately, <span class=\"b2\">（</span><span class=\"g\">as we grow up<sup>2</sup></span><span class=\"b2\">）</span> <span class=\"sl\">/</span> these childhood dreams often <span class=\"g\">get lost<sup>3</sup></span> in the adult world of jobs, money, families and careers.",
+     "ja": "残念ながら、大人になるにつれて、そうした子どものころの夢は、仕事やお金、家族やキャリアといった大人の世界で見失われがちです。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 2,
+       "title": "as S V（〜するにつれて）",
+       "expl": "as we grow up で「大人になるにつれて」。",
+       "pattern": "as S V",
+       "example": "As it got dark, it got colder."
+      },
+      {
+       "no": 3,
+       "title": "get lost（見失われる・迷う）",
+       "expl": "these childhood dreams often get lost で「子どものころの夢は見失われがちだ」。",
+       "pattern": "S gets lost",
+       "example": "I got lost in the city."
+      }
+     ],
+     "len": 123
+    },
+    {
+     "body": "But not for everyone…",
+     "gram": "But not for everyone…",
+     "ja": "でも、みんながそうとは限りません…",
+     "voc": [],
+     "notes": [],
+     "len": 21
+    },
+    {
+     "body": "Daisy, from New Zealand, and, Herman, from Argentina are two people who decided to follow their childhood dreams.",
+     "gram": "Daisy, from New Zealand, and, Herman, from Argentina <span class=\"sl\">/</span> are <span class=\"ante\" data-a=\"a1\">two people</span> <span class=\"b1 rel\" data-a=\"a1\"><span class=\"b1\">〈</span></span>who <span class=\"g\">decided to follow their childhood dreams<sup>4</sup></span><span class=\"b1\">〉</span>.",
+     "ja": "ニュージーランドのデイジーと、アルゼンチンのエルマンは、子どものころの夢を追いかけることにした2人です。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 4,
+       "title": "decide to do（〜することに決める）",
+       "expl": "decided to follow their childhood dreams で「子どものころの夢を追うことにした」。",
+       "pattern": "decide to do",
+       "example": "I decided to stay."
+      }
+     ],
+     "len": 113
+    },
+    {
+     "body": "They wanted the world to become a <span class=\"w\" data-m=\"理想郷\">utopia</span> – a perfect, ideal society where everyone is happy and gets along with each other.",
+     "gram": "They <span class=\"g\">wanted the world to become a<sup>5</sup></span> utopia – <span class=\"sl\">/</span> <span class=\"ante\" data-a=\"a2\">a perfect, ideal society</span> <span class=\"b1 rel\" data-a=\"a2\"><span class=\"b1\">〈</span></span>where everyone is happy and <span class=\"g\">gets along with each other<sup>6</sup></span><span class=\"b1\">〉</span>.",
+     "ja": "2人は、世界が utopia、つまりみんなが幸せで仲良く暮らせる完璧な理想の社会になってほしいと願っていました。",
+     "voc": [
+      [
+       "utopia",
+       "理想郷",
+       "juːˈtoʊpiə"
+      ]
+     ],
+     "notes": [
+      {
+       "no": 5,
+       "title": "want A to do（Aに〜してほしい）",
+       "expl": "wanted the world to become a utopia で「世界が理想郷になってほしかった」。",
+       "pattern": "want A to do",
+       "example": "I want you to come."
+      },
+      {
+       "no": 6,
+       "title": "get along with A（Aと仲良くやる）",
+       "expl": "gets along with each other で「お互い仲良くやる」。",
+       "pattern": "get along with A",
+       "example": "I get along with my sister."
+      }
+     ],
+     "len": 123
+    }
+   ]
+  },
+  {
+   "t": 56,
+   "sents": [
+    {
+     "body": "In this programme, we’ll be hearing how Daisy and Herman made their dreams come true – not by changing the world, but by changing themselves.",
+     "gram": "In this programme, we’ll be hearing <span class=\"b3\">［</span>how Daisy and Herman <span class=\"g\">made their dreams come true<sup>7</sup></span><span class=\"b3\">］</span> – <span class=\"sl\">/</span> <span class=\"g\">not by changing the world, but by changing themselves<sup>8</sup></span>.",
+     "ja": "この番組では、デイジーとエルマンが、世界を変えることではなく、自分自身を変えることで、どうやって夢をかなえたかを聞きます。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 7,
+       "title": "make A come true（Aをかなえる）",
+       "expl": "made their dreams come true で「夢をかなえた」。使役の make ＋ 原形。",
+       "pattern": "make A come true",
+       "example": "She made her dream come true."
+      },
+      {
+       "no": 8,
+       "title": "not by A, but by B（AによってではなくBによって）",
+       "expl": "not by changing the world, but by changing themselves で「世界を変えることではなく、自分を変えることで」。",
+       "pattern": "not by -ing, but by -ing",
+       "example": "not by talking, but by doing"
+      }
+     ],
+     "len": 141
+    },
+    {
+     "body": "And, as usual, we’ll be learning some new vocabulary too.",
+     "gram": "And, as usual, we’ll be learning some new vocabulary too.",
+     "ja": "そしていつものように、新しい語彙も学びます。",
+     "voc": [],
+     "notes": [],
+     "len": 57
+    }
+   ]
+  },
+  {
+   "t": 70,
+   "sents": [
+    {
+     "body": "But before that I have a question for you, Beth.",
+     "gram": "But before that I have a question for you, Beth.",
+     "ja": "でもその前に、クイズだよ、ベス。",
+     "voc": [],
+     "notes": [],
+     "len": 48
+    },
+    {
+     "body": "Following your dreams can be tough, but not following them can leave you regretting all the things you wanted to do but didn’t.",
+     "gram": "<span class=\"g\">Following your dreams<sup>9</sup></span> can be tough, <span class=\"sl\">/</span> but <span class=\"g\">not following them<sup>9</sup></span> <span class=\"g\">can leave you regretting all the things<sup>10</sup></span> <span class=\"b1\">〈</span>you wanted to do but didn’t<span class=\"b1\">〉</span>.",
+     "ja": "夢を追うのは大変なこともありますが、追わないと、やりたかったのにやらなかったことを全部後悔することになりかねません。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 9,
+       "title": "動名詞の主語（-ing が主語）",
+       "expl": "Following your dreams / not following them / Not having the courage ... が主語。否定は not を -ing の前に。",
+       "pattern": "-ing ... can be ...",
+       "example": "Not sleeping is bad for you."
+      },
+      {
+       "no": 10,
+       "title": "leave A -ing（Aを〜する状態にしておく）",
+       "expl": "can leave you regretting all the things で「すべてのことを後悔する羽目になりうる」。",
+       "pattern": "leave A -ing",
+       "example": "Don't leave me waiting."
+      }
+     ],
+     "len": 127
+    },
+    {
+     "body": "In 2012, Australian nurse, Bronnie Ware, wrote her bestselling book, The Top Five Regrets of the Dying, after interviewing <span class=\"w\" data-m=\"（病気が）末期で\">terminally</span> ill patients about their life regrets.",
+     "gram": "In 2012, Australian nurse, Bronnie Ware, wrote her bestselling book, The Top Five Regrets of the Dying, <span class=\"sl\">/</span> <span class=\"g\">after interviewing<sup>11</sup></span> terminally ill patients about their life regrets.",
+     "ja": "2012年、オーストラリアの看護師ブロニー・ウェアは、末期の患者に人生の後悔について聞いたあと、ベストセラー『死ぬ瞬間の5つの後悔』を書きました。",
+     "voc": [
+      [
+       "terminally",
+       "（病気が）末期で",
+       "ˈtɜːrmɪnəli"
+      ]
+     ],
+     "notes": [
+      {
+       "no": 11,
+       "title": "after -ing（〜したあとで）",
+       "expl": "after interviewing terminally ill patients で「末期の患者に話を聞いたあとで」。",
+       "pattern": "after -ing",
+       "example": "After eating, we left."
+      }
+     ],
+     "len": 172
+    },
+    {
+     "body": "So, what do you think their top regret was?",
+     "gram": "So, <span class=\"g\">what do you think their top regret was<sup>12</sup></span>?",
+     "ja": "では、いちばん多かった後悔は何だったと思う？",
+     "voc": [],
+     "notes": [
+      {
+       "no": 12,
+       "title": "what do you think S V?（何が〜だと思う？）",
+       "expl": "what do you think their top regret was? で「いちばんの後悔は何だったと思う？」。do you think の後ろは平叙文の語順。",
+       "pattern": "What do you think S V?",
+       "example": "What do you think it is?"
+      }
+     ],
+     "len": 43
+    },
+    {
+     "body": "Was it: a) I wish I hadn’t worked so hard?",
+     "gram": "Was it: a) <span class=\"g\">I wish I hadn’t worked so hard<sup>13</sup></span>?",
+     "ja": "a) あんなに働かなければよかった？",
+     "voc": [],
+     "notes": [
+      {
+       "no": 13,
+       "title": "I wish I had 過去分詞（〜していればよかった）",
+       "expl": "I wish I hadn’t worked so hard で「あんなに働かなければよかった」。過去の後悔。",
+       "pattern": "I wish I had(n't) 過去分詞",
+       "example": "I wish I had studied more."
+      }
+     ],
+     "len": 42
+    },
+    {
+     "body": "b) I wish I had followed my dreams?",
+     "gram": "b) I wish I had followed my dreams?",
+     "ja": "b) 夢を追えばよかった？",
+     "voc": [],
+     "notes": [],
+     "len": 35
+    },
+    {
+     "body": "or c) I wish I’d made more money?",
+     "gram": "or c) I wish I’d made more money?",
+     "ja": "それとも c) もっとお金をかせげばよかった？",
+     "voc": [],
+     "notes": [],
+     "len": 33
+    },
+    {
+     "body": "Well, I’ll guess it’s b) they wish they had followed their dreams.",
+     "gram": "Well, I’ll guess it’s b) they wish they had followed their dreams.",
+     "ja": "うーん、b) 夢を追えばよかった、だと思うわ。",
+     "voc": [],
+     "notes": [],
+     "len": 66
+    },
+    {
+     "body": "OK, Beth.",
+     "gram": "OK, Beth.",
+     "ja": "わかった、ベス。",
+     "voc": [],
+     "notes": [],
+     "len": 9
+    },
+    {
+     "body": "I’ll reveal the correct answer at the end of the programme.",
+     "gram": "I’ll reveal the correct answer at the end of the programme.",
+     "ja": "正しい答えは番組の最後に明かすよ。",
+     "voc": [],
+     "notes": [],
+     "len": 59
+    }
+   ]
+  },
+  {
+   "t": 113,
+   "sents": [
+    {
+     "body": "The first dreamer we’re going to meet lives in Riverside, a peace-loving community in New Zealand where everyone shares everything.",
+     "gram": "<span class=\"ante\" data-a=\"a3\">The first dreamer</span> <span class=\"b1 rel\" data-a=\"a3\"><span class=\"b1\">〈</span></span>we’re going to meet<span class=\"b1\">〉</span> lives in Riverside, <span class=\"sl\">/</span> <span class=\"ante\" data-a=\"a4\">a peace-loving community in New Zealand</span> <span class=\"b1 rel\" data-a=\"a4\"><span class=\"b1\">〈</span></span>where everyone shares everything<span class=\"b1\">〉</span>.",
+     "ja": "最初に会う夢追い人が住むのは、ニュージーランドにある平和を愛する共同体「リバーサイド」。そこではみんなが何でも分け合っています。",
+     "voc": [],
+     "notes": [],
+     "len": 131
+    },
+    {
+     "body": "Riverside members work for the community’s businesses, including a farm, a hotel and a café.",
+     "gram": "Riverside members work for the community’s businesses, <span class=\"sl\">/</span> <span class=\"g\">including a farm, a hotel and a café<sup>14</sup></span>.",
+     "ja": "リバーサイドのメンバーは、農場やホテル、カフェなど、共同体の事業で働いています。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 14,
+       "title": "including A（Aを含めて）",
+       "expl": "including a farm, a hotel and a café で「農場、ホテル、カフェなど」。",
+       "pattern": "名詞, including A",
+       "example": "everyone, including me"
+      }
+     ],
+     "len": 92
+    },
+    {
+     "body": "All the money they earn is collected and shared between everyone equally.",
+     "gram": "All <span class=\"ante\" data-a=\"a5\">the money</span> <span class=\"b1 rel\" data-a=\"a5\"><span class=\"b1\">〈</span></span>they earn<span class=\"b1\">〉</span> <span class=\"g\">is collected and shared<sup>15</sup></span> between everyone equally.",
+     "ja": "かせいだお金はすべて集められ、全員で平等に分けられます。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 15,
+       "title": "受け身 is collected and shared（集められ分けられる）",
+       "expl": "All the money they earn is collected and shared で「かせいだお金はすべて集められ分けられる」。",
+       "pattern": "S is 過去分詞 and 過去分詞",
+       "example": "The data is collected and stored."
+      }
+     ],
+     "len": 73
+    },
+    {
+     "body": "Daisy, who was born in East Germany, joined Riverside in 2004.",
+     "gram": "<span class=\"ante\" data-a=\"a6\">Daisy</span>, <span class=\"b1 rel\" data-a=\"a6\"><span class=\"b1\">〈</span></span>who was born in East Germany<span class=\"b1\">〉</span>, <span class=\"sl\">/</span> joined Riverside in 2004.",
+     "ja": "東ドイツ生まれのデイジーは、2004年にリバーサイドに加わりました。",
+     "voc": [],
+     "notes": [],
+     "len": 62
+    },
+    {
+     "body": "Here she explains her belief in sharing to BBC World Service programme, The Documentary.",
+     "gram": "Here she explains her <span class=\"g\">belief in sharing<sup>16</sup></span> to BBC World Service programme, The Documentary.",
+     "ja": "ここで彼女が、BBCワールド・サービスの番組「ザ・ドキュメンタリー」で、分け合うことへの信念を説明します。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 16,
+       "title": "belief in A（Aへの信念）",
+       "expl": "her belief in sharing で「分け合うことへの信念」。",
+       "pattern": "a belief in A",
+       "example": "a belief in God"
+      }
+     ],
+     "len": 88
+    }
+   ]
+  },
+  {
+   "t": 146,
+   "sents": [
+    {
+     "body": "What I think I always believed in is that the sharing of resources can provide a group of people with quite a great advantage, but it doesn’t matter how many hours you work or what work you do, everyone is getting the same amount.",
+     "gram": "<span class=\"b3\">［</span><span class=\"g\">What I think I always believed in<sup>17</sup></span><span class=\"b3\">］</span> is <span class=\"b3\">［</span>that the sharing of resources can <span class=\"g\">provide a group of people with quite a great advantage<sup>18</sup></span><span class=\"b3\">］</span>, <span class=\"sl\">/</span> but <span class=\"g\">it doesn’t matter<sup>19</sup></span> <span class=\"b3\">［</span>how many hours you work<span class=\"b3\">］</span> or <span class=\"b3\">［</span>what work you do<span class=\"b3\">］</span>, <span class=\"sl\">/</span> everyone is getting the same amount.",
+     "ja": "私がずっと信じてきたのは、資源を分け合うと、人の集まりにとってかなり大きな利点になるということです。でも、何時間働いても、どんな仕事をしても関係なく、みんな同じ額を受け取るんです。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 17,
+       "title": "what 節が主語（〜なこと）",
+       "expl": "What I think I always believed in is ... で「私がずっと信じてきたのは…だ」。",
+       "pattern": "What S V is ...",
+       "example": "What I need is sleep."
+      },
+      {
+       "no": 18,
+       "title": "provide A with B（AにBを与える）",
+       "expl": "provide a group of people with quite a great advantage で「人の集まりにかなり大きな利点を与える」。",
+       "pattern": "provide A with B",
+       "example": "They provided us with food."
+      },
+      {
+       "no": 19,
+       "title": "it doesn't matter wh- S V（〜でも関係ない）",
+       "expl": "it doesn’t matter how many hours you work で「何時間働いても関係ない」。",
+       "pattern": "It doesn't matter how/what S V",
+       "example": "It doesn't matter what you wear."
+      }
+     ],
+     "len": 230
+    },
+    {
+     "body": "And that is something that many people outside of Riverside struggle with, and where we’re often getting this ‘communism’ label attached to us, because it’s so… it seems so <span class=\"w\" data-m=\"突飛な\">outlandish</span> for people.",
+     "gram": "And that is <span class=\"ante\" data-a=\"a7\">something</span> <span class=\"b1 rel\" data-a=\"a7\"><span class=\"b1\">〈</span></span>that many people outside of Riverside <span class=\"g\">struggle with<sup>20</sup></span><span class=\"b1\">〉</span>, <span class=\"sl\">/</span> and where we’re often <span class=\"g\">getting this ‘communism’ label attached to us<sup>21</sup></span>, <span class=\"sl\">/</span> <span class=\"b2\">（</span>because it’s so… it seems so outlandish for people<span class=\"b2\">）</span>.",
+     "ja": "そしてそれが、リバーサイドの外の多くの人には受け入れにくいところで、私たちがよく「共産主義」というレッテルを貼られるところでもあります。人にとって、とても…とても突飛に見えるからです。",
+     "voc": [
+      [
+       "outlandish",
+       "突飛な",
+       "aʊtˈlændɪʃ"
+      ]
+     ],
+     "notes": [
+      {
+       "no": 20,
+       "title": "struggle with A（Aに苦労する・Aを受け入れにくい）",
+       "expl": "something that many people ... struggle with で「多くの人が受け入れにくいこと」。with が後ろに残る。",
+       "pattern": "struggle with A",
+       "example": "I struggle with maths."
+      },
+      {
+       "no": 21,
+       "title": "get O 過去分詞（Oを〜される）",
+       "expl": "getting this ‘communism’ label attached to us で「この『共産主義』のレッテルを貼られる」。",
+       "pattern": "get O 過去分詞",
+       "example": "I got my hair cut."
+      }
+     ],
+     "len": 195
+    }
+   ]
+  },
+  {
+   "t": 177,
+   "sents": [
+    {
+     "body": "Riverside isn’t a communist community.",
+     "gram": "Riverside isn’t a communist community.",
+     "ja": "リバーサイドは共産主義の共同体ではありません。",
+     "voc": [],
+     "notes": [],
+     "len": 38
+    },
+    {
+     "body": "In fact, people with many different political views live there.",
+     "gram": "<span class=\"g\">In fact<sup>22</sup></span>, people <span class=\"g\">with many different political views<sup>23</sup></span> live there.",
+     "ja": "実際、さまざまな政治的な考えを持つ人がそこに住んでいます。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 22,
+       "title": "in fact（実際は）",
+       "expl": "前の内容を強めたり、打ち消したりするときに使う。",
+       "pattern": "In fact, S V",
+       "example": "In fact, it was easy."
+      },
+      {
+       "no": 23,
+       "title": "名詞 ＋ with A（Aを持つ名詞）",
+       "expl": "people with many different political views で「さまざまな政治的な考えを持つ人」。",
+       "pattern": "people with A",
+       "example": "a man with a big dog"
+      }
+     ],
+     "len": 63
+    },
+    {
+     "body": "But Daisy says that local people struggle with the idea that everything is shared.",
+     "gram": "But Daisy says <span class=\"b3\">［</span>that local people struggle with <span class=\"g\">the idea that everything is shared<sup>24</sup></span><span class=\"b3\">］</span>.",
+     "ja": "でもデイジーは、地元の人はすべてが分け合われるという考えを受け入れにくい、と言っています。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 24,
+       "title": "the idea that S V（〜という考え）",
+       "expl": "the idea that everything is shared で「すべてが分け合われるという考え」。that 節が idea の中身を説明する。",
+       "pattern": "the idea that S V",
+       "example": "the idea that money is everything"
+      }
+     ],
+     "len": 82
+    },
+    {
+     "body": "If you struggle with an idea, you find it difficult to accept or think about it.",
+     "gram": "<span class=\"b2\">（</span>If you struggle with an idea<span class=\"b2\">）</span>, <span class=\"sl\">/</span> you <span class=\"g\">find it difficult to accept or think about it<sup>25</sup></span>.",
+     "ja": "ある考えを struggle with するとは、それを受け入れたり考えたりするのが難しいと感じることです。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 25,
+       "title": "find it 形容詞 to do（〜するのは…だと感じる）",
+       "expl": "find it difficult to accept で「受け入れるのは難しいと感じる」。it は to 以下を指す。",
+       "pattern": "find it 形容詞 to do",
+       "example": "I find it easy to talk to her."
+      }
+     ],
+     "len": 80
+    },
+    {
+     "body": "Daisy also says some local people call Riverside outlandish – strange and unusual.",
+     "gram": "Daisy also says <span class=\"b3\">［</span>some local people <span class=\"g\">call Riverside outlandish<sup>26</sup></span><span class=\"b3\">］</span> – strange and unusual.",
+     "ja": "デイジーはまた、地元の人の中にはリバーサイドを outlandish、つまり奇妙で変わっていると言う人もいる、と言っています。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 26,
+       "title": "call O C（OをCと呼ぶ）",
+       "expl": "call Riverside outlandish で「リバーサイドを突飛だと言う」。",
+       "pattern": "call O C",
+       "example": "They call him Ben."
+      }
+     ],
+     "len": 82
+    }
+   ]
+  },
+  {
+   "t": 200,
+   "sents": [
+    {
+     "body": "Our second group of dreamers are a family - the Zapps.",
+     "gram": "Our second group of dreamers are a family - the Zapps.",
+     "ja": "2組目の夢追い人は、ある家族、ザップ一家です。",
+     "voc": [],
+     "notes": [],
+     "len": 54
+    },
+    {
+     "body": "In 2000, childhood <span class=\"w\" data-m=\"恋人\">sweethearts</span>, Herman and Candelaria Zapp, bought a vintage car and set off from Argentina to travel around the world with less than 3.500 dollars in their pockets.",
+     "gram": "In 2000, childhood sweethearts, Herman and Candelaria Zapp, <span class=\"sl\">/</span> bought a vintage car and <span class=\"g\">set off from Argentina<sup>27</sup></span> to travel around the world <span class=\"sl\">/</span> with less than 3.500 dollars in their pockets.",
+     "ja": "2000年、幼なじみの恋人どうしだったエルマンとカンデラリア・ザップは、古いクラシックカーを買って、ポケットに3,500ドルもない状態で、世界一周の旅にアルゼンチンを出発しました。",
+     "voc": [
+      [
+       "sweethearts",
+       "恋人",
+       "ˈswiːthɑːrts"
+      ]
+     ],
+     "notes": [
+      {
+       "no": 27,
+       "title": "set off（出発する）",
+       "expl": "set off from Argentina で「アルゼンチンを出発した」。",
+       "pattern": "set off from A",
+       "example": "We set off at dawn."
+      }
+     ],
+     "len": 181
+    },
+    {
+     "body": "Twenty-two years and three children later they have visited over a hundred countries, meeting with countless people and experiences on the way.",
+     "gram": "<span class=\"g\">Twenty-two years and three children later<sup>28</sup></span> <span class=\"sl\">/</span> they have visited over a hundred countries, <span class=\"sl\">/</span> <span class=\"g\">meeting with countless people and experiences<sup>29</sup></span> <span class=\"g\">on the way<sup>30</sup></span>.",
+     "ja": "22年がたち、子どもが3人生まれた今、2人は100か国以上を訪れ、その途中で数えきれない人や経験に出会ってきました。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 28,
+       "title": "期間 later（〜後に）",
+       "expl": "Twenty-two years and three children later で「22年がたち、子どもが3人生まれた今」。子どもの数を時間のように並べたユーモア。",
+       "pattern": "期間 later",
+       "example": "Two years later, they married."
+      },
+      {
+       "no": 29,
+       "title": "分詞構文 -ing（そして〜して）",
+       "expl": "meeting with countless people and experiences で「そして数えきれない人や経験に出会って」。",
+       "pattern": "S V, -ing",
+       "example": "We travelled, meeting new people."
+      },
+      {
+       "no": 30,
+       "title": "on the way（途中で）",
+       "expl": "on the way で「その途中で」。",
+       "pattern": "on the way",
+       "example": "I'll buy it on the way."
+      }
+     ],
+     "len": 143
+    },
+    {
+     "body": "Here, Herman Zapp explains to BBC World Service’s, The Documentary, how following his dream has changed him for the better.",
+     "gram": "Here, Herman Zapp explains to BBC World Service’s, The Documentary, <span class=\"sl\">/</span> <span class=\"b3\">［</span>how following his dream has changed him <span class=\"g\">for the better<sup>31</sup></span><span class=\"b3\">］</span>.",
+     "ja": "ここでエルマン・ザップが、BBCワールド・サービスの「ザ・ドキュメンタリー」で、夢を追うことで自分がどう良い方向に変わったかを説明します。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 31,
+       "title": "for the better（良い方向に）",
+       "expl": "has changed him for the better で「彼を良い方向に変えた」。反対は for the worse。",
+       "pattern": "change for the better",
+       "example": "Things changed for the better."
+      }
+     ],
+     "len": 123
+    }
+   ]
+  },
+  {
+   "t": 237,
+   "sents": [
+    {
+     "body": "I am so happy with the Herman there is now, that I know now – not the one who wanted to <span class=\"w\" data-m=\"征服する\">conquer</span> the world, but the one who was conquered by the world.",
+     "gram": "I am so happy with <span class=\"ante\" data-a=\"a8\">the Herman</span> <span class=\"b1 rel\" data-a=\"a8\"><span class=\"b1\">〈</span></span>there is now<span class=\"b1\">〉</span>, <span class=\"b1\">〈</span>that I know now<span class=\"b1\">〉</span> – <span class=\"sl\">/</span> <span class=\"g\">not<sup>32</sup></span> <span class=\"ante\" data-a=\"a9\">the one</span> <span class=\"b1 rel\" data-a=\"a9\"><span class=\"b1\">〈</span></span>who wanted to conquer the world<span class=\"b1\">〉</span>, <span class=\"sl\">/</span> but <span class=\"ante\" data-a=\"a10\">the one</span> <span class=\"b1 rel\" data-a=\"a10\"><span class=\"b1\">〈</span></span>who <span class=\"g\">was conquered by the world<sup>33</sup></span><span class=\"b1\">〉</span>.",
+     "ja": "今の、自分が知っている今のエルマンにとても満足しています。世界を征服したかった自分ではなく、世界に征服された自分です。",
+     "voc": [
+      [
+       "conquer",
+       "征服する",
+       "ˈkɑːŋkər"
+      ]
+     ],
+     "notes": [
+      {
+       "no": 32,
+       "title": "not A but B（AではなくB）",
+       "expl": "not the one who wanted to conquer the world, but the one who was conquered ... で「世界を征服したかった自分ではなく、世界に征服された自分」。",
+       "pattern": "not A but B",
+       "example": "not red but blue"
+      },
+      {
+       "no": 33,
+       "title": "受け身 was 過去分詞 by A（Aに〜された）",
+       "expl": "was conquered by the world で「世界に征服された」。",
+       "pattern": "S was 過去分詞 by A",
+       "example": "He was bitten by a dog."
+      }
+     ],
+     "len": 150
+    },
+    {
+     "body": "I learn so much from people, and it’s amazing how the more you meet people, the more you know stories, how much more <span class=\"w\" data-m=\"謙虚な\">humble</span> you become because you notice that you are a beautiful, tiny piece of sand, but a very important piece of sand like everyone is, right?",
+     "gram": "I learn so much from people, <span class=\"sl\">/</span> and it’s amazing <span class=\"b3\">［</span>how <span class=\"g\">the more you meet people, the more you know stories<sup>34</sup></span>, how much more humble you become<span class=\"b3\">］</span> <span class=\"sl\">/</span> <span class=\"b2\">（</span>because you notice <span class=\"b3\">［</span>that you are a beautiful, tiny piece of sand, but a very important piece of sand like everyone is<span class=\"b3\">］</span><span class=\"b2\">）</span>, right?",
+     "ja": "人から本当にたくさんのことを学びます。たくさんの人に会うほど、たくさんの話を知るほど、どれだけ謙虚になれるかは驚くほどです。自分は美しくてちっぽけな砂粒の1つだけど、みんなと同じようにとても大事な砂粒の1つだと気づくからです。",
+     "voc": [
+      [
+       "humble",
+       "謙虚な",
+       "ˈhʌmbl"
+      ]
+     ],
+     "notes": [
+      {
+       "no": 34,
+       "title": "the 比較級 ..., the 比較級 ...（〜すればするほど…）",
+       "expl": "the more you meet people, the more you know stories で「人に会うほど、話を知るほど」。",
+       "pattern": "The more S V, the more S V",
+       "example": "The more you practise, the better you get."
+      }
+     ],
+     "len": 259
+    }
+   ]
+  },
+  {
+   "t": 263,
+   "sents": [
+    {
+     "body": "After many years travelling, meeting new people and hearing their stories, Herman is more humble – not proud or <span class=\"w\" data-m=\"傲慢な\">arrogant</span>.",
+     "gram": "After many years travelling, meeting new people and hearing their stories, <span class=\"sl\">/</span> Herman is more humble – not proud or arrogant.",
+     "ja": "長年旅をして、新しい人に会い、その話を聞いてきて、エルマンはより humble、つまり偉ぶったり傲慢になったりしなくなりました。",
+     "voc": [
+      [
+       "arrogant",
+       "傲慢な",
+       "ˈærəɡənt"
+      ]
+     ],
+     "notes": [],
+     "len": 121
+    },
+    {
+     "body": "He no longer wants to conquer the world – to control it by force; rather, he has been conquered by his experiences.",
+     "gram": "He <span class=\"g\">no longer wants to conquer the world<sup>35</sup></span> – <span class=\"sl\">/</span> to control it <span class=\"g\">by force<sup>36</sup></span>; <span class=\"sl\">/</span> <span class=\"g\">rather<sup>37</sup></span>, he has been conquered by his experiences.",
+     "ja": "彼はもう世界を conquer、つまり力で支配したいとは思っていません。むしろ、自分の経験に征服されたのです。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 35,
+       "title": "no longer（もう〜ない）",
+       "expl": "He no longer wants to conquer the world で「彼はもう世界を征服したいとは思わない」。",
+       "pattern": "S no longer V",
+       "example": "I no longer live there."
+      },
+      {
+       "no": 36,
+       "title": "by force（力ずくで）",
+       "expl": "control it by force で「力で支配する」。",
+       "pattern": "by force",
+       "example": "They took it by force."
+      },
+      {
+       "no": 37,
+       "title": "rather（むしろ）",
+       "expl": "前の内容を打ち消して「そうではなくむしろ」と言うときの副詞。",
+       "pattern": "...; rather, S V",
+       "example": "It wasn't cheap; rather, it was very expensive."
+      }
+     ],
+     "len": 115
+    },
+    {
+     "body": "Herman compares himself to a beautiful but tiny piece of sand and uses the phrase &#x27;a grain of sand&#x27; to describe things which are <span class=\"w\" data-m=\"取るに足らない\">insignificant</span> in themselves, but at the same time are an important part of the whole.",
+     "gram": "Herman <span class=\"g\">compares himself to a beautiful but tiny piece of sand<sup>38</sup></span> <span class=\"sl\">/</span> and uses the phrase &#x27;a grain of sand&#x27; to describe <span class=\"ante\" data-a=\"a11\">things</span> <span class=\"b1 rel\" data-a=\"a11\"><span class=\"b1\">〈</span></span>which are insignificant <span class=\"g\">in themselves<sup>39</sup></span>, <span class=\"sl\">/</span> but <span class=\"g\">at the same time<sup>40</sup></span> are an important part of the whole<span class=\"b1\">〉</span>.",
+     "ja": "エルマンは自分を美しくてちっぽけな砂粒にたとえ、「一粒の砂」という言い方で、それだけでは取るに足らないけれど、同時に全体の大事な一部であるものを表しています。",
+     "voc": [
+      [
+       "insignificant",
+       "取るに足らない",
+       "ˌɪnsɪɡˈnɪfɪkənt"
+      ]
+     ],
+     "notes": [
+      {
+       "no": 38,
+       "title": "compare A to B（AをBにたとえる）",
+       "expl": "compares himself to a beautiful but tiny piece of sand で「自分を美しくてちっぽけな砂粒にたとえる」。",
+       "pattern": "compare A to B",
+       "example": "She compared life to a journey."
+      },
+      {
+       "no": 39,
+       "title": "in themselves（それ自体では）",
+       "expl": "insignificant in themselves で「それだけでは取るに足らない」。",
+       "pattern": "in itself / in themselves",
+       "example": "Money in itself won't make you happy."
+      },
+      {
+       "no": 40,
+       "title": "at the same time（同時に）",
+       "expl": "at the same time are an important part of the whole で「同時に全体の大事な一部だ」。",
+       "pattern": "at the same time",
+       "example": "It's fun and, at the same time, useful."
+      }
+     ],
+     "len": 214
+    }
+   ]
+  },
+  {
+   "t": 295,
+   "sents": [
+    {
+     "body": "Daisy and Herman are rare examples of dreamers who followed their dream and found a happy life, lived without regret – which reminds me of your question, Neil.",
+     "gram": "Daisy and Herman are rare examples of <span class=\"ante\" data-a=\"a12\">dreamers</span> <span class=\"b1 rel\" data-a=\"a12\"><span class=\"b1\">〈</span></span>who followed their dream and found a happy life, <span class=\"g\">lived without regret<sup>41</sup></span><span class=\"b1\">〉</span> – <span class=\"sl\">/</span> <span class=\"b1\">〈</span>which <span class=\"g\">reminds me of your question<sup>42</sup></span><span class=\"b1\">〉</span>, Neil.",
+     "ja": "デイジーとエルマンは、夢を追って、後悔のない幸せな人生を見つけた、めずらしい夢追い人の例です。それで思い出したけど、ニール、クイズは？",
+     "voc": [],
+     "notes": [
+      {
+       "no": 41,
+       "title": "名詞, 過去分詞 ...（〜された名詞）",
+       "expl": "a happy life, lived without regret で「後悔なく送られた幸せな人生」。",
+       "pattern": "a life lived without A",
+       "example": "a life lived to the full"
+      },
+      {
+       "no": 42,
+       "title": "remind A of B（AにBを思い出させる）",
+       "expl": "which reminds me of your question で「それで思い出したけど、きみのクイズ」。which は前の文全体を受けている。",
+       "pattern": "remind A of B",
+       "example": "You remind me of my brother."
+      }
+     ],
+     "len": 159
+    },
+    {
+     "body": "Yes, I asked about Bronnie Ware’s book, The Top Five Regrets of the Dying.",
+     "gram": "Yes, I asked about Bronnie Ware’s book, The Top Five Regrets of the Dying.",
+     "ja": "そう、ブロニー・ウェアの本『死ぬ瞬間の5つの後悔』について聞いたね。",
+     "voc": [],
+     "notes": [],
+     "len": 74
+    },
+    {
+     "body": "What do you think the number one regret was, Beth?",
+     "gram": "What do you think the number one regret was, Beth?",
+     "ja": "いちばんの後悔は何だったと思う、ベス？",
+     "voc": [],
+     "notes": [],
+     "len": 50
+    },
+    {
+     "body": "I guessed it was b) not following your dreams.",
+     "gram": "I guessed it was b) not following your dreams.",
+     "ja": "b) 夢を追わなかったこと、と答えたわ。",
+     "voc": [],
+     "notes": [],
+     "len": 46
+    },
+    {
+     "body": "Which was the right answer!",
+     "gram": "Which was the right answer!",
+     "ja": "それが正解！",
+     "voc": [],
+     "notes": [],
+     "len": 27
+    },
+    {
+     "body": "Not having the courage to follow your dreams was listed as the top life regret.",
+     "gram": "<span class=\"g\">Not having the courage to follow your dreams<sup>9</sup></span> <span class=\"sl\">/</span> <span class=\"g\">was listed as the top life regret<sup>43</sup></span>.",
+     "ja": "夢を追う勇気を持てなかったことが、人生でいちばんの後悔として挙げられていました。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 43,
+       "title": "be listed as A（Aとして挙げられる）",
+       "expl": "was listed as the top life regret で「人生でいちばんの後悔として挙げられた」。",
+       "pattern": "S is listed as A",
+       "example": "It is listed as a World Heritage site."
+      }
+     ],
+     "len": 79
+    },
+    {
+     "body": "At least we have people like Daisy and Herman to remind us dreams can come true!",
+     "gram": "<span class=\"g\">At least<sup>44</sup></span> we have people like Daisy and Herman <span class=\"sl\">/</span> <span class=\"g\">to remind us<sup>45</sup></span> <span class=\"b3\">［</span>dreams can <span class=\"g\">come true<sup>46</sup></span><span class=\"b3\">］</span>!",
+     "ja": "少なくとも、夢はかなうと思い出させてくれるデイジーやエルマンのような人たちがいるわね！",
+     "voc": [],
+     "notes": [
+      {
+       "no": 44,
+       "title": "at least（少なくとも）",
+       "expl": "At least we have people like Daisy and Herman で「少なくとも、デイジーやエルマンのような人がいる」。",
+       "pattern": "At least S V",
+       "example": "At least it's not raining."
+      },
+      {
+       "no": 45,
+       "title": "名詞 ＋ to do（〜してくれる名詞）",
+       "expl": "people ... to remind us dreams can come true で「夢はかなうと思い出させてくれる人たち」。",
+       "pattern": "have A to do",
+       "example": "I have friends to help me."
+      },
+      {
+       "no": 46,
+       "title": "come true（かなう）",
+       "expl": "dreams can come true で「夢はかなう」。",
+       "pattern": "S comes true",
+       "example": "My wish came true."
+      }
+     ],
+     "len": 80
+    }
+   ]
+  },
+  {
+   "t": 330,
+   "sents": [
+    {
+     "body": "OK, let’s recap the vocabulary from this programme, starting with &#x27;utopia&#x27; – a perfect world where everyone is happy.",
+     "gram": "OK, let’s recap the vocabulary from this programme, <span class=\"sl\">/</span> <span class=\"g\">starting with &#x27;utopia&#x27;<sup>47</sup></span> – <span class=\"sl\">/</span> <span class=\"ante\" data-a=\"a13\">a perfect world</span> <span class=\"b1 rel\" data-a=\"a13\"><span class=\"b1\">〈</span></span>where everyone is happy<span class=\"b1\">〉</span>.",
+     "ja": "では、この番組の語彙をおさらいしましょう。まずは utopia、みんなが幸せな完璧な世界です。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 47,
+       "title": "starting with A（Aから始めて）",
+       "expl": "starting with 'utopia' で「utopia から始めて」。",
+       "pattern": "..., starting with A",
+       "example": "Let's start with you."
+      }
+     ],
+     "len": 117
+    },
+    {
+     "body": "If you &#x27;struggle with an idea&#x27;, you find it difficult to accept.",
+     "gram": "If you &#x27;struggle with an idea&#x27;, you find it difficult to accept.",
+     "ja": "「ある考えを struggle with する」とは、それを受け入れるのが難しいと感じることです。",
+     "voc": [],
+     "notes": [],
+     "len": 64
+    },
+    {
+     "body": "The adjective, outlandish, means strange and unusual.",
+     "gram": "The adjective, outlandish, means strange and unusual.",
+     "ja": "形容詞の outlandish は、奇妙で変わっているという意味です。",
+     "voc": [],
+     "notes": [],
+     "len": 53
+    },
+    {
+     "body": "&#x27;To conquer&#x27; something means to control it by force.",
+     "gram": "&#x27;To conquer&#x27; something means to control it by force.",
+     "ja": "何かを conquer するとは、それを力で支配することです。",
+     "voc": [],
+     "notes": [],
+     "len": 52
+    },
+    {
+     "body": "Someone who is &#x27;humble&#x27; is not proud or arrogant.",
+     "gram": "Someone who is &#x27;humble&#x27; is not proud or arrogant.",
+     "ja": "humble な人とは、偉ぶったり傲慢だったりしない人です。",
+     "voc": [],
+     "notes": [],
+     "len": 49
+    },
+    {
+     "body": "And finally, the phrase &#x27;a grain of sand&#x27; describes something which is both insignificant yet somehow important.",
+     "gram": "And finally, the phrase &#x27;a grain of sand&#x27; describes <span class=\"ante\" data-a=\"a14\">something</span> <span class=\"b1 rel\" data-a=\"a14\"><span class=\"b1\">〈</span></span>which is <span class=\"g\">both insignificant yet somehow important<sup>48</sup></span><span class=\"b1\">〉</span>.",
+     "ja": "そして最後に、「一粒の砂」という言い方は、取るに足らないのに、なぜか大事なものを表します。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 48,
+       "title": "both A yet B（Aなのに同時にB）",
+       "expl": "both insignificant yet somehow important で「取るに足らないのに、なぜか大事な」。yet は「それでも」。",
+       "pattern": "both A yet B",
+       "example": "both simple yet clever"
+      }
+     ],
+     "len": 112
+    }
+   ]
+  },
+  {
+   "t": 362,
+   "sents": [
+    {
+     "body": "Once again, our six minutes are up.",
+     "gram": "Once again, our six minutes <span class=\"g\">are up<sup>49</sup></span>.",
+     "ja": "今回も6分が終わりました。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 49,
+       "title": "S is/are up（時間が終わる）",
+       "expl": "our six minutes are up で「6分が終わった」。",
+       "pattern": "time is up",
+       "example": "Time's up!"
+      }
+     ],
+     "len": 35
+    },
+    {
+     "body": "Bye for now!",
+     "gram": "Bye for now!",
+     "ja": "ではまた！",
+     "voc": [],
+     "notes": [],
+     "len": 12
+    },
+    {
+     "body": "Goodbye!",
+     "gram": "Goodbye!",
+     "ja": "さようなら！",
+     "voc": [],
+     "notes": [],
+     "len": 8
+    }
+   ]
+  }
+ ]
+}
