@@ -1,5 +1,5 @@
 {
- "current": "feed-your-brain",
+ "current": "love-the-food-you-hate",
  "lessons": [
   {
    "slug": "is-it-normal-to-talk-to-yourself",
@@ -330,6 +330,16 @@
    "added": "2026-12-22",
    "words": 7,
    "sents": 61
+  },
+  {
+   "slug": "love-the-food-you-hate",
+   "title": "Love the food you hate",
+   "source": "BBC 6 Minute English",
+   "minutes": 6,
+   "id": "qI2LxF5sR2c",
+   "added": "2026-12-22",
+   "words": 8,
+   "sents": 72
   }
  ]
 }

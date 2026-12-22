@@ -1,0 +1,1057 @@
+{
+ "id": "qI2LxF5sR2c",
+ "title": "Love the food you hate",
+ "source": "BBC 6 Minute English",
+ "duration": 370,
+ "ted": "https://www.bbc.co.uk/learningenglish/english/features/6-minute-english",
+ "linkLabel": "BBCのページ",
+ "slug": "love-the-food-you-hate",
+ "added": "2026-12-22",
+ "minutes": 6,
+ "paras": [
+  {
+   "t": 7,
+   "sents": [
+    {
+     "body": "Hello. This is 6 Minute English from BBC Learning English.",
+     "gram": "Hello. This is 6 Minute English from BBC Learning English.",
+     "ja": "こんにちは。BBCラーニング・イングリッシュの「6ミニット・イングリッシュ」です。",
+     "voc": [],
+     "notes": [],
+     "len": 58
+    },
+    {
+     "body": "I&#x27;m Neil.",
+     "gram": "I&#x27;m Neil.",
+     "ja": "ニールです。",
+     "voc": [],
+     "notes": [],
+     "len": 9
+    },
+    {
+     "body": "And I&#x27;m Becca.",
+     "gram": "And I&#x27;m Becca.",
+     "ja": "ベッカです。",
+     "voc": [],
+     "notes": [],
+     "len": 14
+    },
+    {
+     "body": "Neil, are there any foods that you used to really hate in the past but now don&#x27;t mind?",
+     "gram": "Neil, are there any <span class=\"ante\" data-a=\"a1\">foods</span> <span class=\"b1 rel\" data-a=\"a1\"><span class=\"b1\">〈</span></span>that you <span class=\"g\">used to really hate<sup>1</sup></span> in the past but now <span class=\"g\">don&#x27;t mind<sup>2</sup></span><span class=\"b1\">〉</span>?",
+     "ja": "ニール、昔は大嫌いだったけど、今は平気な食べ物ってある？",
+     "voc": [],
+     "notes": [
+      {
+       "no": 1,
+       "title": "used to do（以前は〜したものだ）",
+       "expl": "foods that you used to really hate で「以前は大嫌いだった食べ物」。今は違うことを含む。",
+       "pattern": "used to do",
+       "example": "I used to live here."
+      },
+      {
+       "no": 2,
+       "title": "don't mind A（Aが平気だ）",
+       "expl": "now don't mind で「今は平気」。",
+       "pattern": "not mind A",
+       "example": "I don't mind the cold."
+      }
+     ],
+     "len": 86
+    },
+    {
+     "body": "Yes, actually there&#x27;s a Japanese food called umeboshi which, when I first tried it, I really didn&#x27;t like.",
+     "gram": "Yes, actually there&#x27;s <span class=\"ante\" data-a=\"a2\">a Japanese food called umeboshi</span> <span class=\"b1 rel\" data-a=\"a2\"><span class=\"b1\">〈</span></span>which, <span class=\"b2\">（</span>when I first tried it<span class=\"b2\">）</span>, I really didn&#x27;t like<span class=\"b1\">〉</span>.",
+     "ja": "うん、実は梅干しという日本の食べ物があって、最初に食べたときは本当に嫌いだったんだ。",
+     "voc": [],
+     "notes": [],
+     "len": 105
+    },
+    {
+     "body": "But after a while, I got used to it and actually now, I really love it.",
+     "gram": "But <span class=\"g\">after a while<sup>3</sup></span>, I <span class=\"g\">got used to it<sup>4</sup></span> and actually now, I really love it.",
+     "ja": "でもしばらくすると慣れてきて、今では実は大好きなんだ。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 3,
+       "title": "after a while（しばらくすると）",
+       "expl": "after a while, I got used to it で「しばらくすると慣れた」。",
+       "pattern": "After a while, S V",
+       "example": "After a while, it stopped."
+      },
+      {
+       "no": 4,
+       "title": "get used to A（Aに慣れる）",
+       "expl": "I got used to it で「それに慣れた」。",
+       "pattern": "get used to A",
+       "example": "You'll get used to it."
+      }
+     ],
+     "len": 71
+    },
+    {
+     "body": "How about you?",
+     "gram": "How about you?",
+     "ja": "きみは？",
+     "voc": [],
+     "notes": [],
+     "len": 14
+    },
+    {
+     "body": "A similar story to me with olives.",
+     "gram": "<span class=\"g\">A similar story to me<sup>5</sup></span> with olives.",
+     "ja": "私もオリーブで似たような話があるわ。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 5,
+       "title": "a similar story to A（Aと似た話）",
+       "expl": "A similar story to me with olives で「オリーブで私も似たような話がある」。",
+       "pattern": "similar to A",
+       "example": "a story similar to yours"
+      }
+     ],
+     "len": 34
+    },
+    {
+     "body": "I used to really hate olives, but as I&#x27;ve grown older, I&#x27;ve also grown to love them.",
+     "gram": "I used to really hate olives, <span class=\"sl\">/</span> but <span class=\"b2\">（</span>as I&#x27;ve grown older<span class=\"b2\">）</span>, I&#x27;ve also <span class=\"g\">grown to love them<sup>6</sup></span>.",
+     "ja": "昔はオリーブが大嫌いだったけど、年をとるにつれて、だんだん好きになったの。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 6,
+       "title": "grow to do（だんだん〜するようになる）",
+       "expl": "I've also grown to love them で「だんだん好きになった」。",
+       "pattern": "grow to do",
+       "example": "I grew to like him."
+      }
+     ],
+     "len": 84
+    }
+   ]
+  },
+  {
+   "t": 39,
+   "sents": [
+    {
+     "body": "Well, in this episode, we&#x27;ll be learning from food experts about why there are some foods we just hate and whether it&#x27;s possible to learn to love them.",
+     "gram": "Well, in this episode, we&#x27;ll be learning from food experts <span class=\"sl\">/</span> about <span class=\"b3\">［</span>why there are <span class=\"ante\" data-a=\"a3\">some foods</span> <span class=\"b1 rel\" data-a=\"a3\"><span class=\"b1\">〈</span></span>we just hate<span class=\"b1\">〉</span><span class=\"b3\">］</span> <span class=\"sl\">/</span> and <span class=\"b3\">［</span>whether it&#x27;s possible <span class=\"g\">to learn to love them<sup>7</sup></span><span class=\"b3\">］</span>.",
+     "ja": "今回は食の専門家から、なぜどうしても嫌いな食べ物があるのか、そしてそれを好きになれるのかを学びます。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 7,
+       "title": "learn to do（〜できるようになる）",
+       "expl": "learn to love them で「好きになれるようになる」。",
+       "pattern": "learn to do",
+       "example": "I learned to swim."
+      }
+     ],
+     "len": 151
+    },
+    {
+     "body": "Yes, and as usual, you can find a transcript for this episode along with all the vocabulary and a worksheet on our website, bbclearningenglish.com.",
+     "gram": "Yes, and as usual, you can find a transcript for this episode along with all the vocabulary and a worksheet on our website, bbclearningenglish.com.",
+     "ja": "そう、それにいつものように、この回の書き起こしは、語彙やワークシートと一緒にウェブサイト bbclearningenglish.com にあります。",
+     "voc": [],
+     "notes": [],
+     "len": 147
+    }
+   ]
+  },
+  {
+   "t": 58,
+   "sents": [
+    {
+     "body": "Okay, the question for you, Becca.",
+     "gram": "Okay, the question for you, Becca.",
+     "ja": "じゃあベッカ、クイズだよ。",
+     "voc": [],
+     "notes": [],
+     "len": 34
+    },
+    {
+     "body": "What word means to have a fear of new things, such as trying new foods.",
+     "gram": "What word means to have <span class=\"g\">a fear of new things<sup>8</sup></span>, <span class=\"sl\">/</span> such as trying new foods.",
+     "ja": "新しい食べ物を試すことなど、新しいものを怖がることを表す言葉はどれでしょう。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 8,
+       "title": "a fear of A（Aへの恐怖）",
+       "expl": "a fear of new things で「新しいものへの恐怖」。",
+       "pattern": "a fear of A",
+       "example": "a fear of heights"
+      }
+     ],
+     "len": 71
+    },
+    {
+     "body": "Is it a) aerophobia, b) claustrophobia, or c) neophobia?",
+     "gram": "Is it a) aerophobia, b) claustrophobia, or c) neophobia?",
+     "ja": "a) 飛行機恐怖症（aerophobia）、b) 閉所恐怖症（claustrophobia）、c) 新奇恐怖症（neophobia）、どれでしょう？",
+     "voc": [],
+     "notes": [],
+     "len": 56
+    },
+    {
+     "body": "Well, Neil, I&#x27;ll go for c) neophobia because neo sounds like &#x27;new&#x27;.",
+     "gram": "Well, Neil, I&#x27;ll <span class=\"g\">go for c) neophobia<sup>9</sup></span> <span class=\"b2\">（</span>because neo <span class=\"g\">sounds like &#x27;new&#x27;<sup>10</sup></span><span class=\"b2\">）</span>.",
+     "ja": "うーん、ニール、neo が「new」っぽく聞こえるから、c) neophobia にするわ。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 9,
+       "title": "go for A（Aを選ぶ）",
+       "expl": "I'll go for c) neophobia で「c) neophobia にする」。",
+       "pattern": "go for A",
+       "example": "I'll go for the red one."
+      },
+      {
+       "no": 10,
+       "title": "sound like A（Aのように聞こえる）",
+       "expl": "neo sounds like 'new' で「neo は new のように聞こえる」。",
+       "pattern": "A sounds like B",
+       "example": "It sounds like a good idea."
+      }
+     ],
+     "len": 67
+    },
+    {
+     "body": "That&#x27;s clever thinking but let&#x27;s see.",
+     "gram": "That&#x27;s clever thinking but let&#x27;s see.",
+     "ja": "うまい考え方だね。でもどうかな。",
+     "voc": [],
+     "notes": [],
+     "len": 37
+    },
+    {
+     "body": "Now though, back to food.",
+     "gram": "Now though, <span class=\"g\">back to food<sup>11</sup></span>.",
+     "ja": "さて、食べ物の話に戻ろう。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 11,
+       "title": "back to A（Aに戻ろう）",
+       "expl": "Now though, back to food で「さて、食べ物の話に戻ろう」。",
+       "pattern": "Back to A.",
+       "example": "Back to work!"
+      }
+     ],
+     "len": 25
+    }
+   ]
+  },
+  {
+   "t": 82,
+   "sents": [
+    {
+     "body": "Some experts have said that we can teach ourselves to like new things.",
+     "gram": "Some experts have said <span class=\"b3\">［</span>that we can <span class=\"g\">teach ourselves to like new things<sup>12</sup></span><span class=\"b3\">］</span>.",
+     "ja": "新しいものを好きになるよう自分を慣らしていける、と言う専門家もいます。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 12,
+       "title": "teach oneself to do（自分に〜できるよう慣らす）",
+       "expl": "teach ourselves to like new things で「新しいものを好きになるよう自分を慣らす」。",
+       "pattern": "teach oneself to do",
+       "example": "I taught myself to cook."
+      }
+     ],
+     "len": 70
+    },
+    {
+     "body": "Ruth Alexander asks Doctor Dana Small of McGill University, where our dislike of certain foods comes from in this BBC World Service programme, The Food Chain.",
+     "gram": "Ruth Alexander asks Doctor Dana Small of McGill University, <span class=\"sl\">/</span> <span class=\"b3\">［</span>where our dislike of certain foods <span class=\"g\">comes from<sup>13</sup></span><span class=\"b3\">］</span> <span class=\"sl\">/</span> in this BBC World Service programme, The Food Chain.",
+     "ja": "BBCワールド・サービスの番組「フード・チェーン」で、ルース・アレクサンダーがマギル大学のダナ・スモール博士に、ある食べ物が嫌いになるのはどこから来るのかを尋ねます。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 13,
+       "title": "come from A（Aから来る）",
+       "expl": "where our dislike of certain foods comes from で「ある食べ物が嫌いになるのはどこから来るのか」。",
+       "pattern": "where A comes from",
+       "example": "Where does this idea come from?"
+      }
+     ],
+     "len": 158
+    },
+    {
+     "body": "Are food dislikes learned or <span class=\"w\" data-m=\"遺伝的な\">genetic</span>, <span class=\"w\" data-m=\"生まれつき組み込まれた\">hard-wired</span> in some way?",
+     "gram": "Are food dislikes learned or genetic, hard-wired <span class=\"g\">in some way<sup>14</sup></span>?",
+     "ja": "食べ物の好き嫌いは学ぶものですか、それとも遺伝的な、何らかの形で生まれつき組み込まれたものですか？",
+     "voc": [
+      [
+       "genetic",
+       "遺伝的な",
+       "dʒəˈnetɪk"
+      ],
+      [
+       "hard-wired",
+       "生まれつき組み込まれた",
+       "ˌhɑːrd ˈwaɪərd"
+      ]
+     ],
+     "notes": [
+      {
+       "no": 14,
+       "title": "in some way（何らかの形で）",
+       "expl": "hard-wired in some way で「何らかの形で生まれつき組み込まれた」。",
+       "pattern": "in some way",
+       "example": "It helped in some way."
+      }
+     ],
+     "len": 61
+    },
+    {
+     "body": "Ah, both!",
+     "gram": "Ah, both!",
+     "ja": "ああ、両方です！",
+     "voc": [],
+     "notes": [],
+     "len": 9
+    },
+    {
+     "body": "So, there are many reasons why you can dislike a food.",
+     "gram": "So, there are <span class=\"ante\" data-a=\"a4\">many reasons</span> <span class=\"b1 rel\" data-a=\"a4\"><span class=\"b1\">〈</span></span><span class=\"g\">why<sup>15</sup></span> you can dislike a food<span class=\"b1\">〉</span>.",
+     "ja": "食べ物を嫌いになる理由はたくさんあります。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 15,
+       "title": "関係副詞 why（〜する理由）",
+       "expl": "many reasons why you can dislike a food で「食べ物を嫌いになる多くの理由」。",
+       "pattern": "reason(s) why S V",
+       "example": "the reason why I'm late"
+      }
+     ],
+     "len": 54
+    },
+    {
+     "body": "For example, you could, <span class=\"w\" data-m=\"〜によって・〜を通って\">via</span> genetics, smell <span class=\"w\" data-m=\"パクチー\">coriander</span> or taste coriander differently.",
+     "gram": "For example, you could, via genetics, <span class=\"sl\">/</span> smell coriander or taste coriander differently.",
+     "ja": "たとえば、遺伝によってパクチーのにおいや味が人と違って感じられることがあります。",
+     "voc": [
+      [
+       "via",
+       "〜によって・〜を通って",
+       "ˈvaɪə"
+      ],
+      [
+       "coriander",
+       "パクチー",
+       "ˌkɔːriˈændər"
+      ]
+     ],
+     "notes": [],
+     "len": 85
+    },
+    {
+     "body": "Uh so, that&#x27;s genetic.",
+     "gram": "Uh so, that&#x27;s genetic.",
+     "ja": "それは遺伝的なものです。",
+     "voc": [],
+     "notes": [],
+     "len": 22
+    },
+    {
+     "body": "But there&#x27;s also a really strong learning <span class=\"w\" data-m=\"要素\">component</span>.",
+     "gram": "But there&#x27;s also a really strong learning component.",
+     "ja": "でも、学習による要素もとても大きいんです。",
+     "voc": [
+      [
+       "component",
+       "要素",
+       "kəmˈpoʊnənt"
+      ]
+     ],
+     "notes": [],
+     "len": 52
+    }
+   ]
+  },
+  {
+   "t": 118,
+   "sents": [
+    {
+     "body": "Dana explains that how we taste or smell something can be different depending on our genetics.",
+     "gram": "Dana explains <span class=\"b3\">［</span>that <span class=\"b3\">［</span>how we taste or smell something<span class=\"b3\">］</span> can be different <span class=\"g\">depending on our genetics<sup>16</sup></span><span class=\"b3\">］</span>.",
+     "ja": "ダナは、何かの味やにおいの感じ方は遺伝によって違うことがある、と説明しています。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 16,
+       "title": "depending on A（Aによって）",
+       "expl": "depending on our genetics で「遺伝によって」。",
+       "pattern": "depending on A",
+       "example": "It changes depending on the weather."
+      }
+     ],
+     "len": 94
+    },
+    {
+     "body": "However, how we taste or smell something can also be learnt.",
+     "gram": "However, how we taste or smell something can also be learnt.",
+     "ja": "でも、味やにおいの感じ方は学ぶこともできるのです。",
+     "voc": [],
+     "notes": [],
+     "len": 60
+    },
+    {
+     "body": "Ruth asked if a dislike for certain food is hard-wired, and Dana confirmed that this is sometimes the case.",
+     "gram": "Ruth asked <span class=\"b3\">［</span>if a dislike for certain food is hard-wired<span class=\"b3\">］</span>, <span class=\"sl\">/</span> and Dana confirmed <span class=\"b3\">［</span>that <span class=\"g\">this is sometimes the case<sup>17</sup></span><span class=\"b3\">］</span>.",
+     "ja": "ルースは、ある食べ物が嫌いなのは生まれつきなのかと尋ね、ダナはそういう場合もあると認めました。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 17,
+       "title": "be the case（事実である・そうである）",
+       "expl": "this is sometimes the case で「そういう場合もある」。",
+       "pattern": "This is the case.",
+       "example": "That's not the case."
+      }
+     ],
+     "len": 107
+    },
+    {
+     "body": "The adjective hard-wired describes automatically thinking or behaving in a particular way, for instance, because it&#x27;s genetic.",
+     "gram": "The adjective hard-wired describes automatically thinking or behaving in a particular way, for instance, because it&#x27;s genetic.",
+     "ja": "形容詞の hard-wired は、たとえば遺伝のせいで、自動的にある考え方やふるまいをすることを表します。",
+     "voc": [],
+     "notes": [],
+     "len": 126
+    }
+   ]
+  },
+  {
+   "t": 156,
+   "sents": [
+    {
+     "body": "And Dana says that you could taste food differently to others via genetics.",
+     "gram": "And Dana says <span class=\"b3\">［</span>that you could taste food <span class=\"g\">differently to others<sup>18</sup></span> via genetics<span class=\"b3\">］</span>.",
+     "ja": "それにダナは、遺伝によって、食べ物の味がほかの人と違って感じられることがあると言っています。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 18,
+       "title": "differently to A（Aと違って）",
+       "expl": "taste food differently to others で「ほかの人と違う味に感じる」。イギリスでは differently to/from どちらも使う。",
+       "pattern": "differently to/from A",
+       "example": "He thinks differently to me."
+      }
+     ],
+     "len": 75
+    },
+    {
+     "body": "The preposition via means by the way of or by the use of.",
+     "gram": "The preposition via means by the way of or by the use of.",
+     "ja": "前置詞の via は、「〜を通って」「〜を使って」という意味です。",
+     "voc": [],
+     "notes": [],
+     "len": 57
+    },
+    {
+     "body": "For example, I get to work via a train.",
+     "gram": "For example, I <span class=\"g\">get to work<sup>19</sup></span> via a train.",
+     "ja": "たとえば、私は電車で会社に行きます。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 19,
+       "title": "get to A（Aに着く）",
+       "expl": "I get to work via a train で「電車で会社に行く」。",
+       "pattern": "get to A",
+       "example": "How do you get to school?"
+      }
+     ],
+     "len": 39
+    }
+   ]
+  },
+  {
+   "t": 168,
+   "sents": [
+    {
+     "body": "So there are lots of different reasons why we dislike some foods, but can we change that?",
+     "gram": "So there are lots of different reasons why we dislike some foods, but can we change that?",
+     "ja": "つまり、ある食べ物が嫌いな理由はいろいろあるわけですが、それを変えることはできるのでしょうか？",
+     "voc": [],
+     "notes": [],
+     "len": 89
+    },
+    {
+     "body": "Let&#x27;s listen to dietitian Claire Thornton Wood explaining on the BBC World Service programme, The Food Chain.",
+     "gram": "Let&#x27;s <span class=\"g\">listen to dietitian Claire Thornton Wood explaining<sup>20</sup></span> on the BBC World Service programme, The Food Chain.",
+     "ja": "BBCワールド・サービスの「フード・チェーン」で、栄養士のクレア・ソーントン・ウッドが説明するのを聞きましょう。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 20,
+       "title": "listen to A -ing（Aが〜しているのを聞く）",
+       "expl": "listen to dietitian Claire Thornton Wood explaining で「栄養士のクレア・ソーントン・ウッドが説明するのを聞く」。",
+       "pattern": "listen to A -ing",
+       "example": "Listen to him singing."
+      }
+     ],
+     "len": 109
+    },
+    {
+     "body": "One of the the really good techniques that we might use is something called masking, where you dip a food that you don&#x27;t like into something that you do like.",
+     "gram": "One of <span class=\"ante\" data-a=\"a5\">the the really good techniques</span> <span class=\"b1 rel\" data-a=\"a5\"><span class=\"b1\">〈</span></span>that we might use<span class=\"b1\">〉</span> <span class=\"sl\">/</span> is <span class=\"ante\" data-a=\"a6\">something called masking</span>, <span class=\"b1 rel\" data-a=\"a6\"><span class=\"b1\">〈</span></span>where you <span class=\"g\">dip<sup>21</sup></span> <span class=\"ante\" data-a=\"a7\">a food</span> <span class=\"b1 rel\" data-a=\"a7\"><span class=\"b1\">〈</span></span>that you don&#x27;t like<span class=\"b1\">〉</span> into <span class=\"ante\" data-a=\"a8\">something</span> <span class=\"b1 rel\" data-a=\"a8\"><span class=\"b1\">〈</span></span>that you <span class=\"g\">do like<sup>22</sup></span><span class=\"b1\">〉</span><span class=\"b1\">〉</span>.",
+     "ja": "とてもいい方法の1つが「マスキング」と呼ばれるもので、嫌いな食べ物を、好きなものにつけて食べるんです。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 21,
+       "title": "dip A into B（AをBにつける）",
+       "expl": "dip a food that you don't like into something that you do like で「嫌いな食べ物を好きなものにつける」。",
+       "pattern": "dip A into B",
+       "example": "Dip the bread into the soup."
+      },
+      {
+       "no": 22,
+       "title": "強調の do（本当に〜する）",
+       "expl": "something that you do like で「本当に好きなもの」、people do eat them で「みなさん本当に食べる」。",
+       "pattern": "S do 動詞の原形",
+       "example": "I do like it!"
+      }
+     ],
+     "len": 158
+    },
+    {
+     "body": "For those parents who really say they like everything, we actually get chocolate covered insects and we offer those and actually people do eat them and try them.",
+     "gram": "For <span class=\"ante\" data-a=\"a9\">those parents</span> <span class=\"b1 rel\" data-a=\"a9\"><span class=\"b1\">〈</span></span>who really say <span class=\"b3\">［</span>they like everything<span class=\"b3\">］</span><span class=\"b1\">〉</span>, <span class=\"sl\">/</span> we actually get <span class=\"g\">chocolate covered insects<sup>23</sup></span> and we offer those <span class=\"sl\">/</span> and actually people <span class=\"g\">do eat them<sup>22</sup></span> and try them.",
+     "ja": "何でも好きだと言う親御さんには、実はチョコレートでコーティングした虫を出すんですが、みなさん本当に食べて、試してくれるんです。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 23,
+       "title": "A covered 名詞（Aでおおわれた名詞）",
+       "expl": "chocolate covered insects で「チョコレートでコーティングした虫」。",
+       "pattern": "A-covered 名詞",
+       "example": "snow-covered mountains"
+      }
+     ],
+     "len": 161
+    },
+    {
+     "body": "And I think it&#x27;s the concept that it&#x27;s an insect but usually they find that once they eat it, there isn&#x27;t anything <span class=\"w\" data-m=\"本来・もともと\">inherently</span> unpleasant about it.",
+     "gram": "And I think <span class=\"b3\">［</span>it&#x27;s <span class=\"g\">the concept that it&#x27;s an insect<sup>24</sup></span><span class=\"b3\">］</span> <span class=\"sl\">/</span> but usually they find <span class=\"b3\">［</span>that <span class=\"b2\">（</span><span class=\"g\">once they eat it<sup>25</sup></span><span class=\"b2\">）</span>, there isn&#x27;t anything inherently unpleasant about it<span class=\"b3\">］</span>.",
+     "ja": "問題は虫だという考えのほうで、たいてい一度食べてみると、それ自体にはもともといやなところは何もないとわかるんです。",
+     "voc": [
+      [
+       "inherently",
+       "本来・もともと",
+       "ɪnˈhɪrəntli"
+      ]
+     ],
+     "notes": [
+      {
+       "no": 24,
+       "title": "the concept that S V（〜という考え）",
+       "expl": "the concept that it's an insect で「それが虫だという考え」。that 節が concept の中身。",
+       "pattern": "the concept that S V",
+       "example": "the idea that money is everything"
+      },
+      {
+       "no": 25,
+       "title": "once S V（いったん〜すると）",
+       "expl": "once they eat it で「一度食べてみると」。",
+       "pattern": "Once S V, S V",
+       "example": "Once you start, you can't stop."
+      }
+     ],
+     "len": 146
+    },
+    {
+     "body": "It&#x27;s a little bit like eating just a bit of crunchy chocolate.",
+     "gram": "It&#x27;s a little bit <span class=\"g\">like eating just a bit of crunchy chocolate<sup>26</sup></span>.",
+     "ja": "ちょっとカリカリしたチョコレートを食べているようなものです。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 26,
+       "title": "like -ing（〜するようなもの）",
+       "expl": "a little bit like eating just a bit of crunchy chocolate で「ちょっとカリカリしたチョコを食べるようなもの」。like は前置詞。",
+       "pattern": "like -ing",
+       "example": "It's like riding a bike."
+      }
+     ],
+     "len": 62
+    }
+   ]
+  },
+  {
+   "t": 204,
+   "sents": [
+    {
+     "body": "Claire uses masking.",
+     "gram": "Claire uses masking.",
+     "ja": "クレアはマスキングを使っています。",
+     "voc": [],
+     "notes": [],
+     "len": 20
+    },
+    {
+     "body": "Masking is the act of stopping something from being seen.",
+     "gram": "Masking is the act of <span class=\"g\">stopping something from being seen<sup>27</sup></span>.",
+     "ja": "masking とは、何かが見えないようにすることです。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 27,
+       "title": "stop A from -ing（Aが〜するのを止める）",
+       "expl": "stopping something from being seen で「何かが見えないようにすること」。",
+       "pattern": "stop A from -ing",
+       "example": "Stop him from leaving."
+      }
+     ],
+     "len": 57
+    },
+    {
+     "body": "In Claire&#x27;s clinic, she masks the disliked foods with something that is liked.",
+     "gram": "In Claire&#x27;s clinic, she <span class=\"g\">masks the disliked foods with<sup>28</sup></span> <span class=\"ante\" data-a=\"a10\">something</span> <span class=\"b1 rel\" data-a=\"a10\"><span class=\"b1\">〈</span></span>that is liked<span class=\"b1\">〉</span>.",
+     "ja": "クレアの診療所では、嫌いな食べ物を、好きなもので隠しています。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 28,
+       "title": "mask A with B（AをBで隠す）",
+       "expl": "masks the disliked foods with something that is liked で「嫌いな食べ物を好きなもので隠す」。",
+       "pattern": "mask A with B",
+       "example": "She masked her face with a scarf."
+      }
+     ],
+     "len": 78
+    },
+    {
+     "body": "Yes, and what parents usually find out is that the food they dislike isn&#x27;t inherently bad.",
+     "gram": "Yes, and <span class=\"b3\">［</span><span class=\"g\">what parents usually find out<sup>29</sup></span><span class=\"b3\">］</span> is <span class=\"b3\">［</span>that <span class=\"ante\" data-a=\"a11\">the food</span> <span class=\"b1 rel\" data-a=\"a11\"><span class=\"b1\">〈</span></span>they dislike<span class=\"b1\">〉</span> isn&#x27;t inherently bad<span class=\"b3\">］</span>.",
+     "ja": "そう、それに親たちがたいてい気づくのは、嫌いな食べ物がもともと悪いものではないということです。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 29,
+       "title": "what 節が主語（〜なこと）",
+       "expl": "what parents usually find out is ... で「親たちがたいてい気づくのは…だ」。",
+       "pattern": "What S V is ...",
+       "example": "What I want is rest."
+      }
+     ],
+     "len": 90
+    },
+    {
+     "body": "The adverb inherently describes something that exists in a way which is natural or essential.",
+     "gram": "The adverb inherently describes something that exists in a way which is natural or essential.",
+     "ja": "副詞の inherently は、自然な、または本質的なかたちで存在するものを表します。",
+     "voc": [],
+     "notes": [],
+     "len": 93
+    },
+    {
+     "body": "So, insects aren&#x27;t inherently unpleasant to eat, some of us think they are because the concept of eating them could be strange to us culturally.",
+     "gram": "So, insects aren&#x27;t inherently <span class=\"g\">unpleasant to eat<sup>30</sup></span>, <span class=\"sl\">/</span> some of us think <span class=\"b3\">［</span>they are<span class=\"b3\">］</span> <span class=\"b2\">（</span>because the concept of eating them could be strange to us <span class=\"g\">culturally<sup>31</sup></span><span class=\"b2\">）</span>.",
+     "ja": "つまり、虫は食べるのがもともといやなものではありません。いやだと思う人がいるのは、虫を食べるという考えが文化的に奇妙に感じられるからです。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 30,
+       "title": "形容詞 to do（〜するのが…だ）",
+       "expl": "unpleasant to eat で「食べるのがいやだ」。",
+       "pattern": "形容詞 to do",
+       "example": "easy to read"
+      },
+      {
+       "no": 31,
+       "title": "culturally（文化的に）",
+       "expl": "strange to us culturally で「文化的に奇妙に感じる」。",
+       "pattern": "culturally 形容詞",
+       "example": "culturally important"
+      }
+     ],
+     "len": 144
+    }
+   ]
+  },
+  {
+   "t": 235,
+   "sents": [
+    {
+     "body": "We talked about how people sometimes fear trying new food.",
+     "gram": "We talked about <span class=\"b3\">［</span>how people sometimes <span class=\"g\">fear trying new food<sup>32</sup></span><span class=\"b3\">］</span>.",
+     "ja": "人は新しい食べ物を試すのを怖がることがある、という話をしましたね。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 32,
+       "title": "fear -ing（〜するのを怖がる）",
+       "expl": "fear trying new food で「新しい食べ物を試すのを怖がる」。",
+       "pattern": "fear -ing",
+       "example": "She fears flying."
+      }
+     ],
+     "len": 58
+    },
+    {
+     "body": "Claire talks about where these fears might come from.",
+     "gram": "Claire talks about where these fears might come from.",
+     "ja": "クレアは、そうした恐怖がどこから来るのかを話しています。",
+     "voc": [],
+     "notes": [],
+     "len": 53
+    },
+    {
+     "body": "For instance, just say that you had eaten prawns in the past and you had become unwell from eating them, you know, you had what you call a <span class=\"w\" data-m=\"あやしい・傷んだ\">dodgy</span> prawn.",
+     "gram": "For instance, <span class=\"g\">just say<sup>33</sup></span> <span class=\"b3\">［</span>that you had eaten prawns in the past and you had become unwell from eating them<span class=\"b3\">］</span>, <span class=\"sl\">/</span> you know, you had <span class=\"b3\">［</span>what you call a dodgy prawn<span class=\"b3\">］</span>.",
+     "ja": "たとえば、昔エビを食べて、それで具合が悪くなったとしましょう。いわゆる「傷んだエビ」に当たったわけです。",
+     "voc": [
+      [
+       "dodgy",
+       "あやしい・傷んだ",
+       "ˈdɑːdʒi"
+      ]
+     ],
+     "notes": [
+      {
+       "no": 33,
+       "title": "just say (that) S V（たとえば〜としよう）",
+       "expl": "just say that you had eaten prawns ... で「たとえば昔エビを食べたとしよう」。仮の話を出すときの会話表現。",
+       "pattern": "Just say S V",
+       "example": "Just say you won the lottery."
+      }
+     ],
+     "len": 151
+    },
+    {
+     "body": "There&#x27;s a good chance that you might actually associate that with eating the prawn and think, oh, I don&#x27;t want to eat the prawn again because it&#x27;s going to make me unwell.",
+     "gram": "There&#x27;s <span class=\"g\">a good chance<sup>34</sup></span> <span class=\"b3\">［</span>that you might actually <span class=\"g\">associate that with eating the prawn<sup>35</sup></span><span class=\"b3\">］</span> and think, <span class=\"sl\">/</span> oh, I don&#x27;t want to eat the prawn again <span class=\"b2\">（</span>because it&#x27;s going to <span class=\"g\">make me unwell<sup>36</sup></span><span class=\"b2\">）</span>.",
+     "ja": "すると、そのことをエビを食べることと結びつけて、「ああ、またエビを食べたら具合が悪くなるから食べたくない」と思う可能性が高いのです。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 34,
+       "title": "there's a good chance (that) S V（〜する可能性が高い）",
+       "expl": "There's a good chance that you might actually associate ... で「…と結びつける可能性が高い」。",
+       "pattern": "There's a good chance S V",
+       "example": "There's a good chance it'll rain."
+      },
+      {
+       "no": 35,
+       "title": "associate A with B（AをBと結びつける）",
+       "expl": "associate that with eating the prawn で「それをエビを食べることと結びつける」。",
+       "pattern": "associate A with B",
+       "example": "I associate summer with the beach."
+      },
+      {
+       "no": 36,
+       "title": "make O 形容詞（Oを〜にする）",
+       "expl": "it's going to make me unwell で「具合が悪くなる」。",
+       "pattern": "make O 形容詞",
+       "example": "It made me sick."
+      }
+     ],
+     "len": 171
+    },
+    {
+     "body": "So, that&#x27;s the sort of fear based <span class=\"w\" data-m=\"避けること\">avoidance</span>.",
+     "gram": "So, that&#x27;s the sort of fear based avoidance.",
+     "ja": "それが、恐怖にもとづく回避というものです。",
+     "voc": [
+      [
+       "avoidance",
+       "避けること",
+       "əˈvɔɪdəns"
+      ]
+     ],
+     "notes": [],
+     "len": 44
+    }
+   ]
+  },
+  {
+   "t": 264,
+   "sents": [
+    {
+     "body": "Claire said that you&#x27;re likely to have a fear of a food if you&#x27;ve had a bad experience with it.",
+     "gram": "Claire said <span class=\"b3\">［</span>that you&#x27;re <span class=\"g\">likely to have a fear of a food<sup>37</sup></span> <span class=\"b2\">（</span>if you&#x27;ve had a bad experience with it<span class=\"b2\">）</span><span class=\"b3\">］</span>.",
+     "ja": "クレアは、ある食べ物で嫌な経験をすると、その食べ物を怖がるようになりやすいと言いました。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 37,
+       "title": "be likely to do（〜しやすい・しそうだ）",
+       "expl": "you're likely to have a fear of a food で「その食べ物を怖がりやすい」。",
+       "pattern": "be likely to do",
+       "example": "It's likely to rain."
+      }
+     ],
+     "len": 95
+    },
+    {
+     "body": "She uses the example of eating a dodgy prawn, which would make you unwell.",
+     "gram": "She uses the example of eating a dodgy prawn, which would make you unwell.",
+     "ja": "彼女は、具合が悪くなるような傷んだエビを食べた例を挙げています。",
+     "voc": [],
+     "notes": [],
+     "len": 74
+    },
+    {
+     "body": "If something is dodgy, it&#x27;s generally bad or has a bad reputation.",
+     "gram": "If something is dodgy, it&#x27;s generally bad or has a bad reputation.",
+     "ja": "何かが dodgy だとは、たいてい悪い、あるいは評判が悪いということです。",
+     "voc": [],
+     "notes": [],
+     "len": 66
+    },
+    {
+     "body": "But when we talk about food, it could mean that it&#x27;s undercooked, old or has been left out, therefore making you sick.",
+     "gram": "But <span class=\"b2\">（</span>when we talk about food<span class=\"b2\">）</span>, it could mean <span class=\"b3\">［</span>that it&#x27;s undercooked, old or <span class=\"g\">has been left out<sup>38</sup></span><span class=\"b3\">］</span>, <span class=\"sl\">/</span> <span class=\"g\">therefore making you sick<sup>39</sup></span>.",
+     "ja": "でも食べ物の話では、火が通っていない、古い、出しっぱなしだった、などで具合が悪くなるという意味にもなります。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 38,
+       "title": "be left out（出しっぱなしにされる）",
+       "expl": "has been left out で「出しっぱなしだった」。",
+       "pattern": "be left out",
+       "example": "The milk was left out all night."
+      },
+      {
+       "no": 39,
+       "title": "therefore -ing（その結果〜する）",
+       "expl": "therefore making you sick で「その結果、具合が悪くなる」。",
+       "pattern": "..., therefore -ing",
+       "example": "It rained, therefore making the roads wet."
+      }
+     ],
+     "len": 118
+    },
+    {
+     "body": "In fact, we may avoid dodgy things.",
+     "gram": "In fact, we may avoid dodgy things.",
+     "ja": "実際、私たちはあやしいものを避けるかもしれません。",
+     "voc": [],
+     "notes": [],
+     "len": 35
+    },
+    {
+     "body": "To avoid is to keep away from something.",
+     "gram": "To avoid is to <span class=\"g\">keep away from something<sup>40</sup></span>.",
+     "ja": "avoid とは、何かから離れておくことです。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 40,
+       "title": "keep away from A（Aから離れておく）",
+       "expl": "keep away from something で「何かから離れておく」。",
+       "pattern": "keep away from A",
+       "example": "Keep away from the fire."
+      }
+     ],
+     "len": 40
+    },
+    {
+     "body": "So, avoidance is the act of keeping away.",
+     "gram": "So, avoidance is the act of keeping away.",
+     "ja": "だから avoidance は、離れておくことです。",
+     "voc": [],
+     "notes": [],
+     "len": 41
+    }
+   ]
+  },
+  {
+   "t": 295,
+   "sents": [
+    {
+     "body": "Now, Neil, That reminds me of the question you asked earlier.",
+     "gram": "Now, Neil, That <span class=\"g\">reminds me of<sup>41</sup></span> <span class=\"ante\" data-a=\"a12\">the question</span> <span class=\"b1 rel\" data-a=\"a12\"><span class=\"b1\">〈</span></span>you asked earlier<span class=\"b1\">〉</span>.",
+     "ja": "ねえニール、それで思い出したけど、さっきのクイズは？",
+     "voc": [],
+     "notes": [
+      {
+       "no": 41,
+       "title": "remind A of B（AにBを思い出させる）",
+       "expl": "That reminds me of the question で「それでクイズを思い出した」。",
+       "pattern": "remind A of B",
+       "example": "This reminds me of home."
+      }
+     ],
+     "len": 61
+    },
+    {
+     "body": "Ah, yes.",
+     "gram": "Ah, yes.",
+     "ja": "ああ、そうだね。",
+     "voc": [],
+     "notes": [],
+     "len": 8
+    },
+    {
+     "body": "I asked you what word means to have a fear of new things, and you answered, c) neophobia.",
+     "gram": "I asked you what word means to have a fear of new things, and you answered, c) neophobia.",
+     "ja": "新しいものを怖がることを表す言葉はどれかと聞いて、きみは c) neophobia と答えた。",
+     "voc": [],
+     "notes": [],
+     "len": 89
+    },
+    {
+     "body": "And, Becca, I&#x27;m pleased to say your answer was correct!",
+     "gram": "And, Becca, <span class=\"g\">I&#x27;m pleased to say<sup>42</sup></span> <span class=\"b3\">［</span>your answer was correct<span class=\"b3\">］</span>!",
+     "ja": "ベッカ、うれしいことに正解だよ！",
+     "voc": [],
+     "notes": [
+      {
+       "no": 42,
+       "title": "I'm pleased to say (that) S V（うれしいことに〜）",
+       "expl": "I'm pleased to say your answer was correct で「うれしいことに正解だ」。",
+       "pattern": "I'm pleased to say S V",
+       "example": "I'm pleased to say we won."
+      }
+     ],
+     "len": 55
+    },
+    {
+     "body": "So, my thinking was right!",
+     "gram": "So, my thinking was right!",
+     "ja": "じゃあ、私の考え方は合っていたのね！",
+     "voc": [],
+     "notes": [],
+     "len": 26
+    },
+    {
+     "body": "That&#x27;s great.",
+     "gram": "That&#x27;s great.",
+     "ja": "よかった。",
+     "voc": [],
+     "notes": [],
+     "len": 13
+    }
+   ]
+  },
+  {
+   "t": 312,
+   "sents": [
+    {
+     "body": "Now let&#x27;s have a recap of the language we&#x27;ve learnt in this episode, starting with &#x27;hard-wired&#x27;, which describes automatically thinking or behaving in a particular way, because of genetics, for example.",
+     "gram": "Now let&#x27;s <span class=\"g\">have a recap of<sup>43</sup></span> <span class=\"ante\" data-a=\"a13\">the language</span> <span class=\"b1 rel\" data-a=\"a13\"><span class=\"b1\">〈</span></span>we&#x27;ve learnt in this episode<span class=\"b1\">〉</span>, <span class=\"sl\">/</span> <span class=\"g\">starting with &#x27;hard-wired&#x27;<sup>44</sup></span>, <span class=\"sl\">/</span> <span class=\"b1\">〈</span>which describes automatically thinking or behaving in a particular way, because of genetics, for example<span class=\"b1\">〉</span>.",
+     "ja": "では、この回で学んだ言葉をおさらいしましょう。まずは hard-wired、たとえば遺伝のせいで、自動的にある考え方やふるまいをすることを表します。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 43,
+       "title": "have a recap of A（Aをおさらいする）",
+       "expl": "have a recap of the language we've learnt で「学んだ言葉をおさらいする」。",
+       "pattern": "have a recap of A",
+       "example": "Let's have a recap of the rules."
+      },
+      {
+       "no": 44,
+       "title": "starting with A（Aから始めて）",
+       "expl": "starting with 'hard-wired' で「hard-wired から始めて」。",
+       "pattern": "..., starting with A",
+       "example": "Let's start with you."
+      }
+     ],
+     "len": 202
+    },
+    {
+     "body": "&#x27;Via&#x27; is a preposition that means by way of or by use of.",
+     "gram": "&#x27;Via&#x27; is a preposition that means by way of or by use of.",
+     "ja": "via は、「〜を通って」「〜を使って」という意味の前置詞です。",
+     "voc": [],
+     "notes": [],
+     "len": 57
+    },
+    {
+     "body": "We had &#x27;masking&#x27;, that&#x27;s hiding or stopping something from being seen.",
+     "gram": "We had &#x27;masking&#x27;, that&#x27;s hiding or stopping something from being seen.",
+     "ja": "masking もありました。何かを隠したり、見えないようにしたりすることです。",
+     "voc": [],
+     "notes": [],
+     "len": 70
+    },
+    {
+     "body": "The adverb &#x27;inherently&#x27; describes something that exists in a way which is natural or essential.",
+     "gram": "The adverb &#x27;inherently&#x27; describes something that exists in a way which is natural or essential.",
+     "ja": "副詞の inherently は、自然な、または本質的なかたちで存在するものを表します。",
+     "voc": [],
+     "notes": [],
+     "len": 95
+    },
+    {
+     "body": "We also had &#x27;avoidance&#x27;, that is the act of keeping away from something.",
+     "gram": "We also had &#x27;avoidance&#x27;, that is the act of keeping away from something.",
+     "ja": "avoidance もありました。何かから離れておくことです。",
+     "voc": [],
+     "notes": [],
+     "len": 72
+    },
+    {
+     "body": "And finally, when we talk about food, &#x27;dodgy&#x27; means something that can make you unwell.",
+     "gram": "And finally, when we talk about food, &#x27;dodgy&#x27; means something that can make you unwell.",
+     "ja": "そして最後に、食べ物の話で dodgy とは、具合を悪くさせるかもしれないもののことです。",
+     "voc": [],
+     "notes": [],
+     "len": 87
+    }
+   ]
+  },
+  {
+   "t": 351,
+   "sents": [
+    {
+     "body": "Once again, our six minutes are up, but head over to our website, bbclearningenglish.com for a quiz and worksheet for this episode.",
+     "gram": "Once again, our six minutes <span class=\"g\">are up<sup>45</sup></span>, <span class=\"sl\">/</span> but <span class=\"g\">head over to our website<sup>46</sup></span>, bbclearningenglish.com <span class=\"sl\">/</span> for a quiz and worksheet for this episode.",
+     "ja": "今回も6分が終わりました。でも、ウェブサイト bbclearningenglish.com に行って、この回のクイズとワークシートをやってみてね。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 45,
+       "title": "S is/are up（時間が終わる）",
+       "expl": "our six minutes are up で「6分が終わった」。",
+       "pattern": "time is up",
+       "example": "Time's up!"
+      },
+      {
+       "no": 46,
+       "title": "head over to A（Aへ向かう）",
+       "expl": "head over to our website で「ウェブサイトに行ってね」。",
+       "pattern": "head over to A",
+       "example": "Let's head over to the park."
+      }
+     ],
+     "len": 131
+    },
+    {
+     "body": "See you there soon.",
+     "gram": "See you there soon.",
+     "ja": "またそこで会いましょう。",
+     "voc": [],
+     "notes": [],
+     "len": 19
+    },
+    {
+     "body": "But for now, it&#x27;s goodbye.",
+     "gram": "But for now, it&#x27;s goodbye.",
+     "ja": "でも今はさようなら。",
+     "voc": [],
+     "notes": [],
+     "len": 26
+    },
+    {
+     "body": "Goodbye.",
+     "gram": "Goodbye.",
+     "ja": "さようなら。",
+     "voc": [],
+     "notes": [],
+     "len": 8
+    }
+   ]
+  }
+ ]
+}
