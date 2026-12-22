@@ -1,0 +1,970 @@
+{
+ "id": "ut3b9qDHvEQ",
+ "title": "Children in war zones",
+ "source": "BBC 6 Minute English",
+ "duration": 391,
+ "ted": "https://www.bbc.co.uk/learningenglish/english/features/6-minute-english",
+ "linkLabel": "BBCのページ",
+ "slug": "children-in-war-zones",
+ "added": "2026-12-22",
+ "minutes": 6,
+ "paras": [
+  {
+   "t": 0,
+   "sents": [
+    {
+     "body": "Hello. This is 6 Minute English from BBC Learning English.",
+     "gram": "Hello. This is 6 Minute English from BBC Learning English.",
+     "ja": "こんにちは。BBCラーニング・イングリッシュの「6ミニット・イングリッシュ」です。",
+     "voc": [],
+     "notes": [],
+     "len": 58
+    },
+    {
+     "body": "I&#x27;m Neil.",
+     "gram": "I&#x27;m Neil.",
+     "ja": "ニールです。",
+     "voc": [],
+     "notes": [],
+     "len": 9
+    },
+    {
+     "body": "And I&#x27;m Becca.",
+     "gram": "And I&#x27;m Becca.",
+     "ja": "ベッカです。",
+     "voc": [],
+     "notes": [],
+     "len": 14
+    },
+    {
+     "body": "Now, today we&#x27;re going to be talking about the very serious topic of war and how it affects children.",
+     "gram": "Now, today we&#x27;re going to be talking about the very serious topic of war <span class=\"sl\">/</span> and <span class=\"b3\">［</span>how it <span class=\"g\">affects children<sup>1</sup></span><span class=\"b3\">］</span>.",
+     "ja": "さて今日は、戦争と、それが子どもにどう影響するかという、とても重いテーマについて話します。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 1,
+       "title": "affect A（Aに影響する）",
+       "expl": "how it affects children で「それが子どもにどう影響するか」。affect は動詞、effect は名詞。",
+       "pattern": "affect A",
+       "example": "Stress affects sleep."
+      }
+     ],
+     "len": 101
+    },
+    {
+     "body": "Some of the discussions you hear will mention death and <span class=\"w\" data-m=\"心の傷・トラウマ\">trauma</span>.",
+     "gram": "Some of <span class=\"ante\" data-a=\"a1\">the discussions</span> <span class=\"b1 rel\" data-a=\"a1\"><span class=\"b1\">〈</span></span>you hear<span class=\"b1\">〉</span> will mention death and trauma.",
+     "ja": "聞く話の中には、死やトラウマに触れるものもあります。",
+     "voc": [
+      [
+       "trauma",
+       "心の傷・トラウマ",
+       "ˈtrɔːmə"
+      ]
+     ],
+     "notes": [],
+     "len": 63
+    },
+    {
+     "body": "We won&#x27;t go into detail, but if you think you may feel uncomfortable, you can check the transcript for this episode before listening to it on our website, bbclearningenglish.com.",
+     "gram": "We won&#x27;t <span class=\"g\">go into detail<sup>2</sup></span>, <span class=\"sl\">/</span> but <span class=\"b2\">（</span>if you think <span class=\"b3\">［</span>you may feel uncomfortable<span class=\"b3\">］</span><span class=\"b2\">）</span>, <span class=\"sl\">/</span> you can check the transcript for this episode <span class=\"g\">before listening to it<sup>3</sup></span> on our website, bbclearningenglish.com.",
+     "ja": "詳しくは触れませんが、つらく感じるかもしれないと思ったら、聞く前にウェブサイト bbclearningenglish.com でこの回の書き起こしを確かめてください。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 2,
+       "title": "go into detail（詳しく話す）",
+       "expl": "We won't go into detail で「詳しくは触れない」。",
+       "pattern": "go into detail",
+       "example": "I won't go into detail."
+      },
+      {
+       "no": 3,
+       "title": "before -ing（〜する前に）",
+       "expl": "before listening to it で「それを聞く前に」。",
+       "pattern": "before -ing",
+       "example": "Wash your hands before eating."
+      }
+     ],
+     "len": 178
+    },
+    {
+     "body": "And remember, you&#x27;ll find all this episode&#x27;s vocabulary, along with the free worksheet and many other six minute English episodes on our website, bbclearningenglish.com.",
+     "gram": "And remember, you&#x27;ll find all this episode&#x27;s vocabulary, <span class=\"sl\">/</span> <span class=\"g\">along with the free worksheet and many other six minute English episodes<sup>4</sup></span> <span class=\"sl\">/</span> on our website, bbclearningenglish.com.",
+     "ja": "それから、この回の語彙はすべて、無料のワークシートやほかの多くの回と一緒に、ウェブサイト bbclearningenglish.com にあります。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 4,
+       "title": "along with A（Aと一緒に）",
+       "expl": "along with the free worksheet ... で「無料のワークシート…と一緒に」。",
+       "pattern": "A along with B",
+       "example": "I bought a pen along with a notebook."
+      }
+     ],
+     "len": 169
+    }
+   ]
+  },
+  {
+   "t": 37,
+   "sents": [
+    {
+     "body": "The most recent figure from 2024 says that 520 million children are living in conflict zones.",
+     "gram": "The most recent figure from 2024 says <span class=\"b3\">［</span>that 520 million children are living in <span class=\"g\">conflict zones<sup>5</sup></span><span class=\"b3\">］</span>.",
+     "ja": "2024年の最新の数字では、5億2,000万人の子どもが紛争地帯で暮らしています。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 5,
+       "title": "conflict zone（紛争地帯）",
+       "expl": "war zone（戦場）とほぼ同じ意味で使う。",
+       "pattern": "live in a conflict zone",
+       "example": "aid for conflict zones"
+      }
+     ],
+     "len": 93
+    },
+    {
+     "body": "That&#x27;s about one in every five children worldwide.",
+     "gram": "That&#x27;s about <span class=\"g\">one in every five children<sup>6</sup></span> worldwide.",
+     "ja": "これは世界の子どものおよそ5人に1人にあたります。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 6,
+       "title": "one in every 数（〜人に1人）",
+       "expl": "one in every five children で「子どもの5人に1人」。",
+       "pattern": "one in every N A",
+       "example": "one in every ten people"
+      }
+     ],
+     "len": 50
+    },
+    {
+     "body": "In this episode, we&#x27;ll hear from Fergal Keane on the BBC World Service programme, The Global Story.",
+     "gram": "In this episode, we&#x27;ll hear from Fergal Keane on the BBC World Service programme, The Global Story.",
+     "ja": "今回は、BBCワールド・サービスの番組「ザ・グローバル・ストーリー」から、ファーガル・キーンの話を聞きます。",
+     "voc": [],
+     "notes": [],
+     "len": 99
+    },
+    {
+     "body": "Fergal is a BBC reporter best known for reporting from war zones around the world, and as a result he developed PTSD, which is a type of stress <span class=\"w\" data-m=\"障害\">disorder</span>.",
+     "gram": "Fergal is a BBC reporter <span class=\"g\">best known for reporting from war zones<sup>7</sup></span> around the world, <span class=\"sl\">/</span> and <span class=\"g\">as a result<sup>8</sup></span> he developed PTSD, <span class=\"sl\">/</span> <span class=\"b1\">〈</span>which is a type of stress disorder<span class=\"b1\">〉</span>.",
+     "ja": "ファーガルは、世界各地の戦場からの報道で最もよく知られるBBCの記者で、その結果、ストレス障害の一種であるPTSDを発症しました。",
+     "voc": [
+      [
+       "disorder",
+       "障害",
+       "dɪsˈɔːrdər"
+      ]
+     ],
+     "notes": [
+      {
+       "no": 7,
+       "title": "best known for A（Aで最もよく知られる）",
+       "expl": "a BBC reporter best known for reporting from war zones で「戦場からの報道で最もよく知られるBBCの記者」。",
+       "pattern": "名詞 best known for A",
+       "example": "a singer best known for her ballads"
+      },
+      {
+       "no": 8,
+       "title": "as a result（その結果）",
+       "expl": "as a result he developed PTSD で「その結果、PTSDを発症した」。develop は病気を「発症する」。",
+       "pattern": "As a result, S V",
+       "example": "As a result, he was late."
+      }
+     ],
+     "len": 153
+    },
+    {
+     "body": "We&#x27;ll be finding out what PTSD stands for at the end of the programme.",
+     "gram": "We&#x27;ll be finding out <span class=\"b3\">［</span>what PTSD <span class=\"g\">stands for<sup>9</sup></span><span class=\"b3\">］</span> at the end of the programme.",
+     "ja": "PTSDが何の略かは、番組の最後でわかります。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 9,
+       "title": "stand for A（Aの略である）",
+       "expl": "what PTSD stands for で「PTSDが何の略か」。",
+       "pattern": "A stands for B",
+       "example": "UN stands for United Nations."
+      }
+     ],
+     "len": 70
+    }
+   ]
+  },
+  {
+   "t": 72,
+   "sents": [
+    {
+     "body": "Now in the clips, we&#x27;ll hear Asma Khalid ask Fergal Keane about his own experience with childhood trauma.",
+     "gram": "Now in the clips, we&#x27;ll <span class=\"g\">hear Asma Khalid ask Fergal Keane<sup>10</sup></span> about his own experience with childhood trauma.",
+     "ja": "クリップでは、アスマ・ハリドがファーガル・キーンに、子どものころの心の傷の体験について尋ねるのを聞きます。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 10,
+       "title": "hear A do（Aが〜するのを聞く）",
+       "expl": "hear Asma Khalid ask Fergal Keane で「アスマ・ハリドがファーガル・キーンに尋ねるのを聞く」。知覚動詞 ＋ 原形。",
+       "pattern": "hear A do",
+       "example": "I heard her sing."
+      }
+     ],
+     "len": 105
+    },
+    {
+     "body": "Fergal grew up in a home with an alcoholic father.",
+     "gram": "Fergal grew up in a home with an alcoholic father.",
+     "ja": "ファーガルは、アルコール依存の父親がいる家で育ちました。",
+     "voc": [],
+     "notes": [],
+     "len": 50
+    },
+    {
+     "body": "Asma wanted to know how Fergal&#x27;s own childhood trauma affected his reporting on the experiences of children in war zones.",
+     "gram": "Asma wanted to know <span class=\"b3\">［</span>how Fergal&#x27;s own childhood trauma affected his <span class=\"g\">reporting on the experiences of children<sup>11</sup></span> in war zones<span class=\"b3\">］</span>.",
+     "ja": "アスマは、ファーガル自身の子どものころの心の傷が、戦場の子どもたちの体験の報道にどう影響したかを知りたかったのです。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 11,
+       "title": "reporting on A（Aの報道）",
+       "expl": "his reporting on the experiences of children で「子どもたちの体験の報道」。report on A は「Aについて報道する」。",
+       "pattern": "report on A",
+       "example": "She reports on politics."
+      }
+     ],
+     "len": 121
+    },
+    {
+     "body": "I was <span class=\"w\" data-m=\"過度に警戒した\">hypervigilant</span> from the very earliest age, obviously watching out, you know, am I under a threat?",
+     "gram": "I was hypervigilant <span class=\"g\">from the very earliest age<sup>12</sup></span>, <span class=\"sl\">/</span> obviously <span class=\"g\">watching out<sup>13</sup></span>, you know, <span class=\"sl\">/</span> am I <span class=\"g\">under a threat<sup>14</sup></span>?",
+     "ja": "私はごく幼いころから過度に警戒していました。もちろん、ずっと気をつけていたんです。自分は脅かされていないか？",
+     "voc": [
+      [
+       "hypervigilant",
+       "過度に警戒した",
+       "ˌhaɪpərˈvɪdʒɪlənt"
+      ]
+     ],
+     "notes": [
+      {
+       "no": 12,
+       "title": "from the very earliest age（ごく幼いころから）",
+       "expl": "very が最上級を強めている。",
+       "pattern": "from the very earliest age",
+       "example": "He played piano from a very early age."
+      },
+      {
+       "no": 13,
+       "title": "watch out（気をつける・警戒する）",
+       "expl": "watching out で「ずっと警戒していて」。",
+       "pattern": "watch out (for A)",
+       "example": "Watch out for cars!"
+      },
+      {
+       "no": 14,
+       "title": "under (a) threat（脅かされて）",
+       "expl": "am I under a threat? で「自分は脅かされていないか？」。",
+       "pattern": "be under threat",
+       "example": "The forest is under threat."
+      }
+     ],
+     "len": 102
+    },
+    {
+     "body": "Is there a danger to me here?",
+     "gram": "Is there a danger to me here?",
+     "ja": "ここに自分への危険はないか？と。",
+     "voc": [],
+     "notes": [],
+     "len": 29
+    }
+   ]
+  },
+  {
+   "t": 99,
+   "sents": [
+    {
+     "body": "Fergal mentions that he was hypervigilant because he was in dangerous situations as a child.",
+     "gram": "Fergal mentions <span class=\"b3\">［</span>that he was hypervigilant <span class=\"b2\">（</span>because he was in dangerous situations <span class=\"g\">as a child<sup>15</sup></span><span class=\"b2\">）</span><span class=\"b3\">］</span>.",
+     "ja": "ファーガルは、子どものころ危ない状況にいたので、過度に警戒していたと言っています。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 15,
+       "title": "as a child（子どものころ）",
+       "expl": "as a child で「子どもとして・子どものころ」。",
+       "pattern": "as a child",
+       "example": "As a child, I loved trains."
+      }
+     ],
+     "len": 92
+    },
+    {
+     "body": "The adjective <span class=\"w\" data-m=\"用心深い\">vigilant</span> means to always be careful to notice things, particularly when there&#x27;s a possibility of danger.",
+     "gram": "The adjective vigilant means to always <span class=\"g\">be careful to notice things<sup>16</sup></span>, <span class=\"sl\">/</span> particularly <span class=\"b2\">（</span>when there&#x27;s a possibility of danger<span class=\"b2\">）</span>.",
+     "ja": "形容詞の vigilant は、特に危険がありそうなときに、いつも気をつけて物事に気づこうとしている、という意味です。",
+     "voc": [
+      [
+       "vigilant",
+       "用心深い",
+       "ˈvɪdʒɪlənt"
+      ]
+     ],
+     "notes": [
+      {
+       "no": 16,
+       "title": "be careful to do（気をつけて〜する）",
+       "expl": "be careful to notice things で「気をつけて物事に気づこうとする」。",
+       "pattern": "be careful to do",
+       "example": "Be careful to lock the door."
+      }
+     ],
+     "len": 118
+    },
+    {
+     "body": "Yes, and the <span class=\"w\" data-m=\"接頭辞\">prefix</span> hyper expresses that there is a lot of or even too much of something.",
+     "gram": "Yes, and the prefix hyper expresses <span class=\"b3\">［</span>that there is a lot of or even too much of something<span class=\"b3\">］</span>.",
+     "ja": "そう、それに接頭辞の hyper は、何かがたくさん、あるいは多すぎるほどあることを表します。",
+     "voc": [
+      [
+       "prefix",
+       "接頭辞",
+       "ˈpriːfɪks"
+      ]
+     ],
+     "notes": [],
+     "len": 89
+    },
+    {
+     "body": "Though neutral, it is often used in negative or critical contexts.",
+     "gram": "<span class=\"b2\">（</span><span class=\"g\">Though neutral<sup>17</sup></span><span class=\"b2\">）</span>, <span class=\"sl\">/</span> it is often used in negative or critical contexts.",
+     "ja": "中立的な言葉ですが、否定的・批判的な文脈でよく使われます。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 17,
+       "title": "though ＋ 形容詞（〜だけれども）",
+       "expl": "Though neutral で「中立的だけれども」。though の後ろの it is が省かれている。",
+       "pattern": "Though 形容詞, S V",
+       "example": "Though tired, she kept going."
+      }
+     ],
+     "len": 66
+    },
+    {
+     "body": "So, hyper vigilant means very, very careful, sometimes too careful and thoughtful.",
+     "gram": "So, hyper vigilant means very, very careful, sometimes too careful and thoughtful.",
+     "ja": "つまり hyper vigilant は、とてもとても注意深い、ときには注意しすぎて考えすぎる、という意味です。",
+     "voc": [],
+     "notes": [],
+     "len": 82
+    },
+    {
+     "body": "Hypervigilence, the noun, is a state of extreme <span class=\"w\" data-m=\"警戒・油断のなさ\">alertness</span> and sensitivity to surroundings, possibly because of extreme anxiety.",
+     "gram": "Hypervigilence, the noun, <span class=\"sl\">/</span> is a state of extreme alertness and <span class=\"g\">sensitivity to surroundings<sup>18</sup></span>, <span class=\"sl\">/</span> possibly because of extreme anxiety.",
+     "ja": "名詞の hypervigilence は、強い不安のせいで、まわりにとても敏感で、極度に警戒している状態です。",
+     "voc": [
+      [
+       "alertness",
+       "警戒・油断のなさ",
+       "əˈlɜːrtnəs"
+      ]
+     ],
+     "notes": [
+      {
+       "no": 18,
+       "title": "sensitivity to A（Aへの敏感さ）",
+       "expl": "sensitivity to surroundings で「まわりへの敏感さ」。",
+       "pattern": "sensitivity to A",
+       "example": "sensitivity to light"
+      }
+     ],
+     "len": 127
+    }
+   ]
+  },
+  {
+   "t": 139,
+   "sents": [
+    {
+     "body": "Now let&#x27;s hear from Fergal as he talks about research on the experiences of children in war zones.",
+     "gram": "Now let&#x27;s hear from Fergal as he talks about research on the experiences of children in war zones.",
+     "ja": "では、ファーガルが戦場の子どもたちの体験についての研究を語るのを聞きましょう。",
+     "voc": [],
+     "notes": [],
+     "len": 98
+    },
+    {
+     "body": "I mean, they disagree about a few things, but on this they&#x27;re absolutely of one mind.",
+     "gram": "I mean, they disagree about a few things, <span class=\"sl\">/</span> but on this they&#x27;re absolutely <span class=\"g\">of one mind<sup>19</sup></span>.",
+     "ja": "研究者たちはいくつかの点では意見が分かれますが、この点では完全に一致しています。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 19,
+       "title": "be of one mind（意見が一致している）",
+       "expl": "they're absolutely of one mind で「完全に意見が一致している」。",
+       "pattern": "be of one mind on A",
+       "example": "We're of one mind on this."
+      }
+     ],
+     "len": 85
+    },
+    {
+     "body": "Fergal mentions that they, the researchers, disagree about their findings, but they&#x27;re absolutely of one mind when considering the recovery from war trauma.",
+     "gram": "Fergal mentions <span class=\"b3\">［</span>that they, the researchers, disagree about their findings, <span class=\"sl\">/</span> but they&#x27;re absolutely of one mind <span class=\"b2\">（</span>when considering the recovery from war trauma<span class=\"b2\">）</span><span class=\"b3\">］</span>.",
+     "ja": "ファーガルは、研究者たちは研究結果については意見が分かれるけれど、戦争の心の傷からの回復を考える点では完全に一致している、と言っています。",
+     "voc": [],
+     "notes": [],
+     "len": 156
+    },
+    {
+     "body": "If you are of one mind, you are of a group of people that share the same opinion, desire, or viewpoint on a matter.",
+     "gram": "<span class=\"b2\">（</span>If you are of one mind<span class=\"b2\">）</span>, <span class=\"sl\">/</span> you are of <span class=\"ante\" data-a=\"a2\">a group of people</span> <span class=\"b1 rel\" data-a=\"a2\"><span class=\"b1\">〈</span></span>that share the same opinion, desire, or viewpoint on a matter<span class=\"b1\">〉</span>.",
+     "ja": "of one mind とは、ある事柄について同じ意見・望み・見方を持つ人たちの1人だということです。",
+     "voc": [],
+     "notes": [],
+     "len": 115
+    },
+    {
+     "body": "Researchers may disagree on whether the experiences of children in war zones is improving, but on the point of recovery, they are of one mind in that you can&#x27;t recover from war trauma if you continue living with it.",
+     "gram": "Researchers may disagree on <span class=\"b3\">［</span><span class=\"g\">whether the experiences of children in war zones is improving<sup>20</sup></span><span class=\"b3\">］</span>, <span class=\"sl\">/</span> but on the point of recovery, they are of one mind <span class=\"sl\">/</span> <span class=\"g\">in that<sup>21</sup></span> you can&#x27;t recover from war trauma <span class=\"b2\">（</span>if you <span class=\"g\">continue living with it<sup>22</sup></span><span class=\"b2\">）</span>.",
+     "ja": "研究者たちは、戦場の子どもたちの状況が良くなっているかどうかでは意見が分かれるかもしれませんが、回復については、心の傷を抱えたまま暮らし続ければ回復できない、という点で一致しています。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 20,
+       "title": "whether S V（〜かどうか）",
+       "expl": "disagree on whether ... is improving で「…が良くなっているかどうかで意見が分かれる」。",
+       "pattern": "whether S V",
+       "example": "I don't know whether he'll come."
+      },
+      {
+       "no": 21,
+       "title": "in that S V（〜という点で）",
+       "expl": "they are of one mind in that you can't recover ... で「…回復できないという点で一致している」。",
+       "pattern": "in that S V",
+       "example": "It's useful in that it saves time."
+      },
+      {
+       "no": 22,
+       "title": "continue -ing（〜し続ける）",
+       "expl": "continue living with it で「それを抱えたまま暮らし続ける」。",
+       "pattern": "continue -ing",
+       "example": "She continued working."
+      }
+     ],
+     "len": 215
+    }
+   ]
+  },
+  {
+   "t": 183,
+   "sents": [
+    {
+     "body": "Fergal goes on to talk about some of the ways in which these children might be helped.",
+     "gram": "Fergal <span class=\"g\">goes on to talk about<sup>23</sup></span> some of <span class=\"ante\" data-a=\"a3\">the ways</span> <span class=\"b1 rel\" data-a=\"a3\"><span class=\"b1\">〈</span></span><span class=\"g\">in which<sup>24</sup></span> these children might be helped<span class=\"b1\">〉</span>.",
+     "ja": "ファーガルは続けて、こうした子どもたちを助ける方法のいくつかについて話します。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 23,
+       "title": "go on to do（続けて〜する）",
+       "expl": "goes on to talk about ... で「続けて…について話す」。",
+       "pattern": "go on to do",
+       "example": "He went on to explain the rules."
+      },
+      {
+       "no": 24,
+       "title": "前置詞 ＋ 関係代名詞 in which（その中で〜する）",
+       "expl": "the ways in which these children might be helped で「こうした子どもたちが助けられうる方法」。",
+       "pattern": "the way(s) in which S V",
+       "example": "the way in which he spoke"
+      }
+     ],
+     "len": 86
+    },
+    {
+     "body": "And so there&#x27;s a new field of theory, well, I mean, relatively new field of theory, which encourages children to slowly and carefully try to <span class=\"w\" data-m=\"向き合う\">confront</span>, obviously not death and <span class=\"w\" data-m=\"虐殺\">massacre</span> again, but things like learning to sleep alone, not having to sleep with a parent because that&#x27;s what they did during the war, because they were so <span class=\"w\" data-m=\"いつも・一貫して\">consistently</span> terrified.",
+     "gram": "And so there&#x27;s <span class=\"ante\" data-a=\"a4\">a new field of theory</span>, well, I mean, relatively new field of theory, <span class=\"sl\">/</span> <span class=\"b1 rel\" data-a=\"a4\"><span class=\"b1\">〈</span></span>which <span class=\"g\">encourages children to slowly and carefully try to<sup>25</sup></span> confront, <span class=\"sl\">/</span> obviously not death and massacre again, <span class=\"sl\">/</span> but things like learning to sleep alone, <span class=\"sl\">/</span> not having to sleep with a parent <span class=\"b2\">（</span>because that&#x27;s <span class=\"b3\">［</span>what they did during the war<span class=\"b3\">］</span><span class=\"b2\">）</span>, <span class=\"sl\">/</span> <span class=\"b2\">（</span>because they were so consistently terrified<span class=\"b2\">）</span><span class=\"b1\">〉</span>.",
+     "ja": "そこで新しい理論の分野、まあ比較的新しい分野ですが、子どもたちがゆっくり慎重に向き合ってみるよう促すものがあります。もちろん死や虐殺に再び向き合うのではなく、1人で寝られるようになること、親と一緒に寝なくてもよくなることなどです。戦争中はずっと怖くてたまらなかったので、そうしていたからです。",
+     "voc": [
+      [
+       "confront",
+       "向き合う",
+       "kənˈfrʌnt"
+      ],
+      [
+       "massacre",
+       "虐殺",
+       "ˈmæsəkər"
+      ],
+      [
+       "consistently",
+       "いつも・一貫して",
+       "kənˈsɪstəntli"
+      ]
+     ],
+     "notes": [
+      {
+       "no": 25,
+       "title": "encourage A to do（Aに〜するよう促す）",
+       "expl": "encourages children to slowly and carefully try to confront ... で「子どもたちにゆっくり慎重に向き合ってみるよう促す」。",
+       "pattern": "encourage A to do",
+       "example": "She encouraged me to apply."
+      }
+     ],
+     "len": 355
+    },
+    {
+     "body": "Now it sounds like a simple thing, but as anybody who&#x27;s tried to put a child to sleep, who&#x27;s had a nightmare, a child who hasn&#x27;t been traumatized will know it&#x27;s very difficult.",
+     "gram": "Now it <span class=\"g\">sounds like a simple thing<sup>26</sup></span>, <span class=\"sl\">/</span> but <span class=\"b2\">（</span>as <span class=\"ante\" data-a=\"a5\">anybody</span> <span class=\"b1 rel\" data-a=\"a5\"><span class=\"b1\">〈</span></span>who&#x27;s tried to <span class=\"g\">put a child to sleep<sup>27</sup></span><span class=\"b1\">〉</span>, <span class=\"b1\">〈</span>who&#x27;s had a nightmare<span class=\"b1\">〉</span>, a child <span class=\"b1\">〈</span>who hasn&#x27;t been traumatized<span class=\"b1\">〉</span> will know<span class=\"b2\">）</span> <span class=\"b3\">［</span>it&#x27;s very difficult<span class=\"b3\">］</span>.",
+     "ja": "簡単なことに聞こえますが、悪い夢を見た子を、それも心に傷を負っていない子を寝かしつけようとしたことがある人なら誰でも知っているように、とても大変なことなんです。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 26,
+       "title": "sound like A（Aのように聞こえる）",
+       "expl": "it sounds like a simple thing で「簡単なことに聞こえる」。",
+       "pattern": "It sounds like A",
+       "example": "That sounds like fun."
+      },
+      {
+       "no": 27,
+       "title": "put A to sleep（Aを寝かしつける）",
+       "expl": "put a child to sleep で「子どもを寝かしつける」。",
+       "pattern": "put A to sleep",
+       "example": "She put the baby to sleep."
+      }
+     ],
+     "len": 176
+    }
+   ]
+  },
+  {
+   "t": 223,
+   "sents": [
+    {
+     "body": "Fergal says that children should be encouraged to slowly and carefully try to confront their experiences.",
+     "gram": "Fergal says <span class=\"b3\">［</span>that children <span class=\"g\">should be encouraged to slowly and carefully try to confront their experiences<sup>28</sup></span><span class=\"b3\">］</span>.",
+     "ja": "ファーガルは、子どもたちは自分の体験にゆっくり慎重に向き合ってみるよう促されるべきだと言っています。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 28,
+       "title": "should be 過去分詞（〜されるべきだ）",
+       "expl": "children should be encouraged to ... で「子どもたちは…するよう促されるべきだ」。",
+       "pattern": "S should be 過去分詞",
+       "example": "It should be done today."
+      }
+     ],
+     "len": 105
+    },
+    {
+     "body": "To confront something is to meet with it or deal with it.",
+     "gram": "To confront something is to meet with it or <span class=\"g\">deal with it<sup>29</sup></span>.",
+     "ja": "何かを confront するとは、それに向き合う、あるいは対処することです。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 29,
+       "title": "deal with A（Aに対処する）",
+       "expl": "deal with it で「それに対処する」。",
+       "pattern": "deal with A",
+       "example": "I'll deal with it."
+      }
+     ],
+     "len": 57
+    },
+    {
+     "body": "For the children to confront their terrifying experiences, they must start with more simple things like learning to sleep alone.",
+     "gram": "<span class=\"b2\">（</span><span class=\"g\">For the children to confront their terrifying experiences<sup>30</sup></span><span class=\"b2\">）</span>, <span class=\"sl\">/</span> they must start with more simple things like learning to sleep alone.",
+     "ja": "子どもたちが恐ろしい体験に向き合うには、1人で寝られるようになるといった、もっと簡単なことから始めなければなりません。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 30,
+       "title": "for A to do（Aが〜するためには）",
+       "expl": "For the children to confront their terrifying experiences で「子どもたちが恐ろしい体験に向き合うには」。A が to do の意味上の主語。",
+       "pattern": "For A to do, S V",
+       "example": "For us to win, we must train."
+      }
+     ],
+     "len": 128
+    },
+    {
+     "body": "Sleeping alone seems simple enough, but Fergal compares the experiences of children in war zones to that of children who might have nightmares.",
+     "gram": "<span class=\"g\">Sleeping alone<sup>31</sup></span> <span class=\"g\">seems simple enough<sup>32</sup></span>, <span class=\"sl\">/</span> but Fergal <span class=\"g\">compares the experiences of children in war zones to<sup>33</sup></span> <span class=\"ante\" data-a=\"a6\">that of children</span> <span class=\"b1 rel\" data-a=\"a6\"><span class=\"b1\">〈</span></span>who might have nightmares<span class=\"b1\">〉</span>.",
+     "ja": "1人で寝るのは十分簡単そうに思えますが、ファーガルは、戦場の子どもたちの体験を、悪い夢を見るかもしれない子どもたちの体験にたとえています。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 31,
+       "title": "動名詞の主語（-ing が主語）",
+       "expl": "Sleeping alone seems simple enough で「1人で寝るのは十分簡単そうだ」。",
+       "pattern": "-ing ... seems ...",
+       "example": "Swimming is fun."
+      },
+      {
+       "no": 32,
+       "title": "形容詞 enough（十分〜）",
+       "expl": "seems simple enough で「十分簡単そうに思える」。enough は形容詞の後ろ。",
+       "pattern": "形容詞 enough",
+       "example": "It's big enough."
+      },
+      {
+       "no": 33,
+       "title": "compare A to B（AをBにたとえる・比べる）",
+       "expl": "compares the experiences of children in war zones to that of children ... で「戦場の子どもの体験を…子どもの体験にたとえる」。that は the experience の代わり。",
+       "pattern": "compare A to that of B",
+       "example": "Compare this year's sales to those of last year."
+      }
+     ],
+     "len": 143
+    },
+    {
+     "body": "Yes, and a nightmare is a very scary or upsetting dream.",
+     "gram": "Yes, and a nightmare is a very scary or upsetting dream.",
+     "ja": "そう、nightmare とは、とても怖い、またはつらい夢のことです。",
+     "voc": [],
+     "notes": [],
+     "len": 56
+    },
+    {
+     "body": "It can also be used <span class=\"w\" data-m=\"たとえとして\">metaphorically</span> to describe unpleasant events or experiences.",
+     "gram": "It can also be used metaphorically <span class=\"g\">to describe unpleasant events or experiences<sup>34</sup></span>.",
+     "ja": "いやな出来事や体験を表すたとえとしても使えます。",
+     "voc": [
+      [
+       "metaphorically",
+       "たとえとして",
+       "ˌmetəˈfɔːrɪkli"
+      ]
+     ],
+     "notes": [
+      {
+       "no": 34,
+       "title": "be used to do（〜するのに使われる）",
+       "expl": "be used metaphorically to describe unpleasant events で「いやな出来事を表すたとえとして使われる」。",
+       "pattern": "S is used to do",
+       "example": "This knife is used to cut bread."
+      }
+     ],
+     "len": 80
+    }
+   ]
+  },
+  {
+   "t": 259,
+   "sents": [
+    {
+     "body": "Now let&#x27;s hear Fergal talking about what he&#x27;s learned from reporting on children in war zones.",
+     "gram": "Now let&#x27;s <span class=\"g\">hear Fergal talking about<sup>35</sup></span> <span class=\"b3\">［</span>what he&#x27;s learned from reporting on children in war zones<span class=\"b3\">］</span>.",
+     "ja": "では、ファーガルが戦場の子どもたちを報道して学んだことを話すのを聞きましょう。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 35,
+       "title": "hear A -ing（Aが〜しているのを聞く）",
+       "expl": "hear Fergal talking about ... で「ファーガルが…について話しているのを聞く」。",
+       "pattern": "hear A -ing",
+       "example": "I heard them laughing."
+      }
+     ],
+     "len": 94
+    },
+    {
+     "body": "The big lesson is, is that given a chance, the human spirit and especially children, are <span class=\"w\" data-m=\"驚くほど\">phenomenally</span> <span class=\"w\" data-m=\"立ち直る力がある\">resilient</span>.",
+     "gram": "The big lesson is, is <span class=\"b3\">［</span>that <span class=\"b2\">（</span><span class=\"g\">given a chance<sup>36</sup></span><span class=\"b2\">）</span>, the human spirit and especially children, are phenomenally resilient<span class=\"b3\">］</span>.",
+     "ja": "大きな教訓は、機会さえあれば、人の心は、そして特に子どもは、驚くほど立ち直る力がある、ということです。",
+     "voc": [
+      [
+       "phenomenally",
+       "驚くほど",
+       "fəˈnɑːmɪnəli"
+      ],
+      [
+       "resilient",
+       "立ち直る力がある",
+       "rɪˈzɪliənt"
+      ]
+     ],
+     "notes": [
+      {
+       "no": 36,
+       "title": "given A（Aがあれば・Aを考えると）",
+       "expl": "given a chance で「機会さえあれば」。",
+       "pattern": "Given A, S V",
+       "example": "Given time, he'll improve."
+      }
+     ],
+     "len": 112
+    },
+    {
+     "body": "Fergal describes the children as being phenomenally resilient.",
+     "gram": "Fergal <span class=\"g\">describes the children as being phenomenally resilient<sup>37</sup></span>.",
+     "ja": "ファーガルは、子どもたちを驚くほど立ち直る力があると言い表しています。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 37,
+       "title": "describe A as B（AをBと言い表す）",
+       "expl": "describes the children as being phenomenally resilient で「子どもたちを驚くほど立ち直る力があると言い表す」。",
+       "pattern": "describe A as B",
+       "example": "She described him as kind."
+      }
+     ],
+     "len": 62
+    },
+    {
+     "body": "The noun <span class=\"w\" data-m=\"現象\">phenomenon</span>, or phenomena in its plural form, refers to an observable fact or event that can be experienced through the senses.",
+     "gram": "The noun phenomenon, or phenomena in its plural form, <span class=\"sl\">/</span> <span class=\"g\">refers to an observable fact or event<sup>38</sup></span> <span class=\"b1\">〈</span>that can be experienced through the senses<span class=\"b1\">〉</span>.",
+     "ja": "名詞の phenomenon（複数形は phenomena）は、感覚で体験できる、観察できる事実や出来事を指します。",
+     "voc": [
+      [
+       "phenomenon",
+       "現象",
+       "fəˈnɑːmɪnən"
+      ]
+     ],
+     "notes": [
+      {
+       "no": 38,
+       "title": "refer to A（Aを指す）",
+       "expl": "refers to an observable fact or event で「観察できる事実や出来事を指す」。",
+       "pattern": "S refers to A",
+       "example": "The term refers to young people."
+      }
+     ],
+     "len": 135
+    },
+    {
+     "body": "The adverb phenomenally describes something being done or felt in an extreme or surprising way.",
+     "gram": "The adverb phenomenally describes <span class=\"g\">something being done or felt<sup>39</sup></span> in an extreme or surprising way.",
+     "ja": "副詞の phenomenally は、何かが極端な、または驚くようなかたちでなされたり感じられたりすることを表します。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 39,
+       "title": "名詞 ＋ being 過去分詞（〜されていること）",
+       "expl": "something being done or felt で「何かがなされたり感じられたりすること」。",
+       "pattern": "A being 過去分詞",
+       "example": "I hate being watched."
+      }
+     ],
+     "len": 95
+    }
+   ]
+  },
+  {
+   "t": 295,
+   "sents": [
+    {
+     "body": "To be resilient is to be able to recover from and come back from something difficult or bad that&#x27;s happened.",
+     "gram": "To be resilient is to be able to <span class=\"g\">recover from and come back from<sup>40</sup></span> <span class=\"ante\" data-a=\"a7\">something difficult or bad</span> <span class=\"b1 rel\" data-a=\"a7\"><span class=\"b1\">〈</span></span>that&#x27;s happened<span class=\"b1\">〉</span>.",
+     "ja": "resilient とは、起きてしまったつらいことや悪いことから立ち直り、元に戻れることです。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 40,
+       "title": "recover from A（Aから立ち直る）",
+       "expl": "recover from and come back from something difficult で「つらいことから立ち直り、元に戻る」。2つの from が同じ目的語を共有。",
+       "pattern": "recover from A",
+       "example": "He recovered from the flu."
+      }
+     ],
+     "len": 108
+    },
+    {
+     "body": "So Fergal says that children can be surprisingly positive despite the negative things happening around them.",
+     "gram": "So Fergal says <span class=\"b3\">［</span>that children can be surprisingly positive <span class=\"sl\">/</span> <span class=\"g\">despite the negative things happening around them<sup>41</sup></span><span class=\"b3\">］</span>.",
+     "ja": "つまりファーガルは、子どもたちはまわりで悪いことが起きていても、驚くほど前向きでいられると言っています。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 41,
+       "title": "despite A（Aにもかかわらず）",
+       "expl": "despite the negative things happening around them で「まわりで悪いことが起きているにもかかわらず」。後ろは名詞。",
+       "pattern": "despite A",
+       "example": "despite the rain"
+      }
+     ],
+     "len": 108
+    },
+    {
+     "body": "They are phenomenally resilient.",
+     "gram": "They are phenomenally resilient.",
+     "ja": "驚くほど立ち直る力があるのです。",
+     "voc": [],
+     "notes": [],
+     "len": 32
+    },
+    {
+     "body": "A result of these negative things could be PTSD.",
+     "gram": "A result of these negative things could be PTSD.",
+     "ja": "こうした悪いことの結果として、PTSDになることもあります。",
+     "voc": [],
+     "notes": [],
+     "len": 48
+    }
+   ]
+  },
+  {
+   "t": 315,
+   "sents": [
+    {
+     "body": "Earlier we mentioned PTSD and it stands for post-traumatic stress disorder.",
+     "gram": "Earlier we mentioned PTSD <span class=\"sl\">/</span> and it <span class=\"g\">stands for<sup>9</sup></span> post-traumatic stress disorder.",
+     "ja": "さきほどPTSDに触れましたが、これは post-traumatic stress disorder（心的外傷後ストレス障害）の略です。",
+     "voc": [],
+     "notes": [],
+     "len": 75
+    },
+    {
+     "body": "Yes, and the P in PTSD stands for post, as we&#x27;ve just heard, and the prefix post expresses something that happens after or as a result of the event it&#x27;s attached to.",
+     "gram": "Yes, and the P in PTSD stands for post, as we&#x27;ve just heard, <span class=\"sl\">/</span> and the prefix post expresses <span class=\"ante\" data-a=\"a8\">something</span> <span class=\"b1 rel\" data-a=\"a8\"><span class=\"b1\">〈</span></span>that happens after or as a result of <span class=\"ante\" data-a=\"a9\">the event</span> <span class=\"b1 rel\" data-a=\"a9\"><span class=\"b1\">〈</span></span>it&#x27;s <span class=\"g\">attached to<sup>42</sup></span><span class=\"b1\">〉</span><span class=\"b1\">〉</span>.",
+     "ja": "そう、今聞いたとおり、PTSDの P は post の略で、接頭辞の post は、それが付いている出来事のあとに、あるいはその結果として起こることを表します。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 42,
+       "title": "be attached to A（Aに付いている）",
+       "expl": "the event it's attached to で「それが付いている出来事」。to が後ろに残る。",
+       "pattern": "be attached to A",
+       "example": "the file attached to the email"
+      }
+     ],
+     "len": 165
+    }
+   ]
+  },
+  {
+   "t": 333,
+   "sents": [
+    {
+     "body": "Now let&#x27;s recap the vocabulary.",
+     "gram": "Now let&#x27;s recap the vocabulary.",
+     "ja": "では、語彙をおさらいしましょう。",
+     "voc": [],
+     "notes": [],
+     "len": 31
+    },
+    {
+     "body": "We first had hypervigilant, that is to be very careful or maybe almost too careful to notice things, particularly when there is a possibility of danger.",
+     "gram": "We first had hypervigilant, <span class=\"sl\">/</span> <span class=\"g\">that is<sup>43</sup></span> to be very careful or maybe almost too careful to notice things, <span class=\"sl\">/</span> particularly <span class=\"b2\">（</span>when there is a possibility of danger<span class=\"b2\">）</span>.",
+     "ja": "まずは hypervigilant。特に危険がありそうなときに、物事に気づこうととても、あるいはほとんど注意しすぎるほど注意していることです。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 43,
+       "title": "that is（つまり）",
+       "expl": "hypervigilant, that is to be very careful ... で「hypervigilant、つまりとても注意深いこと」。",
+       "pattern": "A, that is (to say) B",
+       "example": "next week, that is, May 5th"
+      }
+     ],
+     "len": 152
+    },
+    {
+     "body": "To be of one mind is to be part of a group of people that share the same opinion, desire, or viewpoint on a matter.",
+     "gram": "To be of one mind is to be part of a group of people that share the same opinion, desire, or viewpoint on a matter.",
+     "ja": "of one mind は、ある事柄について同じ意見・望み・見方を持つ人たちの一員であることです。",
+     "voc": [],
+     "notes": [],
+     "len": 115
+    },
+    {
+     "body": "We had to confront something that is to meet with it or deal with it.",
+     "gram": "We had to confront something that is to meet with it or deal with it.",
+     "ja": "confront something もありました。それに向き合う、あるいは対処することです。",
+     "voc": [],
+     "notes": [],
+     "len": 69
+    },
+    {
+     "body": "A nightmare is a scary or upsetting dream.",
+     "gram": "A nightmare is a scary or upsetting dream.",
+     "ja": "nightmare は、怖い、またはつらい夢です。",
+     "voc": [],
+     "notes": [],
+     "len": 42
+    },
+    {
+     "body": "To do something phenomenally is to do it in an extreme or surprising way.",
+     "gram": "To do something phenomenally is to do it in an extreme or surprising way.",
+     "ja": "何かを phenomenally するとは、極端な、または驚くようなかたちでそれをすることです。",
+     "voc": [],
+     "notes": [],
+     "len": 73
+    },
+    {
+     "body": "And to be resilient is to be able to recover and come back from something difficult or bad that&#x27;s happened.",
+     "gram": "And to be resilient is to be able to recover and come back from something difficult or bad that&#x27;s happened.",
+     "ja": "そして resilient とは、起きてしまったつらいことや悪いことから立ち直り、元に戻れることです。",
+     "voc": [],
+     "notes": [],
+     "len": 107
+    }
+   ]
+  },
+  {
+   "t": 374,
+   "sents": [
+    {
+     "body": "Once again, our six minutes are up.",
+     "gram": "Once again, our six minutes <span class=\"g\">are up<sup>44</sup></span>.",
+     "ja": "今回も6分が終わりました。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 44,
+       "title": "S is/are up（時間が終わる）",
+       "expl": "our six minutes are up で「6分が終わった」。",
+       "pattern": "time is up",
+       "example": "Time's up!"
+      }
+     ],
+     "len": 35
+    },
+    {
+     "body": "You&#x27;ll find a quiz and a worksheet to practise the vocabulary we&#x27;ve learnt from this episode on our website bbclearningenglish.com.",
+     "gram": "You&#x27;ll find a quiz and a worksheet <span class=\"g\">to practise<sup>45</sup></span> <span class=\"ante\" data-a=\"a10\">the vocabulary</span> <span class=\"b1 rel\" data-a=\"a10\"><span class=\"b1\">〈</span></span>we&#x27;ve learnt from this episode<span class=\"b1\">〉</span> on our website bbclearningenglish.com.",
+     "ja": "この回で学んだ語彙を練習するクイズとワークシートが、ウェブサイト bbclearningenglish.com にあります。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 45,
+       "title": "名詞 ＋ to do（〜するための名詞）",
+       "expl": "a worksheet to practise the vocabulary で「語彙を練習するためのワークシート」。",
+       "pattern": "名詞 to do",
+       "example": "a book to read"
+      }
+     ],
+     "len": 131
+    },
+    {
+     "body": "Goodbye for now.",
+     "gram": "Goodbye for now.",
+     "ja": "ではまた。",
+     "voc": [],
+     "notes": [],
+     "len": 16
+    },
+    {
+     "body": "Bye.",
+     "gram": "Bye.",
+     "ja": "バイバイ。",
+     "voc": [],
+     "notes": [],
+     "len": 4
+    }
+   ]
+  }
+ ]
+}

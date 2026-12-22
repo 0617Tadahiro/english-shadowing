@@ -1,5 +1,5 @@
 {
- "current": "are-you-following-your-dreams",
+ "current": "children-in-war-zones",
  "lessons": [
   {
    "slug": "is-it-normal-to-talk-to-yourself",
@@ -290,6 +290,16 @@
    "added": "2026-12-22",
    "words": 8,
    "sents": 62
+  },
+  {
+   "slug": "children-in-war-zones",
+   "title": "Children in war zones",
+   "source": "BBC 6 Minute English",
+   "minutes": 6,
+   "id": "ut3b9qDHvEQ",
+   "added": "2026-12-22",
+   "words": 13,
+   "sents": 59
   }
  ]
 }
