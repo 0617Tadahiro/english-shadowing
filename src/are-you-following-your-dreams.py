@@ -106,7 +106,7 @@ PARAS = [
  D(body="Our second group of dreamers are a family - the Zapps.", ja="2組目の夢追い人は、ある家族、ザップ一家です。"),
  D(body="In 2000, childhood [[sweethearts|恋人|ˈswiːthɑːrts]], Herman and Candelaria Zapp, bought a vintage car and set off from Argentina to travel around the world with less than 3.500 dollars in their pockets.",
    gram="In 2000, childhood sweethearts, Herman and Candelaria Zapp, / bought a vintage car and {{setoff:set off from Argentina}} to travel around the world / with less than 3.500 dollars in their pockets.",
-   ja="2000年、幼なじみの恋人どうしだったエルマンとカンデラリア・ザップは、古いクラシックカーを買って、ポケットに3,500ドルもない状態で、世界一周の旅にアルゼンチンを出発しました。"),
+   ja="2000年、幼なじみの恋人どうしだったエルマンとカンデラリア・ザップは、クラシックカーを買って、ポケットに3,500ドルもない状態で、世界一周の旅にアルゼンチンを出発しました。"),
  D(body="Twenty-two years and three children later they have visited over a hundred countries, meeting with countless people and experiences on the way.",
    gram="{{later:Twenty-two years and three children later}} / they have visited over a hundred countries, / {{meeting:meeting with countless people and experiences}} {{ontheway:on the way}}.",
    ja="22年がたち、子どもが3人生まれた今、2人は100か国以上を訪れ、その途中で数えきれない人や経験に出会ってきました。"),

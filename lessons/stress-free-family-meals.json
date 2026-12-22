@@ -445,13 +445,13 @@
     {
      "body": "Is it: a) make sure your child eats five pieces of fruit and veg a day, b) don&#x27;t pressure your child to eat everything on the plate, or c) introduce your child to lots of new flavours quickly?",
      "gram": "Is it: a) <span class=\"g\">make sure your child eats five pieces of fruit and veg a day<sup>19</sup></span>, <span class=\"sl\">/</span> b) don&#x27;t <span class=\"g\">pressure your child to eat everything<sup>20</sup></span> on the plate, <span class=\"sl\">/</span> or c) <span class=\"g\">introduce your child to lots of new flavours<sup>21</sup></span> quickly?",
-     "ja": "a) 子どもに1日5皿の果物と野菜を必ず食べさせる、b) お皿のものを全部食べるよう子どもに無理強いしない、c) 子どもにたくさんの新しい味を早く体験させる、どれでしょう？",
+     "ja": "a) 子どもに果物と野菜を1日5つ必ず食べさせる、b) お皿のものを全部食べるよう子どもに無理強いしない、c) 子どもにたくさんの新しい味を早く体験させる、どれでしょう？",
      "voc": [],
      "notes": [
       {
        "no": 19,
        "title": "make sure S V（必ず〜するようにする）",
-       "expl": "make sure your child eats five pieces of fruit and veg a day で「子どもに1日5皿の果物と野菜を必ず食べさせる」。",
+       "expl": "make sure your child eats five pieces of fruit and veg a day で「子どもに果物と野菜を1日5つ必ず食べさせる」。",
        "pattern": "make sure S V",
        "example": "Make sure you lock the door."
       },

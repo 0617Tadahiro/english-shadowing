@@ -25,7 +25,7 @@ PARAS = [
    ja="ちゃんと食べたよ。"),
  D(body="On the way to the office, I got myself a [[pastry|菓子パン|ˈpeɪstri]] and a coffee.",
    gram="{{ontheway:On the way to the office}}, / I {{getoneself:got myself a pastry and a coffee}}.",
-   ja="会社に来る途中で、菓子パンとコーヒーを買ったの。あなたは？"),
+   ja="会社に来る途中で、菓子パンとコーヒーを買ったの。"),
  D(body="What about you?", ja="あなたは？"),
  D(body="I had a big bowl of [[porridge|オートミールのおかゆ|ˈpɔːrɪdʒ]], but it was at six o'clock this morning so I'm hungry again now.",
    ja="大きなお椀1杯のポリッジを食べたけど、朝6時だったから、もうお腹がすいてるよ。"),
