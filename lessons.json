@@ -1,5 +1,5 @@
 {
- "current": "who-does-the-housework",
+ "current": "exercise-for-the-lazy",
  "lessons": [
   {
    "slug": "is-it-normal-to-talk-to-yourself",
@@ -209,6 +209,16 @@
    "id": "D9jZMLm72a8",
    "added": "2026-12-22",
    "words": 13,
+   "sents": 64
+  },
+  {
+   "slug": "exercise-for-the-lazy",
+   "title": "Exercise for the lazy",
+   "source": "BBC 6 Minute English",
+   "minutes": 6,
+   "id": "vq2x7k_nofw",
+   "added": "2026-12-22",
+   "words": 12,
    "sents": 64
   }
  ]

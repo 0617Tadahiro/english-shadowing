@@ -1,0 +1,1057 @@
+{
+ "id": "vq2x7k_nofw",
+ "title": "Exercise for the lazy",
+ "source": "BBC 6 Minute English",
+ "duration": 378,
+ "ted": "https://www.bbc.co.uk/learningenglish/english/features/6-minute-english",
+ "linkLabel": "BBCのページ",
+ "slug": "exercise-for-the-lazy",
+ "added": "2026-12-22",
+ "minutes": 6,
+ "paras": [
+  {
+   "t": 9,
+   "sents": [
+    {
+     "body": "Hello. This is 6 Minute English from BBC Learning English.",
+     "gram": "Hello. This is 6 Minute English from BBC Learning English.",
+     "ja": "こんにちは。BBCラーニング・イングリッシュの「6ミニット・イングリッシュ」です。",
+     "voc": [],
+     "notes": [],
+     "len": 58
+    },
+    {
+     "body": "I’m Neil.",
+     "gram": "I’m Neil.",
+     "ja": "ニールです。",
+     "voc": [],
+     "notes": [],
+     "len": 9
+    },
+    {
+     "body": "And I’m Sam.",
+     "gram": "And I’m Sam.",
+     "ja": "サムです。",
+     "voc": [],
+     "notes": [],
+     "len": 12
+    },
+    {
+     "body": "Did you make any New Year’s <span class=\"w\" data-m=\"決意・目標\">resolutions</span> this year, Neil?",
+     "gram": "Did you make any New Year’s resolutions this year, Neil?",
+     "ja": "ニール、今年は新年の目標を立てた？",
+     "voc": [
+      [
+       "resolutions",
+       "決意・目標",
+       "ˌrezəˈluːʃnz"
+      ]
+     ],
+     "notes": [],
+     "len": 56
+    },
+    {
+     "body": "They’re promises that you make to yourself to do something positive in the coming year…",
+     "gram": "They’re <span class=\"ante\" data-a=\"a1\">promises</span> <span class=\"b1 rel\" data-a=\"a1\"><span class=\"b1\">〈</span></span>that you make to yourself<span class=\"b1\">〉</span> <span class=\"sl\">/</span> <span class=\"g\">to do something positive<sup>1</sup></span> in the coming year…",
+     "ja": "新しい1年で何かいいことをしようと、自分にする約束のことだよ…。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 1,
+       "title": "目的の to do（〜するために）",
+       "expl": "promises ... to do something positive で「何かいいことをするための約束」。",
+       "pattern": "名詞 ... to do",
+       "example": "a plan to save money"
+      }
+     ],
+     "len": 87
+    },
+    {
+     "body": "And now that we’re into February, it’s getting harder to keep those promises!",
+     "gram": "And <span class=\"b2\">（</span><span class=\"g\">now that we’re into February<sup>2</sup></span><span class=\"b2\">）</span>, <span class=\"sl\">/</span> it’s <span class=\"g\">getting harder to keep<sup>3</sup></span> those promises!",
+     "ja": "で、もう2月だから、その約束を守るのがだんだん難しくなってるよね！",
+     "voc": [],
+     "notes": [
+      {
+       "no": 2,
+       "title": "now that ...（今や〜なので）",
+       "expl": "now that we’re into February で「もう2月に入ったので」。",
+       "pattern": "Now that S V, ...",
+       "example": "Now that you're here, let's start."
+      },
+      {
+       "no": 3,
+       "title": "it's getting 比較級 to do（〜するのがだんだん…になる）",
+       "expl": "it’s getting harder to keep those promises で「その約束を守るのがだんだん難しくなっている」。",
+       "pattern": "It's getting 比較級 to do",
+       "example": "It's getting easier to find work."
+      }
+     ],
+     "len": 77
+    }
+   ]
+  },
+  {
+   "t": 26,
+   "sents": [
+    {
+     "body": "Yes, the same promises I make every year, Sam – to exercise more and get fit.",
+     "gram": "Yes, <span class=\"ante\" data-a=\"a2\">the same promises</span> <span class=\"b1 rel\" data-a=\"a2\"><span class=\"b1\">〈</span></span>I make every year<span class=\"b1\">〉</span>, Sam – <span class=\"sl\">/</span> to exercise more and <span class=\"g\">get fit<sup>4</sup></span>.",
+     "ja": "うん、毎年同じ約束をしてるよ、サム。もっと運動して体をきたえるってね。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 4,
+       "title": "get fit（体をきたえる・健康になる）",
+       "expl": "get 形容詞 で「〜になる」。",
+       "pattern": "get fit / get healthy",
+       "example": "I want to get fit this year."
+      }
+     ],
+     "len": 77
+    },
+    {
+     "body": "But I’m too lazy to go running on cold winter mornings - I’d rather stay in bed!",
+     "gram": "But I’m <span class=\"g\">too lazy to go running<sup>5</sup></span> on cold winter mornings - <span class=\"sl\">/</span> <span class=\"g\">I’d rather stay in bed<sup>6</sup></span>!",
+     "ja": "でも、寒い冬の朝に走りに行くのは面倒すぎて。ベッドにいたいよ！",
+     "voc": [],
+     "notes": [
+      {
+       "no": 5,
+       "title": "too 形容詞 to do（〜すぎて…できない）",
+       "expl": "too lazy to go running で「面倒すぎて走りに行けない」。",
+       "pattern": "too 形容詞 to do",
+       "example": "It's too hot to sleep."
+      },
+      {
+       "no": 6,
+       "title": "would rather do（むしろ〜したい）",
+       "expl": "I’d rather stay in bed で「むしろベッドにいたい」。",
+       "pattern": "I'd rather do",
+       "example": "I'd rather walk."
+      }
+     ],
+     "len": 80
+    }
+   ]
+  },
+  {
+   "t": 37,
+   "sents": [
+    {
+     "body": "Are you feeling <span class=\"w\" data-m=\"体がなまっている\">out of shape</span> after Christmas, like Neil?",
+     "gram": "Are you feeling out of shape after Christmas, like Neil?",
+     "ja": "クリスマスのあと、ニールみたいに体がなまっていると感じていませんか？",
+     "voc": [
+      [
+       "out of shape",
+       "体がなまっている",
+       "aʊt əv ʃeɪp"
+      ]
+     ],
+     "notes": [],
+     "len": 56
+    },
+    {
+     "body": "Maybe you want to be more active but can’t find the time?",
+     "gram": "Maybe you want to be more active <span class=\"sl\">/</span> but <span class=\"g\">can’t find the time<sup>7</sup></span>?",
+     "ja": "もっと体を動かしたいのに、時間が取れないのかもしれません。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 7,
+       "title": "find the time（時間を作る）",
+       "expl": "can’t find the time で「時間が取れない」。",
+       "pattern": "find (the) time (to do)",
+       "example": "I can't find the time to read."
+      }
+     ],
+     "len": 57
+    },
+    {
+     "body": "If so, this programme is for you!",
+     "gram": "<span class=\"g\">If so<sup>8</sup></span>, this programme is for you!",
+     "ja": "もしそうなら、この番組はあなたのためのものです！",
+     "voc": [],
+     "notes": [
+      {
+       "no": 8,
+       "title": "If so,（もしそうなら）",
+       "expl": "前の質問の内容を受けて「もしそうなら」。",
+       "pattern": "If so, ...",
+       "example": "Are you tired? If so, rest."
+      }
+     ],
+     "len": 33
+    },
+    {
+     "body": "Yes, in this lazy person’s guide to exercise, we’ll be asking: what is the least amount of exercise someone can get away with doing whilst still staying healthy?",
+     "gram": "Yes, in this lazy person’s guide to exercise, we’ll be asking: <span class=\"sl\">/</span> what is <span class=\"ante\" data-a=\"a3\">the least amount of exercise</span> <span class=\"b1 rel\" data-a=\"a3\"><span class=\"b1\">〈</span></span>someone can <span class=\"g\">get away with doing<sup>9</sup></span><span class=\"b1\">〉</span> <span class=\"sl\">/</span> <span class=\"b2\">（</span><span class=\"g\">whilst still staying healthy<sup>10</sup></span><span class=\"b2\">）</span>?",
+     "ja": "そう、この「なまけ者のための運動ガイド」では、健康を保ちながら、最低どれだけの運動ですませられるかを考えます。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 9,
+       "title": "get away with -ing（〜ですませる・〜しても大丈夫）",
+       "expl": "the least amount of exercise someone can get away with doing で「最低限ですませられる運動の量」。",
+       "pattern": "get away with -ing",
+       "example": "Can I get away with wearing jeans?"
+      },
+      {
+       "no": 10,
+       "title": "whilst -ing（〜しながら）",
+       "expl": "whilst still staying healthy で「健康を保ちながら」。whilst は while のイギリス英語。",
+       "pattern": "whilst -ing",
+       "example": "Don't text whilst driving."
+      }
+     ],
+     "len": 161
+    },
+    {
+     "body": "And, of course, we’ll be learning some useful new vocabulary as well.",
+     "gram": "And, of course, we’ll be learning some useful new vocabulary as well.",
+     "ja": "もちろん、役に立つ新しい語彙も学びます。",
+     "voc": [],
+     "notes": [],
+     "len": 69
+    }
+   ]
+  },
+  {
+   "t": 61,
+   "sents": [
+    {
+     "body": "Of course, any exercise is better than none.",
+     "gram": "Of course, <span class=\"g\">any exercise is better than none<sup>11</sup></span>.",
+     "ja": "もちろん、どんな運動でも、しないよりはましです。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 11,
+       "title": "any A is better than none（どんなAでもないよりまし）",
+       "expl": "any は「どんな〜でも」。none は no exercise。",
+       "pattern": "Any A is better than none.",
+       "example": "Any sleep is better than none."
+      }
+     ],
+     "len": 44
+    },
+    {
+     "body": "‘Structured exercise’ - activities like going to a fitness class, or swimming are great.",
+     "gram": "‘Structured exercise’ - activities like going to a fitness class, or swimming are great.",
+     "ja": "「計画された運動」、たとえばフィットネスのクラスに行ったり泳いだりするのはすばらしいことです。",
+     "voc": [],
+     "notes": [],
+     "len": 88
+    },
+    {
+     "body": "But if that’s not possible, we’ll be hearing about small changes you can make that will help as well.",
+     "gram": "But <span class=\"b2\">（</span>if that’s not possible<span class=\"b2\">）</span>, <span class=\"sl\">/</span> we’ll be hearing about <span class=\"ante\" data-a=\"a4\">small changes</span> <span class=\"b1 rel\" data-a=\"a4\"><span class=\"b1\">〈</span></span>you can make<span class=\"b1\">〉</span> <span class=\"b1\">〈</span>that will help as well<span class=\"b1\">〉</span>.",
+     "ja": "でもそれが無理でも、役に立つ小さな工夫について聞いていきます。",
+     "voc": [],
+     "notes": [],
+     "len": 101
+    },
+    {
+     "body": "Which is good news because fewer and fewer of us of doing what the UK government recommends - thirty minutes of <span class=\"w\" data-m=\"適度な\">moderate</span> exercise a day.",
+     "gram": "<span class=\"g\">Which is good news<sup>12</sup></span> <span class=\"sl\">/</span> <span class=\"b2\">（</span>because <span class=\"g\">fewer and fewer of us<sup>13</sup></span> of doing <span class=\"b3\">［</span>what the UK government recommends<span class=\"b3\">］</span> - <span class=\"sl\">/</span> thirty minutes of moderate exercise a day<span class=\"b2\">）</span>.",
+     "ja": "これはいい知らせです。イギリス政府がすすめる1日30分の適度な運動をしている人は、どんどん減っているからです。",
+     "voc": [
+      [
+       "moderate",
+       "適度な",
+       "ˈmɑːdərət"
+      ]
+     ],
+     "notes": [
+      {
+       "no": 12,
+       "title": "Which is 名詞（それは〜だ）",
+       "expl": "前の文全体を受けて、話し言葉で Which で文を始めている。",
+       "pattern": "..., which is 名詞",
+       "example": "Which is a good thing."
+      },
+      {
+       "no": 13,
+       "title": "fewer and fewer 名詞（ますます少ない〜）",
+       "expl": "fewer and fewer of us で「私たちのうち、ますます少ない人」。比較級をくり返して「ますます」。字幕どおり of doing となっている。",
+       "pattern": "fewer and fewer 名詞",
+       "example": "Fewer and fewer people read newspapers."
+      }
+     ],
+     "len": 136
+    },
+    {
+     "body": "In fact, the government recently <span class=\"w\" data-m=\"（基準を）引き下げた\">downgraded</span> its recommendations because so few Brits were following it.",
+     "gram": "In fact, the government recently downgraded its recommendations <span class=\"sl\">/</span> <span class=\"b2\">（</span>because <span class=\"g\">so few Brits were following it<sup>14</sup></span><span class=\"b2\">）</span>.",
+     "ja": "実は、それを守っているイギリス人があまりに少ないので、政府は最近すすめる基準を引き下げたんです。",
+     "voc": [
+      [
+       "downgraded",
+       "（基準を）引き下げた",
+       "ˌdaʊnˈɡreɪdɪd"
+      ]
+     ],
+     "notes": [
+      {
+       "no": 14,
+       "title": "so few 名詞（とても少ない〜）",
+       "expl": "so few Brits were following it で「それに従うイギリス人がとても少なかった」。",
+       "pattern": "so few 名詞",
+       "example": "So few people came."
+      }
+     ],
+     "len": 103
+    }
+   ]
+  },
+  {
+   "t": 91,
+   "sents": [
+    {
+     "body": "So, Sam, according to new government advice, what is the minimum number of steps we should walk every day to stay healthy?",
+     "gram": "So, Sam, <span class=\"g\">according to new government advice<sup>15</sup></span>, <span class=\"sl\">/</span> what is <span class=\"ante\" data-a=\"a5\">the minimum number of steps</span> <span class=\"b1 rel\" data-a=\"a5\"><span class=\"b1\">〈</span></span>we should walk every day<span class=\"b1\">〉</span> <span class=\"g\">to stay healthy<sup>16</sup></span>?",
+     "ja": "ではサム、政府の新しい助言によると、健康でいるために毎日最低何歩歩くべきでしょう？",
+     "voc": [],
+     "notes": [
+      {
+       "no": 15,
+       "title": "according to A（Aによると）",
+       "expl": "according to new government advice で「政府の新しい助言によると」。",
+       "pattern": "according to A",
+       "example": "According to the news, ..."
+      },
+      {
+       "no": 16,
+       "title": "to stay 形容詞（〜でいるために）",
+       "expl": "to stay healthy で「健康でいるために」。",
+       "pattern": "to stay 形容詞",
+       "example": "Exercise to stay fit."
+      }
+     ],
+     "len": 122
+    },
+    {
+     "body": "Is it: a) five thousand steps? b) ten thousand steps? or, c) twenty thousand steps?",
+     "gram": "Is it: a) five thousand steps? b) ten thousand steps? or, c) twenty thousand steps?",
+     "ja": "a) 5000歩、b) 1万歩、c) 2万歩、どれでしょう？",
+     "voc": [],
+     "notes": [],
+     "len": 83
+    },
+    {
+     "body": "I’ll say a) five thousand steps per day.",
+     "gram": "I’ll say a) five thousand steps per day.",
+     "ja": "a) の1日5000歩にするよ。",
+     "voc": [],
+     "notes": [],
+     "len": 40
+    }
+   ]
+  },
+  {
+   "t": 111,
+   "sents": [
+    {
+     "body": "OK, Sam. We’ll find out the answer at the end of the programme.",
+     "gram": "OK, Sam. We’ll find out the answer at the end of the programme.",
+     "ja": "わかった、サム。答えは番組の最後にわかるよ。",
+     "voc": [],
+     "notes": [],
+     "len": 63
+    },
+    {
+     "body": "Someone else who’s interested in how little exercise he can do is BBC reporter, James Gallagher.",
+     "gram": "<span class=\"ante\" data-a=\"a6\">Someone else</span> <span class=\"b1 rel\" data-a=\"a6\"><span class=\"b1\">〈</span></span>who’s <span class=\"g\">interested in<sup>17</sup></span> <span class=\"b3\">［</span>how little exercise he can do<span class=\"b3\">］</span><span class=\"b1\">〉</span> <span class=\"sl\">/</span> is BBC reporter, James Gallagher.",
+     "ja": "どれだけ少ない運動ですませられるかに興味を持っているもう1人が、BBCの記者ジェームズ・ギャラガーです。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 17,
+       "title": "be interested in A（Aに興味がある）",
+       "expl": "interested in how little exercise he can do で「どれだけ少ない運動ですませられるかに興味がある」。",
+       "pattern": "be interested in wh-節",
+       "example": "I'm interested in how it works."
+      }
+     ],
+     "len": 96
+    },
+    {
+     "body": "Here’s James speaking with sports <span class=\"w\" data-m=\"生理学者\">physiologist</span>, Dr Zoe Saynor, after Zoe had been monitoring James’s fitness while running on a <span class=\"w\" data-m=\"ランニングマシン\">treadmill</span> for BBC Radio 4 programme, Inside Science.",
+     "gram": "<span class=\"g\">Here’s James speaking<sup>18</sup></span> with sports physiologist, Dr Zoe Saynor, <span class=\"sl\">/</span> <span class=\"b2\">（</span>after Zoe <span class=\"g\">had been monitoring<sup>19</sup></span> James’s fitness <span class=\"sl\">/</span> while running on a treadmill<span class=\"b2\">）</span> <span class=\"sl\">/</span> for BBC Radio 4 programme, Inside Science.",
+     "ja": "こちらはジェームズが、スポーツ生理学者のゾーイ・セイナー博士と話しているところです。BBCラジオ4の番組「インサイド・サイエンス」のために、ゾーイはジェームズがランニングマシンで走る間の体力を測っていました。",
+     "voc": [
+      [
+       "physiologist",
+       "生理学者",
+       "ˌfɪziˈɑːlədʒɪst"
+      ],
+      [
+       "treadmill",
+       "ランニングマシン",
+       "ˈtredmɪl"
+      ]
+     ],
+     "notes": [
+      {
+       "no": 18,
+       "title": "Here's A -ing（こちらは〜しているAです）",
+       "expl": "番組でクリップを紹介するときの決まり文句。",
+       "pattern": "Here's A -ing ...",
+       "example": "Here's Tom talking about his trip."
+      },
+      {
+       "no": 19,
+       "title": "過去完了進行形 had been -ing",
+       "expl": "after Zoe had been monitoring James’s fitness で「ゾーイがジェームズの体力をずっと測っていたあとで」。",
+       "pattern": "had been -ing",
+       "example": "I had been waiting for an hour."
+      }
+     ],
+     "len": 180
+    }
+   ]
+  },
+  {
+   "t": 135,
+   "sents": [
+    {
+     "body": "… I also know you do regularly try and do structured exercise.",
+     "gram": "… I also know <span class=\"b3\">［</span>you <span class=\"g\">do regularly try and do<sup>20</sup></span> structured exercise<span class=\"b3\">］</span>.",
+     "ja": "…あなたが定期的に計画的な運動をしようとしていることも知っています。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 20,
+       "title": "強調の do（実際に〜している）",
+       "expl": "you do regularly try and do structured exercise で「実際に定期的に運動しようとしている」。try and do は try to do の口語。",
+       "pattern": "S do 動詞",
+       "example": "I do try to help."
+      }
+     ],
+     "len": 62
+    },
+    {
+     "body": "Just to be clear, my structured exercise training is going for a swim once a week.",
+     "gram": "<span class=\"g\">Just to be clear<sup>21</sup></span>, <span class=\"sl\">/</span> my structured exercise training is <span class=\"g\">going for a swim<sup>22</sup></span> once a week.",
+     "ja": "はっきり言っておくと、ぼくの計画的な運動は、週1回泳ぎに行くことです。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 21,
+       "title": "Just to be clear,（はっきりさせておくと）",
+       "expl": "誤解がないように言い添えるときの前置き。",
+       "pattern": "Just to be clear, S V",
+       "example": "Just to be clear, I'm not angry."
+      },
+      {
+       "no": 22,
+       "title": "go for a swim（泳ぎに行く）",
+       "expl": "go for a walk / a run と同じ形。",
+       "pattern": "go for a 名詞",
+       "example": "Let's go for a walk."
+      }
+     ],
+     "len": 82
+    },
+    {
+     "body": "Generally, that&#x27;s fantastic!",
+     "gram": "Generally, that&#x27;s fantastic!",
+     "ja": "全体としては、それはすばらしいですね！",
+     "voc": [],
+     "notes": [],
+     "len": 28
+    },
+    {
+     "body": "I guess my question to you would be, how hard do you push yourself when you go swimming?",
+     "gram": "I guess my question to you would be, <span class=\"sl\">/</span> <span class=\"g\">how hard do you push yourself<sup>23</sup></span> <span class=\"b2\">（</span>when you go swimming<span class=\"b2\">）</span>?",
+     "ja": "お聞きしたいのは、泳ぐとき、どれくらい自分を追い込んでいるかということですね。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 23,
+       "title": "How hard do you push yourself?（どれくらい自分を追い込むか）",
+       "expl": "push yourself は「自分を追い込む・がんばる」。",
+       "pattern": "How hard do you 動詞?",
+       "example": "How hard do you study?"
+      }
+     ],
+     "len": 88
+    },
+    {
+     "body": "Not as hard as the treadmill.",
+     "gram": "<span class=\"g\">Not as hard as the treadmill<sup>24</sup></span>.",
+     "ja": "ランニングマシンほどではないです。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 24,
+       "title": "not as 副詞 as A（Aほど〜ではない）",
+       "expl": "Not as hard as the treadmill で「ランニングマシンほどきつくはない」。",
+       "pattern": "not as 副詞 as A",
+       "example": "Not as fast as you."
+      }
+     ],
+     "len": 29
+    },
+    {
+     "body": "I think the big thing if we come back to this question of what is the least I can do?",
+     "gram": "I think the big thing <span class=\"b2\">（</span>if we <span class=\"g\">come back to this question<sup>25</sup></span> of <span class=\"b3\">［</span>what is the least I can do<span class=\"b3\">］</span><span class=\"b2\">）</span>?",
+     "ja": "大事なのは、「最低限どれだけやればいいか」という問いに戻ると…",
+     "voc": [],
+     "notes": [
+      {
+       "no": 25,
+       "title": "come back to A（Aに戻る）",
+       "expl": "come back to this question で「この問いに戻る」。",
+       "pattern": "come back to A",
+       "example": "Let's come back to this later."
+      }
+     ],
+     "len": 85
+    },
+    {
+     "body": "There&#x27;s clear <span class=\"w\" data-m=\"証拠\">evidence</span> that if you want to do shorter exercise sessions, they need to be of a higher <span class=\"w\" data-m=\"強度\">intensity</span>, right?",
+     "gram": "There&#x27;s clear evidence <span class=\"b3\">［</span>that <span class=\"b2\">（</span>if you want to do shorter exercise sessions<span class=\"b2\">）</span>, <span class=\"sl\">/</span> they need to <span class=\"g\">be of a higher intensity<sup>26</sup></span><span class=\"b3\">］</span>, right?",
+     "ja": "運動の時間を短くしたいなら、強度を上げる必要があるという、はっきりした証拠があるんです。",
+     "voc": [
+      [
+       "evidence",
+       "証拠",
+       "ˈevɪdəns"
+      ],
+      [
+       "intensity",
+       "強度",
+       "ɪnˈtensəti"
+      ]
+     ],
+     "notes": [
+      {
+       "no": 26,
+       "title": "be of 名詞（〜の性質を持つ）",
+       "expl": "be of a higher intensity で「より高い強度である」。",
+       "pattern": "be of 名詞",
+       "example": "It is of great importance."
+      }
+     ],
+     "len": 118
+    },
+    {
+     "body": "So there&#x27;s a <span class=\"w\" data-m=\"一長一短・引きかえ\">trade-off</span>.",
+     "gram": "So there&#x27;s a trade-off.",
+     "ja": "だから、引きかえになるものがあるわけです。",
+     "voc": [
+      [
+       "trade-off",
+       "一長一短・引きかえ",
+       "ˈtreɪd ɔːf"
+      ]
+     ],
+     "notes": [],
+     "len": 23
+    }
+   ]
+  },
+  {
+   "t": 165,
+   "sents": [
+    {
+     "body": "Zoe says that if you don’t have much time to exercise it’s okay to do shorter sessions, as long as you push yourself – try harder and put more effort into what you’re doing.",
+     "gram": "Zoe says <span class=\"b3\">［</span>that <span class=\"b2\">（</span>if you don’t have much time to exercise<span class=\"b2\">）</span> <span class=\"sl\">/</span> it’s okay to do shorter sessions<span class=\"b3\">］</span>, <span class=\"sl\">/</span> <span class=\"b2\">（</span><span class=\"g\">as long as you push yourself<sup>27</sup></span><span class=\"b2\">）</span> – <span class=\"sl\">/</span> try harder and <span class=\"g\">put more effort into<sup>28</sup></span> <span class=\"b3\">［</span>what you’re doing<span class=\"b3\">］</span>.",
+     "ja": "ゾーイは、運動する時間があまりないなら、自分を追い込む、つまりもっとがんばって力を注ぐのであれば、短い時間の運動でもいいと言っています。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 27,
+       "title": "as long as ...（〜しさえすれば）",
+       "expl": "as long as you push yourself で「自分を追い込みさえすれば」。条件を表す。",
+       "pattern": "as long as S V",
+       "example": "You can go as long as you're back by 6."
+      },
+      {
+       "no": 28,
+       "title": "put effort into A（Aに力を注ぐ）",
+       "expl": "put more effort into what you’re doing で「していることにもっと力を注ぐ」。",
+       "pattern": "put effort into A",
+       "example": "She puts a lot of effort into her work."
+      }
+     ],
+     "len": 173
+    },
+    {
+     "body": "If you can swim a length in forty seconds, push yourself to swim it in thirty-five.",
+     "gram": "<span class=\"b2\">（</span>If you can swim a length in forty seconds<span class=\"b2\">）</span>, <span class=\"sl\">/</span> <span class=\"g\">push yourself to swim it<sup>29</sup></span> in thirty-five.",
+     "ja": "プールの端から端まで40秒で泳げるなら、35秒で泳げるようにがんばりましょう。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 29,
+       "title": "push yourself to do（がんばって〜する）",
+       "expl": "push yourself to swim it in thirty-five で「がんばって35秒で泳ぐ」。",
+       "pattern": "push oneself to do",
+       "example": "Push yourself to run a bit more."
+      }
+     ],
+     "len": 83
+    },
+    {
+     "body": "That means exercising harder of course, but for a shorter time.",
+     "gram": "That means exercising harder of course, but for a shorter time.",
+     "ja": "もちろんそれは、短い時間でもっときつく運動するということです。",
+     "voc": [],
+     "notes": [],
+     "len": 63
+    },
+    {
+     "body": "In other words, there’s a trade-off – you accept the disadvantages of something in order to get the benefit it brings.",
+     "gram": "<span class=\"g\">In other words<sup>30</sup></span>, there’s a trade-off – <span class=\"sl\">/</span> you accept the disadvantages of something <span class=\"sl\">/</span> <span class=\"g\">in order to get the benefit<sup>31</sup></span> <span class=\"b1\">〈</span>it brings<span class=\"b1\">〉</span>.",
+     "ja": "言いかえれば、trade-off があるということです。何かがもたらすよい点を得るために、その悪い点を受け入れるんです。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 30,
+       "title": "In other words,（言いかえれば）",
+       "expl": "前の内容をわかりやすく言い直す。",
+       "pattern": "In other words, S V",
+       "example": "In other words, it's free."
+      },
+      {
+       "no": 31,
+       "title": "in order to do（〜するために）",
+       "expl": "in order to get the benefit it brings で「それがもたらす利点を得るために」。",
+       "pattern": "in order to do",
+       "example": "I left early in order to catch the bus."
+      }
+     ],
+     "len": 118
+    }
+   ]
+  },
+  {
+   "t": 193,
+   "sents": [
+    {
+     "body": "Another problem for many people is that their job is <span class=\"w\" data-m=\"座ったままの\">sedentary</span> – it involves little exercise or physical activity.",
+     "gram": "Another problem for many people is <span class=\"b3\">［</span>that their job is sedentary<span class=\"b3\">］</span> – <span class=\"sl\">/</span> it <span class=\"g\">involves little exercise<sup>32</sup></span> or physical activity.",
+     "ja": "多くの人にとってのもう1つの問題は、仕事が sedentary、つまり運動や体を動かすことがほとんどないことです。",
+     "voc": [
+      [
+       "sedentary",
+       "座ったままの",
+       "ˈsednteri"
+      ]
+     ],
+     "notes": [
+      {
+       "no": 32,
+       "title": "involve A（Aを伴う）",
+       "expl": "involves little exercise で「運動をほとんど伴わない」。",
+       "pattern": "S involves A",
+       "example": "The job involves travel."
+      }
+     ],
+     "len": 114
+    },
+    {
+     "body": "Zoe thinks it’s important that office workers who sit down all day also find time to exercise.",
+     "gram": "Zoe thinks <span class=\"b3\">［</span><span class=\"g\">it’s important that<sup>33</sup></span> <span class=\"ante\" data-a=\"a7\">office workers</span> <span class=\"b1 rel\" data-a=\"a7\"><span class=\"b1\">〈</span></span>who sit down all day<span class=\"b1\">〉</span> also find time to exercise<span class=\"b3\">］</span>.",
+     "ja": "ゾーイは、一日じゅう座っている会社員も運動する時間を見つけることが大切だと考えています。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 33,
+       "title": "It's important that ...（〜が大切だ）",
+       "expl": "形式主語 it が that 以下を指す。",
+       "pattern": "It's important that S V",
+       "example": "It's important that you rest."
+      }
+     ],
+     "len": 94
+    },
+    {
+     "body": "Here she shares her tips with BBC Radio 4 programme, Inside Health.",
+     "gram": "Here she shares her tips with BBC Radio 4 programme, Inside Health.",
+     "ja": "ここで彼女が、BBCラジオ4の番組「インサイド・ヘルス」でコツを紹介しています。",
+     "voc": [],
+     "notes": [],
+     "len": 67
+    }
+   ]
+  },
+  {
+   "t": 213,
+   "sents": [
+    {
+     "body": "Especially people who have office jobs are sat down all day, we then look at some of the easy wins.",
+     "gram": "Especially <span class=\"ante\" data-a=\"a8\">people</span> <span class=\"b1 rel\" data-a=\"a8\"><span class=\"b1\">〈</span></span>who have office jobs<span class=\"b1\">〉</span> <span class=\"g\">are sat down all day<sup>34</sup></span>, <span class=\"sl\">/</span> we then look at some of the <span class=\"g\">easy wins<sup>35</sup></span>.",
+     "ja": "特に事務の仕事で一日じゅう座っている人の場合は、簡単に効果が出ることに目を向けます。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 34,
+       "title": "be sat down（座っている）",
+       "expl": "are sat down all day で「一日じゅう座っている」。be sitting のイギリスの口語。",
+       "pattern": "be sat (down)",
+       "example": "She was sat at her desk."
+      },
+      {
+       "no": 35,
+       "title": "easy win（簡単に得られる成果）",
+       "expl": "簡単にできて効果がある工夫。",
+       "pattern": "an easy win",
+       "example": "Turning off lights is an easy win."
+      }
+     ],
+     "len": 99
+    },
+    {
+     "body": "So, active travel, and even if that&#x27;s parking a little bit further away.",
+     "gram": "So, active travel, <span class=\"sl\">/</span> and <span class=\"g\">even if that&#x27;s parking a little bit further away<sup>36</sup></span>.",
+     "ja": "たとえば、体を動かす移動です。少し遠くに車を止める、ということでもいいんです。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 36,
+       "title": "even if that's -ing（たとえそれが〜することでも）",
+       "expl": "even if that's parking a little bit further away で「少し遠くに車を止めることでも」。",
+       "pattern": "even if that's -ing",
+       "example": "Do it, even if that's only five minutes."
+      }
+     ],
+     "len": 72
+    },
+    {
+     "body": "One of the exciting areas in the literature that&#x27;s coming out at the moment, is actually walking faster.",
+     "gram": "<span class=\"g\">One of the exciting areas<sup>37</sup></span> in <span class=\"ante\" data-a=\"a9\">the literature</span> <span class=\"b1 rel\" data-a=\"a9\"><span class=\"b1\">〈</span></span>that&#x27;s coming out at the moment<span class=\"b1\">〉</span>, <span class=\"sl\">/</span> is actually walking faster.",
+     "ja": "いま出ている研究の中でわくわくする分野の1つは、実は速く歩くことなんです。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 37,
+       "title": "one of the 名詞(複数)（〜の1つ）",
+       "expl": "One of the exciting areas ... is ... で「わくわくする分野の1つは…だ」。動詞は単数の is。",
+       "pattern": "One of the 名詞 is ...",
+       "example": "One of my friends is a doctor."
+      }
+     ],
+     "len": 104
+    },
+    {
+     "body": "So, if you have no time to suddenly do 10,000 steps a day, can we get you to do 5,000 steps faster?",
+     "gram": "So, <span class=\"b2\">（</span>if you have no time to suddenly do 10,000 steps a day<span class=\"b2\">）</span>, <span class=\"sl\">/</span> can we <span class=\"g\">get you to do 5,000 steps faster<sup>38</sup></span>?",
+     "ja": "では、急に1日1万歩も歩く時間がないなら、5000歩を速く歩いてもらうのはどうでしょう？",
+     "voc": [],
+     "notes": [
+      {
+       "no": 38,
+       "title": "get O to do（Oに〜してもらう）",
+       "expl": "get you to do 5,000 steps faster で「5000歩を速く歩いてもらう」。",
+       "pattern": "get O to do",
+       "example": "I got him to help me."
+      }
+     ],
+     "len": 99
+    },
+    {
+     "body": "Will we see an improvement on your health?",
+     "gram": "Will we see an improvement on your health?",
+     "ja": "それで健康は良くなるでしょうか？",
+     "voc": [],
+     "notes": [],
+     "len": 42
+    },
+    {
+     "body": "Yes, we will see an improvement on your health, especially over a longer period of time.",
+     "gram": "Yes, we will see an improvement on your health, especially over a longer period of time.",
+     "ja": "はい、健康は良くなります。特に長い期間で見るとね。",
+     "voc": [],
+     "notes": [],
+     "len": 88
+    },
+    {
+     "body": "The big focus around short, sharp exercise sessions is you get more <span class=\"w\" data-m=\"お金や手間に見合う以上の効果\">bang for your buck</span>.",
+     "gram": "The big focus around short, sharp exercise sessions is <span class=\"b3\">［</span>you get more bang for your buck<span class=\"b3\">］</span>.",
+     "ja": "短く激しい運動でいちばん大事なのは、かけた手間に対して得られる効果が大きいということです。",
+     "voc": [
+      [
+       "bang for your buck",
+       "お金や手間に見合う以上の効果",
+       "bæŋ fər jɔːr bʌk"
+      ]
+     ],
+     "notes": [],
+     "len": 87
+    }
+   ]
+  },
+  {
+   "t": 251,
+   "sents": [
+    {
+     "body": "Zoe’s suggestions for active travel, things like walking from the car, and using the stairs instead of the lift, are easy wins - tasks that are both easy to <span class=\"w\" data-m=\"やりとげる\">accomplish</span> and bring benefits.",
+     "gram": "Zoe’s suggestions for active travel, <span class=\"sl\">/</span> things like walking from the car, and using the stairs <span class=\"g\">instead of the lift<sup>39</sup></span>, <span class=\"sl\">/</span> are easy wins - <span class=\"sl\">/</span> <span class=\"ante\" data-a=\"a10\">tasks</span> <span class=\"b1 rel\" data-a=\"a10\"><span class=\"b1\">〈</span></span>that are <span class=\"g\">both easy to accomplish and bring benefits<sup>40</sup></span><span class=\"b1\">〉</span>.",
+     "ja": "ゾーイがすすめる、車から歩く、エレベーターの代わりに階段を使う、といった体を動かす移動は easy wins、つまり簡単にできて効果もあることです。",
+     "voc": [
+      [
+       "accomplish",
+       "やりとげる",
+       "əˈkɑːmplɪʃ"
+      ]
+     ],
+     "notes": [
+      {
+       "no": 39,
+       "title": "instead of A（Aの代わりに）",
+       "expl": "using the stairs instead of the lift で「エレベーターの代わりに階段を使う」。lift はイギリス英語のエレベーター。",
+       "pattern": "instead of A",
+       "example": "Take the bus instead of a taxi."
+      },
+      {
+       "no": 40,
+       "title": "both A and B（AもBも）",
+       "expl": "both easy to accomplish and bring benefits で「やりやすく、しかも効果もある」。",
+       "pattern": "both A and B",
+       "example": "It's both cheap and good."
+      }
+     ],
+     "len": 187
+    },
+    {
+     "body": "Easy wins, like short but intensive bursts of exercise, increase fitness and give you more bang for your buck, and idiom which means that you get better results for the same amount of effort you put in.",
+     "gram": "Easy wins, like short but intensive bursts of exercise, <span class=\"sl\">/</span> increase fitness and give you more bang for your buck, <span class=\"sl\">/</span> and idiom <span class=\"b1\">〈</span>which means <span class=\"b3\">［</span>that you get better results for <span class=\"ante\" data-a=\"a11\">the same amount of effort</span> <span class=\"b1 rel\" data-a=\"a11\"><span class=\"b1\">〈</span></span>you <span class=\"g\">put in<sup>41</sup></span><span class=\"b1\">〉</span><span class=\"b3\">］</span><span class=\"b1\">〉</span>.",
+     "ja": "短くても強い運動のような easy wins は、体力を高め、more bang for your buck をくれます。同じ努力でもっといい結果が出る、という意味の慣用句です。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 41,
+       "title": "put in effort（努力をする）",
+       "expl": "the same amount of effort you put in で「あなたがかける同じだけの努力」。",
+       "pattern": "put in (effort/time)",
+       "example": "She put in a lot of work."
+      }
+     ],
+     "len": 202
+    },
+    {
+     "body": "That’s something everyone can appreciate – even you, Neil.",
+     "gram": "That’s <span class=\"ante\" data-a=\"a12\">something</span> <span class=\"b1 rel\" data-a=\"a12\"><span class=\"b1\">〈</span></span>everyone can appreciate<span class=\"b1\">〉</span> – <span class=\"sl\">/</span> <span class=\"g\">even you<sup>42</sup></span>, Neil.",
+     "ja": "それは誰にでもありがたいことだね。ニール、きみにもね。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 42,
+       "title": "even A（Aでさえ）",
+       "expl": "even you, Neil で「きみでさえね、ニール」。",
+       "pattern": "even A",
+       "example": "Even kids know that."
+      }
+     ],
+     "len": 58
+    }
+   ]
+  },
+  {
+   "t": 280,
+   "sents": [
+    {
+     "body": "Well, I’ll definitely try to walk more, but remember, Sam, the body needs rest too!",
+     "gram": "Well, I’ll definitely try to walk more, but remember, Sam, the body needs rest too!",
+     "ja": "うん、もっと歩くようにするよ。でも覚えておいてね、サム、体には休みも必要なんだ！",
+     "voc": [],
+     "notes": [],
+     "len": 83
+    }
+   ]
+  },
+  {
+   "t": 285,
+   "sents": [
+    {
+     "body": "And speaking of walking, isn’t it time to reveal the answer to your question: how many steps does the UK government recommend we should walk a day?",
+     "gram": "And <span class=\"g\">speaking of walking<sup>43</sup></span>, <span class=\"sl\">/</span> <span class=\"g\">isn’t it time to reveal<sup>44</sup></span> the answer to your question: <span class=\"sl\">/</span> how many steps does the UK government recommend <span class=\"b3\">［</span>we should walk a day<span class=\"b3\">］</span>?",
+     "ja": "歩くといえば、クイズの答えを発表する時間じゃない？ イギリス政府は1日何歩歩くようすすめているか。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 43,
+       "title": "speaking of A（Aといえば）",
+       "expl": "speaking of walking で「歩くといえば」。",
+       "pattern": "Speaking of A, ...",
+       "example": "Speaking of food, I'm hungry."
+      },
+      {
+       "no": 44,
+       "title": "Isn't it time to do?（〜する時間じゃない？）",
+       "expl": "否定の疑問で「そろそろ〜する時間だよね」と促す。",
+       "pattern": "Isn't it time to do?",
+       "example": "Isn't it time to go home?"
+      }
+     ],
+     "len": 147
+    },
+    {
+     "body": "I guessed it was five thousand… So, was I right?",
+     "gram": "I guessed it was five thousand… So, was I right?",
+     "ja": "わたしは5000歩だと答えた…で、合ってた？",
+     "voc": [],
+     "notes": [],
+     "len": 48
+    },
+    {
+     "body": "You were close, Sam, but in fact the correct answer is ten thousand steps a day, although as Zoe mentioned, walking fewer steps faster has benefits too.",
+     "gram": "You were close, Sam, <span class=\"sl\">/</span> but in fact the correct answer is ten thousand steps a day, <span class=\"sl\">/</span> <span class=\"b2\">（</span><span class=\"g\">although as Zoe mentioned<sup>45</sup></span>, <span class=\"b3\">［</span><span class=\"g\">walking fewer steps faster<sup>46</sup></span><span class=\"b3\">］</span> has benefits too<span class=\"b2\">）</span>.",
+     "ja": "惜しかったね、サム。でも正解は1日1万歩なんだ。ただ、ゾーイが言っていたように、少ない歩数を速く歩くのにも効果はあるよ。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 45,
+       "title": "although（〜だけれども）",
+       "expl": "although as Zoe mentioned, walking fewer steps faster has benefits too で「ゾーイが言ったように、少ない歩数を速く歩くことにも効果はあるけれど」。",
+       "pattern": "although S V",
+       "example": "Although it's late, I'm not tired."
+      },
+      {
+       "no": 46,
+       "title": "動名詞の主語（-ing が主語）",
+       "expl": "walking fewer steps faster が主語。「少ない歩数を速く歩くこと」。",
+       "pattern": "-ing ... has ...",
+       "example": "Walking every day has benefits."
+      }
+     ],
+     "len": 152
+    }
+   ]
+  },
+  {
+   "t": 304,
+   "sents": [
+    {
+     "body": "OK, let’s recap the vocabulary we’ve learned from our lazy guide to exercise, starting with New Year’s resolution – a promise you make to yourself to do positive things in the coming year.",
+     "gram": "OK, let’s recap <span class=\"ante\" data-a=\"a13\">the vocabulary</span> <span class=\"b1 rel\" data-a=\"a13\"><span class=\"b1\">〈</span></span>we’ve learned from our lazy guide to exercise<span class=\"b1\">〉</span>, <span class=\"sl\">/</span> <span class=\"g\">starting with New Year’s resolution<sup>47</sup></span> – <span class=\"sl\">/</span> <span class=\"ante\" data-a=\"a14\">a promise</span> <span class=\"b1 rel\" data-a=\"a14\"><span class=\"b1\">〈</span></span>you make to yourself<span class=\"b1\">〉</span> to do positive things in the coming year.",
+     "ja": "では、なまけ者のための運動ガイドで学んだ語彙をおさらいしましょう。まずは New Year’s resolution、新しい1年でいいことをしようと自分にする約束。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 47,
+       "title": "starting with A（Aから始めて）",
+       "expl": "starting with New Year’s resolution で「New Year’s resolution から始めて」。",
+       "pattern": "..., starting with A",
+       "example": "Let's start with you."
+      }
+     ],
+     "len": 188
+    },
+    {
+     "body": "When you push yourself, you put more effort into what you’re doing.",
+     "gram": "When you push yourself, you put more effort into what you’re doing.",
+     "ja": "push yourself とは、していることにもっと力を注ぐことです。",
+     "voc": [],
+     "notes": [],
+     "len": 67
+    },
+    {
+     "body": "In a trade-off, you accept the disadvantages of something in order to get the benefits as well.",
+     "gram": "In a trade-off, you accept the disadvantages of something in order to get the benefits as well.",
+     "ja": "trade-off では、よい点も得るために、何かの悪い点を受け入れます。",
+     "voc": [],
+     "notes": [],
+     "len": 95
+    },
+    {
+     "body": "‘Trade-off’ can also be used as a verb.",
+     "gram": "‘Trade-off’ <span class=\"g\">can also be used as a verb<sup>48</sup></span>.",
+     "ja": "trade-off は動詞としても使えます。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 48,
+       "title": "can be used as A（Aとして使える）",
+       "expl": "can also be used as a verb で「動詞としても使える」。",
+       "pattern": "can be used as A",
+       "example": "This room can be used as an office."
+      }
+     ],
+     "len": 39
+    },
+    {
+     "body": "The adjective, sedentary, describes something which involves little exercise or physical activity.",
+     "gram": "The adjective, sedentary, describes something which involves little exercise or physical activity.",
+     "ja": "形容詞の sedentary は、運動や体を動かすことがほとんどないことを表します。",
+     "voc": [],
+     "notes": [],
+     "len": 98
+    },
+    {
+     "body": "An easy win is a task that is both easy to accomplish and brings positive results.",
+     "gram": "An easy win is a task that is both easy to accomplish and brings positive results.",
+     "ja": "easy win は、簡単にできて、よい結果ももたらすことです。",
+     "voc": [],
+     "notes": [],
+     "len": 82
+    },
+    {
+     "body": "And finally, the idiom more bang for your buck, means you get a better outcome for the same amount of effort you put into something.",
+     "gram": "And finally, the idiom more bang for your buck, means you get a better outcome for the same amount of effort you put into something.",
+     "ja": "そして最後に、more bang for your buck という慣用句は、何かに同じだけの努力をして、もっといい結果を得るという意味です。",
+     "voc": [],
+     "notes": [],
+     "len": 132
+    }
+   ]
+  },
+  {
+   "t": 353,
+   "sents": [
+    {
+     "body": "We hope your New Year’s resolutions have made it into February!",
+     "gram": "We hope <span class=\"b3\">［</span>your New Year’s resolutions <span class=\"g\">have made it into February<sup>49</sup></span><span class=\"b3\">］</span>!",
+     "ja": "あなたの新年の目標が、2月まで続いているといいですね！",
+     "voc": [],
+     "notes": [
+      {
+       "no": 49,
+       "title": "make it into A（Aまでもつ・Aにたどりつく）",
+       "expl": "have made it into February で「2月まで続いている」。make it は「うまくいく・たどりつく」。",
+       "pattern": "make it (to/into A)",
+       "example": "We made it to the final."
+      }
+     ],
+     "len": 63
+    },
+    {
+     "body": "If there’s just one you keep, make it joining us again soon for more topical chat here at 6 Minute English.",
+     "gram": "<span class=\"b2\">（</span>If there’s just one <span class=\"b1\">〈</span>you keep<span class=\"b1\">〉</span><span class=\"b2\">）</span>, <span class=\"sl\">/</span> <span class=\"g\">make it joining us again soon<sup>50</sup></span> <span class=\"sl\">/</span> for more topical chat here at 6 Minute English.",
+     "ja": "1つだけ守るなら、また6ミニット・イングリッシュで旬の話題を一緒に聞くことにしてね。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 50,
+       "title": "make it A（それをAにする）",
+       "expl": "make it joining us again soon で「（守る1つを）また私たちと一緒に聞くことにして」。it は前の one（守る目標）。",
+       "pattern": "make it A",
+       "example": "If you choose one, make it this one."
+      }
+     ],
+     "len": 107
+    },
+    {
+     "body": "Bye for now!",
+     "gram": "Bye for now!",
+     "ja": "それではまた！",
+     "voc": [],
+     "notes": [],
+     "len": 12
+    },
+    {
+     "body": "Bye!",
+     "gram": "Bye!",
+     "ja": "バイバイ！",
+     "voc": [],
+     "notes": [],
+     "len": 4
+    }
+   ]
+  }
+ ]
+}
