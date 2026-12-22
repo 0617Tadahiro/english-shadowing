@@ -1,5 +1,5 @@
 {
- "current": "children-in-war-zones",
+ "current": "food-and-mood",
  "lessons": [
   {
    "slug": "is-it-normal-to-talk-to-yourself",
@@ -300,6 +300,16 @@
    "added": "2026-12-22",
    "words": 13,
    "sents": 59
+  },
+  {
+   "slug": "food-and-mood",
+   "title": "Food and mood",
+   "source": "BBC 6 Minute English",
+   "minutes": 6,
+   "id": "fG7dJ6A3l7w",
+   "added": "2026-12-22",
+   "words": 13,
+   "sents": 60
   }
  ]
 }

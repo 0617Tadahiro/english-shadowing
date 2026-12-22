@@ -1,0 +1,1050 @@
+{
+ "id": "fG7dJ6A3l7w",
+ "title": "Food and mood",
+ "source": "BBC 6 Minute English",
+ "duration": 381,
+ "ted": "https://www.bbc.co.uk/learningenglish/english/features/6-minute-english",
+ "linkLabel": "BBCのページ",
+ "slug": "food-and-mood",
+ "added": "2026-12-22",
+ "minutes": 6,
+ "paras": [
+  {
+   "t": 9,
+   "sents": [
+    {
+     "body": "Hello. This is 6 Minute English from BBC Learning English.",
+     "gram": "Hello. This is 6 Minute English from BBC Learning English.",
+     "ja": "こんにちは。BBCラーニング・イングリッシュの「6ミニット・イングリッシュ」です。",
+     "voc": [],
+     "notes": [],
+     "len": 58
+    },
+    {
+     "body": "I’m Sam.",
+     "gram": "I’m Sam.",
+     "ja": "サムです。",
+     "voc": [],
+     "notes": [],
+     "len": 8
+    },
+    {
+     "body": "And I’m Rob.",
+     "gram": "And I’m Rob.",
+     "ja": "ロブです。",
+     "voc": [],
+     "notes": [],
+     "len": 12
+    },
+    {
+     "body": "When someone feels sad or in a bad mood, they often try to feel better by eating their favourite food…",
+     "gram": "<span class=\"b2\">（</span>When someone feels sad or <span class=\"g\">in a bad mood<sup>1</sup></span><span class=\"b2\">）</span>, <span class=\"sl\">/</span> they often try to feel better <span class=\"g\">by eating their favourite food<sup>2</sup></span>…",
+     "ja": "悲しいときや機嫌が悪いとき、人はよく好きな食べ物を食べて気分を良くしようとします…",
+     "voc": [],
+     "notes": [
+      {
+       "no": 1,
+       "title": "in a bad mood（機嫌が悪い）",
+       "expl": "feels sad or in a bad mood で「悲しかったり機嫌が悪かったり」。反対は in a good mood。",
+       "pattern": "be in a bad mood",
+       "example": "He's in a bad mood today."
+      },
+      {
+       "no": 2,
+       "title": "by -ing（〜することによって）",
+       "expl": "by eating their favourite food で「好きな食べ物を食べることで」。",
+       "pattern": "by -ing",
+       "example": "Learn by doing."
+      }
+     ],
+     "len": 102
+    },
+    {
+     "body": "I usually go for a peanut butter sandwich myself.",
+     "gram": "I usually <span class=\"g\">go for a peanut butter sandwich<sup>3</sup></span> myself.",
+     "ja": "私はたいていピーナッツバターのサンドイッチにするかな。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 3,
+       "title": "go for A（Aを選ぶ）",
+       "expl": "I usually go for a peanut butter sandwich で「たいていピーナッツバターのサンドイッチにする」。",
+       "pattern": "go for A",
+       "example": "I'll go for the fish."
+      }
+     ],
+     "len": 49
+    },
+    {
+     "body": "Do you have a favourite <span class=\"w\" data-m=\"心がなごむ食べ物\">comfort food</span>, Rob?",
+     "gram": "Do you have a favourite comfort food, Rob?",
+     "ja": "ロブ、気持ちがなごむ好きな食べ物はある？",
+     "voc": [
+      [
+       "comfort food",
+       "心がなごむ食べ物",
+       "ˈkʌmfərt fuːd"
+      ]
+     ],
+     "notes": [],
+     "len": 42
+    },
+    {
+     "body": "Hmm, maybe a cream chocolate éclair…",
+     "gram": "Hmm, maybe a cream chocolate éclair…",
+     "ja": "うーん、クリーム入りのチョコレート・エクレアかな…",
+     "voc": [],
+     "notes": [],
+     "len": 36
+    }
+   ]
+  },
+  {
+   "t": 28,
+   "sents": [
+    {
+     "body": "Comfort food is a type of emotional eating – eating lots of food because we feel sad, not because we’re hungry.",
+     "gram": "Comfort food is a type of emotional eating – <span class=\"sl\">/</span> eating lots of food <span class=\"g\">because we feel sad, not because we’re hungry<sup>4</sup></span>.",
+     "ja": "comfort food は感情的な食べ方の一種です。お腹がすいているからではなく、悲しいからたくさん食べることです。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 4,
+       "title": "because A, not because B（BだからではなくAだから）",
+       "expl": "because we feel sad, not because we’re hungry で「お腹がすいているからではなく悲しいから」。",
+       "pattern": "because A, not because B",
+       "example": "I left because I was tired, not because I was bored."
+      }
+     ],
+     "len": 111
+    },
+    {
+     "body": "But unfortunately, most comfort food is high in <span class=\"w\" data-m=\"炭水化物\">carbohydrates</span> and sugar and, after a few minutes, it leaves us feeling even worse than before.",
+     "gram": "But unfortunately, most comfort food is <span class=\"g\">high in<sup>5</sup></span> carbohydrates and sugar <span class=\"sl\">/</span> and, after a few minutes, it <span class=\"g\">leaves us feeling even worse than before<sup>6</sup></span>.",
+     "ja": "でも残念ながら、たいていの comfort food は炭水化物と砂糖が多く、数分たつと前よりさらに気分が悪くなってしまいます。",
+     "voc": [
+      [
+       "carbohydrates",
+       "炭水化物",
+       "ˌkɑːrboʊˈhaɪdreɪts"
+      ]
+     ],
+     "notes": [
+      {
+       "no": 5,
+       "title": "be high in A（Aを多く含む）",
+       "expl": "is high in carbohydrates and sugar で「炭水化物と砂糖が多い」。",
+       "pattern": "be high in A",
+       "example": "This is high in salt."
+      },
+      {
+       "no": 6,
+       "title": "leave A -ing（Aを〜する状態にする）",
+       "expl": "it leaves us feeling even worse than before で「前よりさらに気分が悪くなる」。",
+       "pattern": "leave A -ing",
+       "example": "The film left me crying."
+      }
+     ],
+     "len": 142
+    },
+    {
+     "body": "Today, scientific research into the relationship between what we eat and how we feel is growing.",
+     "gram": "Today, scientific <span class=\"g\">research into the relationship<sup>7</sup></span> between <span class=\"b3\">［</span>what we eat<span class=\"b3\">］</span> and <span class=\"b3\">［</span>how we feel<span class=\"b3\">］</span> is growing.",
+     "ja": "今、何を食べるかと、どう感じるかの関係についての科学的な研究が増えています。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 7,
+       "title": "research into A（Aについての研究）",
+       "expl": "research into the relationship between ... で「…の関係についての研究」。",
+       "pattern": "research into A",
+       "example": "research into cancer"
+      }
+     ],
+     "len": 96
+    },
+    {
+     "body": "In this programme we’ll be investigating the connection between our food and our mood.",
+     "gram": "In this programme we’ll be investigating the connection between our food and our mood.",
+     "ja": "この番組では、食べ物と気分のつながりを探ります。",
+     "voc": [],
+     "notes": [],
+     "len": 86
+    },
+    {
+     "body": "We’ll hear how healthy eating makes us feel better, and of course, we’ll be learning some new vocabulary as well.",
+     "gram": "We’ll hear <span class=\"b3\">［</span>how healthy eating <span class=\"g\">makes us feel better<sup>8</sup></span><span class=\"b3\">］</span>, <span class=\"sl\">/</span> and of course, we’ll be learning some new vocabulary <span class=\"g\">as well<sup>9</sup></span>.",
+     "ja": "健康的な食事がどう気分を良くするかを聞き、もちろん新しい語彙も学びます。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 8,
+       "title": "make A do（Aに〜させる）",
+       "expl": "makes us feel better で「気分を良くさせる」。",
+       "pattern": "make A do",
+       "example": "It made me laugh."
+      },
+      {
+       "no": 9,
+       "title": "as well（〜も）",
+       "expl": "we’ll be learning some new vocabulary as well で「新しい語彙も学ぶ」。too と同じ。",
+       "pattern": "... as well",
+       "example": "I'll come as well."
+      }
+     ],
+     "len": 113
+    }
+   ]
+  },
+  {
+   "t": 62,
+   "sents": [
+    {
+     "body": "Great! But first I have a question for you, Sam People who link what we eat with how we feel make a simple argument: the food you eat supplies nutrients and energy to the brain, and the brain controls our emotions.",
+     "gram": "Great! But first I have a question for you, Sam <span class=\"sl\">/</span> <span class=\"ante\" data-a=\"a1\">People</span> <span class=\"b1 rel\" data-a=\"a1\"><span class=\"b1\">〈</span></span>who <span class=\"g\">link<sup>10</sup></span> <span class=\"b3\">［</span>what we eat<span class=\"b3\">］</span> with <span class=\"b3\">［</span>how we feel<span class=\"b3\">］</span><span class=\"b1\">〉</span> make a simple argument: <span class=\"sl\">/</span> <span class=\"ante\" data-a=\"a2\">the food</span> <span class=\"b1 rel\" data-a=\"a2\"><span class=\"b1\">〈</span></span>you eat<span class=\"b1\">〉</span> <span class=\"g\">supplies nutrients and energy to the brain<sup>11</sup></span>, <span class=\"sl\">/</span> and the brain controls our emotions.",
+     "ja": "いいね！でもまずクイズだよ、サム。食べるものと気分を結びつける人たちの言い分は簡単です。食べ物は脳に栄養とエネルギーを送り、脳が感情をコントロールしている、というものです。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 10,
+       "title": "link A with B（AとBを結びつける）",
+       "expl": "link what we eat with how we feel で「食べるものと気分を結びつける」。",
+       "pattern": "link A with B",
+       "example": "Doctors link smoking with cancer."
+      },
+      {
+       "no": 11,
+       "title": "supply A to B（AをBに供給する）",
+       "expl": "supplies nutrients and energy to the brain で「脳に栄養とエネルギーを送る」。",
+       "pattern": "supply A to B",
+       "example": "They supply food to schools."
+      }
+     ],
+     "len": 214
+    },
+    {
+     "body": "Now, that might sound <span class=\"w\" data-m=\"単純すぎる\">simplistic</span>, but the brain is a vital link in the connection between food and our mood.",
+     "gram": "Now, that might sound simplistic, <span class=\"sl\">/</span> but the brain is <span class=\"g\">a vital link<sup>12</sup></span> in the connection between food and our mood.",
+     "ja": "単純すぎるように聞こえるかもしれませんが、脳は食べ物と気分のつながりの中でとても大事なつなぎ役なのです。",
+     "voc": [
+      [
+       "simplistic",
+       "単純すぎる",
+       "sɪmˈplɪstɪk"
+      ]
+     ],
+     "notes": [
+      {
+       "no": 12,
+       "title": "a vital link（とても大事なつなぎ役）",
+       "expl": "the brain is a vital link で「脳はとても大事なつなぎ役だ」。",
+       "pattern": "a vital link in A",
+       "example": "a vital link in the chain"
+      }
+     ],
+     "len": 108
+    },
+    {
+     "body": "So, Sam, my question is: how much of the body’s total energy is used up by the brain?",
+     "gram": "So, Sam, my question is: <span class=\"sl\">/</span> how much of the body’s total energy <span class=\"g\">is used up by the brain<sup>13</sup></span>?",
+     "ja": "そこでサム、問題です。体が使うエネルギー全体のうち、どれくらいを脳が使っているでしょう？",
+     "voc": [],
+     "notes": [
+      {
+       "no": 13,
+       "title": "use up A（Aを使い果たす・使う）",
+       "expl": "is used up by the brain で「脳に使われる」。受け身。",
+       "pattern": "use up A",
+       "example": "We used up all the milk."
+      }
+     ],
+     "len": 85
+    },
+    {
+     "body": "Is it: a) 10 percent, b) 20 percent, or c) 30 percent?",
+     "gram": "Is it: a) 10 percent, b) 20 percent, or c) 30 percent?",
+     "ja": "a) 10%、b) 20%、c) 30%、どれでしょう？",
+     "voc": [],
+     "notes": [],
+     "len": 54
+    },
+    {
+     "body": "Hmmm, that&#x27;s a good question.",
+     "gram": "Hmmm, that&#x27;s a good question.",
+     "ja": "うーん、いい質問ね。",
+     "voc": [],
+     "notes": [],
+     "len": 29
+    },
+    {
+     "body": "I’ll say it’s a) 10 percent.",
+     "gram": "I’ll say it’s a) 10 percent.",
+     "ja": "a) 10% にするわ。",
+     "voc": [],
+     "notes": [],
+     "len": 28
+    }
+   ]
+  },
+  {
+   "t": 100,
+   "sents": [
+    {
+     "body": "Right. Well, I’ll reveal the answer later in the programme.",
+     "gram": "Right. Well, I’ll reveal the answer later in the programme.",
+     "ja": "わかった。答えは番組の後半で明かすよ。",
+     "voc": [],
+     "notes": [],
+     "len": 59
+    },
+    {
+     "body": "Emotional eating is often caused by feelings of depression, anxiety or stress.",
+     "gram": "Emotional eating <span class=\"g\">is often caused by feelings of depression, anxiety or stress<sup>14</sup></span>.",
+     "ja": "感情的な食べ方は、落ち込みや不安、ストレスの気持ちから起きることが多いです。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 14,
+       "title": "be caused by A（Aによって引き起こされる）",
+       "expl": "is often caused by feelings of depression ... で「落ち込み…の気持ちから起きることが多い」。",
+       "pattern": "S is caused by A",
+       "example": "The fire was caused by a candle."
+      }
+     ],
+     "len": 78
+    },
+    {
+     "body": "Chef Danny Edwards, who has suffered with depression, works in one of the most stressful places <span class=\"w\" data-m=\"考えられるかぎりの\">imaginable</span> - a busy restaurant kitchen.",
+     "gram": "<span class=\"ante\" data-a=\"a3\">Chef Danny Edwards</span>, <span class=\"b1 rel\" data-a=\"a3\"><span class=\"b1\">〈</span></span>who has <span class=\"g\">suffered with depression<sup>15</sup></span><span class=\"b1\">〉</span>, <span class=\"sl\">/</span> works in <span class=\"g\">one of the most stressful places<sup>16</sup></span> imaginable - <span class=\"sl\">/</span> a busy restaurant kitchen.",
+     "ja": "うつに苦しんできたシェフのダニー・エドワーズは、考えられるかぎり最もストレスの多い場所の1つ、忙しいレストランの厨房で働いています。",
+     "voc": [
+      [
+       "imaginable",
+       "考えられるかぎりの",
+       "ɪˈmædʒɪnəbl"
+      ]
+     ],
+     "notes": [
+      {
+       "no": 15,
+       "title": "suffer with/from A（Aに苦しむ）",
+       "expl": "has suffered with depression で「うつに苦しんできた」。",
+       "pattern": "suffer with/from A",
+       "example": "She suffers from headaches."
+      },
+      {
+       "no": 16,
+       "title": "one of the most 形容詞 複数名詞（最も〜なものの1つ）",
+       "expl": "one of the most stressful places imaginable で「考えられるかぎり最もストレスの多い場所の1つ」。imaginable は名詞の後ろから強める。",
+       "pattern": "one of the most A 複数名詞",
+       "example": "one of the best cities"
+      }
+     ],
+     "len": 135
+    },
+    {
+     "body": "BBC World Service programme, The Food Chain, asked Danny about his eating habits at work:",
+     "gram": "BBC World Service programme, The Food Chain, asked Danny about his eating habits at work:",
+     "ja": "BBCワールド・サービスの番組「フード・チェーン」は、ダニーに仕事中の食習慣について聞きました。",
+     "voc": [],
+     "notes": [],
+     "len": 89
+    }
+   ]
+  },
+  {
+   "t": 123,
+   "sents": [
+    {
+     "body": "Actually, when you’re working in a kitchen environment for long periods, your appetite can become suppressed because you sometimes don&#x27;t want to eat, or you don&#x27;t feel like you can stop and eat, and all of that.",
+     "gram": "Actually, <span class=\"b2\">（</span>when you’re working in a kitchen environment for long periods<span class=\"b2\">）</span>, <span class=\"sl\">/</span> your appetite can <span class=\"g\">become suppressed<sup>17</sup></span> <span class=\"sl\">/</span> <span class=\"b2\">（</span>because you sometimes don&#x27;t want to eat, or you don&#x27;t <span class=\"g\">feel like you can stop and eat<sup>18</sup></span>, <span class=\"g\">and all of that<sup>19</sup></span><span class=\"b2\">）</span>.",
+     "ja": "実は、厨房で長い時間働いていると、食欲が抑えられてしまうことがあります。食べたくないときもあるし、手を止めて食べられる気がしないとか、そういうことです。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 17,
+       "title": "become 過去分詞（〜されるようになる）",
+       "expl": "your appetite can become suppressed で「食欲が抑えられてしまうことがある」。",
+       "pattern": "become 過去分詞",
+       "example": "The road became blocked."
+      },
+      {
+       "no": 18,
+       "title": "feel like S V（〜な気がする）",
+       "expl": "you don't feel like you can stop and eat で「手を止めて食べられる気がしない」。",
+       "pattern": "feel like S V",
+       "example": "I feel like I know you."
+      },
+      {
+       "no": 19,
+       "title": "and all of that（とか、そういうこと）",
+       "expl": "例を挙げたあとに「…など」とまとめる会話表現。and all that とも言う。",
+       "pattern": "A, B, and all of that",
+       "example": "Rules, forms, and all of that."
+      }
+     ],
+     "len": 211
+    },
+    {
+     "body": "So, it very often is grabbing something on the go which obviously, as we know, is not great for us…",
+     "gram": "So, it very often is <span class=\"g\">grabbing something on the go<sup>20</sup></span> <span class=\"sl\">/</span> <span class=\"b1\">〈</span>which obviously, as we know, is not great for us<span class=\"b1\">〉</span>…",
+     "ja": "だから、とても多いのは、移動しながら何かをさっとつかんで食べることで、それはもちろん、知ってのとおり体にあまり良くありません…",
+     "voc": [],
+     "notes": [
+      {
+       "no": 20,
+       "title": "grab A（Aをさっとつかむ・さっと食べる）",
+       "expl": "grabbing something on the go で「移動しながら何かをさっと食べること」。",
+       "pattern": "grab A",
+       "example": "Let's grab a coffee."
+      }
+     ],
+     "len": 99
+    },
+    {
+     "body": "So you go for something that’s quick, so hence why a lot of chefs have quite a bad diet.",
+     "gram": "So you go for <span class=\"ante\" data-a=\"a4\">something</span> <span class=\"b1 rel\" data-a=\"a4\"><span class=\"b1\">〈</span></span>that’s quick<span class=\"b1\">〉</span>, <span class=\"sl\">/</span> so <span class=\"g\">hence why a lot of chefs have quite a bad diet<sup>21</sup></span>.",
+     "ja": "だから手早いものにしてしまう。それで多くのシェフはかなりひどい食生活をしているんです。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 21,
+       "title": "hence why S V（だから〜なのだ）",
+       "expl": "hence why a lot of chefs have quite a bad diet で「だから多くのシェフはかなりひどい食生活をしている」。会話的な言い方。",
+       "pattern": "hence why S V",
+       "example": "It was late, hence why I took a taxi."
+      }
+     ],
+     "len": 88
+    }
+   ]
+  },
+  {
+   "t": 146,
+   "sents": [
+    {
+     "body": "Even though he’s surrounded by food, Danny says that working under stress actually decreases his <span class=\"w\" data-m=\"食欲\">appetite</span> – the feeling that you want to eat food.",
+     "gram": "<span class=\"b2\">（</span><span class=\"g\">Even though he’s surrounded by food<sup>22</sup></span><span class=\"b2\">）</span>, <span class=\"sl\">/</span> Danny says <span class=\"b3\">［</span>that <span class=\"g\">working under stress<sup>23</sup></span> actually decreases his appetite<span class=\"b3\">］</span> – <span class=\"sl\">/</span> <span class=\"ante\" data-a=\"a5\">the feeling</span> <span class=\"b1 rel\" data-a=\"a5\"><span class=\"b1\">〈</span></span>that you want to eat food<span class=\"b1\">〉</span>.",
+     "ja": "食べ物に囲まれているのに、ダニーは、ストレスの中で働くと実は appetite、つまり食べたいという気持ちが減ると言っています。",
+     "voc": [
+      [
+       "appetite",
+       "食欲",
+       "ˈæpɪtaɪt"
+      ]
+     ],
+     "notes": [
+      {
+       "no": 22,
+       "title": "even though S V（〜なのに）",
+       "expl": "Even though he’s surrounded by food で「食べ物に囲まれているのに」。",
+       "pattern": "Even though S V, S V",
+       "example": "Even though it rained, we went out."
+      },
+      {
+       "no": 23,
+       "title": "動名詞の主語（-ing が主語）",
+       "expl": "working under stress / Calling someone bananas が主語。「〜すること」。",
+       "pattern": "-ing ... V",
+       "example": "Working late is tiring."
+      }
+     ],
+     "len": 146
+    },
+    {
+     "body": "In a busy kitchen there’s no time for a sit-down meal, so Danny has to grab and go – take something quickly because he doesn’t have much time, although he knows this isn’t very healthy.",
+     "gram": "In a busy kitchen there’s no time for a sit-down meal, <span class=\"sl\">/</span> so Danny has to <span class=\"g\">grab and go<sup>24</sup></span> – <span class=\"sl\">/</span> take something quickly <span class=\"b2\">（</span>because he doesn’t have much time<span class=\"b2\">）</span>, <span class=\"sl\">/</span> <span class=\"b2\">（</span>although he knows <span class=\"b3\">［</span>this isn’t very healthy<span class=\"b3\">］</span><span class=\"b2\">）</span>.",
+     "ja": "忙しい厨房では座って食事する時間がないので、ダニーは grab and go するしかありません。あまり体に良くないとわかっていても、時間がないので何かをさっと取るのです。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 24,
+       "title": "grab and go（さっと取って行く）",
+       "expl": "時間がなくて食べ物などを手早く取って済ませること。",
+       "pattern": "grab and go",
+       "example": "a grab-and-go breakfast"
+      }
+     ],
+     "len": 185
+    }
+   ]
+  },
+  {
+   "t": 168,
+   "sents": [
+    {
+     "body": "So when even chefs have a difficult relationship with food, what about the rest of us?",
+     "gram": "So <span class=\"b2\">（</span>when <span class=\"g\">even chefs<sup>25</sup></span> have a difficult relationship with food<span class=\"b2\">）</span>, <span class=\"sl\">/</span> <span class=\"g\">what about the rest of us<sup>26</sup></span>?",
+     "ja": "シェフでさえ食べ物とうまく付き合えないなら、ほかの私たちはどうでしょう？",
+     "voc": [],
+     "notes": [
+      {
+       "no": 25,
+       "title": "even A（Aでさえ）",
+       "expl": "even chefs で「シェフでさえ」。",
+       "pattern": "even A",
+       "example": "Even kids know that."
+      },
+      {
+       "no": 26,
+       "title": "what about A?（Aはどう？）",
+       "expl": "what about the rest of us? で「ほかの私たちはどうだろう？」。",
+       "pattern": "What about A?",
+       "example": "What about you?"
+      }
+     ],
+     "len": 86
+    },
+    {
+     "body": "Professor Felice Jacka, is an expert in nutritional <span class=\"w\" data-m=\"精神医学\">psychiatry</span>.",
+     "gram": "Professor Felice Jacka, is an expert in nutritional psychiatry.",
+     "ja": "フェリス・ジャッカ教授は、栄養精神医学の専門家です。",
+     "voc": [
+      [
+       "psychiatry",
+       "精神医学",
+       "saɪˈkaɪətri"
+      ]
+     ],
+     "notes": [],
+     "len": 63
+    },
+    {
+     "body": "She studied the effect of eating a healthy diet – food such as fresh fruit and vegetables, wholegrain cereals, and olive oil – on people suffering depression.",
+     "gram": "She studied <span class=\"g\">the effect of eating a healthy diet<sup>27</sup></span> – <span class=\"sl\">/</span> food such as fresh fruit and vegetables, wholegrain cereals, and olive oil – <span class=\"sl\">/</span> on people <span class=\"g\">suffering depression<sup>28</sup></span>.",
+     "ja": "彼女は、新鮮な果物や野菜、全粒の穀物、オリーブオイルといった健康的な食事をとることが、うつに苦しむ人にどんな影響を与えるかを研究しました。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 27,
+       "title": "the effect of A on B（AがBに与える影響）",
+       "expl": "the effect of eating a healthy diet ... on people suffering depression で「健康的な食事がうつに苦しむ人に与える影響」。",
+       "pattern": "the effect of A on B",
+       "example": "the effect of music on mood"
+      },
+      {
+       "no": 28,
+       "title": "名詞 ＋ -ing（〜している名詞）",
+       "expl": "people suffering depression で「うつに苦しんでいる人」。",
+       "pattern": "people -ing",
+       "example": "people living alone"
+      }
+     ],
+     "len": 158
+    },
+    {
+     "body": "Professor Jacka found that the patients whose mental health improved were the same patients who had also improved their diet.",
+     "gram": "Professor Jacka found <span class=\"b3\">［</span>that <span class=\"ante\" data-a=\"a6\">the patients</span> <span class=\"b1 rel\" data-a=\"a6\"><span class=\"b1\">〈</span></span><span class=\"g\">whose mental health improved<sup>29</sup></span><span class=\"b1\">〉</span> were <span class=\"ante\" data-a=\"a7\">the same patients</span> <span class=\"b1 rel\" data-a=\"a7\"><span class=\"b1\">〈</span></span>who had also improved their diet<span class=\"b1\">〉</span><span class=\"b3\">］</span>.",
+     "ja": "ジャッカ教授は、心の健康が良くなった患者は、食事も良くしていた患者と同じだったことを見つけました。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 29,
+       "title": "関係代名詞 whose（その〜が）",
+       "expl": "the patients whose mental health improved で「心の健康が良くなった患者」。",
+       "pattern": "名詞 whose 名詞 V",
+       "example": "a girl whose father is a pilot"
+      }
+     ],
+     "len": 125
+    }
+   ]
+  },
+  {
+   "t": 195,
+   "sents": [
+    {
+     "body": "But Professor Jacka’s ideas were not accepted by everyone.",
+     "gram": "But Professor Jacka’s ideas <span class=\"g\">were not accepted by everyone<sup>30</sup></span>.",
+     "ja": "でもジャッカ教授の考えは、みんなに受け入れられたわけではありませんでした。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 30,
+       "title": "not ... by everyone（みんなに〜されたわけではない）",
+       "expl": "were not accepted by everyone で「みんなに受け入れられたわけではなかった」。部分否定。",
+       "pattern": "S was not 過去分詞 by everyone",
+       "example": "It wasn't liked by everyone."
+      }
+     ],
+     "len": 58
+    },
+    {
+     "body": "Here, she explains to Jordan Dunbar, presenter of BBC World Service’s, The Food Chain, about the opposition her study faced from other doctors:",
+     "gram": "Here, she explains to Jordan Dunbar, presenter of BBC World Service’s, The Food Chain, <span class=\"sl\">/</span> about <span class=\"ante\" data-a=\"a8\">the opposition</span> <span class=\"b1 rel\" data-a=\"a8\"><span class=\"b1\">〈</span></span>her study <span class=\"g\">faced from other doctors<sup>31</sup></span><span class=\"b1\">〉</span>:",
+     "ja": "ここで彼女が、BBCワールド・サービス「フード・チェーン」の司会者ジョーダン・ダンバーに、自分の研究がほかの医師から受けた反対について説明します。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 31,
+       "title": "face A from B（BからのAに直面する）",
+       "expl": "the opposition her study faced from other doctors で「彼女の研究がほかの医師から受けた反対」。",
+       "pattern": "face A from B",
+       "example": "He faced criticism from fans."
+      }
+     ],
+     "len": 143
+    },
+    {
+     "body": "So I proposed to do this for my PhD study, and everyone thought I was a bit <span class=\"w\" data-m=\"頭がおかしい\">bananas</span>, you know, and there was quite a bit of, I guess, eye rolling maybe.",
+     "gram": "So I <span class=\"g\">proposed to do this<sup>32</sup></span> for my PhD study, <span class=\"sl\">/</span> and everyone thought <span class=\"b3\">［</span>I was a bit bananas<span class=\"b3\">］</span>, you know, <span class=\"sl\">/</span> and there was <span class=\"g\">quite a bit of<sup>33</sup></span>, I guess, eye rolling maybe.",
+     "ja": "博士課程の研究でこれをやろうと提案したら、みんなに少しおかしいと思われて、あきれた顔をされることもかなりあったと思います。",
+     "voc": [
+      [
+       "bananas",
+       "頭がおかしい",
+       "bəˈnɑːnəz"
+      ]
+     ],
+     "notes": [
+      {
+       "no": 32,
+       "title": "propose to do（〜しようと提案する）",
+       "expl": "I proposed to do this で「これをやろうと提案した」。",
+       "pattern": "propose to do",
+       "example": "She proposed to meet on Friday."
+      },
+      {
+       "no": 33,
+       "title": "quite a bit of A（かなりのA）",
+       "expl": "quite a bit of ... eye rolling で「かなりのあきれ顔」。",
+       "pattern": "quite a bit of A",
+       "example": "quite a bit of money"
+      }
+     ],
+     "len": 152
+    },
+    {
+     "body": "I&#x27;m not surprised by that because the <span class=\"w\" data-m=\"学問分野\">discipline</span> of psychiatry was very medication and brain focused.",
+     "gram": "I&#x27;m not <span class=\"g\">surprised by that<sup>34</sup></span> <span class=\"sl\">/</span> <span class=\"b2\">（</span>because the discipline of psychiatry was very medication and brain <span class=\"g\">focused<sup>35</sup></span><span class=\"b2\">）</span>.",
+     "ja": "それには驚きません。精神医学という分野は、薬と脳にとても重きを置いていましたから。",
+     "voc": [
+      [
+       "discipline",
+       "学問分野",
+       "ˈdɪsəplɪn"
+      ]
+     ],
+     "notes": [
+      {
+       "no": 34,
+       "title": "be surprised by A（Aに驚く）",
+       "expl": "I'm not surprised by that で「それには驚かない」。",
+       "pattern": "be surprised by A",
+       "example": "I was surprised by the news."
+      },
+      {
+       "no": 35,
+       "title": "A focused（Aに重きを置いた）",
+       "expl": "very medication and brain focused で「薬と脳にとても重きを置いた」。名詞 ＋ focused で形容詞になる。",
+       "pattern": "A-focused",
+       "example": "a customer-focused business"
+      }
+     ],
+     "len": 101
+    },
+    {
+     "body": "What did people say in the field?",
+     "gram": "What did people say <span class=\"g\">in the field<sup>36</sup></span>?",
+     "ja": "その分野の人たちは何と言ったんですか？",
+     "voc": [],
+     "notes": [
+      {
+       "no": 36,
+       "title": "in the field（その分野で）",
+       "expl": "people in the field で「その分野の人たち」。",
+       "pattern": "in the field (of A)",
+       "example": "experts in the field"
+      }
+     ],
+     "len": 33
+    },
+    {
+     "body": "Were they <span class=\"w\" data-m=\"疑い深い\">sceptical</span>?",
+     "gram": "Were they sceptical?",
+     "ja": "疑っていたんですか？",
+     "voc": [
+      [
+       "sceptical",
+       "疑い深い",
+       "ˈskeptɪkl"
+      ]
+     ],
+     "notes": [],
+     "len": 20
+    },
+    {
+     "body": "Oh, hugely sceptical and sometimes very <span class=\"w\" data-m=\"人を見下した\">patronising</span>.",
+     "gram": "Oh, <span class=\"g\">hugely sceptical<sup>37</sup></span> and sometimes very patronising.",
+     "ja": "ええ、ものすごく疑っていましたし、ときにはとても見下したような態度でした。",
+     "voc": [
+      [
+       "patronising",
+       "人を見下した",
+       "ˈpeɪtrənaɪzɪŋ"
+      ]
+     ],
+     "notes": [
+      {
+       "no": 37,
+       "title": "hugely 形容詞（ものすごく〜）",
+       "expl": "hugely sceptical で「ものすごく疑い深い」。",
+       "pattern": "hugely 形容詞",
+       "example": "hugely popular"
+      }
+     ],
+     "len": 52
+    },
+    {
+     "body": "But this again comes from the fact that general practitioners, psychiatrists, medical specialists get almost no nutrition training through all those years of study.",
+     "gram": "But this again <span class=\"g\">comes from the fact that general practitioners, psychiatrists, medical specialists get almost no nutrition training<sup>38</sup></span> <span class=\"sl\">/</span> through all those years of study.",
+     "ja": "でもこれもまた、一般の医師も精神科医も専門医も、長年の勉強の中で栄養についての訓練をほとんど受けない、ということから来ているんです。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 38,
+       "title": "come from the fact that S V（〜ということから来ている）",
+       "expl": "comes from the fact that ... get almost no nutrition training で「…が栄養の訓練をほとんど受けないことから来ている」。",
+       "pattern": "come from the fact that S V",
+       "example": "It comes from the fact that we're tired."
+      }
+     ],
+     "len": 164
+    }
+   ]
+  },
+  {
+   "t": 244,
+   "sents": [
+    {
+     "body": "When Professor Jacka investigated the link between food and mood, her colleagues thought she was bananas – a <span class=\"w\" data-m=\"俗語\">slang</span> word meaning silly or crazy.",
+     "gram": "<span class=\"b2\">（</span>When Professor Jacka investigated the link between food and mood<span class=\"b2\">）</span>, <span class=\"sl\">/</span> her colleagues thought <span class=\"b3\">［</span>she was bananas<span class=\"b3\">］</span> – <span class=\"sl\">/</span> a slang word <span class=\"g\">meaning silly or crazy<sup>39</sup></span>.",
+     "ja": "ジャッカ教授が食べ物と気分のつながりを調べたとき、同僚たちは彼女が bananas、つまりばかげている・頭がおかしいと思いました。",
+     "voc": [
+      [
+       "slang",
+       "俗語",
+       "slæŋ"
+      ]
+     ],
+     "notes": [
+      {
+       "no": 39,
+       "title": "名詞 ＋ meaning ...（…という意味の名詞）",
+       "expl": "a slang word meaning silly or crazy で「ばかげている・頭がおかしいという意味の俗語」。",
+       "pattern": "a word meaning A",
+       "example": "a word meaning 'big'"
+      }
+     ],
+     "len": 143
+    },
+    {
+     "body": "They rolled their eyes – a phrase which describes the gesture of turning your eyes upwards to express annoyance, boredom or disbelief.",
+     "gram": "They <span class=\"g\">rolled their eyes<sup>40</sup></span> – <span class=\"sl\">/</span> <span class=\"ante\" data-a=\"a9\">a phrase</span> <span class=\"b1 rel\" data-a=\"a9\"><span class=\"b1\">〈</span></span>which describes the gesture of turning your eyes upwards <span class=\"g\">to express annoyance, boredom or disbelief<sup>41</sup></span><span class=\"b1\">〉</span>.",
+     "ja": "彼らは roll their eyes しました。いらだちや退屈、信じられない気持ちを表すために、目を上に向けるしぐさを表す言い方です。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 40,
+       "title": "roll one's eyes（あきれて目を上に向ける）",
+       "expl": "They rolled their eyes で「彼らはあきれた顔をした」。",
+       "pattern": "roll one's eyes",
+       "example": "She rolled her eyes at me."
+      },
+      {
+       "no": 41,
+       "title": "to 不定詞（〜するために）",
+       "expl": "to express annoyance, boredom or disbelief で「いらだちや退屈、信じられない気持ちを表すために」。",
+       "pattern": "V to do",
+       "example": "I wrote to say thanks."
+      }
+     ],
+     "len": 134
+    }
+   ]
+  },
+  {
+   "t": 262,
+   "sents": [
+    {
+     "body": "Other colleagues were patronising – they behaved towards her as if she were stupid or unimportant.",
+     "gram": "Other colleagues were patronising – <span class=\"sl\">/</span> they behaved towards her <span class=\"b2\">（</span><span class=\"g\">as if she were stupid or unimportant<sup>42</sup></span><span class=\"b2\">）</span>.",
+     "ja": "ほかの同僚は patronising、つまり彼女がばかでどうでもいい人であるかのようにふるまいました。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 42,
+       "title": "as if S were（まるで〜であるかのように）",
+       "expl": "as if she were stupid or unimportant で「まるで彼女がばかでどうでもいい人であるかのように」。仮定法で were。",
+       "pattern": "as if S were",
+       "example": "He talks as if he were the boss."
+      }
+     ],
+     "len": 98
+    },
+    {
+     "body": "Professor Jacka thinks this is because most doctors have little or no training about nutrition and the effect of food on mental health.",
+     "gram": "Professor Jacka thinks <span class=\"b3\">［</span><span class=\"g\">this is because most doctors have<sup>43</sup></span> <span class=\"g\">little or no training<sup>44</sup></span> about nutrition and the effect of food on mental health<span class=\"b3\">］</span>.",
+     "ja": "ジャッカ教授は、これはたいていの医師が栄養や、食べ物が心の健康に与える影響について、ほとんど、あるいはまったく訓練を受けていないからだと考えています。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 43,
+       "title": "this is because S V（これは〜だからだ）",
+       "expl": "this is because most doctors have ... で「これはたいていの医師が…だからだ」。",
+       "pattern": "This is because S V",
+       "example": "This is because it's cheap."
+      },
+      {
+       "no": 44,
+       "title": "little or no A（ほとんど、あるいはまったくAがない）",
+       "expl": "little or no training で「ほとんど、あるいはまったく訓練がない」。",
+       "pattern": "little or no A",
+       "example": "little or no money"
+      }
+     ],
+     "len": 135
+    }
+   ]
+  },
+  {
+   "t": 289,
+   "sents": [
+    {
+     "body": "But her <span class=\"w\" data-m=\"画期的な\">ground-breaking</span> research, named ‘The Smile Trial’, has been successfully repeated elsewhere, clearly showing the link between eating well and feeling good.",
+     "gram": "But her ground-breaking research, <span class=\"g\">named ‘The Smile Trial’<sup>45</sup></span>, <span class=\"sl\">/</span> has been successfully repeated elsewhere, <span class=\"sl\">/</span> <span class=\"g\">clearly showing the link between eating well and feeling good<sup>46</sup></span>.",
+     "ja": "でも彼女の画期的な研究「スマイル・トライアル」は、ほかの場所でもくり返し成功し、よく食べることと気分が良いことのつながりをはっきり示しています。",
+     "voc": [
+      [
+       "ground-breaking",
+       "画期的な",
+       "ˈɡraʊndbreɪkɪŋ"
+      ]
+     ],
+     "notes": [
+      {
+       "no": 45,
+       "title": "名詞, named A（Aと名づけられた）",
+       "expl": "her ground-breaking research, named ‘The Smile Trial’ で「『スマイル・トライアル』と名づけられた画期的な研究」。",
+       "pattern": "A, named B",
+       "example": "a dog named Rex"
+      },
+      {
+       "no": 46,
+       "title": "分詞構文 -ing（そして〜を示している）",
+       "expl": "clearly showing the link between eating well and feeling good で「よく食べることと気分が良いことのつながりをはっきり示している」。",
+       "pattern": "S V, -ing",
+       "example": "The data was repeated, showing the same result."
+      }
+     ],
+     "len": 163
+    },
+    {
+     "body": "So, the next time you’re feeling down and your brain is calling out for a donut, you might be better eating an apple instead!",
+     "gram": "So, <span class=\"b2\">（</span><span class=\"g\">the next time you’re feeling down<sup>47</sup></span> and your brain <span class=\"g\">is calling out for a donut<sup>48</sup></span><span class=\"b2\">）</span>, <span class=\"sl\">/</span> you <span class=\"g\">might be better eating an apple instead<sup>49</sup></span>!",
+     "ja": "だから今度落ち込んで、脳がドーナツを欲しがったら、代わりにりんごを食べたほうがいいかもしれませんね！",
+     "voc": [],
+     "notes": [
+      {
+       "no": 47,
+       "title": "the next time S V（今度〜するときは）",
+       "expl": "the next time you’re feeling down で「今度落ち込んだときは」。接続詞のように使う。",
+       "pattern": "The next time S V, S V",
+       "example": "The next time you come, call me."
+      },
+      {
+       "no": 48,
+       "title": "call out for A（Aを強く求める）",
+       "expl": "your brain is calling out for a donut で「脳がドーナツを欲しがっている」。",
+       "pattern": "call out for A",
+       "example": "The room is calling out for a plant."
+      },
+      {
+       "no": 49,
+       "title": "might be better -ing（〜したほうがいいかもしれない）",
+       "expl": "you might be better eating an apple instead で「代わりにりんごを食べたほうがいいかもしれない」。be better off -ing の off が落ちた形。",
+       "pattern": "might be better (off) -ing",
+       "example": "You might be better taking the train."
+      }
+     ],
+     "len": 125
+    },
+    {
+     "body": "And speaking of brains, Sam, it’s time to reveal the answer to my question.",
+     "gram": "And <span class=\"g\">speaking of brains<sup>50</sup></span>, Sam, it’s time to reveal the answer to my question.",
+     "ja": "脳といえば、サム、クイズの答えを明かす時間だね。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 50,
+       "title": "speaking of A（Aといえば）",
+       "expl": "speaking of brains で「脳といえば」。話題をつなぐ表現。",
+       "pattern": "Speaking of A, ...",
+       "example": "Speaking of food, I'm hungry."
+      }
+     ],
+     "len": 75
+    }
+   ]
+  },
+  {
+   "t": 297,
+   "sents": [
+    {
+     "body": "Yes, you asked me how much of the body’s energy is used up by the brain.",
+     "gram": "Yes, you asked me how much of the body’s energy is used up by the brain.",
+     "ja": "そう、体のエネルギーのうち、どれくらいを脳が使っているか、と聞かれたわね。",
+     "voc": [],
+     "notes": [],
+     "len": 72
+    },
+    {
+     "body": "And I guessed it was ten percent…",
+     "gram": "And I guessed it was ten percent…",
+     "ja": "私は10%だと答えた…",
+     "voc": [],
+     "notes": [],
+     "len": 33
+    },
+    {
+     "body": "Well, I’m afraid you are wrong.",
+     "gram": "Well, I’m afraid you are wrong.",
+     "ja": "残念だけど、不正解。",
+     "voc": [],
+     "notes": [],
+     "len": 31
+    },
+    {
+     "body": "In fact, around 20 percent of the body’s energy goes to feeding the brain, even though it only makes up two percent of our total body weight.",
+     "gram": "In fact, around 20 percent of the body’s energy <span class=\"g\">goes to feeding the brain<sup>51</sup></span>, <span class=\"sl\">/</span> <span class=\"b2\">（</span>even though it only <span class=\"g\">makes up two percent of our total body weight<sup>52</sup></span><span class=\"b2\">）</span>.",
+     "ja": "実は、体のエネルギーの約20%が脳に使われているんだ。脳は体重全体の2%しかないのにね。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 51,
+       "title": "go to -ing（〜することに使われる）",
+       "expl": "goes to feeding the brain で「脳に栄養を与えることに使われる」。to は前置詞なので -ing。",
+       "pattern": "go to -ing",
+       "example": "Most of the money goes to paying rent."
+      },
+      {
+       "no": 52,
+       "title": "make up A（Aを占める）",
+       "expl": "it only makes up two percent of our total body weight で「体重全体の2%しか占めない」。",
+       "pattern": "make up A",
+       "example": "Women make up half the team."
+      }
+     ],
+     "len": 141
+    },
+    {
+     "body": "OK, let’s recap the vocabulary we’ve learned from our discussion about emotional eating - that&#x27;s eating too much food because of how you feel, not because you’re hungry.",
+     "gram": "OK, let’s recap <span class=\"ante\" data-a=\"a10\">the vocabulary</span> <span class=\"b1 rel\" data-a=\"a10\"><span class=\"b1\">〈</span></span>we’ve learned from our discussion about emotional eating<span class=\"b1\">〉</span> - <span class=\"sl\">/</span> that&#x27;s eating too much food <span class=\"g\">because of<sup>53</sup></span> <span class=\"b3\">［</span>how you feel<span class=\"b3\">］</span>, not because you’re hungry.",
+     "ja": "では、感情的な食べ方についての話から学んだ語彙をおさらいしましょう。emotional eating は、お腹がすいているからではなく、気分のせいで食べすぎることです。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 53,
+       "title": "because of A（Aのせいで）",
+       "expl": "because of how you feel で「気分のせいで」。後ろは名詞・名詞節。",
+       "pattern": "because of A",
+       "example": "because of the rain"
+      }
+     ],
+     "len": 169
+    },
+    {
+     "body": "Appetite is the desire to eat food.",
+     "gram": "Appetite is the desire to eat food.",
+     "ja": "appetite は、食べたいという気持ちです。",
+     "voc": [],
+     "notes": [],
+     "len": 35
+    },
+    {
+     "body": "If you grab and go, you take something quickly because you don’t have much time.",
+     "gram": "If you grab and go, you take something quickly because you don’t have much time.",
+     "ja": "grab and go するとは、時間がないので何かをさっと取ることです。",
+     "voc": [],
+     "notes": [],
+     "len": 80
+    },
+    {
+     "body": "Calling someone bananas is slang for silly or crazy.",
+     "gram": "<span class=\"g\">Calling someone bananas<sup>23</sup></span> is slang for silly or crazy.",
+     "ja": "人を bananas と呼ぶのは、ばかげている・頭がおかしいという意味の俗語です。",
+     "voc": [],
+     "notes": [],
+     "len": 52
+    },
+    {
+     "body": "If you roll your eyes, you move your eyes upwards to show you feel annoyed, bored or don’t believe what someone is telling you.",
+     "gram": "If you roll your eyes, you move your eyes upwards to show you feel annoyed, bored or don’t believe what someone is telling you.",
+     "ja": "roll your eyes するとは、いらだちや退屈、相手の言うことが信じられない気持ちを示すために、目を上に向けることです。",
+     "voc": [],
+     "notes": [],
+     "len": 127
+    },
+    {
+     "body": "And finally, if someone is patronising you, they speak or behave towards you as if you were stupid or unimportant.",
+     "gram": "And finally, if someone is patronising you, they speak or behave towards you as if you were stupid or unimportant.",
+     "ja": "そして最後に、誰かが patronising you しているとは、あなたがばかでどうでもいい人であるかのように話したりふるまったりすることです。",
+     "voc": [],
+     "notes": [],
+     "len": 114
+    }
+   ]
+  },
+  {
+   "t": 316,
+   "sents": [
+    {
+     "body": "That&#x27;s the end of our programme.",
+     "gram": "That&#x27;s the end of our programme.",
+     "ja": "これで番組はおしまいです。",
+     "voc": [],
+     "notes": [],
+     "len": 32
+    },
+    {
+     "body": "Don’t forget to join us again soon for more <span class=\"w\" data-m=\"話題の\">topical</span> discussion and useful vocabulary here at 6 Minute English.",
+     "gram": "<span class=\"g\">Don’t forget to join us again soon<sup>54</sup></span> for more topical discussion and useful vocabulary here at 6 Minute English.",
+     "ja": "また近いうちに「6ミニット・イングリッシュ」で、話題のテーマと役に立つ語彙を一緒に楽しみましょう。",
+     "voc": [
+      [
+       "topical",
+       "話題の",
+       "ˈtɑːpɪkl"
+      ]
+     ],
+     "notes": [
+      {
+       "no": 54,
+       "title": "don't forget to do（忘れずに〜して）",
+       "expl": "Don’t forget to join us again soon で「また近いうちに忘れずに来てね」。",
+       "pattern": "Don't forget to do",
+       "example": "Don't forget to call me."
+      }
+     ],
+     "len": 110
+    },
+    {
+     "body": "Bye, everyone!",
+     "gram": "Bye, everyone!",
+     "ja": "みなさん、さようなら！",
+     "voc": [],
+     "notes": [],
+     "len": 14
+    },
+    {
+     "body": "Bye!",
+     "gram": "Bye!",
+     "ja": "バイバイ！",
+     "voc": [],
+     "notes": [],
+     "len": 4
+    }
+   ]
+  }
+ ]
+}
