@@ -1,0 +1,1066 @@
+{
+ "id": "7F1iJZr-p4E",
+ "title": "Are you drinking enough water?",
+ "source": "BBC 6 Minute English",
+ "duration": 374,
+ "ted": "https://www.bbc.co.uk/learningenglish/english/features/6-minute-english",
+ "linkLabel": "BBCのページ",
+ "slug": "are-you-drinking-enough-water",
+ "added": "2026-12-22",
+ "minutes": 6,
+ "paras": [
+  {
+   "t": 7,
+   "sents": [
+    {
+     "body": "Hello, this is 6 Minute English from BBC Learning English.",
+     "gram": "Hello, this is 6 Minute English from BBC Learning English.",
+     "ja": "こんにちは、BBCラーニング・イングリッシュの「6ミニット・イングリッシュ」です。",
+     "voc": [],
+     "notes": [],
+     "len": 58
+    },
+    {
+     "body": "I&#x27;m Phil, and I&#x27;m Beth.",
+     "gram": "I&#x27;m Phil, and I&#x27;m Beth.",
+     "ja": "フィルです。ベスです。",
+     "voc": [],
+     "notes": [],
+     "len": 23
+    }
+   ]
+  },
+  {
+   "t": 13,
+   "sents": [
+    {
+     "body": "Nowadays, I often see people carrying water bottles with them to make sure they drink enough.",
+     "gram": "Nowadays, I often <span class=\"g\">see people carrying water bottles<sup>1</sup></span> with them <span class=\"sl\">/</span> <span class=\"g\">to make sure they drink enough<sup>2</sup></span>.",
+     "ja": "最近は、水を十分に飲めるように水筒を持ち歩いている人をよく見かけるね。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 1,
+       "title": "see O -ing（Oが〜しているのを見る）",
+       "expl": "see people carrying water bottles で「人が水筒を持ち歩いているのを見る」。",
+       "pattern": "see O -ing",
+       "example": "I saw him running."
+      },
+      {
+       "no": 2,
+       "title": "to make sure ...（〜するように・確実に〜するために）",
+       "expl": "to make sure they drink enough で「十分に飲めるように」。",
+       "pattern": "to make sure (that) S V",
+       "example": "Check twice to make sure it's right."
+      }
+     ],
+     "len": 93
+    },
+    {
+     "body": "How much water do you drink a day, Phil?",
+     "gram": "<span class=\"g\">How much water<sup>3</sup></span> do you drink <span class=\"g\">a day<sup>4</sup></span>, Phil?",
+     "ja": "フィルは1日にどれくらい水を飲む？",
+     "voc": [],
+     "notes": [
+      {
+       "no": 3,
+       "title": "how much 名詞（どれくらいの〜）",
+       "expl": "数えられない名詞（water）の量をたずねる。数えられる名詞は how many。",
+       "pattern": "How much 名詞 ...?",
+       "example": "How much time do we have?"
+      },
+      {
+       "no": 4,
+       "title": "a day（1日につき）",
+       "expl": "a は「〜につき」。",
+       "pattern": "数 a day / a week",
+       "example": "I drink coffee twice a day."
+      }
+     ],
+     "len": 40
+    },
+    {
+     "body": "Oh, I don&#x27;t know.",
+     "gram": "Oh, I don&#x27;t know.",
+     "ja": "うーん、わからないな。",
+     "voc": [],
+     "notes": [],
+     "len": 17
+    },
+    {
+     "body": "Um, maybe about a <span class=\"w\" data-m=\"リットル\">litre</span>.",
+     "gram": "Um, maybe about a litre.",
+     "ja": "たぶん1リットルくらいかな。",
+     "voc": [
+      [
+       "litre",
+       "リットル",
+       "ˈliːtər"
+      ]
+     ],
+     "notes": [],
+     "len": 24
+    },
+    {
+     "body": "OK. And do you know how much water you should drink a day?",
+     "gram": "OK. And do you know <span class=\"b3\">［</span>how much water you should drink a day<span class=\"b3\">］</span>?",
+     "ja": "そう。じゃあ、1日にどれくらい飲むべきか知ってる？",
+     "voc": [],
+     "notes": [],
+     "len": 58
+    },
+    {
+     "body": "I think it&#x27;s probably about two litres.",
+     "gram": "I think it&#x27;s probably about two litres.",
+     "ja": "たぶん2リットルくらいだと思う。",
+     "voc": [],
+     "notes": [],
+     "len": 39
+    },
+    {
+     "body": "Ah, well, the number many people have heard is two litres a day.",
+     "gram": "Ah, well, <span class=\"ante\" data-a=\"a1\">the number</span> <span class=\"b1 rel\" data-a=\"a1\"><span class=\"b1\">〈</span></span>many people have heard<span class=\"b1\">〉</span> is two litres a day.",
+     "ja": "そうだね、多くの人が聞いたことがある数字は1日2リットルなんだ。",
+     "voc": [],
+     "notes": [],
+     "len": 64
+    }
+   ]
+  },
+  {
+   "t": 39,
+   "sents": [
+    {
+     "body": "Of course, everyone needs to drink some water.",
+     "gram": "Of course, everyone needs to drink some water.",
+     "ja": "もちろん、誰でもある程度は水を飲む必要があります。",
+     "voc": [],
+     "notes": [],
+     "len": 46
+    },
+    {
+     "body": "Over half the human body is made up of it.",
+     "gram": "Over half the human body <span class=\"g\">is made up of it<sup>5</sup></span>.",
+     "ja": "人の体の半分以上は水でできているんです。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 5,
+       "title": "be made up of A（Aでできている）",
+       "expl": "is made up of it で「それ（水）でできている」。",
+       "pattern": "be made up of A",
+       "example": "The team is made up of ten people."
+      }
+     ],
+     "len": 42
+    },
+    {
+     "body": "But exactly how much water do we need to stay healthy?",
+     "gram": "But exactly how much water do we need <span class=\"g\">to stay healthy<sup>6</sup></span>?",
+     "ja": "でも、健康でいるためには、正確にどれだけの水が必要なのでしょう？",
+     "voc": [],
+     "notes": [
+      {
+       "no": 6,
+       "title": "to stay 形容詞（〜でいるために）",
+       "expl": "to stay healthy で「健康でいるために」。",
+       "pattern": "to stay 形容詞",
+       "example": "Drink water to stay cool."
+      }
+     ],
+     "len": 54
+    },
+    {
+     "body": "That&#x27;s what we&#x27;ll be discussing in this programme, along with some useful new vocabulary as well.",
+     "gram": "<span class=\"g\">That&#x27;s what we&#x27;ll be discussing<sup>7</sup></span> in this programme, <span class=\"sl\">/</span> <span class=\"g\">along with some useful new vocabulary<sup>8</sup></span> as well.",
+     "ja": "それがこの番組で話し合うことです。役に立つ新しい語彙も一緒に学びます。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 7,
+       "title": "That's what S V（それが〜すること）",
+       "expl": "That's what we'll be discussing で「それがこれから話し合うことだ」。",
+       "pattern": "That's what S V",
+       "example": "That's what I meant."
+      },
+      {
+       "no": 8,
+       "title": "along with A（Aと一緒に）",
+       "expl": "along with some useful new vocabulary で「役に立つ新しい語彙と一緒に」。",
+       "pattern": "along with A",
+       "example": "along with a free drink"
+      }
+     ],
+     "len": 97
+    },
+    {
+     "body": "And speaking of vocabulary, remember you can download all the new words and phrases from this programme, plus worksheet exercises to help you learn them on our website, bbclearningenglish.com.",
+     "gram": "And <span class=\"g\">speaking of vocabulary<sup>9</sup></span>, <span class=\"sl\">/</span> remember <span class=\"b3\">［</span>you can download all the new words and phrases from this programme, <span class=\"sl\">/</span> plus worksheet exercises <span class=\"g\">to help you learn them<sup>10</sup></span><span class=\"b3\">］</span> <span class=\"sl\">/</span> on our website, bbclearningenglish.com.",
+     "ja": "語彙といえば、この番組の新しい単語や表現は全部、覚えるのに役立つワークシートの練習問題と一緒に、ウェブサイト bbclearningenglish.com からダウンロードできることを覚えておいてね。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 9,
+       "title": "speaking of A（Aといえば）",
+       "expl": "話題をつなげる言い方。",
+       "pattern": "Speaking of A, ...",
+       "example": "Speaking of food, I'm hungry."
+      },
+      {
+       "no": 10,
+       "title": "名詞 to help O do（Oが〜するのを助ける名詞）",
+       "expl": "worksheet exercises to help you learn them で「覚えるのに役立つワークシートの練習問題」。help O do は to なしでよい。",
+       "pattern": "help O do",
+       "example": "This app helps me learn words."
+      }
+     ],
+     "len": 192
+    }
+   ]
+  },
+  {
+   "t": 66,
+   "sents": [
+    {
+     "body": "Great! but first I have a question for you, Phil.",
+     "gram": "Great! but first I have a question for you, Phil.",
+     "ja": "いいね！ でもまずは、クイズだよ、フィル。",
+     "voc": [],
+     "notes": [],
+     "len": 49
+    },
+    {
+     "body": "I mentioned that over half the human body consists of water, but there&#x27;s an even higher percentage of water in our blood, but how much?",
+     "gram": "I mentioned <span class=\"b3\">［</span>that over half the human body <span class=\"g\">consists of water<sup>11</sup></span><span class=\"b3\">］</span>, <span class=\"sl\">/</span> but there&#x27;s <span class=\"g\">an even higher percentage<sup>12</sup></span> of water in our blood, <span class=\"sl\">/</span> but how much?",
+     "ja": "人の体の半分以上は水だと言ったけど、血液に含まれる水の割合はもっと高いんだ。では、どれくらいでしょう？",
+     "voc": [],
+     "notes": [
+      {
+       "no": 11,
+       "title": "consist of A（Aからなる）",
+       "expl": "consists of water で「水からなる」。be made up of と同じ意味。",
+       "pattern": "S consists of A",
+       "example": "Water consists of hydrogen and oxygen."
+      },
+      {
+       "no": 12,
+       "title": "even 比較級（さらに〜）",
+       "expl": "an even higher percentage で「さらに高い割合」。even が比較級を強める。",
+       "pattern": "even 比較級",
+       "example": "It's even colder today."
+      }
+     ],
+     "len": 135
+    },
+    {
+     "body": "Is our blood a) around 80% water? b) around 90% water? Or c) 100% water?",
+     "gram": "Is our blood a) around 80% water? b) around 90% water? Or c) 100% water?",
+     "ja": "血液は a) 約80％が水、b) 約90％が水、c) 100％が水、どれでしょう？",
+     "voc": [],
+     "notes": [],
+     "len": 72
+    },
+    {
+     "body": "I think it&#x27;s around 80% water.",
+     "gram": "I think it&#x27;s around 80% water.",
+     "ja": "約80％が水だと思う。",
+     "voc": [],
+     "notes": [],
+     "len": 30
+    }
+   ]
+  },
+  {
+   "t": 94,
+   "sents": [
+    {
+     "body": "OK, I will reveal the correct answer later in the programme.",
+     "gram": "OK, I will reveal the correct answer later in the programme.",
+     "ja": "わかった。正解は番組の後半で発表するね。",
+     "voc": [],
+     "notes": [],
+     "len": 60
+    },
+    {
+     "body": "Our blood needs water so it can carry <span class=\"w\" data-m=\"栄養素\">nutrients</span> to the body&#x27;s cells and organs.",
+     "gram": "Our blood needs water <span class=\"sl\">/</span> <span class=\"b2\">（</span><span class=\"g\">so it can carry nutrients<sup>13</sup></span> to the body&#x27;s cells and organs<span class=\"b2\">）</span>.",
+     "ja": "血液は、体の細胞や臓器に栄養を運べるように水を必要としています。",
+     "voc": [
+      [
+       "nutrients",
+       "栄養素",
+       "ˈnuːtriənts"
+      ]
+     ],
+     "notes": [
+      {
+       "no": 13,
+       "title": "so S can ...（〜できるように）",
+       "expl": "so it can carry nutrients で「栄養を運べるように」。so that の that が省略されている。",
+       "pattern": "so (that) S can do",
+       "example": "Speak up so I can hear you."
+      }
+     ],
+     "len": 79
+    },
+    {
+     "body": "The amount recommended is often given as two litres a day.",
+     "gram": "The amount <span class=\"g\">recommended<sup>14</sup></span> <span class=\"g\">is often given as two litres a day<sup>15</sup></span>.",
+     "ja": "すすめられる量は、よく1日2リットルとされています。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 14,
+       "title": "名詞 ＋ 過去分詞（〜された名詞）",
+       "expl": "The amount recommended で「すすめられる量」。1語の過去分詞が後ろから説明している。",
+       "pattern": "名詞 過去分詞",
+       "example": "the time required"
+      },
+      {
+       "no": 15,
+       "title": "be given as A（Aとされる）",
+       "expl": "is often given as two litres a day で「よく1日2リットルとされる」。",
+       "pattern": "be given as A",
+       "example": "The cause was given as illness."
+      }
+     ],
+     "len": 58
+    },
+    {
+     "body": "But why?",
+     "gram": "But why?",
+     "ja": "でも、なぜでしょう？",
+     "voc": [],
+     "notes": [],
+     "len": 8
+    },
+    {
+     "body": "Here to discuss this with BBC World Service programme &#x27;The Food Chain&#x27; is biologist, Professor John Speakman.",
+     "gram": "<span class=\"g\">Here to discuss this with BBC World Service programme &#x27;The Food Chain&#x27; is biologist<sup>16</sup></span>, Professor John Speakman.",
+     "ja": "BBCワールド・サービスの番組「フード・チェーン」でこのことを話してくれるのは、生物学者のジョン・スピークマン教授です。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 16,
+       "title": "倒置 Here to discuss ... is A（…するのはAだ）",
+       "expl": "主語（biologist, Professor John Speakman）が長いので、後ろに回している。",
+       "pattern": "Here to do ... is A",
+       "example": "Here to help us is our guest, Dr Lee."
+      }
+     ],
+     "len": 109
+    }
+   ]
+  },
+  {
+   "t": 116,
+   "sents": [
+    {
+     "body": "So, I&#x27;m not sure how it was arrived at, but it seems to be a number that has taken grip on a very large number of countries.",
+     "gram": "So, I&#x27;m not sure <span class=\"b3\">［</span>how it <span class=\"g\">was arrived at<sup>17</sup></span><span class=\"b3\">］</span>, <span class=\"sl\">/</span> but it <span class=\"g\">seems to be a number<sup>18</sup></span> <span class=\"b1\">〈</span>that <span class=\"g\">has taken grip on<sup>19</sup></span> a very large number of countries<span class=\"b1\">〉</span>.",
+     "ja": "その数字がどうやって決まったのかはよくわからないのですが、ものすごく多くの国に根づいている数字のようです。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 17,
+       "title": "arrive at A（Aに到達する・Aを決める）",
+       "expl": "how it was arrived at で「それがどうやって決められたか」。arrive at の受け身。",
+       "pattern": "arrive at a number / decision",
+       "example": "How did you arrive at that figure?"
+      },
+      {
+       "no": 18,
+       "title": "seem to be A（Aのようだ）",
+       "expl": "it seems to be a number that ... で「それは…な数字のようだ」。",
+       "pattern": "S seems to be A",
+       "example": "He seems to be busy."
+      },
+      {
+       "no": 19,
+       "title": "take grip on A（Aを支配する・Aに根づく）",
+       "expl": "has taken grip on a very large number of countries で「ものすごく多くの国に根づいている」。take hold of とも言う。",
+       "pattern": "take grip on A",
+       "example": "Fear took grip on the town."
+      }
+     ],
+     "len": 124
+    },
+    {
+     "body": "So, if you look at government recommendations around the world, they&#x27;re pretty much all the same, they pretty much all say everybody&#x27;s got to be drinking two litres of water.",
+     "gram": "So, <span class=\"b2\">（</span>if you look at government recommendations around the world<span class=\"b2\">）</span>, <span class=\"sl\">/</span> they&#x27;re <span class=\"g\">pretty much all the same<sup>20</sup></span>, <span class=\"sl\">/</span> they pretty much all say <span class=\"b3\">［</span>everybody&#x27;s <span class=\"g\">got to be drinking<sup>21</sup></span> two litres of water<span class=\"b3\">］</span>.",
+     "ja": "世界の政府のすすめを見ると、ほとんどどれも同じで、ほとんどどこも、みんな2リットルの水を飲まなければならないと言っています。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 20,
+       "title": "pretty much（ほとんど）",
+       "expl": "pretty much all the same で「ほとんど同じ」。almost と同じ意味のくだけた言い方。",
+       "pattern": "pretty much all / everyone",
+       "example": "I've pretty much finished."
+      },
+      {
+       "no": 21,
+       "title": "have got to be -ing（〜していなければならない）",
+       "expl": "everybody's got to be drinking two litres で「誰もが2リットル飲んでいなければならない」。have got to は have to のくだけた形。",
+       "pattern": "S's got to do",
+       "example": "I've got to go."
+      }
+     ],
+     "len": 174
+    }
+   ]
+  },
+  {
+   "t": 133,
+   "sents": [
+    {
+     "body": "Professor Speakman doesn&#x27;t know how the number of two litres a day was arrived at - how it was decided or calculated.",
+     "gram": "Professor Speakman doesn&#x27;t know <span class=\"b3\">［</span>how the number of two litres a day was arrived at<span class=\"b3\">］</span> - <span class=\"sl\">/</span> <span class=\"b3\">［</span>how it was decided or calculated<span class=\"b3\">］</span>.",
+     "ja": "スピークマン教授は、1日2リットルという数字がどうやって arrived at されたのか、つまりどう決められ、計算されたのかを知りません。",
+     "voc": [],
+     "notes": [],
+     "len": 117
+    },
+    {
+     "body": "Nevertheless, the idea of drinking two litres a day has taken grip on many governments around the world.",
+     "gram": "<span class=\"g\">Nevertheless<sup>22</sup></span>, <span class=\"sl\">/</span> the idea <span class=\"g\">of drinking two litres a day<sup>23</sup></span> <span class=\"sl\">/</span> has taken grip on many governments around the world.",
+     "ja": "それでも、1日2リットル飲むという考えは、世界の多くの政府に根づいています。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 22,
+       "title": "Nevertheless,（それにもかかわらず）",
+       "expl": "前の内容と反対のことを言うときの、少し改まった接続の言葉。",
+       "pattern": "Nevertheless, S V",
+       "example": "It was hard. Nevertheless, we finished."
+      },
+      {
+       "no": 23,
+       "title": "名詞 of -ing（〜するという名詞）",
+       "expl": "the idea of drinking two litres a day で「1日2リットル飲むという考え」。",
+       "pattern": "the idea of -ing",
+       "example": "I like the idea of living abroad."
+      }
+     ],
+     "len": 104
+    },
+    {
+     "body": "When you say an idea has &#x27;taken grip&#x27; on something, you mean it&#x27;s taken control of it.",
+     "gram": "<span class=\"b2\">（</span>When you say <span class=\"b3\">［</span>an idea has &#x27;taken grip&#x27; on something<span class=\"b3\">］</span><span class=\"b2\">）</span>, <span class=\"sl\">/</span> you mean <span class=\"b3\">［</span>it&#x27;s <span class=\"g\">taken control of it<sup>24</sup></span><span class=\"b3\">］</span>.",
+     "ja": "ある考えが何かに taken grip したと言うときは、それを支配したという意味です。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 24,
+       "title": "take control of A（Aを支配する・Aの主導権を握る）",
+       "expl": "it's taken control of it で「それを支配した」。it's は it has の短縮。",
+       "pattern": "take control of A",
+       "example": "He took control of the meeting."
+      }
+     ],
+     "len": 86
+    }
+   ]
+  },
+  {
+   "t": 154,
+   "sents": [
+    {
+     "body": "Yes, Professor Speakman says that pretty much all governments are giving pretty much the same recommendation.",
+     "gram": "Yes, Professor Speakman says that pretty much all governments are giving pretty much the same recommendation.",
+     "ja": "そう、スピークマン教授は、ほぼすべての政府がほぼ同じすすめをしていると言っています。",
+     "voc": [],
+     "notes": [],
+     "len": 109
+    },
+    {
+     "body": "He uses the phrase &#x27;pretty much&#x27; to mean &#x27;almost&#x27;.",
+     "gram": "He uses the phrase &#x27;pretty much&#x27; <span class=\"g\">to mean &#x27;almost&#x27;<sup>25</sup></span>.",
+     "ja": "彼は pretty much という言い方を「ほとんど」という意味で使っています。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 25,
+       "title": "use A to mean B（AをBという意味で使う）",
+       "expl": "uses the phrase 'pretty much' to mean 'almost' で「pretty much を『ほとんど』の意味で使う」。",
+       "pattern": "use A to mean B",
+       "example": "We use 'cool' to mean 'great'."
+      }
+     ],
+     "len": 50
+    },
+    {
+     "body": "For example, &#x27;pretty much all governments advise drinking two litres a day&#x27; means, &#x27;almost all governments advise it&#x27;.",
+     "gram": "For example, &#x27;pretty much all governments <span class=\"g\">advise drinking two litres a day<sup>26</sup></span>&#x27; means, &#x27;almost all governments advise it&#x27;.",
+     "ja": "たとえば「pretty much all governments が1日2リットル飲むようすすめている」は、「ほとんどすべての政府がそれをすすめている」という意味です。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 26,
+       "title": "advise -ing（〜することをすすめる）",
+       "expl": "advise drinking two litres a day で「1日2リットル飲むことをすすめる」。advise O to do の形もある。",
+       "pattern": "advise -ing",
+       "example": "Doctors advise walking every day."
+      }
+     ],
+     "len": 118
+    }
+   ]
+  },
+  {
+   "t": 174,
+   "sents": [
+    {
+     "body": "What Professor Speakman doesn&#x27;t have, however, is any scientific <span class=\"w\" data-m=\"証拠\">evidence</span> for this advice.",
+     "gram": "<span class=\"b3\">［</span><span class=\"g\">What Professor Speakman doesn&#x27;t have<sup>27</sup></span><span class=\"b3\">］</span>, however, <span class=\"sl\">/</span> is any scientific evidence for this advice.",
+     "ja": "でもスピークマン教授が持っていないのは、このすすめを裏づける科学的な証拠です。",
+     "voc": [
+      [
+       "evidence",
+       "証拠",
+       "ˈevɪdəns"
+      ]
+     ],
+     "notes": [
+      {
+       "no": 27,
+       "title": "what 節が主語（〜すること・もの）",
+       "expl": "What Professor Speakman doesn't have ... is ... で「スピークマン教授が持っていないのは…だ」。",
+       "pattern": "What S V is ...",
+       "example": "What I need is sleep."
+      }
+     ],
+     "len": 90
+    },
+    {
+     "body": "The number of exactly two litres isn&#x27;t based on scientific fact.",
+     "gram": "The number of exactly two litres <span class=\"g\">isn&#x27;t based on scientific fact<sup>28</sup></span>.",
+     "ja": "ちょうど2リットルという数字は、科学的な事実にもとづいていないんです。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 28,
+       "title": "be based on A（Aにもとづいている）",
+       "expl": "isn't based on scientific fact で「科学的事実にもとづいていない」。",
+       "pattern": "be based on A",
+       "example": "The film is based on a book."
+      }
+     ],
+     "len": 64
+    },
+    {
+     "body": "It&#x27;s more of a <span class=\"w\" data-m=\"大まかな数字・目安\">ballpark figure</span> - a number, which is a guess, but which you still believe is <span class=\"w\" data-m=\"おおよそ\">approximately</span> correct.",
+     "gram": "It&#x27;s <span class=\"g\">more of a ballpark figure<sup>29</sup></span> - <span class=\"sl\">/</span> <span class=\"ante\" data-a=\"a2\">a number</span>, <span class=\"b1 rel\" data-a=\"a2\"><span class=\"b1\">〈</span></span>which is a guess<span class=\"b1\">〉</span>, but <span class=\"b1\">〈</span>which you still believe is approximately correct<span class=\"b1\">〉</span>.",
+     "ja": "どちらかというと目安の数字で、推測ではあるけれど、だいたい正しいと思える数字なんです。",
+     "voc": [
+      [
+       "ballpark figure",
+       "大まかな数字・目安",
+       "ˈbɔːlpɑːrk ˈfɪɡjər"
+      ],
+      [
+       "approximately",
+       "おおよそ",
+       "əˈprɑːksɪmətli"
+      ]
+     ],
+     "notes": [
+      {
+       "no": 29,
+       "title": "more of a A（どちらかというとA）",
+       "expl": "It's more of a ballpark figure で「どちらかというと目安の数字だ」。",
+       "pattern": "S is more of a A",
+       "example": "He's more of a teacher than a boss."
+      }
+     ],
+     "len": 114
+    }
+   ]
+  },
+  {
+   "t": 192,
+   "sents": [
+    {
+     "body": "Actually, the amount of water in our bodies is changing all the time.",
+     "gram": "Actually, the amount of water in our bodies is changing <span class=\"g\">all the time<sup>30</sup></span>.",
+     "ja": "実は、体の中の水の量はいつも変わっているんです。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 30,
+       "title": "all the time（いつも・しょっちゅう）",
+       "expl": "is changing all the time で「いつも変わっている」。",
+       "pattern": "... all the time",
+       "example": "It rains all the time here."
+      }
+     ],
+     "len": 69
+    },
+    {
+     "body": "Like your bank balance, which goes down when you spend money, your body loses water all the time when you breathe, <span class=\"w\" data-m=\"汗をかく\">sweat</span>, or go to the toilet.",
+     "gram": "<span class=\"g\">Like your bank balance<sup>31</sup></span>, <span class=\"b1\">〈</span>which goes down <span class=\"b2\">（</span>when you spend money<span class=\"b2\">）</span><span class=\"b1\">〉</span>, <span class=\"sl\">/</span> your body loses water all the time <span class=\"sl\">/</span> <span class=\"b2\">（</span>when you breathe, sweat, or go to the toilet<span class=\"b2\">）</span>.",
+     "ja": "お金を使うと減る銀行の残高のように、体も、息をしたり汗をかいたりトイレに行ったりするたびに、いつも水を失っています。",
+     "voc": [
+      [
+       "sweat",
+       "汗をかく",
+       "swet"
+      ]
+     ],
+     "notes": [
+      {
+       "no": 31,
+       "title": "like A（Aのように）",
+       "expl": "Like your bank balance, which goes down ... で「…と減る銀行の残高のように」。前置詞の like。",
+       "pattern": "Like A, S V",
+       "example": "Like you, I love music."
+      }
+     ],
+     "len": 142
+    },
+    {
+     "body": "Exactly how much you need to drink depends on how much water your body needs to replace, and that mainly depends on your size.",
+     "gram": "<span class=\"b3\">［</span>Exactly how much you need to drink<span class=\"b3\">］</span> <span class=\"g\">depends on<sup>32</sup></span> <span class=\"b3\">［</span>how much water your body needs to replace<span class=\"b3\">］</span>, <span class=\"sl\">/</span> and that mainly depends on your size.",
+     "ja": "正確にどれだけ飲む必要があるかは、体がどれだけの水を補う必要があるかで決まり、それは主に体の大きさで決まります。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 32,
+       "title": "depend on A（Aによって決まる）",
+       "expl": "how much you need to drink depends on how much water ... で「どれだけ飲む必要があるかは…によって決まる」。主語も目的語も how much の名詞節。",
+       "pattern": "S depends on A",
+       "example": "It depends on the weather."
+      }
+     ],
+     "len": 126
+    }
+   ]
+  },
+  {
+   "t": 214,
+   "sents": [
+    {
+     "body": "But what happens when we drink less than we should?",
+     "gram": "But what happens <span class=\"b2\">（</span>when we drink <span class=\"g\">less than we should<sup>33</sup></span><span class=\"b2\">）</span>?",
+     "ja": "でも、飲むべき量より少なく飲むと、どうなるのでしょう？",
+     "voc": [],
+     "notes": [
+      {
+       "no": 33,
+       "title": "less than S should（〜すべきより少なく）",
+       "expl": "drink less than we should で「飲むべき量より少なく飲む」。should の後ろに drink が省略。",
+       "pattern": "less than S should",
+       "example": "I sleep less than I should."
+      }
+     ],
+     "len": 51
+    },
+    {
+     "body": "Here&#x27;s <span class=\"w\" data-m=\"水分補給\">hydration</span> expert, Dr Nidia Rodriguez-Sanchez, describing the effects of <span class=\"w\" data-m=\"脱水\">dehydration</span> to BBC World Service&#x27;s, &#x27;The Food Chain&#x27;.",
+     "gram": "<span class=\"g\">Here&#x27;s hydration expert, Dr Nidia Rodriguez-Sanchez, describing<sup>34</sup></span> the effects of dehydration <span class=\"sl\">/</span> to BBC World Service&#x27;s, &#x27;The Food Chain&#x27;.",
+     "ja": "こちらは水分補給の専門家ニディア・ロドリゲス＝サンチェス博士が、BBCワールド・サービスの「フード・チェーン」で脱水の影響を説明しているところです。",
+     "voc": [
+      [
+       "hydration",
+       "水分補給",
+       "haɪˈdreɪʃn"
+      ],
+      [
+       "dehydration",
+       "脱水",
+       "ˌdiːhaɪˈdreɪʃn"
+      ]
+     ],
+     "notes": [
+      {
+       "no": 34,
+       "title": "Here's A -ing（こちらは〜しているAです）",
+       "expl": "番組でクリップを紹介するときの決まり文句。",
+       "pattern": "Here's A -ing ...",
+       "example": "Here's our reporter talking to fans."
+      }
+     ],
+     "len": 132
+    }
+   ]
+  },
+  {
+   "t": 227,
+   "sents": [
+    {
+     "body": "And also, many times we start getting dehydrated and we don&#x27;t realise we are dehydrated.",
+     "gram": "And also, many times <span class=\"sl\">/</span> we <span class=\"g\">start getting dehydrated<sup>35</sup></span> <span class=\"sl\">/</span> and we don&#x27;t realise <span class=\"b3\">［</span>we are dehydrated<span class=\"b3\">］</span>.",
+     "ja": "それに、脱水になりかけているのに、自分が脱水だと気づかないことがよくあるんです。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 35,
+       "title": "start getting 形容詞（〜になりはじめる）",
+       "expl": "start getting dehydrated で「脱水になりはじめる」。",
+       "pattern": "start getting 形容詞",
+       "example": "I started getting hungry."
+      }
+     ],
+     "len": 88
+    },
+    {
+     "body": "So it&#x27;s very common that we feel tired or we feel, like, with a bit of a headache or even we think we are hungry and we go and get some food.",
+     "gram": "So <span class=\"g\">it&#x27;s very common that<sup>36</sup></span> we feel tired <span class=\"sl\">/</span> or we feel, like, with <span class=\"g\">a bit of a headache<sup>37</sup></span> <span class=\"sl\">/</span> or even we think <span class=\"b3\">［</span>we are hungry<span class=\"b3\">］</span> and we <span class=\"g\">go and get some food<sup>38</sup></span>.",
+     "ja": "だから、疲れを感じたり、ちょっと頭が痛いような気がしたり、お腹がすいたと思って何か食べに行ったりすることがよくあります。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 36,
+       "title": "it's common that ...（〜はよくあることだ）",
+       "expl": "形式主語 it が that 以下を指す。",
+       "pattern": "It's common that S V",
+       "example": "It's common that people forget."
+      },
+      {
+       "no": 37,
+       "title": "a bit of a 名詞（ちょっとした〜）",
+       "expl": "a bit of a headache で「ちょっとした頭痛」。",
+       "pattern": "a bit of a 名詞",
+       "example": "It's a bit of a problem."
+      },
+      {
+       "no": 38,
+       "title": "go and do（〜しに行く）",
+       "expl": "go and get some food で「食べ物を取りに行く」。go to get より口語的。",
+       "pattern": "go and 動詞",
+       "example": "Go and see the doctor."
+      }
+     ],
+     "len": 141
+    },
+    {
+     "body": "And actually what is happening is that we are thirsty, that we are dehydrated.",
+     "gram": "And actually <span class=\"b3\">［</span><span class=\"g\">what is happening<sup>27</sup></span><span class=\"b3\">］</span> is <span class=\"b3\">［</span>that we are thirsty<span class=\"b3\">］</span>, <span class=\"b3\">［</span>that we are dehydrated<span class=\"b3\">］</span>.",
+     "ja": "でも実際に起きているのは、のどがかわいている、つまり脱水になっているということなんです。",
+     "voc": [],
+     "notes": [],
+     "len": 78
+    },
+    {
+     "body": "We&#x27;re starting to show some signs, or some <span class=\"w\" data-m=\"症状\">symptoms</span> of dehydration.",
+     "gram": "We&#x27;re <span class=\"g\">starting to show some signs<sup>39</sup></span>, or some symptoms of dehydration.",
+     "ja": "脱水のサイン、つまり症状が出はじめているんです。",
+     "voc": [
+      [
+       "symptoms",
+       "症状",
+       "ˈsɪmptəmz"
+      ]
+     ],
+     "notes": [
+      {
+       "no": 39,
+       "title": "start to do（〜しはじめる）",
+       "expl": "We're starting to show some signs で「サインが出はじめている」。",
+       "pattern": "be starting to do",
+       "example": "It's starting to rain."
+      }
+     ],
+     "len": 67
+    }
+   ]
+  },
+  {
+   "t": 251,
+   "sents": [
+    {
+     "body": "Dr Sanchez describes the effect of dehydration, the condition of not having enough water in your body so that you feel ill or weak.",
+     "gram": "Dr Sanchez describes the effect of dehydration, <span class=\"sl\">/</span> the condition <span class=\"g\">of not having enough water<sup>40</sup></span> in your body <span class=\"sl\">/</span> <span class=\"b2\">（</span><span class=\"g\">so that you feel ill or weak<sup>41</sup></span><span class=\"b2\">）</span>.",
+     "ja": "サンチェス博士は脱水の影響を説明しています。脱水とは、体の水が足りず、気分が悪くなったり弱ったりする状態のことです。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 40,
+       "title": "名詞 of not -ing（〜しないという名詞）",
+       "expl": "the condition of not having enough water で「水が足りないという状態」。動名詞の否定は not を前に置く。",
+       "pattern": "of not -ing",
+       "example": "the fear of not finishing"
+      },
+      {
+       "no": 41,
+       "title": "so that S V（その結果〜するほど）",
+       "expl": "so that you feel ill or weak で「気分が悪くなったり弱ったりするほど」。",
+       "pattern": "so that S V",
+       "example": "It was loud so that I couldn't sleep."
+      }
+     ],
+     "len": 131
+    },
+    {
+     "body": "She mentions feeling tired, having a headache, or a dry mouth as symptoms of dehydration.",
+     "gram": "She <span class=\"g\">mentions feeling tired, having a headache, or a dry mouth as symptoms<sup>42</sup></span> of dehydration.",
+     "ja": "彼女は、疲れを感じること、頭痛、口のかわきを脱水の症状として挙げています。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 42,
+       "title": "mention A as B（AをBとして挙げる）",
+       "expl": "mentions feeling tired, having a headache, or a dry mouth as symptoms で「疲れ、頭痛、口のかわきを症状として挙げる」。",
+       "pattern": "mention A as B",
+       "example": "She mentioned cost as a problem."
+      }
+     ],
+     "len": 89
+    },
+    {
+     "body": "Symptoms are signs or feelings in the body showing the presence of some illness or condition.",
+     "gram": "Symptoms are signs or feelings in the body <span class=\"sl\">/</span> <span class=\"g\">showing the presence of some illness or condition<sup>43</sup></span>.",
+     "ja": "症状とは、何かの病気や状態があることを示す、体のサインや感覚のことです。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 43,
+       "title": "名詞 ＋ -ing（〜している名詞）",
+       "expl": "signs or feelings in the body showing the presence of ... で「…があることを示す体のサインや感覚」。",
+       "pattern": "名詞 -ing ...",
+       "example": "a sign showing the way"
+      }
+     ],
+     "len": 93
+    }
+   ]
+  },
+  {
+   "t": 274,
+   "sents": [
+    {
+     "body": "So, whether you drink a little more or a little less, it seems that around two litres of water a day is a good way to keep your blood and body healthy.",
+     "gram": "So, <span class=\"b2\">（</span><span class=\"g\">whether you drink a little more or a little less<sup>44</sup></span><span class=\"b2\">）</span>, <span class=\"sl\">/</span> it seems <span class=\"b3\">［</span>that around two litres of water a day is a good way <span class=\"g\">to keep your blood and body healthy<sup>45</sup></span><span class=\"b3\">］</span>.",
+     "ja": "だから、少し多めでも少し少なめでも、1日2リットルくらいの水は、血液と体を健康に保つよい方法のようです。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 44,
+       "title": "whether A or B（AであろうとBであろうと）",
+       "expl": "whether you drink a little more or a little less で「少し多めでも少し少なめでも」。",
+       "pattern": "Whether A or B, S V",
+       "example": "Whether you win or lose, enjoy it."
+      },
+      {
+       "no": 45,
+       "title": "keep O C（OをCに保つ）",
+       "expl": "to keep your blood and body healthy で「血液と体を健康に保つ（ための）」。",
+       "pattern": "keep O 形容詞",
+       "example": "Keep the room warm."
+      }
+     ],
+     "len": 151
+    }
+   ]
+  },
+  {
+   "t": 284,
+   "sents": [
+    {
+     "body": "Speaking of which, Phil.",
+     "gram": "<span class=\"g\">Speaking of which<sup>46</sup></span>, Phil.",
+     "ja": "その話といえば、フィル。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 46,
+       "title": "Speaking of which,（そういえば・その話で言えば）",
+       "expl": "which が直前の話題を指す。",
+       "pattern": "Speaking of which, ...",
+       "example": "Speaking of which, have you eaten?"
+      }
+     ],
+     "len": 24
+    },
+    {
+     "body": "It&#x27;s time to reveal the answer to my question, what percentage of our blood is water?",
+     "gram": "<span class=\"g\">It&#x27;s time to reveal the answer<sup>47</sup></span> to my question, <span class=\"sl\">/</span> what percentage of our blood is water?",
+     "ja": "クイズの答えを発表する時間だよ。血液の何パーセントが水でしょう？",
+     "voc": [],
+     "notes": [
+      {
+       "no": 47,
+       "title": "it's time to do（〜する時間だ）",
+       "expl": "It's time to reveal the answer で「答えを発表する時間だ」。",
+       "pattern": "It's time to do",
+       "example": "It's time to go."
+      }
+     ],
+     "len": 85
+    },
+    {
+     "body": "You said 80%, and the answer is 90%.",
+     "gram": "You said 80%, and the answer is 90%.",
+     "ja": "きみは80％と答えたけど、正解は90％。",
+     "voc": [],
+     "notes": [],
+     "len": 36
+    },
+    {
+     "body": "Our blood consists of around 90% water.",
+     "gram": "Our blood consists of around 90% water.",
+     "ja": "血液は約90％が水なんだ。",
+     "voc": [],
+     "notes": [],
+     "len": 39
+    }
+   ]
+  },
+  {
+   "t": 302,
+   "sents": [
+    {
+     "body": "OK, let&#x27;s recap the vocabulary we&#x27;ve used, starting with the phrase &#x27;to arrive at a number&#x27;, meaning to decide it by doing calculations.",
+     "gram": "OK, let&#x27;s recap <span class=\"ante\" data-a=\"a3\">the vocabulary</span> <span class=\"b1 rel\" data-a=\"a3\"><span class=\"b1\">〈</span></span>we&#x27;ve used<span class=\"b1\">〉</span>, <span class=\"sl\">/</span> <span class=\"g\">starting with the phrase &#x27;to arrive at a number&#x27;<sup>48</sup></span>, <span class=\"sl\">/</span> meaning to decide it <span class=\"g\">by doing calculations<sup>49</sup></span>.",
+     "ja": "では、使った語彙をおさらいしましょう。まずは arrive at a number、計算して数字を決めること。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 48,
+       "title": "starting with A（Aから始めて）",
+       "expl": "starting with the phrase ... で「…という表現から始めて」。",
+       "pattern": "..., starting with A",
+       "example": "Let's start with you."
+      },
+      {
+       "no": 49,
+       "title": "by -ing（〜することによって）",
+       "expl": "by doing calculations で「計算することで」。",
+       "pattern": "by -ing",
+       "example": "You learn by doing."
+      }
+     ],
+     "len": 136
+    },
+    {
+     "body": "If an idea takes grip on something, it takes control of it.",
+     "gram": "If an idea takes grip on something, it takes control of it.",
+     "ja": "ある考えが何かに take grip するとは、それを支配することです。",
+     "voc": [],
+     "notes": [],
+     "len": 59
+    },
+    {
+     "body": "The phrase &#x27;pretty much&#x27; means &#x27;almost&#x27;.",
+     "gram": "The phrase &#x27;pretty much&#x27; means &#x27;almost&#x27;.",
+     "ja": "pretty much は「ほとんど」という意味です。",
+     "voc": [],
+     "notes": [],
+     "len": 40
+    },
+    {
+     "body": "For example, pretty much everyone likes chocolates, which means, &#x27;almost everyone likes chocolate&#x27;.",
+     "gram": "For example, pretty much everyone likes chocolates, <span class=\"sl\">/</span> <span class=\"g\">which means<sup>50</sup></span>, &#x27;almost everyone likes chocolate&#x27;.",
+     "ja": "たとえば「pretty much everyone がチョコレートを好き」は、「ほとんどみんなチョコレートが好き」という意味です。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 50,
+       "title": "..., which means ...（それは〜という意味だ）",
+       "expl": "which が前の内容を受けて説明を足す。",
+       "pattern": "..., which means S V",
+       "example": "It's Sunday, which means no school."
+      }
+     ],
+     "len": 99
+    },
+    {
+     "body": "A ballpark figure is a phrase meaning &#x27;a number, which is an acceptably accurate <span class=\"w\" data-m=\"概算・おおよその数\">approximation</span>&#x27;.",
+     "gram": "A ballpark figure is a phrase <span class=\"g\">meaning &#x27;a number, which is an acceptably accurate approximation&#x27;<sup>51</sup></span>.",
+     "ja": "ballpark figure は「まあまあ正確な、おおよその数」という意味の表現です。",
+     "voc": [
+      [
+       "approximation",
+       "概算・おおよその数",
+       "əˌprɑːksɪˈmeɪʃn"
+      ]
+     ],
+     "notes": [
+      {
+       "no": 51,
+       "title": "名詞 ＋ meaning ...（〜という意味の名詞）",
+       "expl": "a phrase meaning 'a number, ...' で「『…な数』という意味の表現」。",
+       "pattern": "名詞 meaning A",
+       "example": "a word meaning 'happy'"
+      }
+     ],
+     "len": 96
+    },
+    {
+     "body": "Dehydration is the condition of not having enough water in your body so that you feel ill or weak.",
+     "gram": "Dehydration is the condition of not having enough water in your body so that you feel ill or weak.",
+     "ja": "dehydration は、体の水が足りず、気分が悪くなったり弱ったりする状態です。",
+     "voc": [],
+     "notes": [],
+     "len": 98
+    },
+    {
+     "body": "And finally, a symptom is a sign or feeling in the body showing the presence of an illness or condition.",
+     "gram": "And finally, a symptom is a sign or feeling in the body showing the presence of an illness or condition.",
+     "ja": "そして最後に、symptom は、病気や状態があることを示す体のサインや感覚です。",
+     "voc": [],
+     "notes": [],
+     "len": 104
+    }
+   ]
+  },
+  {
+   "t": 349,
+   "sents": [
+    {
+     "body": "Once again, our six minutes are up, why not join me now, and head over to our website bbclearningenglish.com, download the worksheet for this programme, and test yourself to see how much you remember.",
+     "gram": "Once again, our six minutes <span class=\"g\">are up<sup>52</sup></span>, <span class=\"sl\">/</span> <span class=\"g\">why not join me now<sup>53</sup></span>, <span class=\"sl\">/</span> and <span class=\"g\">head over to our website<sup>54</sup></span> bbclearningenglish.com, <span class=\"sl\">/</span> download the worksheet for this programme, <span class=\"sl\">/</span> and test yourself <span class=\"g\">to see how much you remember<sup>55</sup></span>.",
+     "ja": "今回も6分が終わりました。さあ一緒にウェブサイト bbclearningenglish.com に行って、この番組のワークシートをダウンロードし、どれだけ覚えているか試してみませんか。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 52,
+       "title": "S is/are up（時間が終わる）",
+       "expl": "our six minutes are up で「6分が終わった」。",
+       "pattern": "time is up",
+       "example": "Time's up!"
+      },
+      {
+       "no": 53,
+       "title": "Why not do?（〜してはどう？）",
+       "expl": "why not join me now で「さあ一緒にどう？」。提案の言い方。",
+       "pattern": "Why not do?",
+       "example": "Why not try it?"
+      },
+      {
+       "no": 54,
+       "title": "head over to A（Aへ向かう）",
+       "expl": "head over to our website で「ウェブサイトへ行く」。",
+       "pattern": "head over to A",
+       "example": "Let's head over to the park."
+      },
+      {
+       "no": 55,
+       "title": "目的の to do（〜するために）",
+       "expl": "test yourself to see how much you remember で「どれだけ覚えているか確かめるために自分を試す」。",
+       "pattern": "動詞 ... to do",
+       "example": "I called to ask a question."
+      }
+     ],
+     "len": 200
+    },
+    {
+     "body": "See you there soon.",
+     "gram": "See you there soon.",
+     "ja": "そこでまた会いましょう。",
+     "voc": [],
+     "notes": [],
+     "len": 19
+    },
+    {
+     "body": "Bye.",
+     "gram": "Bye.",
+     "ja": "バイバイ。",
+     "voc": [],
+     "notes": [],
+     "len": 4
+    }
+   ]
+  }
+ ]
+}
