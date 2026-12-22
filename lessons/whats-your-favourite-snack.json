@@ -158,7 +158,7 @@
     },
     {
      "body": "It&#x27;s a small, round bun made with <span class=\"w\" data-m=\"キャッサバ\">cassava</span>, cheese, butter, milk and salt.",
-     "gram": "It&#x27;s «a small, round bun» <span class=\"g\">made with cassava, cheese, butter, milk and salt<sup>9</sup></span>.",
+     "gram": "It&#x27;s a small, round bun <span class=\"g\">made with cassava, cheese, butter, milk and salt<sup>9</sup></span>.",
      "ja": "キャッサバ、チーズ、バター、牛乳、塩で作る、小さくて丸いパンです。",
      "voc": [
       [
@@ -398,7 +398,7 @@
    "sents": [
     {
      "body": "Someone with a professional interest in snacking is Christine Cochran, president of SNAC International, the trade association for the industry.",
-     "gram": "«Someone» <span class=\"g\">with a professional interest in snacking<sup>18</sup></span> <span class=\"sl\">/</span> is Christine Cochran, <span class=\"sl\">/</span> president of SNAC International, <span class=\"sl\">/</span> the <span class=\"g\">trade association<sup>19</sup></span> for the industry.",
+     "gram": "Someone <span class=\"g\">with a professional interest in snacking<sup>18</sup></span> <span class=\"sl\">/</span> is Christine Cochran, <span class=\"sl\">/</span> president of SNAC International, <span class=\"sl\">/</span> the <span class=\"g\">trade association<sup>19</sup></span> for the industry.",
      "ja": "仕事としてスナックに関心を持っている人がいます。業界団体「SNACインターナショナル」の会長、クリスティン・コクランです。",
      "voc": [],
      "notes": [

@@ -34,7 +34,7 @@ PARAS = [
    ja="まさにぴったりなんです。"),
  D(body="My favourite snack is called chipa.", ja="私のいちばん好きなスナックは「チパ」というものです。"),
  D(body="It's a small, round bun made with [[cassava|キャッサバ|kəˈsɑːvə]], cheese, butter, milk and salt.",
-   gram="It's «a small, round bun» {{madewith:made with cassava, cheese, butter, milk and salt}}.",
+   gram="It's a small, round bun {{madewith:made with cassava, cheese, butter, milk and salt}}.",
    ja="キャッサバ、チーズ、バター、牛乳、塩で作る、小さくて丸いパンです。"),
 ],
 [
@@ -69,7 +69,7 @@ PARAS = [
 ],
 [
  D(body="Someone with a professional interest in snacking is Christine Cochran, president of SNAC International, the trade association for the industry.",
-   gram="«Someone» {{withinterest:with a professional interest in snacking}} / is Christine Cochran, / president of SNAC International, / the {{tradeassoc:trade association}} for the industry.",
+   gram="Someone {{withinterest:with a professional interest in snacking}} / is Christine Cochran, / president of SNAC International, / the {{tradeassoc:trade association}} for the industry.",
    ja="仕事としてスナックに関心を持っている人がいます。業界団体「SNACインターナショナル」の会長、クリスティン・コクランです。"),
  D(body="Here, Christine shares her ideas about why we love to snack with BBC World Service programme The Food Chain.",
    gram="Here, Christine {{share:shares her ideas}} about ［why we love to snack］ / with BBC World Service programme The Food Chain.",
