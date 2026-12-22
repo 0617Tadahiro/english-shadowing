@@ -1,0 +1,1051 @@
+{
+ "id": "pjFlVc-EDzc",
+ "title": "What should you eat for a better night's sleep?",
+ "source": "BBC 6 Minute English",
+ "duration": 392,
+ "ted": "https://www.bbc.co.uk/learningenglish/english/features/6-minute-english",
+ "linkLabel": "BBCのページ",
+ "slug": "what-should-you-eat-for-better-sleep",
+ "added": "2026-12-22",
+ "minutes": 6,
+ "paras": [
+  {
+   "t": 0,
+   "sents": [
+    {
+     "body": "Hi Georgie.",
+     "gram": "Hi Georgie.",
+     "ja": "やあ、ジョージー。",
+     "voc": [],
+     "notes": [],
+     "len": 11
+    },
+    {
+     "body": "Hi Phil.",
+     "gram": "Hi Phil.",
+     "ja": "こんにちは、フィル。",
+     "voc": [],
+     "notes": [],
+     "len": 8
+    },
+    {
+     "body": "Now, Phil, do you ever struggle to get a good night&#x27;s sleep?",
+     "gram": "Now, Phil, do you ever <span class=\"g\">struggle to get a good night&#x27;s sleep<sup>1</sup></span>?",
+     "ja": "ねえフィル、夜ぐっすり眠れなくて困ることってある？",
+     "voc": [],
+     "notes": [
+      {
+       "no": 1,
+       "title": "struggle to do（〜するのに苦労する）",
+       "expl": "struggle to get a good night's sleep で「夜ぐっすり眠るのに苦労する」。",
+       "pattern": "struggle to do",
+       "example": "I struggle to wake up."
+      }
+     ],
+     "len": 60
+    },
+    {
+     "body": "You know, I do sometimes.",
+     "gram": "You know, I do sometimes.",
+     "ja": "うん、ときどきあるよ。",
+     "voc": [],
+     "notes": [],
+     "len": 25
+    },
+    {
+     "body": "If I&#x27;ve been thinking about something a lot, or even worse, if I&#x27;ve had a cup of coffee later than I should, sometimes I can lie there for hours.",
+     "gram": "<span class=\"b2\">（</span>If I&#x27;ve been thinking about something a lot<span class=\"b2\">）</span>, <span class=\"sl\">/</span> or <span class=\"g\">even worse<sup>2</sup></span>, <span class=\"sl\">/</span> <span class=\"b2\">（</span>if I&#x27;ve had a cup of coffee <span class=\"g\">later than I should<sup>3</sup></span><span class=\"b2\">）</span>, <span class=\"sl\">/</span> sometimes I can <span class=\"g\">lie there for hours<sup>4</sup></span>.",
+     "ja": "何かをずっと考えていたり、もっと悪いのは、本当は飲むべきでない遅い時間にコーヒーを飲んだりすると、何時間も横になったままのことがあるんだ。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 2,
+       "title": "even worse（もっと悪いことに）",
+       "expl": "前のことより悪い例を足すときの言い方。",
+       "pattern": "or even worse, ...",
+       "example": "It was cold and, even worse, raining."
+      },
+      {
+       "no": 3,
+       "title": "later than S should（本来より遅く）",
+       "expl": "later than I should で「本当はそうすべきでないほど遅い時間に」。should の後ろの have が省かれている。",
+       "pattern": "比較級 than S should",
+       "example": "I ate more than I should."
+      },
+      {
+       "no": 4,
+       "title": "lie there（横になったままでいる）",
+       "expl": "lie there for hours で「何時間も横になったまま」。lie は「横になる」。",
+       "pattern": "lie there for A",
+       "example": "I lay there all night."
+      }
+     ],
+     "len": 145
+    },
+    {
+     "body": "Yes. Well, many of us will be familiar with that feeling of lying in bed, feeling really tired, but just not being able to go to sleep, but what causes us to struggle to sleep and is there anything we can do about it?",
+     "gram": "Yes. Well, many of us will <span class=\"g\">be familiar with that feeling<sup>5</sup></span> of lying in bed, <span class=\"sl\">/</span> feeling really tired, <span class=\"sl\">/</span> but just <span class=\"g\">not being able to go to sleep<sup>6</sup></span>, <span class=\"sl\">/</span> but what <span class=\"g\">causes us to struggle to sleep<sup>7</sup></span> <span class=\"sl\">/</span> and is there anything <span class=\"b1\">〈</span>we can <span class=\"g\">do about it<sup>8</sup></span><span class=\"b1\">〉</span>?",
+     "ja": "そうね。ベッドに横になって、すごく疲れているのに、どうしても眠れない、という感覚は多くの人が知っているでしょう。でも、何が原因で眠れなくなるのか、そして何かできることはあるのでしょうか？",
+     "voc": [],
+     "notes": [
+      {
+       "no": 5,
+       "title": "be familiar with A（Aをよく知っている）",
+       "expl": "be familiar with that feeling で「その感覚を知っている」。",
+       "pattern": "be familiar with A",
+       "example": "Are you familiar with this song?"
+      },
+      {
+       "no": 6,
+       "title": "not being able to do（〜できないこと）",
+       "expl": "動名詞の否定。not は -ing の前に置く。",
+       "pattern": "not being able to do",
+       "example": "I hate not being able to sleep."
+      },
+      {
+       "no": 7,
+       "title": "cause A to do（Aが〜する原因になる）",
+       "expl": "what causes us to struggle to sleep で「何が原因で私たちは眠れなくなるのか」。",
+       "pattern": "cause A to do",
+       "example": "The rain caused the river to rise."
+      },
+      {
+       "no": 8,
+       "title": "do something about A（Aに対して手を打つ）",
+       "expl": "anything we can do about it で「それに対してできること」。",
+       "pattern": "do something about A",
+       "example": "We must do something about it."
+      }
+     ],
+     "len": 217
+    }
+   ]
+  },
+  {
+   "t": 29,
+   "sents": [
+    {
+     "body": "Well, researchers have for a while been interested in the link between what we eat and how we sleep.",
+     "gram": "Well, researchers have <span class=\"g\">for a while<sup>9</sup></span> been interested in <span class=\"g\">the link between <span class=\"b3\">［</span>what we eat<span class=\"b3\">］</span> and <span class=\"b3\">［</span>how we sleep<span class=\"b3\">］</span><sup>10</sup></span>.",
+     "ja": "研究者たちはしばらく前から、何を食べるかとどう眠るかの関係に関心を持ってきました。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 9,
+       "title": "for a while（しばらくの間）",
+       "expl": "have for a while been interested で「しばらく前から関心を持っている」。have と been の間に入っている。",
+       "pattern": "have for a while been ...",
+       "example": "I've been here for a while."
+      },
+      {
+       "no": 10,
+       "title": "the link between A and B（AとBの関係）",
+       "expl": "the link between what we eat and how we sleep で「何を食べるかとどう眠るかの関係」。A・B が名詞節。",
+       "pattern": "the link between A and B",
+       "example": "the link between diet and health"
+      }
+     ],
+     "len": 100
+    },
+    {
+     "body": "Today on 6 Minute English, we&#x27;ll be talking about this and asking, What should you eat for a better night&#x27;s sleep?",
+     "gram": "Today on 6 Minute English, we&#x27;ll be talking about this and asking, What should you eat for a better night&#x27;s sleep?",
+     "ja": "今日の「6ミニット・イングリッシュ」では、このことについて話し、「よく眠るには何を食べるべきか？」を考えます。",
+     "voc": [],
+     "notes": [],
+     "len": 114
+    }
+   ]
+  },
+  {
+   "t": 45,
+   "sents": [
+    {
+     "body": "OK. Phil, let&#x27;s start with a quiz question.",
+     "gram": "OK. Phil, let&#x27;s start with a quiz question.",
+     "ja": "じゃあフィル、クイズから始めましょう。",
+     "voc": [],
+     "notes": [],
+     "len": 43
+    },
+    {
+     "body": "So, adults need between 7–9 hours sleep a night to stay healthy, according to experts, but what percentage of people in the UK say they get less than this?",
+     "gram": "So, adults need <span class=\"g\">between 7–9 hours sleep a night<sup>11</sup></span> <span class=\"g\">to stay healthy<sup>12</sup></span>, <span class=\"sl\">/</span> according to experts, <span class=\"sl\">/</span> but <span class=\"g\">what percentage of people<sup>13</sup></span> in the UK say <span class=\"b3\">［</span>they get <span class=\"g\">less than this<sup>14</sup></span><span class=\"b3\">］</span>?",
+     "ja": "専門家によると、大人が健康でいるには一晩に7〜9時間の睡眠が必要ですが、イギリスではそれより少ないと答える人は何%いるでしょう？",
+     "voc": [],
+     "notes": [
+      {
+       "no": 11,
+       "title": "between A–B（AからBの間）",
+       "expl": "between 7–9 hours で「7〜9時間」。",
+       "pattern": "between A and B",
+       "example": "between 5 and 10 people"
+      },
+      {
+       "no": 12,
+       "title": "to 不定詞（〜するために）",
+       "expl": "to stay healthy で「健康でいるために」。目的を表す。",
+       "pattern": "S V to do",
+       "example": "I run to stay fit."
+      },
+      {
+       "no": 13,
+       "title": "what percentage of A（Aの何パーセント）",
+       "expl": "what percentage of people ... で「何%の人が…」。",
+       "pattern": "What percentage of A V?",
+       "example": "What percentage of students passed?"
+      },
+      {
+       "no": 14,
+       "title": "less than A（Aより少ない）",
+       "expl": "get less than this で「これより少ない（睡眠をとる）」。",
+       "pattern": "less than A",
+       "example": "less than an hour"
+      }
+     ],
+     "len": 155
+    },
+    {
+     "body": "Is it: a) 15%, b) 25%, or c) 35%?",
+     "gram": "Is it: a) 15%, b) 25%, or c) 35%?",
+     "ja": "a) 15%、b) 25%、c) 35%、どれでしょう？",
+     "voc": [],
+     "notes": [],
+     "len": 33
+    },
+    {
+     "body": "OK. I think people find sleeping hard, so I think it&#x27;s going to be c) 35%.",
+     "gram": "OK. I think <span class=\"b3\">［</span>people <span class=\"g\">find sleeping hard<sup>15</sup></span><span class=\"b3\">］</span>, <span class=\"sl\">/</span> so I think it&#x27;s going to be c) 35%.",
+     "ja": "うーん、みんな眠るのに苦労していると思うから、c) 35% だと思うな。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 15,
+       "title": "find O 形容詞（Oを〜だと感じる）",
+       "expl": "find sleeping hard で「眠るのが難しいと感じる」。O は動名詞。",
+       "pattern": "find -ing 形容詞",
+       "example": "I find cooking fun."
+      }
+     ],
+     "len": 74
+    }
+   ]
+  },
+  {
+   "t": 72,
+   "sents": [
+    {
+     "body": "OK. Well, we&#x27;ll find out the answer later in the programme.",
+     "gram": "OK. Well, we&#x27;ll find out the answer later in the programme.",
+     "ja": "わかった。答えは番組の後半でわかるよ。",
+     "voc": [],
+     "notes": [],
+     "len": 59
+    },
+    {
+     "body": "Georgie, you&#x27;ve been looking at the research on this.",
+     "gram": "Georgie, you&#x27;ve <span class=\"g\">been looking at the research<sup>16</sup></span> on this.",
+     "ja": "ジョージー、このことについての研究を調べてきたんだよね。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 16,
+       "title": "現在完了進行形 have been -ing（ずっと〜している）",
+       "expl": "you've been looking at the research で「研究をずっと調べてきた」。",
+       "pattern": "have been -ing",
+       "example": "I've been waiting for an hour."
+      }
+     ],
+     "len": 53
+    },
+    {
+     "body": "Do scientists think that what we eat affects how we sleep?",
+     "gram": "Do scientists think <span class=\"b3\">［</span>that <span class=\"b3\">［</span>what we eat<span class=\"b3\">］</span> affects <span class=\"b3\">［</span>how we sleep<span class=\"b3\">］</span><span class=\"b3\">］</span>?",
+     "ja": "科学者は、何を食べるかが眠りに影響すると考えているの？",
+     "voc": [],
+     "notes": [],
+     "len": 58
+    },
+    {
+     "body": "Yes, they do.",
+     "gram": "Yes, they do.",
+     "ja": "ええ、そうよ。",
+     "voc": [],
+     "notes": [],
+     "len": 13
+    },
+    {
+     "body": "Scientists have done some long-term studies.",
+     "gram": "Scientists have done some long-term studies.",
+     "ja": "科学者たちは長期の研究をしています。",
+     "voc": [],
+     "notes": [],
+     "len": 44
+    },
+    {
+     "body": "So, looking at large groups of people over a long period of time, and they found that a healthier diet is associated with better quality sleep.",
+     "gram": "So, looking at large groups of people <span class=\"g\">over a long period of time<sup>17</sup></span>, <span class=\"sl\">/</span> and they found <span class=\"b3\">［</span>that a healthier diet <span class=\"g\">is associated with better quality sleep<sup>18</sup></span><span class=\"b3\">］</span>.",
+     "ja": "つまり、たくさんの人を長い期間にわたって調べて、より健康的な食事がより質の良い睡眠と関係していることがわかったんです。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 17,
+       "title": "over A（Aにわたって）",
+       "expl": "over a long period of time で「長い期間にわたって」。",
+       "pattern": "over a period of A",
+       "example": "over ten years"
+      },
+      {
+       "no": 18,
+       "title": "be associated with A（Aと関係がある）",
+       "expl": "a healthier diet is associated with better quality sleep で「健康的な食事は質の良い睡眠と関係がある」。原因とまでは言わない言い方。",
+       "pattern": "A is associated with B",
+       "example": "Smoking is associated with cancer."
+      }
+     ],
+     "len": 143
+    },
+    {
+     "body": "They&#x27;ve also done some smaller studies looking in more detail at exactly what people are eating and then studying how they sleep in a laboratory.",
+     "gram": "They&#x27;ve also done some smaller studies <span class=\"g\">looking in more detail at <span class=\"b3\">［</span>exactly what people are eating<span class=\"b3\">］</span><sup>19</sup></span> <span class=\"sl\">/</span> and then studying <span class=\"b3\">［</span>how they sleep in a laboratory<span class=\"b3\">］</span>.",
+     "ja": "また、人がいったい何を食べているかをもっと詳しく調べ、そのうえで実験室で眠り方を調べる、小規模な研究もしています。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 19,
+       "title": "名詞 ＋ -ing（〜している名詞）",
+       "expl": "some smaller studies looking in more detail at ... で「…をより詳しく調べる小規模な研究」。-ing が後ろから説明。",
+       "pattern": "名詞 -ing ...",
+       "example": "a study looking at sleep"
+      }
+     ],
+     "len": 145
+    }
+   ]
+  },
+  {
+   "t": 103,
+   "sents": [
+    {
+     "body": "OK. And in these studies, have they found that particular foods are better for our sleep than others?",
+     "gram": "OK. And in these studies, <span class=\"sl\">/</span> have they found <span class=\"b3\">［</span>that <span class=\"g\">particular foods<sup>20</sup></span> are <span class=\"g\">better for our sleep than others<sup>21</sup></span><span class=\"b3\">］</span>?",
+     "ja": "なるほど。それで、そうした研究で、特定の食べ物がほかより睡眠に良いとわかったの？",
+     "voc": [],
+     "notes": [
+      {
+       "no": 20,
+       "title": "particular A（特定のA）",
+       "expl": "particular foods で「特定の食べ物」。",
+       "pattern": "particular A",
+       "example": "Is there a particular reason?"
+      },
+      {
+       "no": 21,
+       "title": "better for A than B（BよりAに良い）",
+       "expl": "better for our sleep than others で「ほかより睡眠に良い」。",
+       "pattern": "better for A than B",
+       "example": "Water is better for you than soda."
+      }
+     ],
+     "len": 101
+    },
+    {
+     "body": "Well, it&#x27;s less about particular foods and more about particular <span class=\"w\" data-m=\"栄養素\">nutrients</span>.",
+     "gram": "Well, it&#x27;s <span class=\"g\">less about particular foods and more about particular<sup>22</sup></span> nutrients.",
+     "ja": "うーん、特定の食べ物というより、特定の栄養素の話なの。",
+     "voc": [
+      [
+       "nutrients",
+       "栄養素",
+       "ˈnuːtriənts"
+      ]
+     ],
+     "notes": [
+      {
+       "no": 22,
+       "title": "less about A and more about B（AというよりB）",
+       "expl": "it's less about particular foods and more about particular nutrients で「特定の食べ物というより特定の栄養素の話だ」。",
+       "pattern": "It's less about A and more about B",
+       "example": "It's less about money and more about time."
+      }
+     ],
+     "len": 75
+    },
+    {
+     "body": "So, nutrients means important things your body needs to survive and be healthy.",
+     "gram": "So, nutrients means <span class=\"ante\" data-a=\"a1\">important things</span> <span class=\"b1 rel\" data-a=\"a1\"><span class=\"b1\">〈</span></span>your body needs<span class=\"b1\">〉</span> <span class=\"g\">to survive and be healthy<sup>23</sup></span>.",
+     "ja": "nutrients とは、体が生きて健康でいるために必要な大事なもののことです。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 23,
+       "title": "to 不定詞（〜するために）",
+       "expl": "to survive and be healthy で「生きて健康でいるために」。",
+       "pattern": "名詞 S needs to do",
+       "example": "things you need to live"
+      }
+     ],
+     "len": 79
+    },
+    {
+     "body": "For example, protein is a nutrient.",
+     "gram": "For example, protein is a nutrient.",
+     "ja": "たとえば、たんぱく質は栄養素です。",
+     "voc": [],
+     "notes": [],
+     "len": 35
+    }
+   ]
+  },
+  {
+   "t": 122,
+   "sents": [
+    {
+     "body": "BBC World Service programme The Food Chain has been speaking to researcher Professor Marie-Pierre St-Onge about which nutrients are important for sleep.",
+     "gram": "BBC World Service programme The Food Chain <span class=\"g\">has been speaking to researcher Professor Marie-Pierre St-Onge<sup>24</sup></span> <span class=\"sl\">/</span> about <span class=\"b3\">［</span>which nutrients are important for sleep<span class=\"b3\">］</span>.",
+     "ja": "BBCワールド・サービスの番組「フード・チェーン」は、研究者のマリー＝ピエール・サントンジュ教授に、どの栄養素が睡眠に大事かについて話を聞きました。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 24,
+       "title": "現在完了進行形 has been -ing",
+       "expl": "has been speaking to ... で「…に話を聞いてきた」。",
+       "pattern": "has been -ing",
+       "example": "She has been working here since May."
+      }
+     ],
+     "len": 152
+    },
+    {
+     "body": "So, diets that look more like a <span class=\"w\" data-m=\"地中海の\">Mediterranean</span> pattern – higher in fruits and vegetables, whole grains, lower in animal-based foods, lower in sugar.",
+     "gram": "So, <span class=\"ante\" data-a=\"a2\">diets</span> <span class=\"b1 rel\" data-a=\"a2\"><span class=\"b1\">〈</span></span>that <span class=\"g\">look more like a<sup>25</sup></span> Mediterranean pattern<span class=\"b1\">〉</span> – <span class=\"sl\">/</span> <span class=\"g\">higher in fruits and vegetables, whole grains<sup>26</sup></span>, <span class=\"sl\">/</span> lower in animal-based foods, <span class=\"sl\">/</span> lower in sugar.",
+     "ja": "地中海式に近い食事です。果物や野菜、全粒穀物が多く、動物性の食べ物が少なく、砂糖も少ない食事ですね。",
+     "voc": [
+      [
+       "Mediterranean",
+       "地中海の",
+       "ˌmedɪtəˈreɪniən"
+      ]
+     ],
+     "notes": [
+      {
+       "no": 25,
+       "title": "look like A（Aのように見える・Aに似ている）",
+       "expl": "diets that look more like a Mediterranean pattern で「地中海式に近い食事」。",
+       "pattern": "look like A",
+       "example": "It looks like rain."
+      },
+      {
+       "no": 26,
+       "title": "higher in A（Aを多く含む）",
+       "expl": "higher in fruits and vegetables で「果物と野菜が多い」。反対は lower in A。",
+       "pattern": "high/low in A",
+       "example": "This food is high in sugar."
+      }
+     ],
+     "len": 147
+    },
+    {
+     "body": "But then from our own research, where we evaluate food intakes in the lab, we see different... similar patterns, really.",
+     "gram": "But then from <span class=\"ante\" data-a=\"a3\">our own research</span>, <span class=\"b1 rel\" data-a=\"a3\"><span class=\"b1\">〈</span></span><span class=\"g\">where<sup>27</sup></span> we evaluate food intakes in the lab<span class=\"b1\">〉</span>, <span class=\"sl\">/</span> we see different... similar patterns, really.",
+     "ja": "それに、実験室で食べた量を評価している私たち自身の研究でも、違う…いえ、本当によく似た傾向が見られます。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 27,
+       "title": "関係副詞 where（その〜で）",
+       "expl": "our own research, where we evaluate food intakes in the lab で「実験室で食べた量を評価している私たちの研究」。research を場面として受けている。",
+       "pattern": "名詞, where S V",
+       "example": "a project where we test ideas"
+      }
+     ],
+     "len": 120
+    },
+    {
+     "body": "But when we talk about nutrients, diets that are higher in <span class=\"w\" data-m=\"食物繊維\">fibre</span>, which we find in fruits and vegetables and whole grains, and lower in saturated fats, which we find in more plant-based types of foods, are associated with more deep sleep at night.",
+     "gram": "But <span class=\"b2\">（</span>when we talk about nutrients<span class=\"b2\">）</span>, <span class=\"sl\">/</span> <span class=\"ante\" data-a=\"a4\">diets</span> <span class=\"b1 rel\" data-a=\"a4\"><span class=\"b1\">〈</span></span>that are higher in fibre<span class=\"b1\">〉</span>, <span class=\"b1\">〈</span>which we find in fruits and vegetables and whole grains<span class=\"b1\">〉</span>, <span class=\"sl\">/</span> and lower in saturated fats, <span class=\"b1\">〈</span>which we find in more plant-based types of foods<span class=\"b1\">〉</span>, <span class=\"sl\">/</span> are associated with more <span class=\"g\">deep sleep<sup>28</sup></span> at night.",
+     "ja": "でも栄養素の話をすると、果物や野菜、全粒穀物に含まれる食物繊維が多く、より植物性の食べ物に見られるように飽和脂肪が少ない食事は、夜の深い眠りが多いことと関係しています。",
+     "voc": [
+      [
+       "fibre",
+       "食物繊維",
+       "ˈfaɪbər"
+      ]
+     ],
+     "notes": [
+      {
+       "no": 28,
+       "title": "deep sleep（深い眠り）",
+       "expl": "体がしっかり休めている、深い眠りの状態。",
+       "pattern": "deep sleep",
+       "example": "I fell into a deep sleep."
+      }
+     ],
+     "len": 247
+    }
+   ]
+  },
+  {
+   "t": 167,
+   "sents": [
+    {
+     "body": "Marie-Pierre says that Mediterranean-style diets are associated with good sleep.",
+     "gram": "Marie-Pierre says that Mediterranean-style diets are associated with good sleep.",
+     "ja": "マリー＝ピエールは、地中海式の食事は良い眠りと関係していると言っています。",
+     "voc": [],
+     "notes": [],
+     "len": 80
+    },
+    {
+     "body": "A Mediterranean diet includes lots of vegetables and less animal-based foods such as meat and <span class=\"w\" data-m=\"乳製品\">dairy</span>.",
+     "gram": "A Mediterranean diet includes lots of vegetables and less animal-based foods <span class=\"g\">such as meat and<sup>29</sup></span> dairy.",
+     "ja": "地中海式の食事には、野菜が多く、肉や乳製品のような動物性の食べ物が少なく含まれます。",
+     "voc": [
+      [
+       "dairy",
+       "乳製品",
+       "ˈderi"
+      ]
+     ],
+     "notes": [
+      {
+       "no": 29,
+       "title": "such as A（たとえばAのような）",
+       "expl": "animal-based foods such as meat and dairy で「肉や乳製品のような動物性の食べ物」。",
+       "pattern": "名詞 such as A",
+       "example": "fruits such as apples"
+      }
+     ],
+     "len": 100
+    },
+    {
+     "body": "Yes, and Marie-Pierre&#x27;s own research shows that some nutrients, such as fibre, are important for sleep and others, such as saturated fats, are less important.",
+     "gram": "Yes, and Marie-Pierre&#x27;s own research shows <span class=\"b3\">［</span>that <span class=\"g\">some nutrients, such as fibre, are important for sleep and others<sup>30</sup></span>, such as saturated fats, are less important<span class=\"b3\">］</span>.",
+     "ja": "そう、それにマリー＝ピエール自身の研究では、食物繊維のように睡眠に大事な栄養素もあれば、飽和脂肪のようにあまり大事でないものもあることがわかっています。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 30,
+       "title": "some ... others ...（〜もあれば…もある）",
+       "expl": "some nutrients ... are important for sleep and others ... are less important で「睡眠に大事な栄養素もあれば、それほどでもないものもある」。",
+       "pattern": "Some V, and others V",
+       "example": "Some like tea, and others like coffee."
+      }
+     ],
+     "len": 158
+    },
+    {
+     "body": "<span class=\"w\" data-m=\"飽和した\">Saturated</span> fat is a type of fat mainly found in meat and dairy that&#x27;s thought to be bad for your health.",
+     "gram": "Saturated fat is <span class=\"ante\" data-a=\"a5\">a type of fat</span> <span class=\"g\">mainly found in meat and dairy<sup>31</sup></span> <span class=\"b1 rel\" data-a=\"a5\"><span class=\"b1\">〈</span></span>that&#x27;s <span class=\"g\">thought to be bad for your health<sup>32</sup></span><span class=\"b1\">〉</span>.",
+     "ja": "飽和脂肪とは、主に肉や乳製品に含まれる脂肪の一種で、健康に悪いと考えられています。",
+     "voc": [
+      [
+       "Saturated",
+       "飽和した",
+       "ˈsætʃəreɪtɪd"
+      ]
+     ],
+     "notes": [
+      {
+       "no": 31,
+       "title": "名詞 ＋ found in A（Aに含まれる名詞）",
+       "expl": "a type of fat mainly found in meat and dairy で「主に肉や乳製品に含まれる脂肪の一種」。",
+       "pattern": "名詞 found in A",
+       "example": "vitamins found in fruit"
+      },
+      {
+       "no": 32,
+       "title": "be thought to be A（Aだと考えられている）",
+       "expl": "that's thought to be bad for your health で「健康に悪いと考えられている」。",
+       "pattern": "S is thought to be A",
+       "example": "He is thought to be rich."
+      }
+     ],
+     "len": 103
+    }
+   ]
+  },
+  {
+   "t": 210,
+   "sents": [
+    {
+     "body": "Right. And according to Marie-Pierre, eating less saturated fat and more nutrients, like fibre, is associated with more deep sleep at night.",
+     "gram": "Right. And according to Marie-Pierre, <span class=\"sl\">/</span> <span class=\"g\">eating less saturated fat and more nutrients, like fibre<sup>33</sup></span>, <span class=\"sl\">/</span> is associated with more deep sleep at night.",
+     "ja": "そうだね。マリー＝ピエールによると、飽和脂肪を減らし、食物繊維のような栄養素を増やすことが、夜の深い眠りが多いことと関係しているんだね。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 33,
+       "title": "動名詞の主語（-ing が主語）",
+       "expl": "eating less saturated fat and more nutrients / focusing on our whole diet が主語。「〜すること」。",
+       "pattern": "-ing ... is ...",
+       "example": "Walking is good for you."
+      }
+     ],
+     "len": 140
+    },
+    {
+     "body": "A deep sleep is when you are more fully asleep and your body is able to rest.",
+     "gram": "A deep sleep is <span class=\"b3\">［</span><span class=\"g\">when you are more fully asleep and your body is able to rest<sup>34</sup></span><span class=\"b3\">］</span>.",
+     "ja": "deep sleep とは、より完全に眠っていて、体が休めている状態のことです。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 34,
+       "title": "A is when S V（Aとは〜のときのことだ）",
+       "expl": "A deep sleep is when you are more fully asleep ... で「深い眠りとは…な状態のことだ」。会話で定義を言うときによく使う。",
+       "pattern": "A is when S V",
+       "example": "Jet lag is when you can't sleep after a flight."
+      }
+     ],
+     "len": 77
+    },
+    {
+     "body": "So, Georgie, it sounds like thinking about our diets is important if we want to improve our sleep.",
+     "gram": "So, Georgie, <span class=\"g\">it sounds like<sup>35</sup></span> <span class=\"b3\">［</span>thinking about our diets is important <span class=\"b2\">（</span>if we want to improve our sleep<span class=\"b2\">）</span><span class=\"b3\">］</span>.",
+     "ja": "じゃあジョージー、眠りを良くしたいなら、食事について考えることが大事みたいだね。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 35,
+       "title": "it sounds like S V（〜のようだ）",
+       "expl": "it sounds like thinking about our diets is important で「食事について考えることが大事みたいだ」。",
+       "pattern": "It sounds like S V",
+       "example": "It sounds like you had fun."
+      }
+     ],
+     "len": 98
+    },
+    {
+     "body": "And now I&#x27;ve heard that certain foods have a lot of nutrients that can be helpful for sleep.",
+     "gram": "And now I&#x27;ve heard <span class=\"b3\">［</span>that <span class=\"g\">certain foods<sup>36</sup></span> have <span class=\"ante\" data-a=\"a6\">a lot of nutrients</span> <span class=\"b1 rel\" data-a=\"a6\"><span class=\"b1\">〈</span></span>that can <span class=\"g\">be helpful for sleep<sup>37</sup></span><span class=\"b1\">〉</span><span class=\"b3\">］</span>.",
+     "ja": "それに、ある種の食べ物には睡眠に役立つ栄養素がたくさん含まれていると聞いたんだけど。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 36,
+       "title": "certain A（ある種のA）",
+       "expl": "certain foods で「ある種の食べ物」。名詞の前の certain は「確かな」ではなく「ある」。",
+       "pattern": "certain A",
+       "example": "certain people"
+      },
+      {
+       "no": 37,
+       "title": "be helpful for A（Aに役立つ）",
+       "expl": "can be helpful for sleep で「睡眠に役立ちうる」。",
+       "pattern": "be helpful for A",
+       "example": "This book is helpful for beginners."
+      }
+     ],
+     "len": 92
+    },
+    {
+     "body": "Is that true?",
+     "gram": "Is that true?",
+     "ja": "それって本当？",
+     "voc": [],
+     "notes": [],
+     "len": 13
+    }
+   ]
+  },
+  {
+   "t": 252,
+   "sents": [
+    {
+     "body": "Well, there is some limited research on specific foods and their impact on sleep.",
+     "gram": "Well, there is some <span class=\"g\">limited research<sup>38</sup></span> on specific foods and <span class=\"g\">their impact on sleep<sup>39</sup></span>.",
+     "ja": "うーん、特定の食べ物と、それが睡眠に与える影響についての研究は、まだ限られているの。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 38,
+       "title": "limited A（限られたA）",
+       "expl": "some limited research で「まだ限られた研究」。",
+       "pattern": "limited A",
+       "example": "limited time"
+      },
+      {
+       "no": 39,
+       "title": "impact on A（Aへの影響）",
+       "expl": "their impact on sleep で「それらが睡眠に与える影響」。",
+       "pattern": "an impact on A",
+       "example": "a big impact on our lives"
+      }
+     ],
+     "len": 81
+    },
+    {
+     "body": "So, for example, scientists have been studying kiwi fruits and also <span class=\"w\" data-m=\"酸っぱい\">tart</span> cherry juice.",
+     "gram": "So, for example, scientists <span class=\"g\">have been studying kiwi fruits<sup>40</sup></span> and also tart cherry juice.",
+     "ja": "たとえば、科学者たちはキウイフルーツや、酸っぱいチェリーのジュースを研究しています。",
+     "voc": [
+      [
+       "tart",
+       "酸っぱい",
+       "tɑːrt"
+      ]
+     ],
+     "notes": [
+      {
+       "no": 40,
+       "title": "現在完了進行形 have been -ing",
+       "expl": "scientists have been studying kiwi fruits で「科学者たちはキウイフルーツを研究してきている」。",
+       "pattern": "have been -ing",
+       "example": "They have been talking for hours."
+      }
+     ],
+     "len": 86
+    },
+    {
+     "body": "And you may also see adverts for supplements that claim to improve sleep.",
+     "gram": "And you may also see adverts for <span class=\"ante\" data-a=\"a7\">supplements</span> <span class=\"b1 rel\" data-a=\"a7\"><span class=\"b1\">〈</span></span>that <span class=\"g\">claim to improve sleep<sup>41</sup></span><span class=\"b1\">〉</span>.",
+     "ja": "それに、眠りを良くするとうたうサプリメントの広告を見かけることもあるでしょう。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 41,
+       "title": "claim to do（〜するとうたう）",
+       "expl": "supplements that claim to improve sleep で「眠りを良くするとうたうサプリメント」。",
+       "pattern": "claim to do",
+       "example": "He claims to be an expert."
+      }
+     ],
+     "len": 73
+    },
+    {
+     "body": "<span class=\"w\" data-m=\"サプリメント\">Supplements</span> are tablets you take, which contain particular nutrients that you might not get in your everyday diet.",
+     "gram": "Supplements are <span class=\"ante\" data-a=\"a8\">tablets</span> <span class=\"b1 rel\" data-a=\"a8\"><span class=\"b1\">〈</span></span>you take<span class=\"b1\">〉</span>, <span class=\"b1\">〈</span>which contain <span class=\"ante\" data-a=\"a9\">particular nutrients</span> <span class=\"b1 rel\" data-a=\"a9\"><span class=\"b1\">〈</span></span>that you might not get in your everyday diet<span class=\"b1\">〉</span><span class=\"b1\">〉</span>.",
+     "ja": "サプリメントとは、ふだんの食事ではとれないかもしれない特定の栄養素を含んだ、飲む錠剤のことです。",
+     "voc": [
+      [
+       "Supplements",
+       "サプリメント",
+       "ˈsʌplɪmənts"
+      ]
+     ],
+     "notes": [],
+     "len": 114
+    },
+    {
+     "body": "But experts say that focusing on our whole diet, rather than one particular fruit or supplement, is going to be the most effective.",
+     "gram": "But experts say <span class=\"b3\">［</span>that <span class=\"g\">focusing on our whole diet<sup>33</sup></span>, <span class=\"g\">rather than one particular fruit or supplement<sup>42</sup></span>, <span class=\"sl\">/</span> is going to be the most effective<span class=\"b3\">］</span>.",
+     "ja": "でも専門家は、ある1つの果物やサプリメントではなく、食事全体に目を向けるのがいちばん効果的だと言っています。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 42,
+       "title": "rather than A（Aではなく）",
+       "expl": "rather than one particular fruit or supplement で「ある1つの果物やサプリメントではなく」。",
+       "pattern": "A rather than B",
+       "example": "walk rather than drive"
+      }
+     ],
+     "len": 131
+    },
+    {
+     "body": "Here&#x27;s sleep doctor Allie Hare explaining more to BBC World Service programme The Food Chain.",
+     "gram": "<span class=\"g\">Here&#x27;s sleep doctor Allie Hare explaining more<sup>43</sup></span> to BBC World Service programme The Food Chain.",
+     "ja": "ここで、睡眠専門医のアリー・ヘアが、BBCワールド・サービスの「フード・チェーン」でさらに説明します。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 43,
+       "title": "Here's A -ing（ここでAが〜します）",
+       "expl": "Here's sleep doctor Allie Hare explaining more で「ここで睡眠専門医のアリー・ヘアがさらに説明します」。",
+       "pattern": "Here's A -ing",
+       "example": "Here's Tom talking about it."
+      }
+     ],
+     "len": 93
+    }
+   ]
+  },
+  {
+   "t": 287,
+   "sents": [
+    {
+     "body": "I think people are looking for the one supplement often or the... you know, we&#x27;re fed a lot of these things, aren&#x27;t we, on social media?",
+     "gram": "I think <span class=\"b3\">［</span>people <span class=\"g\">are looking for the one supplement<sup>44</sup></span> often or the...<span class=\"b3\">］</span> <span class=\"sl\">/</span> you know, we&#x27;re <span class=\"g\">fed a lot of these things<sup>45</sup></span>, <span class=\"g\">aren&#x27;t we<sup>46</sup></span>, on social media?",
+     "ja": "人はよく、たった1つのサプリメントとか…ほら、SNSでこういうものをたくさん見せられるでしょう？",
+     "voc": [],
+     "notes": [
+      {
+       "no": 44,
+       "title": "look for A（Aを探す）",
+       "expl": "people are looking for the one supplement で「人は1つのサプリメントを探している」。",
+       "pattern": "look for A",
+       "example": "I'm looking for a job."
+      },
+      {
+       "no": 45,
+       "title": "be fed A（Aを大量に与えられる）",
+       "expl": "we're fed a lot of these things で「こういうものをたくさん見せられる」。feed A B（AにBを与える）の受け身。",
+       "pattern": "be fed A",
+       "example": "We're fed lies every day."
+      },
+      {
+       "no": 46,
+       "title": "付加疑問 aren't we?（〜だよね？）",
+       "expl": "we're fed ..., aren't we? で「…だよね？」と同意を求める。",
+       "pattern": "S are ..., aren't S?",
+       "example": "You're tired, aren't you?"
+      }
+     ],
+     "len": 136
+    },
+    {
+     "body": "This magical powder or this magical tablet that you can take that will, you know, help you sleep better immediately from tonight.",
+     "gram": "This magical powder or <span class=\"ante\" data-a=\"a10\">this magical tablet</span> <span class=\"b1 rel\" data-a=\"a10\"><span class=\"b1\">〈</span></span>that you can take<span class=\"b1\">〉</span> <span class=\"b1\">〈</span>that will, you know, <span class=\"g\">help you sleep better<sup>47</sup></span> immediately from tonight<span class=\"b1\">〉</span>.",
+     "ja": "今夜からすぐによく眠れるようになる、飲める魔法の粉とか魔法の錠剤とかね。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 47,
+       "title": "help A do（Aが〜するのを助ける）",
+       "expl": "help you sleep better で「よく眠れるようにする」。to なしの原形。",
+       "pattern": "help A do",
+       "example": "Can you help me carry this?"
+      }
+     ],
+     "len": 129
+    },
+    {
+     "body": "And of course, you know, Marie-Pierre and I know that there is no such magic bullet, unfortunately.",
+     "gram": "And of course, you know, Marie-Pierre and I know <span class=\"b3\">［</span>that there is <span class=\"g\">no such<sup>48</sup></span> <span class=\"g\">magic bullet<sup>49</sup></span>, unfortunately<span class=\"b3\">］</span>.",
+     "ja": "でももちろん、マリー＝ピエールも私も、残念ながらそんな特効薬はないことを知っています。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 48,
+       "title": "no such A（そんなAはない）",
+       "expl": "there is no such magic bullet で「そんな特効薬はない」。",
+       "pattern": "there is no such A",
+       "example": "There's no such thing as a free lunch."
+      },
+      {
+       "no": 49,
+       "title": "magic bullet（特効薬・魔法の解決策）",
+       "expl": "簡単で効果的な解決策。たいていは存在しないものとして使う。",
+       "pattern": "there is no magic bullet for A",
+       "example": "There's no magic bullet for weight loss."
+      }
+     ],
+     "len": 99
+    },
+    {
+     "body": "And if there was, I&#x27;m sure, you know, we would be... we would be doing very well for ourselves.",
+     "gram": "And <span class=\"b2\">（</span>if there was<span class=\"b2\">）</span>, I&#x27;m sure, you know, <span class=\"sl\">/</span> we would be... we would be <span class=\"g\">doing very well for ourselves<sup>50</sup></span>.",
+     "ja": "もしあったら、きっと私たちは…大もうけしているでしょうね。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 50,
+       "title": "do well for oneself（成功する・もうかる）",
+       "expl": "we would be doing very well for ourselves で「大もうけしているだろう」。仮定法。",
+       "pattern": "do well for oneself",
+       "example": "She's doing well for herself."
+      }
+     ],
+     "len": 95
+    }
+   ]
+  },
+  {
+   "t": 315,
+   "sents": [
+    {
+     "body": "Allie says people are looking for a supplement that can help them sleep.",
+     "gram": "Allie says <span class=\"b3\">［</span>people are looking for <span class=\"ante\" data-a=\"a11\">a supplement</span> <span class=\"b1 rel\" data-a=\"a11\"><span class=\"b1\">〈</span></span>that can help them sleep<span class=\"b1\">〉</span><span class=\"b3\">］</span>.",
+     "ja": "アリーは、人は眠りを助けてくれるサプリメントを探していると言っています。",
+     "voc": [],
+     "notes": [],
+     "len": 72
+    },
+    {
+     "body": "Yes. She says we are fed information on social media about magical tablets.",
+     "gram": "Yes. She says we are fed information on social media about magical tablets.",
+     "ja": "そう。SNSで魔法の錠剤についての情報を大量に見せられている、と言っているね。",
+     "voc": [],
+     "notes": [],
+     "len": 75
+    },
+    {
+     "body": "If you are fed information, you are given lots of it in a continuous way.",
+     "gram": "<span class=\"b2\">（</span>If you are fed information<span class=\"b2\">）</span>, <span class=\"sl\">/</span> you are given lots of it <span class=\"g\">in a continuous way<sup>51</sup></span>.",
+     "ja": "情報を fed されるとは、それを途切れなく大量に与えられることです。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 51,
+       "title": "in a 形容詞 way（〜なやり方で）",
+       "expl": "in a continuous way で「途切れなく」。",
+       "pattern": "in a 形容詞 way",
+       "example": "in a friendly way"
+      }
+     ],
+     "len": 73
+    },
+    {
+     "body": "But Allie argues that experts know there&#x27;s no magic bullet to help you sleep, and a magic bullet refers to a simple and effective solution to a problem that&#x27;s usually one that doesn&#x27;t exist.",
+     "gram": "But Allie <span class=\"g\">argues<sup>52</sup></span> <span class=\"b3\">［</span>that experts know <span class=\"b3\">［</span>there&#x27;s no magic bullet <span class=\"g\">to help you sleep<sup>53</sup></span><span class=\"b3\">］</span><span class=\"b3\">］</span>, <span class=\"sl\">/</span> and a magic bullet <span class=\"g\">refers to a simple and effective<sup>54</sup></span> <span class=\"g\">solution to a problem<sup>55</sup></span> <span class=\"b1\">〈</span>that&#x27;s usually <span class=\"ante\" data-a=\"a12\">one</span> <span class=\"b1 rel\" data-a=\"a12\"><span class=\"b1\">〈</span></span>that doesn&#x27;t exist<span class=\"b1\">〉</span><span class=\"b1\">〉</span>.",
+     "ja": "でもアリーは、専門家は眠りを助ける magic bullet はないと知っている、と主張しています。magic bullet とは、問題に対する簡単で効果的な解決策のことで、たいていは存在しないものを指します。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 52,
+       "title": "argue that S V（〜だと主張する）",
+       "expl": "Allie argues that ... で「アリーは…と主張する」。",
+       "pattern": "argue that S V",
+       "example": "He argues that it's too late."
+      },
+      {
+       "no": 53,
+       "title": "名詞 ＋ to do（〜するための名詞）",
+       "expl": "no magic bullet to help you sleep で「眠りを助ける特効薬はない」。",
+       "pattern": "名詞 to do",
+       "example": "something to drink"
+      },
+      {
+       "no": 54,
+       "title": "refer to A（Aを指す）",
+       "expl": "a magic bullet refers to a simple and effective solution で「magic bullet は簡単で効果的な解決策を指す」。",
+       "pattern": "S refers to A",
+       "example": "The word refers to young people."
+      },
+      {
+       "no": 55,
+       "title": "solution to A（Aの解決策）",
+       "expl": "a solution to a problem で「問題の解決策」。前置詞は to。",
+       "pattern": "a solution to A",
+       "example": "a solution to traffic jams"
+      }
+     ],
+     "len": 190
+    }
+   ]
+  },
+  {
+   "t": 339,
+   "sents": [
+    {
+     "body": "OK. Well, now I think it&#x27;s time to find out the answer to your quiz question, Georgie.",
+     "gram": "OK. Well, now I think <span class=\"b3\">［</span><span class=\"g\">it&#x27;s time to find out the answer<sup>56</sup></span> to your quiz question<span class=\"b3\">］</span>, Georgie.",
+     "ja": "さて、そろそろクイズの答えを知る時間だね、ジョージー。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 56,
+       "title": "it's time to do（〜する時間だ）",
+       "expl": "it's time to find out the answer で「答えを知る時間だ」。",
+       "pattern": "It's time to do",
+       "example": "It's time to go."
+      }
+     ],
+     "len": 86
+    },
+    {
+     "body": "Yes. I asked you what percentage of UK adults say they get less than seven hours sleep a night.",
+     "gram": "Yes. I asked you what percentage of UK adults say they get less than seven hours sleep a night.",
+     "ja": "そうね。イギリスの大人のうち、一晩の睡眠が7時間より少ないと答える人は何%か、と聞いたわね。",
+     "voc": [],
+     "notes": [],
+     "len": 95
+    },
+    {
+     "body": "And I said I thought it was c) 35%.",
+     "gram": "And I said I thought it was c) 35%.",
+     "ja": "ぼくは c) 35% だと思うと答えた。",
+     "voc": [],
+     "notes": [],
+     "len": 35
+    },
+    {
+     "body": "You are correct, Phil.",
+     "gram": "You are correct, Phil.",
+     "ja": "正解よ、フィル。",
+     "voc": [],
+     "notes": [],
+     "len": 22
+    },
+    {
+     "body": "Yes, 35% of adults say they get six hours or less sleep a night, according to a study by YouGov.",
+     "gram": "Yes, 35% of adults say <span class=\"b3\">［</span>they get <span class=\"g\">six hours or less sleep<sup>57</sup></span> a night<span class=\"b3\">］</span>, <span class=\"sl\">/</span> according to a study by YouGov.",
+     "ja": "ユーガブの調査によると、大人の35%が一晩の睡眠は6時間以下だと答えています。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 57,
+       "title": "A or less（A以下）",
+       "expl": "six hours or less sleep で「6時間以下の睡眠」。反対は A or more。",
+       "pattern": "A or less",
+       "example": "ten minutes or less"
+      }
+     ],
+     "len": 96
+    }
+   ]
+  },
+  {
+   "t": 376,
+   "sents": [
+    {
+     "body": "OK. Let&#x27;s recap the vocabulary we learned in this programme, starting with nutrients, which are important things your body needs to survive and be healthy.",
+     "gram": "OK. Let&#x27;s recap <span class=\"ante\" data-a=\"a13\">the vocabulary</span> <span class=\"b1 rel\" data-a=\"a13\"><span class=\"b1\">〈</span></span>we learned in this programme<span class=\"b1\">〉</span>, <span class=\"sl\">/</span> <span class=\"g\">starting with nutrients<sup>58</sup></span>, <span class=\"sl\">/</span> <span class=\"b1\">〈</span>which are <span class=\"ante\" data-a=\"a14\">important things</span> <span class=\"b1 rel\" data-a=\"a14\"><span class=\"b1\">〈</span></span>your body needs<span class=\"b1\">〉</span> to survive and be healthy<span class=\"b1\">〉</span>.",
+     "ja": "では、この番組で学んだ語彙をおさらいしましょう。まずは nutrients、体が生きて健康でいるために必要な大事なものです。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 58,
+       "title": "starting with A（Aから始めて）",
+       "expl": "starting with nutrients で「nutrients から始めて」。",
+       "pattern": "..., starting with A",
+       "example": "Let's start with you."
+      }
+     ],
+     "len": 155
+    },
+    {
+     "body": "Saturated fats are fats mainly found in meat and dairy products that are thought to be bad for our health.",
+     "gram": "Saturated fats are fats mainly found in meat and dairy products that are thought to be bad for our health.",
+     "ja": "saturated fats は、主に肉や乳製品に含まれ、健康に悪いと考えられている脂肪です。",
+     "voc": [],
+     "notes": [],
+     "len": 106
+    },
+    {
+     "body": "A deep sleep is when your body is fully asleep and able to rest.",
+     "gram": "A deep sleep is when your body is fully asleep and able to rest.",
+     "ja": "deep sleep は、体が完全に眠っていて休めている状態です。",
+     "voc": [],
+     "notes": [],
+     "len": 64
+    },
+    {
+     "body": "Supplements are tablets or other things which contain particular nutrients you might not get in your everyday diet.",
+     "gram": "Supplements are tablets or other things which contain particular nutrients you might not get in your everyday diet.",
+     "ja": "supplements は、ふだんの食事ではとれないかもしれない特定の栄養素を含んだ錠剤などのことです。",
+     "voc": [],
+     "notes": [],
+     "len": 115
+    },
+    {
+     "body": "To feed information means to give lots of it in a continuous way.",
+     "gram": "To feed information means to give lots of it in a continuous way.",
+     "ja": "情報を feed するとは、それを途切れなく大量に与えることです。",
+     "voc": [],
+     "notes": [],
+     "len": 65
+    },
+    {
+     "body": "And a magic bullet is a simple and effective solution, and it&#x27;s often one that doesn&#x27;t exist.",
+     "gram": "And a magic bullet is a simple and effective solution, and it&#x27;s often one that doesn&#x27;t exist.",
+     "ja": "そして magic bullet は簡単で効果的な解決策で、たいていは存在しないものです。",
+     "voc": [],
+     "notes": [],
+     "len": 93
+    }
+   ]
+  }
+ ]
+}
