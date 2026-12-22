@@ -1,0 +1,1148 @@
+{
+ "id": "2lxvNnGkdTo",
+ "title": "What's your favourite snack?",
+ "source": "BBC 6 Minute English",
+ "duration": 375,
+ "ted": "https://www.bbc.co.uk/learningenglish/english/features/6-minute-english",
+ "linkLabel": "BBCのページ",
+ "slug": "whats-your-favourite-snack",
+ "added": "2026-12-22",
+ "minutes": 6,
+ "paras": [
+  {
+   "t": 7,
+   "sents": [
+    {
+     "body": "Hello, this is 6 Minute English from BBC Learning English.",
+     "gram": "Hello, this is 6 Minute English from BBC Learning English.",
+     "ja": "こんにちは、BBCラーニング・イングリッシュの「6ミニット・イングリッシュ」です。",
+     "voc": [],
+     "notes": [],
+     "len": 58
+    },
+    {
+     "body": "I&#x27;m Neil.",
+     "gram": "I&#x27;m Neil.",
+     "ja": "ニールです。",
+     "voc": [],
+     "notes": [],
+     "len": 9
+    },
+    {
+     "body": "And I&#x27;m Beth.",
+     "gram": "And I&#x27;m Beth.",
+     "ja": "ベスです。",
+     "voc": [],
+     "notes": [],
+     "len": 13
+    },
+    {
+     "body": "It seems people around the world are in love with snacks!",
+     "gram": "<span class=\"g\">It seems<sup>1</sup></span> people around the world <span class=\"g\">are in love with snacks<sup>2</sup></span>!",
+     "ja": "世界中の人がスナックに夢中みたいね！",
+     "voc": [],
+     "notes": [
+      {
+       "no": 1,
+       "title": "It seems (that) S V（〜のようだ）",
+       "expl": "It seems people ... で「人々は…のようだ」。that が省かれている。",
+       "pattern": "It seems (that) S V",
+       "example": "It seems he's busy."
+      },
+      {
+       "no": 2,
+       "title": "be in love with A（Aに夢中だ）",
+       "expl": "人だけでなく物にも使える。",
+       "pattern": "be in love with A",
+       "example": "She's in love with Paris."
+      }
+     ],
+     "len": 57
+    },
+    {
+     "body": "From old favourites like popcorn and crisps to new inventions like the chocolate sandwich, snacks are big business, with an estimated $1.5 trillion a year spent globally on snacking.",
+     "gram": "<span class=\"g\">From old favourites like popcorn and crisps to new inventions like the chocolate sandwich<sup>3</sup></span>, <span class=\"sl\">/</span> snacks are <span class=\"g\">big business<sup>4</sup></span>, <span class=\"sl\">/</span> <span class=\"g\">with an estimated $1.5 trillion a year spent globally on snacking<sup>5</sup></span>.",
+     "ja": "ポップコーンやポテトチップスのような昔ながらの定番から、チョコレート・サンドイッチのような新しい発明まで、スナックは大きな商売で、世界で年に推定1.5兆ドルがスナックに使われています。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 3,
+       "title": "from A to B（AからBまで）",
+       "expl": "例を両端に並べて「…から…まで、いろいろ」と幅を示す。",
+       "pattern": "from A to B",
+       "example": "from cats to horses"
+      },
+      {
+       "no": 4,
+       "title": "big business（大きな商売・大もうけになる分野）",
+       "expl": "snacks are big business で「スナックは大きなビジネスだ」。",
+       "pattern": "A is big business",
+       "example": "Coffee is big business."
+      },
+      {
+       "no": 5,
+       "title": "with O 過去分詞（Oが〜されて）",
+       "expl": "with an estimated $1.5 trillion a year spent ... で「年に推定1.5兆ドルが使われていて」。付帯状況の with。",
+       "pattern": "with O 過去分詞",
+       "example": "with the door locked"
+      }
+     ],
+     "len": 182
+    }
+   ]
+  },
+  {
+   "t": 31,
+   "sents": [
+    {
+     "body": "Let&#x27;s listen as British food historian Annie Gray and Argentinian chef Barbara Oievari tell BBC World Service programme The Food Chain what they like to snack on between meals.",
+     "gram": "Let&#x27;s listen <span class=\"b2\">（</span>as British food historian Annie Gray and Argentinian chef Barbara Oievari tell BBC World Service programme The Food Chain <span class=\"b3\">［</span>what they like to <span class=\"g\">snack on<sup>6</sup></span> between meals<span class=\"b3\">］</span><span class=\"b2\">）</span>.",
+     "ja": "イギリスの食の歴史家アニー・グレイと、アルゼンチン出身のシェフ、バルバラ・オイエバリが、BBCワールド・サービスの番組「フード・チェーン」で、食事の合間に何をつまむのが好きかを話すのを聞きましょう。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 6,
+       "title": "snack on A（Aをつまむ）",
+       "expl": "what they like to snack on で「何をつまむのが好きか」。on が文末に残る。",
+       "pattern": "snack on A",
+       "example": "I snack on nuts."
+      }
+     ],
+     "len": 176
+    },
+    {
+     "body": "I like <span class=\"w\" data-m=\"塩味の\">salted</span> peanuts and I love a banana – preferably together, actually.",
+     "gram": "I like salted peanuts and I love a banana – <span class=\"sl\">/</span> <span class=\"g\">preferably together<sup>7</sup></span>, actually.",
+     "ja": "塩味のピーナッツが好きで、バナナも大好き。できれば一緒にね、実は。",
+     "voc": [
+      [
+       "salted",
+       "塩味の",
+       "ˈsɔːltɪd"
+      ]
+     ],
+     "notes": [
+      {
+       "no": 7,
+       "title": "preferably（できれば）",
+       "expl": "preferably together で「できれば一緒に」。",
+       "pattern": "preferably A",
+       "example": "Call me, preferably today."
+      }
+     ],
+     "len": 74
+    },
+    {
+     "body": "I find that they hit the spot.",
+     "gram": "I find <span class=\"b3\">［</span>that they <span class=\"g\">hit the spot<sup>8</sup></span><span class=\"b3\">］</span>.",
+     "ja": "まさにぴったりなんです。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 8,
+       "title": "hit the spot（まさにぴったりだ）",
+       "expl": "食べ物・飲み物が「ちょうど欲しかったものだ」というときの慣用句。",
+       "pattern": "S hits the spot",
+       "example": "That tea really hit the spot."
+      }
+     ],
+     "len": 30
+    },
+    {
+     "body": "My favourite snack is called chipa.",
+     "gram": "My favourite snack is called chipa.",
+     "ja": "私のいちばん好きなスナックは「チパ」というものです。",
+     "voc": [],
+     "notes": [],
+     "len": 35
+    },
+    {
+     "body": "It&#x27;s a small, round bun made with <span class=\"w\" data-m=\"キャッサバ\">cassava</span>, cheese, butter, milk and salt.",
+     "gram": "It&#x27;s «a small, round bun» <span class=\"g\">made with cassava, cheese, butter, milk and salt<sup>9</sup></span>.",
+     "ja": "キャッサバ、チーズ、バター、牛乳、塩で作る、小さくて丸いパンです。",
+     "voc": [
+      [
+       "cassava",
+       "キャッサバ",
+       "kəˈsɑːvə"
+      ]
+     ],
+     "notes": [
+      {
+       "no": 9,
+       "title": "名詞 ＋ made with A（Aで作られた名詞）",
+       "expl": "a small, round bun made with cassava ... で「キャッサバなどで作った小さな丸いパン」。過去分詞が後ろから説明。",
+       "pattern": "名詞 made with A",
+       "example": "a cake made with apples"
+      }
+     ],
+     "len": 73
+    }
+   ]
+  },
+  {
+   "t": 59,
+   "sents": [
+    {
+     "body": "Barbara&#x27;s favourite snack is a cheese bread called chipa, while for Annie, it&#x27;s the combination of peanuts and banana that hits the spot – an <span class=\"w\" data-m=\"慣用句\">idiom</span> meaning that it&#x27;s exactly what you want.",
+     "gram": "Barbara&#x27;s favourite snack is a cheese bread <span class=\"g\">called chipa<sup>10</sup></span>, <span class=\"sl\">/</span> <span class=\"g\">while for Annie<sup>11</sup></span>, <span class=\"sl\">/</span> <span class=\"g\">it&#x27;s the combination of peanuts and banana that hits the spot<sup>12</sup></span> – <span class=\"sl\">/</span> an idiom <span class=\"g\">meaning that it&#x27;s exactly what you want<sup>13</sup></span>.",
+     "ja": "バルバラの好きなスナックはチパというチーズパンで、一方アニーにとっては、ピーナッツとバナナの組み合わせが hit the spot なのです。これは「まさに欲しいものだ」という意味の慣用句です。",
+     "voc": [
+      [
+       "idiom",
+       "慣用句",
+       "ˈɪdiəm"
+      ]
+     ],
+     "notes": [
+      {
+       "no": 10,
+       "title": "名詞 ＋ called A（Aと呼ばれる名詞）",
+       "expl": "a cheese bread called chipa で「チパというチーズパン」。",
+       "pattern": "名詞 called A",
+       "example": "a town called Bath"
+      },
+      {
+       "no": 11,
+       "title": "while（一方で）",
+       "expl": "while for Annie, ... で「一方アニーにとっては…」。対比の while。",
+       "pattern": "S V, while S V",
+       "example": "I like tea, while he likes coffee."
+      },
+      {
+       "no": 12,
+       "title": "強調構文 it's A that ...（…なのはAだ）",
+       "expl": "it's the combination of peanuts and banana that hits the spot で「ぴったりなのはピーナッツとバナナの組み合わせだ」。",
+       "pattern": "It's A that V",
+       "example": "It's you that I need."
+      },
+      {
+       "no": 13,
+       "title": "名詞 ＋ meaning ...（…という意味の名詞）",
+       "expl": "an idiom meaning that ... で「…という意味の慣用句」。-ing が後ろから説明。",
+       "pattern": "a word meaning ...",
+       "example": "a word meaning 'happy'"
+      }
+     ],
+     "len": 188
+    }
+   ]
+  },
+  {
+   "t": 72,
+   "sents": [
+    {
+     "body": "Neil, what&#x27;s your favourite snack?",
+     "gram": "Neil, what&#x27;s your favourite snack?",
+     "ja": "ニール、あなたの好きなスナックは？",
+     "voc": [],
+     "notes": [],
+     "len": 34
+    },
+    {
+     "body": "Well, I want to say something healthy, but actually, you know, I really love a bag of <span class=\"w\" data-m=\"ポテトチップス\">crisps</span>.",
+     "gram": "Well, I want to say <span class=\"g\">something healthy<sup>14</sup></span>, <span class=\"sl\">/</span> but actually, you know, I really love a bag of crisps.",
+     "ja": "うーん、何か体にいいものと言いたいところだけど、実はね、ポテトチップスが大好きなんだ。",
+     "voc": [
+      [
+       "crisps",
+       "ポテトチップス",
+       "krɪsps"
+      ]
+     ],
+     "notes": [
+      {
+       "no": 14,
+       "title": "something ＋ 形容詞（何か〜なもの）",
+       "expl": "something healthy で「何か体にいいもの」。形容詞は後ろに置く。",
+       "pattern": "something 形容詞",
+       "example": "something cold to drink"
+      }
+     ],
+     "len": 93
+    },
+    {
+     "body": "Oh, me too!",
+     "gram": "Oh, me too!",
+     "ja": "あら、私も！",
+     "voc": [],
+     "notes": [],
+     "len": 11
+    },
+    {
+     "body": "Yeah, crisps are good.",
+     "gram": "Yeah, crisps are good.",
+     "ja": "うん、チップスはいいよね。",
+     "voc": [],
+     "notes": [],
+     "len": 22
+    }
+   ]
+  },
+  {
+   "t": 83,
+   "sents": [
+    {
+     "body": "Well, whatever you like to <span class=\"w\" data-m=\"かじる・つまむ\">nibble</span> on, in this episode we&#x27;ll find out why we are so in love with snack food.",
+     "gram": "Well, <span class=\"b2\">（</span><span class=\"g\">whatever you like to<sup>15</sup></span> nibble on<span class=\"b2\">）</span>, <span class=\"sl\">/</span> in this episode we&#x27;ll find out <span class=\"b3\">［</span>why we are so in love with snack food<span class=\"b3\">］</span>.",
+     "ja": "さて、何をつまむのが好きでも、今回は、私たちがなぜこんなにスナック菓子が好きなのかを探ります。",
+     "voc": [
+      [
+       "nibble",
+       "かじる・つまむ",
+       "ˈnɪbl"
+      ]
+     ],
+     "notes": [
+      {
+       "no": 15,
+       "title": "whatever S V（何を〜しても）",
+       "expl": "whatever you like to nibble on で「何をつまむのが好きでも」。",
+       "pattern": "whatever S V, S V",
+       "example": "Whatever you do, don't panic."
+      }
+     ],
+     "len": 107
+    },
+    {
+     "body": "As usual, we&#x27;ll learn some useful new words and phrases.",
+     "gram": "As usual, we&#x27;ll learn some useful new words and phrases.",
+     "ja": "いつものように、役に立つ新しい単語や表現も学びます。",
+     "voc": [],
+     "notes": [],
+     "len": 56
+    },
+    {
+     "body": "And remember – you&#x27;ll find all the vocabulary and a quiz on our website, bbclearningenglish.com.",
+     "gram": "And remember – you&#x27;ll find all the vocabulary and a quiz on our website, bbclearningenglish.com.",
+     "ja": "それから、語彙とクイズはすべてウェブサイト bbclearningenglish.com にあることを覚えておいてね。",
+     "voc": [],
+     "notes": [],
+     "len": 96
+    }
+   ]
+  },
+  {
+   "t": 99,
+   "sents": [
+    {
+     "body": "OK. But first I have a question for you, Beth.",
+     "gram": "OK. But first I have a question for you, Beth.",
+     "ja": "じゃあ、まずはクイズだよ、ベス。",
+     "voc": [],
+     "notes": [],
+     "len": 46
+    },
+    {
+     "body": "According to a recent YouGov survey, which of the following snacks is most popular among Brits?",
+     "gram": "<span class=\"g\">According to a recent YouGov survey<sup>16</sup></span>, <span class=\"sl\">/</span> which of the following snacks is most popular <span class=\"g\">among Brits<sup>17</sup></span>?",
+     "ja": "ユーガブの最近の調査によると、イギリス人にいちばん人気のスナックは次のうちどれでしょう？",
+     "voc": [],
+     "notes": [
+      {
+       "no": 16,
+       "title": "according to A（Aによると）",
+       "expl": "According to a recent YouGov survey で「ユーガブの最近の調査によると」。",
+       "pattern": "according to A",
+       "example": "According to the news, ..."
+      },
+      {
+       "no": 17,
+       "title": "among A（Aの間で）",
+       "expl": "most popular among Brits で「イギリス人の間でいちばん人気」。後で amongst（同じ意味）も出てくる。",
+       "pattern": "popular among A",
+       "example": "popular among students"
+      }
+     ],
+     "len": 95
+    },
+    {
+     "body": "Is it: a) crisps, b) <span class=\"w\" data-m=\"菓子類\">confectionery</span> and chocolate, or c) <span class=\"w\" data-m=\"塩味の・甘くない\">savoury</span> snacks and biscuits?",
+     "gram": "Is it: a) crisps, b) confectionery and chocolate, or c) savoury snacks and biscuits?",
+     "ja": "a) ポテトチップス、b) お菓子とチョコレート、c) 塩味のスナックとビスケット、どれでしょう？",
+     "voc": [
+      [
+       "confectionery",
+       "菓子類",
+       "kənˈfekʃəneri"
+      ],
+      [
+       "savoury",
+       "塩味の・甘くない",
+       "ˈseɪvəri"
+      ]
+     ],
+     "notes": [],
+     "len": 84
+    },
+    {
+     "body": "Well, we both just said crisps so I&#x27;m going to say crisps.",
+     "gram": "Well, we both just said crisps so I&#x27;m going to say crisps.",
+     "ja": "うーん、2人ともチップスって言ったばかりだから、チップスにするわ。",
+     "voc": [],
+     "notes": [],
+     "len": 58
+    },
+    {
+     "body": "Well, we&#x27;ll find out the answer later in the programme.",
+     "gram": "Well, we&#x27;ll find out the answer later in the programme.",
+     "ja": "答えは番組の後半でわかるよ。",
+     "voc": [],
+     "notes": [],
+     "len": 55
+    }
+   ]
+  },
+  {
+   "t": 124,
+   "sents": [
+    {
+     "body": "Someone with a professional interest in snacking is Christine Cochran, president of SNAC International, the trade association for the industry.",
+     "gram": "«Someone» <span class=\"g\">with a professional interest in snacking<sup>18</sup></span> <span class=\"sl\">/</span> is Christine Cochran, <span class=\"sl\">/</span> president of SNAC International, <span class=\"sl\">/</span> the <span class=\"g\">trade association<sup>19</sup></span> for the industry.",
+     "ja": "仕事としてスナックに関心を持っている人がいます。業界団体「SNACインターナショナル」の会長、クリスティン・コクランです。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 18,
+       "title": "名詞 ＋ with A（Aをもつ名詞）",
+       "expl": "Someone with a professional interest in snacking で「仕事としてスナックに関心をもつ人」。interest in A は「Aへの関心」。",
+       "pattern": "someone with an interest in A",
+       "example": "someone with an interest in art"
+      },
+      {
+       "no": 19,
+       "title": "trade association（業界団体）",
+       "expl": "同じ業界の会社が集まった団体。",
+       "pattern": "the trade association for A",
+       "example": "a trade association for farmers"
+      }
+     ],
+     "len": 143
+    },
+    {
+     "body": "Here, Christine shares her ideas about why we love to snack with BBC World Service programme The Food Chain.",
+     "gram": "Here, Christine <span class=\"g\">shares her ideas<sup>20</sup></span> about <span class=\"b3\">［</span>why we love to snack<span class=\"b3\">］</span> <span class=\"sl\">/</span> with BBC World Service programme The Food Chain.",
+     "ja": "ここでクリスティンが、BBCワールド・サービスの「フード・チェーン」で、なぜ私たちがスナックを好むのかについての考えを話します。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 20,
+       "title": "share one's ideas（考えを話す・伝える）",
+       "expl": "share は「分ける」だけでなく「（考えや経験を）伝える」にもよく使う。",
+       "pattern": "share A with B",
+       "example": "Thanks for sharing your story."
+      }
+     ],
+     "len": 108
+    }
+   ]
+  },
+  {
+   "t": 140,
+   "sents": [
+    {
+     "body": "A snack is an <span class=\"w\" data-m=\"手ごろな値段の\">affordable</span> luxury, so if you&#x27;ve had a bad day or money is tight, this is something that you can turn to, and I think that is why you see it as so popular.",
+     "gram": "A snack is an affordable luxury, <span class=\"sl\">/</span> so <span class=\"b2\">（</span>if you&#x27;ve had a bad day or <span class=\"g\">money is tight<sup>21</sup></span><span class=\"b2\">）</span>, <span class=\"sl\">/</span> this is <span class=\"ante\" data-a=\"a1\">something</span> <span class=\"b1 rel\" data-a=\"a1\"><span class=\"b1\">〈</span></span>that you can <span class=\"g\">turn to<sup>22</sup></span><span class=\"b1\">〉</span>, <span class=\"sl\">/</span> and I think <span class=\"b3\">［</span><span class=\"g\">that is why you see it as so popular<sup>23</sup></span><span class=\"b3\">］</span>.",
+     "ja": "スナックは手ごろなぜいたくなんです。だから、嫌な日があったり、お金が苦しかったりしても、頼れるものなんです。それがスナックがこれほど人気な理由だと思います。",
+     "voc": [
+      [
+       "affordable",
+       "手ごろな値段の",
+       "əˈfɔːrdəbl"
+      ]
+     ],
+     "notes": [
+      {
+       "no": 21,
+       "title": "money is tight（お金が苦しい）",
+       "expl": "生活にぎりぎりのお金しかない状態。",
+       "pattern": "money is tight",
+       "example": "Money's tight this month."
+      },
+      {
+       "no": 22,
+       "title": "turn to A（Aに頼る）",
+       "expl": "something that you can turn to で「頼れるもの」。to が文末に残る。",
+       "pattern": "turn to A",
+       "example": "She turned to her friends for help."
+      },
+      {
+       "no": 23,
+       "title": "that is why S V（だから〜なのだ）",
+       "expl": "that is why you see it as so popular で「だからそれほど人気なのだ」。see A as B は「AをBと見る」。",
+       "pattern": "That's why S V",
+       "example": "That's why I came."
+      }
+     ],
+     "len": 168
+    },
+    {
+     "body": "Consumers, especially in the United States, are looking for smaller, more convenient portions.",
+     "gram": "Consumers, <span class=\"g\">especially in the United States<sup>24</sup></span>, <span class=\"sl\">/</span> <span class=\"g\">are looking for smaller, more convenient portions<sup>25</sup></span>.",
+     "ja": "特にアメリカの消費者は、より少なく、より手軽な量を求めています。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 24,
+       "title": "especially in A（特にAでは）",
+       "expl": "Consumers, especially in the United States, で「特にアメリカの消費者は」。",
+       "pattern": "especially A",
+       "example": "especially in winter"
+      },
+      {
+       "no": 25,
+       "title": "look for A（Aを探す・求める）",
+       "expl": "are looking for smaller, more convenient portions で「もっと少なく手軽な量を求めている」。",
+       "pattern": "look for A",
+       "example": "I'm looking for my keys."
+      }
+     ],
+     "len": 94
+    },
+    {
+     "body": "They&#x27;re not always going to be able to sit down and have three meals a day, right?",
+     "gram": "They&#x27;re <span class=\"g\">not always going to be able to<sup>26</sup></span> sit down and have three meals a day, right?",
+     "ja": "いつも座って1日3食とれるわけではないでしょう？",
+     "voc": [],
+     "notes": [
+      {
+       "no": 26,
+       "title": "not always（いつも〜とは限らない）",
+       "expl": "部分否定。not always going to be able to ... で「いつも…できるとは限らない」。",
+       "pattern": "not always 〜",
+       "example": "The rich are not always happy."
+      }
+     ],
+     "len": 82
+    },
+    {
+     "body": "So, they&#x27;re eating on the go, and the other thing that you see is this desire for very specific functional ingredients, right?",
+     "gram": "So, they&#x27;re eating <span class=\"g\">on the go<sup>27</sup></span>, <span class=\"sl\">/</span> and <span class=\"ante\" data-a=\"a2\">the other thing</span> <span class=\"b1 rel\" data-a=\"a2\"><span class=\"b1\">〈</span></span>that you see<span class=\"b1\">〉</span> is this <span class=\"g\">desire for very specific functional ingredients<sup>28</sup></span>, right?",
+     "ja": "だから、移動しながら食べている。もう1つ見られるのは、とても具体的な機能をもつ成分を求める気持ちです。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 27,
+       "title": "on the go（移動しながら・忙しく動き回って）",
+       "expl": "eating on the go で「移動しながら食べる」。",
+       "pattern": "do A on the go",
+       "example": "I often eat on the go."
+      },
+      {
+       "no": 28,
+       "title": "desire for A（Aを求める気持ち）",
+       "expl": "this desire for very specific functional ingredients で「とても具体的な機能をもつ成分を求める気持ち」。",
+       "pattern": "a desire for A",
+       "example": "a desire for change"
+      }
+     ],
+     "len": 126
+    },
+    {
+     "body": "So, mental clarity, <span class=\"w\" data-m=\"腸\">gut</span> health, muscle development, these sorts of things.",
+     "gram": "So, <span class=\"g\">mental clarity<sup>29</sup></span>, gut health, muscle development, <span class=\"sl\">/</span> <span class=\"g\">these sorts of things<sup>30</sup></span>.",
+     "ja": "頭のさえ、腸の健康、筋肉の発達、そういったものです。",
+     "voc": [
+      [
+       "gut",
+       "腸",
+       "ɡʌt"
+      ]
+     ],
+     "notes": [
+      {
+       "no": 29,
+       "title": "mental clarity（頭のさえ）",
+       "expl": "集中して頭がすっきりはたらいている状態。",
+       "pattern": "mental clarity",
+       "example": "Sleep improves mental clarity."
+      },
+      {
+       "no": 30,
+       "title": "these sorts of things（そういったもの）",
+       "expl": "例を挙げたあとに「…など」とまとめる言い方。",
+       "pattern": "A, B, these sorts of things",
+       "example": "Bread, rice, these sorts of things."
+      }
+     ],
+     "len": 74
+    },
+    {
+     "body": "Again, they&#x27;re nicely packaged in snack sizes.",
+     "gram": "Again, they&#x27;re <span class=\"g\">nicely packaged<sup>31</sup></span> in snack sizes.",
+     "ja": "それがまた、スナックの大きさにうまく包まれているんです。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 31,
+       "title": "nicely 過去分詞（うまく〜された）",
+       "expl": "nicely packaged で「うまく包装されている」。副詞が過去分詞を修飾。",
+       "pattern": "nicely 過去分詞",
+       "example": "nicely done"
+      }
+     ],
+     "len": 46
+    }
+   ]
+  },
+  {
+   "t": 181,
+   "sents": [
+    {
+     "body": "Snacks are often seen as a little luxury, but to be successful a snack must also be affordable – an adjective meaning not expensive.",
+     "gram": "Snacks <span class=\"g\">are often seen as a little luxury<sup>32</sup></span>, <span class=\"sl\">/</span> but <span class=\"g\">to be successful<sup>33</sup></span> a snack must also be affordable – <span class=\"sl\">/</span> an adjective meaning not expensive.",
+     "ja": "スナックはちょっとしたぜいたくと見られがちですが、成功するにはスナックは affordable でもなければなりません。これは「高くない」という意味の形容詞です。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 32,
+       "title": "be seen as A（Aと見られる）",
+       "expl": "Snacks are often seen as a little luxury で「スナックはちょっとしたぜいたくと見られがちだ」。see A as B の受け身。",
+       "pattern": "S is seen as A",
+       "example": "He is seen as a leader."
+      },
+      {
+       "no": 33,
+       "title": "to 不定詞（〜するためには）",
+       "expl": "to be successful で「成功するためには」。目的・条件を表す。",
+       "pattern": "To do, S V",
+       "example": "To win, you must practise."
+      }
+     ],
+     "len": 132
+    },
+    {
+     "body": "Snacks which are cheap enough for most people to buy will sell even if money is tight – a phrase used to describe a situation where there&#x27;s only just enough money to live on.",
+     "gram": "<span class=\"ante\" data-a=\"a3\">Snacks</span> <span class=\"b1 rel\" data-a=\"a3\"><span class=\"b1\">〈</span></span>which are <span class=\"g\">cheap enough for most people to buy<sup>34</sup></span><span class=\"b1\">〉</span> will <span class=\"g\">sell<sup>35</sup></span> <span class=\"b2\">（</span><span class=\"g\">even if money is tight<sup>36</sup></span><span class=\"b2\">）</span> – <span class=\"sl\">/</span> a phrase <span class=\"g\">used to describe <span class=\"ante\" data-a=\"a4\">a situation</span><sup>37</sup></span> <span class=\"b1 rel\" data-a=\"a4\"><span class=\"b1\">〈</span></span>where there&#x27;s only just enough money <span class=\"g\">to live on<sup>38</sup></span><span class=\"b1\">〉</span>.",
+     "ja": "たいていの人が買えるほど安いスナックは、money is tight でも売れます。これは、暮らしていくのにぎりぎりのお金しかない状況を表す言い方です。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 34,
+       "title": "形容詞 enough for A to do（Aが〜できるほど…）",
+       "expl": "cheap enough for most people to buy で「たいていの人が買えるほど安い」。",
+       "pattern": "形容詞 enough for A to do",
+       "example": "easy enough for kids to use"
+      },
+      {
+       "no": 35,
+       "title": "sell（売れる）",
+       "expl": "自動詞の sell は「（物が）売れる」。will sell で「売れる」。",
+       "pattern": "S sells",
+       "example": "This book sells well."
+      },
+      {
+       "no": 36,
+       "title": "even if S V（たとえ〜でも）",
+       "expl": "even if money is tight で「お金が苦しくても」。",
+       "pattern": "even if S V",
+       "example": "I'll go even if it rains."
+      },
+      {
+       "no": 37,
+       "title": "名詞 ＋ used to do（〜するのに使われる名詞）",
+       "expl": "a phrase used to describe a situation で「状況を表すのに使われる言い方」。",
+       "pattern": "a word used to do",
+       "example": "a tool used to cut wood"
+      },
+      {
+       "no": 38,
+       "title": "live on A（Aで暮らす）",
+       "expl": "just enough money to live on で「暮らしていけるぎりぎりのお金」。on が後ろに残る。",
+       "pattern": "money to live on",
+       "example": "He lives on $10 a day."
+      }
+     ],
+     "len": 174
+    }
+   ]
+  },
+  {
+   "t": 202,
+   "sents": [
+    {
+     "body": "Thanks to snacks, today fewer people sit down to eat a proper meal.",
+     "gram": "<span class=\"g\">Thanks to snacks<sup>39</sup></span>, <span class=\"sl\">/</span> today <span class=\"g\">fewer people<sup>40</sup></span> sit down to eat a proper meal.",
+     "ja": "スナックのおかげで、今は座ってきちんとした食事をとる人が減っています。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 39,
+       "title": "thanks to A（Aのおかげで・Aのせいで）",
+       "expl": "Thanks to snacks で「スナックのおかげで」。良くない結果にも使う。",
+       "pattern": "Thanks to A, S V",
+       "example": "Thanks to you, I passed."
+      },
+      {
+       "no": 40,
+       "title": "fewer ＋ 複数名詞（より少ない〜）",
+       "expl": "fewer people で「（以前より）少ない人」。数えられる名詞には less より fewer。",
+       "pattern": "fewer 複数名詞",
+       "example": "fewer cars"
+      }
+     ],
+     "len": 67
+    },
+    {
+     "body": "Instead, they eat on the go.",
+     "gram": "Instead, they eat on the go.",
+     "ja": "その代わりに、移動しながら食べるのです。",
+     "voc": [],
+     "notes": [],
+     "len": 28
+    },
+    {
+     "body": "If you do something on the go, you do it while you&#x27;re busy travelling or moving around, rather than at home.",
+     "gram": "<span class=\"b2\">（</span>If you do something on the go<span class=\"b2\">）</span>, <span class=\"sl\">/</span> you do it <span class=\"b2\">（</span>while you&#x27;re <span class=\"g\">busy travelling or moving around<sup>41</sup></span><span class=\"b2\">）</span>, <span class=\"sl\">/</span> <span class=\"g\">rather than at home<sup>42</sup></span>.",
+     "ja": "何かを on the go でするとは、家でではなく、移動や動き回るのに忙しい間にそれをすることです。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 41,
+       "title": "be busy -ing（〜するのに忙しい）",
+       "expl": "while you're busy travelling or moving around で「移動や動き回るのに忙しい間」。",
+       "pattern": "be busy -ing",
+       "example": "I'm busy cooking."
+      },
+      {
+       "no": 42,
+       "title": "rather than A（Aではなく）",
+       "expl": "rather than at home で「家でではなく」。",
+       "pattern": "A rather than B",
+       "example": "tea rather than coffee"
+      }
+     ],
+     "len": 108
+    },
+    {
+     "body": "Many modern snacks target a specific function.",
+     "gram": "Many modern snacks <span class=\"g\">target a specific function<sup>43</sup></span>.",
+     "ja": "今のスナックの多くは、特定の機能をねらっています。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 43,
+       "title": "target A（Aをねらう）",
+       "expl": "target a specific function で「特定の機能をねらう」。target は動詞。",
+       "pattern": "target A",
+       "example": "The ad targets young people."
+      }
+     ],
+     "len": 46
+    },
+    {
+     "body": "For example, an energy drink might claim to improve your gut health or your mental clarity – a term describing a state of mind which is focused and engaged, not dull or <span class=\"w\" data-m=\"ぼんやりした\">foggy</span>.",
+     "gram": "For example, an energy drink might <span class=\"g\">claim to improve your gut health or your mental clarity<sup>44</sup></span> – <span class=\"sl\">/</span> a term <span class=\"g\">describing <span class=\"ante\" data-a=\"a5\">a state of mind</span><sup>45</sup></span> <span class=\"b1 rel\" data-a=\"a5\"><span class=\"b1\">〈</span></span>which is focused and engaged, not dull or foggy<span class=\"b1\">〉</span>.",
+     "ja": "たとえば、エナジードリンクは腸の健康や mental clarity を良くすると言うかもしれません。これは、ぼんやりせず、集中して頭がはたらいている心の状態を表す言葉です。",
+     "voc": [
+      [
+       "foggy",
+       "ぼんやりした",
+       "ˈfɑːɡi"
+      ]
+     ],
+     "notes": [
+      {
+       "no": 44,
+       "title": "claim to do（〜すると主張する・うたう）",
+       "expl": "claim to improve your gut health で「腸の健康を良くするとうたう」。",
+       "pattern": "claim to do",
+       "example": "He claims to know her."
+      },
+      {
+       "no": 45,
+       "title": "名詞 ＋ describing A（Aを表す名詞）",
+       "expl": "a term describing a state of mind で「心の状態を表す言葉」。-ing が後ろから説明。",
+       "pattern": "a word describing A",
+       "example": "a word describing color"
+      }
+     ],
+     "len": 175
+    }
+   ]
+  },
+  {
+   "t": 229,
+   "sents": [
+    {
+     "body": "But not everyone is a fan of modern packaged snacks, such as the bags of crisps and chocolate bars which fill our shops.",
+     "gram": "But <span class=\"g\">not everyone is a fan<sup>46</sup></span> of modern packaged snacks, <span class=\"sl\">/</span> <span class=\"g\">such as <span class=\"ante\" data-a=\"a6\">the bags of crisps and chocolate bars</span><sup>47</sup></span> <span class=\"b1 rel\" data-a=\"a6\"><span class=\"b1\">〈</span></span>which fill our shops<span class=\"b1\">〉</span>.",
+     "ja": "でも、店に並ぶ袋入りのポテトチップスやチョコレートバーのような、今の包装されたスナックを好む人ばかりではありません。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 46,
+       "title": "not everyone（みんなが〜とは限らない）",
+       "expl": "部分否定。not everyone is a fan で「みんなが好きなわけではない」。",
+       "pattern": "Not everyone V",
+       "example": "Not everyone likes sushi."
+      },
+      {
+       "no": 47,
+       "title": "such as A（たとえばAのような）",
+       "expl": "such as the bags of crisps and chocolate bars ... で「ポテトチップスの袋やチョコバーのような」。",
+       "pattern": "名詞, such as A",
+       "example": "fruits such as apples"
+      }
+     ],
+     "len": 120
+    },
+    {
+     "body": "Originally from Argentina, Barbara Oievari now lives in Florida, USA.",
+     "gram": "<span class=\"g\">Originally from Argentina<sup>48</sup></span>, <span class=\"sl\">/</span> Barbara Oievari now lives in Florida, USA.",
+     "ja": "もともとアルゼンチン出身のバルバラ・オイエバリは、今はアメリカのフロリダに住んでいます。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 48,
+       "title": "Originally from A, S V（もともとA出身で）",
+       "expl": "文頭の Originally from Argentina が主語 Barbara を説明している。",
+       "pattern": "Originally from A, S V",
+       "example": "Originally from Japan, she lives in Rome."
+      }
+     ],
+     "len": 69
+    },
+    {
+     "body": "Here, Barbara tells BBC World Service&#x27;s The Food Chain how she encourages her nine-year-old son to choose more natural snacks.",
+     "gram": "Here, Barbara tells BBC World Service&#x27;s The Food Chain <span class=\"sl\">/</span> <span class=\"b3\">［</span>how she <span class=\"g\">encourages her nine-year-old son to choose more natural snacks<sup>49</sup></span><span class=\"b3\">］</span>.",
+     "ja": "ここでバルバラが、BBCワールド・サービスの「フード・チェーン」で、9歳の息子にもっと自然なスナックを選ぶようどう促しているかを話します。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 49,
+       "title": "encourage A to do（Aに〜するよう促す）",
+       "expl": "encourages her nine-year-old son to choose more natural snacks で「9歳の息子にもっと自然なスナックを選ぶよう促す」。",
+       "pattern": "encourage A to do",
+       "example": "She encouraged me to try."
+      }
+     ],
+     "len": 126
+    }
+   ]
+  },
+  {
+   "t": 252,
+   "sents": [
+    {
+     "body": "Personally, I enjoy cooking and eating more natural, simpler snacks, but of course I can&#x27;t swim against the current, and if my nine-year-old wants to eat the little baked snacks that have cheddar...",
+     "gram": "Personally, I <span class=\"g\">enjoy cooking and eating more natural, simpler snacks<sup>50</sup></span>, <span class=\"sl\">/</span> but of course I can&#x27;t <span class=\"g\">swim against the current<sup>51</sup></span>, <span class=\"sl\">/</span> and <span class=\"b2\">（</span>if my nine-year-old wants to eat <span class=\"ante\" data-a=\"a7\">the little baked snacks</span> <span class=\"b1 rel\" data-a=\"a7\"><span class=\"b1\">〈</span></span>that have cheddar<span class=\"b1\">〉</span>...<span class=\"b2\">）</span>",
+     "ja": "個人的には、もっと自然でシンプルなスナックを作って食べるのが好きです。でももちろん流れには逆らえないし、9歳の息子がチェダーチーズの入った小さな焼き菓子を食べたいと言えば…",
+     "voc": [],
+     "notes": [
+      {
+       "no": 50,
+       "title": "enjoy -ing（〜するのを楽しむ）",
+       "expl": "enjoy cooking and eating ... で「…を作って食べるのが好き」。enjoy の後は -ing。",
+       "pattern": "enjoy -ing",
+       "example": "I enjoy reading."
+      },
+      {
+       "no": 51,
+       "title": "swim against the current（流れに逆らう）",
+       "expl": "人と違うことをする、という意味の慣用句。the tide とも言う。",
+       "pattern": "swim against the current/tide",
+       "example": "He likes to swim against the tide."
+      }
+     ],
+     "len": 198
+    },
+    {
+     "body": "ironically it is something baked with cheese in it, which is similar to what I enjoy – it&#x27;s just the modern twist.",
+     "gram": "<span class=\"g\">ironically<sup>52</sup></span> it is something baked <span class=\"g\">with cheese in it<sup>53</sup></span>, <span class=\"sl\">/</span> <span class=\"b1\">〈</span>which is <span class=\"g\">similar to <span class=\"b3\">［</span>what I enjoy<span class=\"b3\">］</span><sup>54</sup></span><span class=\"b1\">〉</span> – <span class=\"sl\">/</span> it&#x27;s just the modern <span class=\"g\">twist<sup>55</sup></span>.",
+     "ja": "皮肉なことに、それはチーズの入った焼き菓子で、私が好きなものと似ているんです。ただ今風にアレンジしてあるだけで。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 52,
+       "title": "ironically（皮肉なことに）",
+       "expl": "思っていたのと逆の、おかしな結果を言うときの副詞。",
+       "pattern": "Ironically, S V",
+       "example": "Ironically, he was late for his own party."
+      },
+      {
+       "no": 53,
+       "title": "with A in it（Aが入った）",
+       "expl": "something baked with cheese in it で「チーズの入った焼いたもの」。",
+       "pattern": "with A in it",
+       "example": "tea with sugar in it"
+      },
+      {
+       "no": 54,
+       "title": "be similar to A（Aと似ている）",
+       "expl": "similar to what I enjoy で「私が好きなものと似ている」。what I enjoy は名詞節。",
+       "pattern": "be similar to A",
+       "example": "Your bag is similar to mine."
+      },
+      {
+       "no": 55,
+       "title": "twist（ひとひねり・アレンジ）",
+       "expl": "the modern twist で「今風のアレンジ」。",
+       "pattern": "a modern twist on A",
+       "example": "a modern twist on a classic dish"
+      }
+     ],
+     "len": 114
+    }
+   ]
+  },
+  {
+   "t": 271,
+   "sents": [
+    {
+     "body": "Barbara wants her son to eat healthy, homemade food, although he prefers modern, packaged snacks.",
+     "gram": "Barbara <span class=\"g\">wants her son to eat healthy, homemade food<sup>56</sup></span>, <span class=\"sl\">/</span> <span class=\"b2\">（</span><span class=\"g\">although he prefers modern, packaged snacks<sup>57</sup></span><span class=\"b2\">）</span>.",
+     "ja": "バルバラは息子に健康的な手作りの食べ物を食べてほしいのですが、息子は今風の包装されたスナックのほうが好きなのです。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 56,
+       "title": "want A to do（Aに〜してほしい）",
+       "expl": "wants her son to eat healthy, homemade food で「息子に健康的な手作りの食事を食べてほしい」。",
+       "pattern": "want A to do",
+       "example": "I want you to stay."
+      },
+      {
+       "no": 57,
+       "title": "although S V（〜だけれども）",
+       "expl": "although he prefers modern, packaged snacks で「息子は今風の包装されたスナックのほうが好きだけれど」。",
+       "pattern": "S V, although S V",
+       "example": "I went, although I was tired."
+      }
+     ],
+     "len": 97
+    },
+    {
+     "body": "Barbara complains she can&#x27;t swim against the current.",
+     "gram": "Barbara complains <span class=\"b3\">［</span>she can&#x27;t swim against the current<span class=\"b3\">］</span>.",
+     "ja": "バルバラは、流れに逆らえないとこぼしています。",
+     "voc": [],
+     "notes": [],
+     "len": 53
+    },
+    {
+     "body": "The idiom, swim against the current, means to act differently from other people, often because you do not mind being different.",
+     "gram": "The idiom, swim against the current, <span class=\"sl\">/</span> means to act differently from other people, <span class=\"sl\">/</span> often <span class=\"b2\">（</span>because you <span class=\"g\">do not mind being different<sup>58</sup></span><span class=\"b2\">）</span>.",
+     "ja": "swim against the current という慣用句は、人と違うことを気にしないなどの理由で、ほかの人と違うふるまいをするという意味です。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 58,
+       "title": "not mind -ing（〜するのを気にしない）",
+       "expl": "do not mind being different で「人と違うことを気にしない」。",
+       "pattern": "not mind -ing",
+       "example": "I don't mind waiting."
+      }
+     ],
+     "len": 127
+    }
+   ]
+  },
+  {
+   "t": 288,
+   "sents": [
+    {
+     "body": "Well, Neil, all these snacks have made me hungry!",
+     "gram": "Well, Neil, all these snacks <span class=\"g\">have made me hungry<sup>59</sup></span>!",
+     "ja": "ねえニール、スナックの話ばかりでお腹がすいちゃった！",
+     "voc": [],
+     "notes": [
+      {
+       "no": 59,
+       "title": "make O 形容詞（Oを〜にする）",
+       "expl": "have made me hungry で「私をお腹すかせた」。",
+       "pattern": "make O 形容詞",
+       "example": "The news made me happy."
+      }
+     ],
+     "len": 49
+    },
+    {
+     "body": "Now, isn&#x27;t it time to reveal the answer to your question?",
+     "gram": "Now, <span class=\"g\">isn&#x27;t it time to reveal the answer<sup>60</sup></span> to your question?",
+     "ja": "そろそろクイズの答えを明かす時間じゃない？",
+     "voc": [],
+     "notes": [
+      {
+       "no": 60,
+       "title": "isn't it time to do?（そろそろ〜する時間じゃない？）",
+       "expl": "否定疑問で「〜すべき時間でしょう？」と促す。",
+       "pattern": "Isn't it time to do?",
+       "example": "Isn't it time to go home?"
+      }
+     ],
+     "len": 57
+    },
+    {
+     "body": "Yes, it is.",
+     "gram": "Yes, it is.",
+     "ja": "そうだね。",
+     "voc": [],
+     "notes": [],
+     "len": 11
+    },
+    {
+     "body": "I asked: According to a recent YouGov survey, which of the following snacks is the most popular amongst Brits?",
+     "gram": "I asked: According to a recent YouGov survey, which of the following snacks is the most popular amongst Brits?",
+     "ja": "ユーガブの最近の調査によると、イギリス人にいちばん人気のスナックは次のうちどれか、と聞いたね。",
+     "voc": [],
+     "notes": [],
+     "len": 110
+    },
+    {
+     "body": "Crisps, confectionery and chocolate, or savoury snacks and biscuits.",
+     "gram": "Crisps, confectionery and chocolate, or savoury snacks and biscuits.",
+     "ja": "ポテトチップス、お菓子とチョコレート、塩味のスナックとビスケット。",
+     "voc": [],
+     "notes": [],
+     "len": 68
+    },
+    {
+     "body": "And the answer was... b) confectionery and chocolate, which 45% of Britons indulge in weekly, according to that survey.",
+     "gram": "And the answer was... <span class=\"sl\">/</span> b) confectionery and chocolate, <span class=\"sl\">/</span> <span class=\"b1\">〈</span>which 45% of Britons <span class=\"g\">indulge in<sup>61</sup></span> weekly<span class=\"b1\">〉</span>, <span class=\"sl\">/</span> according to that survey.",
+     "ja": "答えは… b) お菓子とチョコレートでした。その調査によると、イギリス人の45%が毎週楽しんでいるそうです。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 61,
+       "title": "indulge in A（Aを楽しむ・Aにふける）",
+       "expl": "which 45% of Britons indulge in weekly で「イギリス人の45%が毎週楽しんでいる」。in が後ろに残る。",
+       "pattern": "indulge in A",
+       "example": "I indulged in a long bath."
+      }
+     ],
+     "len": 119
+    }
+   ]
+  },
+  {
+   "t": 316,
+   "sents": [
+    {
+     "body": "OK. Let&#x27;s recap the vocabulary we&#x27;ve learned, starting with the phrase, hits the spot, which describes something which is exactly what you want or need.",
+     "gram": "OK. Let&#x27;s recap <span class=\"ante\" data-a=\"a8\">the vocabulary</span> <span class=\"b1 rel\" data-a=\"a8\"><span class=\"b1\">〈</span></span>we&#x27;ve learned<span class=\"b1\">〉</span>, <span class=\"sl\">/</span> <span class=\"g\">starting with the phrase<sup>62</sup></span>, hits the spot, <span class=\"sl\">/</span> <span class=\"b1\">〈</span>which describes <span class=\"ante\" data-a=\"a9\">something</span> <span class=\"b1 rel\" data-a=\"a9\"><span class=\"b1\">〈</span></span>which is exactly <span class=\"b3\">［</span>what you want or need<span class=\"b3\">］</span><span class=\"b1\">〉</span><span class=\"b1\">〉</span>.",
+     "ja": "では、学んだ語彙をおさらいしましょう。まずは hits the spot、まさに欲しいもの・必要なものを表す言い方です。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 62,
+       "title": "starting with A（Aから始めて）",
+       "expl": "starting with the phrase ... で「…という言い方から始めて」。",
+       "pattern": "..., starting with A",
+       "example": "Let's go round, starting with you."
+      }
+     ],
+     "len": 152
+    },
+    {
+     "body": "If something is affordable, it&#x27;s cheap enough that most people have enough money to buy it.",
+     "gram": "<span class=\"b2\">（</span>If something is affordable<span class=\"b2\">）</span>, <span class=\"sl\">/</span> it&#x27;s <span class=\"g\">cheap enough that most people have enough money to buy it<sup>63</sup></span>.",
+     "ja": "affordable なものとは、たいていの人が買えるお金を持っているくらい安いものです。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 63,
+       "title": "形容詞 enough that S V（〜するほど…）",
+       "expl": "cheap enough that most people have enough money to buy it で「たいていの人が買えるお金があるほど安い」。",
+       "pattern": "形容詞 enough that S V",
+       "example": "It's warm enough that we can swim."
+      }
+     ],
+     "len": 91
+    },
+    {
+     "body": "The phrase, money is tight, means you only have just enough money to live.",
+     "gram": "The phrase, money is tight, means you only have just enough money to live.",
+     "ja": "money is tight は、暮らしていくのにぎりぎりのお金しかないという意味です。",
+     "voc": [],
+     "notes": [],
+     "len": 74
+    },
+    {
+     "body": "The idiom on the go means doing things while you&#x27;re busy travelling or moving around.",
+     "gram": "The idiom on the go means doing things while you&#x27;re busy travelling or moving around.",
+     "ja": "on the go という慣用句は、移動や動き回るのに忙しい間に物事をすることです。",
+     "voc": [],
+     "notes": [],
+     "len": 85
+    },
+    {
+     "body": "Mental clarity is a state in which your mind is fully focused and active, not dull or foggy.",
+     "gram": "Mental clarity is <span class=\"ante\" data-a=\"a10\">a state</span> <span class=\"b1 rel\" data-a=\"a10\"><span class=\"b1\">〈</span></span><span class=\"g\">in which<sup>64</sup></span> your mind is fully focused and active, not dull or foggy<span class=\"b1\">〉</span>.",
+     "ja": "mental clarity は、ぼんやりせず、頭が完全に集中してはたらいている状態です。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 64,
+       "title": "前置詞 ＋ 関係代名詞 in which（その中で〜する）",
+       "expl": "a state in which your mind is fully focused で「頭が完全に集中している状態」。",
+       "pattern": "名詞 in which S V",
+       "example": "the house in which I grew up"
+      }
+     ],
+     "len": 92
+    },
+    {
+     "body": "And finally, people who swim against the current, or the tide, do or say things differently from most other people.",
+     "gram": "And finally, <span class=\"ante\" data-a=\"a11\">people</span> <span class=\"b1 rel\" data-a=\"a11\"><span class=\"b1\">〈</span></span>who swim against the current, or the tide<span class=\"b1\">〉</span>, <span class=\"sl\">/</span> do or say things differently <span class=\"g\">from most other people<sup>65</sup></span>.",
+     "ja": "そして最後に、swim against the current（または the tide）する人は、ほかの多くの人と違うことをしたり言ったりします。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 65,
+       "title": "differently from A（Aと違って）",
+       "expl": "do or say things differently from most other people で「ほかの多くの人と違うことをしたり言ったりする」。",
+       "pattern": "differently from A",
+       "example": "He thinks differently from me."
+      }
+     ],
+     "len": 115
+    }
+   ]
+  },
+  {
+   "t": 354,
+   "sents": [
+    {
+     "body": "Once again, our six minutes are up, but why not head over to our website, bbclearningenglish.com, to try the quiz and worksheets for this episode.",
+     "gram": "Once again, our six minutes <span class=\"g\">are up<sup>66</sup></span>, <span class=\"sl\">/</span> but <span class=\"g\">why not head over to our website<sup>67</sup></span>, bbclearningenglish.com, <span class=\"sl\">/</span> to try the quiz and worksheets for this episode.",
+     "ja": "今回も6分が終わりました。でも、ウェブサイト bbclearningenglish.com で、この回のクイズとワークシートをやってみませんか。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 66,
+       "title": "S is/are up（時間が終わる）",
+       "expl": "our six minutes are up で「6分が終わった」。",
+       "pattern": "time is up",
+       "example": "Time's up!"
+      },
+      {
+       "no": 67,
+       "title": "why not do?（〜してはどう？）",
+       "expl": "why not head over to our website で「ウェブサイトに行ってみてはどう？」。head over to は「〜へ向かう」。",
+       "pattern": "Why not do?",
+       "example": "Why not try it?"
+      }
+     ],
+     "len": 146
+    },
+    {
+     "body": "See you again soon!",
+     "gram": "See you again soon!",
+     "ja": "またすぐに会いましょう！",
+     "voc": [],
+     "notes": [],
+     "len": 19
+    },
+    {
+     "body": "Goodbye.",
+     "gram": "Goodbye.",
+     "ja": "さようなら。",
+     "voc": [],
+     "notes": [],
+     "len": 8
+    }
+   ]
+  }
+ ]
+}

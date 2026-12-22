@@ -1,5 +1,5 @@
 {
- "current": "is-breakfast-the-most-important-meal",
+ "current": "whats-your-favourite-snack",
  "lessons": [
   {
    "slug": "is-it-normal-to-talk-to-yourself",
@@ -240,6 +240,16 @@
    "added": "2026-12-22",
    "words": 13,
    "sents": 71
+  },
+  {
+   "slug": "whats-your-favourite-snack",
+   "title": "What's your favourite snack?",
+   "source": "BBC 6 Minute English",
+   "minutes": 6,
+   "id": "2lxvNnGkdTo",
+   "added": "2026-12-22",
+   "words": 10,
+   "sents": 61
   }
  ]
 }
