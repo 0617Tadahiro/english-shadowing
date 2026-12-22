@@ -1,0 +1,1184 @@
+{
+ "id": "UNobPCDAcaA",
+ "title": "Are you flourishing?",
+ "source": "BBC 6 Minute English",
+ "duration": 373,
+ "ted": "https://www.bbc.co.uk/learningenglish/english/features/6-minute-english",
+ "linkLabel": "BBCのページ",
+ "slug": "are-you-flourishing",
+ "added": "2026-12-22",
+ "minutes": 6,
+ "paras": [
+  {
+   "t": 8,
+   "sents": [
+    {
+     "body": "Hello, this is 6 Minute English from BBC Learning English.",
+     "gram": "Hello, this is 6 Minute English from BBC Learning English.",
+     "ja": "こんにちは、BBCラーニング・イングリッシュの「6ミニット・イングリッシュ」です。",
+     "voc": [],
+     "notes": [],
+     "len": 58
+    },
+    {
+     "body": "I&#x27;m Phil.",
+     "gram": "I&#x27;m Phil.",
+     "ja": "フィルです。",
+     "voc": [],
+     "notes": [],
+     "len": 9
+    },
+    {
+     "body": "And I&#x27;m Georgie.",
+     "gram": "And I&#x27;m Georgie.",
+     "ja": "ジョージーです。",
+     "voc": [],
+     "notes": [],
+     "len": 16
+    },
+    {
+     "body": "Now, you probably know the word wellbeing – it&#x27;s a general feeling of health and happiness.",
+     "gram": "Now, you probably know the word wellbeing – it&#x27;s a general feeling of health and happiness.",
+     "ja": "さて、wellbeing という言葉はたぶん知っているでしょう。健康で幸せだという全体的な感覚のことです。",
+     "voc": [],
+     "notes": [],
+     "len": 91
+    },
+    {
+     "body": "But have you ever heard of <span class=\"w\" data-m=\"（人生が）充実していること\">flourishing</span>?",
+     "gram": "But <span class=\"g\">have you ever heard of<sup>1</sup></span> flourishing?",
+     "ja": "でも、flourishing という言葉を聞いたことはありますか？",
+     "voc": [
+      [
+       "flourishing",
+       "（人生が）充実していること",
+       "ˈflɜːrɪʃɪŋ"
+      ]
+     ],
+     "notes": [
+      {
+       "no": 1,
+       "title": "Have you ever 過去分詞?（〜したことはある？）",
+       "expl": "have you ever heard of flourishing? で「flourishing を聞いたことはある？」。hear of A は「Aのことを耳にする」。",
+       "pattern": "Have you ever 過去分詞?",
+       "example": "Have you ever been to Paris?"
+      }
+     ],
+     "len": 39
+    },
+    {
+     "body": "It&#x27;s an idea which Claudia Hammond has been investigating for BBC Radio 4 programme, All in the Mind.",
+     "gram": "It&#x27;s <span class=\"ante\" data-a=\"a1\">an idea</span> <span class=\"b1 rel\" data-a=\"a1\"><span class=\"b1\">〈</span></span>which Claudia Hammond <span class=\"g\">has been investigating<sup>2</sup></span> for BBC Radio 4 programme, All in the Mind<span class=\"b1\">〉</span>.",
+     "ja": "これは、クラウディア・ハモンドがBBCラジオ4の番組「オール・イン・ザ・マインド」のために調べてきた考え方です。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 2,
+       "title": "現在完了進行形 has been -ing（ずっと〜している）",
+       "expl": "has been investigating で「ずっと調べてきた」。",
+       "pattern": "has been -ing",
+       "example": "She has been studying all day."
+      }
+     ],
+     "len": 101
+    },
+    {
+     "body": "I wonder if you all feel that you are flourishing in life.",
+     "gram": "<span class=\"g\">I wonder if you all feel<sup>3</sup></span> <span class=\"b3\">［</span>that you are flourishing in life<span class=\"b3\">］</span>.",
+     "ja": "みなさんは、自分の人生が充実していると感じているでしょうか。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 3,
+       "title": "I wonder if S V（〜だろうか）",
+       "expl": "I wonder if you all feel ... で「みなさんは…と感じているだろうか」。",
+       "pattern": "I wonder if S V",
+       "example": "I wonder if it will rain."
+      }
+     ],
+     "len": 58
+    },
+    {
+     "body": "This is another psychological <span class=\"w\" data-m=\"流行語\">buzzword</span> with added evidence.",
+     "gram": "This is another psychological buzzword <span class=\"g\">with added evidence<sup>4</sup></span>.",
+     "ja": "これもまた心理学の流行語ですが、裏づけのある言葉です。",
+     "voc": [
+      [
+       "buzzword",
+       "流行語",
+       "ˈbʌzwɜːrd"
+      ]
+     ],
+     "notes": [
+      {
+       "no": 4,
+       "title": "with added A（Aが加わった）",
+       "expl": "with added evidence で「裏づけが加わった」。",
+       "pattern": "with added A",
+       "example": "with added sugar"
+      }
+     ],
+     "len": 59
+    },
+    {
+     "body": "Now, if you&#x27;ve not heard that term before, it&#x27;s not just about wellbeing – it&#x27;s about your whole life being good.",
+     "gram": "Now, <span class=\"b2\">（</span>if you&#x27;ve not heard that term before<span class=\"b2\">）</span>, <span class=\"sl\">/</span> it&#x27;s <span class=\"g\">not just about wellbeing<sup>5</sup></span> – <span class=\"sl\">/</span> it&#x27;s about <span class=\"g\">your whole life being good<sup>6</sup></span>.",
+     "ja": "この言葉を聞いたことがなければ、これは wellbeing だけの話ではなく、人生全体がうまくいっているということなんです。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 5,
+       "title": "not just about A（Aだけの話ではない）",
+       "expl": "it's not just about wellbeing で「wellbeing だけの話ではない」。",
+       "pattern": "It's not just about A",
+       "example": "It's not just about money."
+      },
+      {
+       "no": 6,
+       "title": "前置詞 ＋ 名詞 ＋ -ing（〜が…すること）",
+       "expl": "about your whole life being good で「人生全体がうまくいっていることについて」。your whole life が being の意味上の主語。",
+       "pattern": "about A -ing",
+       "example": "I'm happy about you coming."
+      }
+     ],
+     "len": 113
+    }
+   ]
+  },
+  {
+   "t": 42,
+   "sents": [
+    {
+     "body": "Flourishing is a psychological buzzword – a word or phrase that has become fashionable and is being used a lot, especially on television and in newspapers.",
+     "gram": "Flourishing is a psychological buzzword – <span class=\"sl\">/</span> <span class=\"ante\" data-a=\"a2\">a word or phrase</span> <span class=\"b1 rel\" data-a=\"a2\"><span class=\"b1\">〈</span></span>that <span class=\"g\">has become fashionable<sup>7</sup></span> and <span class=\"g\">is being used a lot<sup>8</sup></span>, especially on television and in newspapers<span class=\"b1\">〉</span>.",
+     "ja": "flourishing は心理学の buzzword、つまり、はやりになって、特にテレビや新聞でよく使われている言葉や言い回しです。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 7,
+       "title": "現在完了 has become（〜になった）",
+       "expl": "has become fashionable で「はやりになった」。",
+       "pattern": "S has become A",
+       "example": "It has become popular."
+      },
+      {
+       "no": 8,
+       "title": "進行形の受け身 is being 過去分詞",
+       "expl": "is being used a lot で「よく使われている」。",
+       "pattern": "S is being 過去分詞",
+       "example": "The room is being cleaned."
+      }
+     ],
+     "len": 155
+    },
+    {
+     "body": "People who are flourishing feel good about all aspects of their life, including happiness, health, relationships and financial security.",
+     "gram": "<span class=\"ante\" data-a=\"a3\">People</span> <span class=\"b1 rel\" data-a=\"a3\"><span class=\"b1\">〈</span></span>who are flourishing<span class=\"b1\">〉</span> <span class=\"g\">feel good about all aspects of their life<sup>9</sup></span>, <span class=\"sl\">/</span> <span class=\"g\">including happiness, health, relationships and financial security<sup>10</sup></span>.",
+     "ja": "flourishing な人は、幸せ、健康、人間関係、お金の安定など、人生のあらゆる面に満足しています。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 9,
+       "title": "feel good about A（Aに満足している）",
+       "expl": "feel good about all aspects of their life で「人生のあらゆる面に満足している」。",
+       "pattern": "feel good about A",
+       "example": "I feel good about the test."
+      },
+      {
+       "no": 10,
+       "title": "including A（Aを含めて）",
+       "expl": "including happiness, health, ... で「幸せ、健康…などを含めて」。",
+       "pattern": "名詞, including A",
+       "example": "everyone, including me"
+      }
+     ],
+     "len": 136
+    }
+   ]
+  },
+  {
+   "t": 62,
+   "sents": [
+    {
+     "body": "Do you feel you&#x27;re flourishing, Georgie?",
+     "gram": "Do you feel you&#x27;re flourishing, Georgie?",
+     "ja": "ジョージー、きみは自分が充実していると感じる？",
+     "voc": [],
+     "notes": [],
+     "len": 40
+    },
+    {
+     "body": "Yeah, I think I&#x27;m quite lucky, actually.",
+     "gram": "Yeah, I think I&#x27;m quite lucky, actually.",
+     "ja": "うん、実はけっこう恵まれていると思う。",
+     "voc": [],
+     "notes": [],
+     "len": 40
+    },
+    {
+     "body": "I really like my job.",
+     "gram": "I really like my job.",
+     "ja": "仕事がとても好きだし。",
+     "voc": [],
+     "notes": [],
+     "len": 21
+    },
+    {
+     "body": "I have a good family and friends.",
+     "gram": "I have a good family and friends.",
+     "ja": "いい家族と友だちがいるし。",
+     "voc": [],
+     "notes": [],
+     "len": 33
+    },
+    {
+     "body": "Erm... yeah, everything&#x27;s going well!",
+     "gram": "Erm... yeah, everything&#x27;s <span class=\"g\">going well<sup>11</sup></span>!",
+     "ja": "うーん…そう、全部うまくいってる！",
+     "voc": [],
+     "notes": [
+      {
+       "no": 11,
+       "title": "go well（うまくいく）",
+       "expl": "everything's going well で「全部うまくいっている」。",
+       "pattern": "S is going well",
+       "example": "How's work going?"
+      }
+     ],
+     "len": 37
+    },
+    {
+     "body": "What about you, Phil?",
+     "gram": "What about you, Phil?",
+     "ja": "あなたは、フィル？",
+     "voc": [],
+     "notes": [],
+     "len": 21
+    },
+    {
+     "body": "I think the same.",
+     "gram": "I think the same.",
+     "ja": "ぼくも同じだよ。",
+     "voc": [],
+     "notes": [],
+     "len": 17
+    },
+    {
+     "body": "I think I&#x27;m happy and I&#x27;ve got everything I need.",
+     "gram": "I think <span class=\"b3\">［</span>I&#x27;m happy and I&#x27;ve got <span class=\"ante\" data-a=\"a4\">everything</span> <span class=\"b1 rel\" data-a=\"a4\"><span class=\"b1\">〈</span></span>I need<span class=\"b1\">〉</span><span class=\"b3\">］</span>.",
+     "ja": "幸せだし、必要なものは全部あると思う。",
+     "voc": [],
+     "notes": [],
+     "len": 49
+    },
+    {
+     "body": "Lovely.",
+     "gram": "Lovely.",
+     "ja": "すてき。",
+     "voc": [],
+     "notes": [],
+     "len": 7
+    }
+   ]
+  },
+  {
+   "t": 79,
+   "sents": [
+    {
+     "body": "In this episode, we&#x27;ll hear about the Global Flourishing Study – a new survey into the lives of over 200,000 people in 22 countries.",
+     "gram": "In this episode, we&#x27;ll hear about the Global Flourishing Study – <span class=\"sl\">/</span> a new <span class=\"g\">survey into the lives of over 200,000 people<sup>12</sup></span> in 22 countries.",
+     "ja": "今回は「グローバル・フラリッシング・スタディ」について聞きます。22か国の20万人以上の暮らしを調べた新しい調査です。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 12,
+       "title": "a survey into A（Aについての調査）",
+       "expl": "a new survey into the lives of over 200,000 people で「20万人以上の暮らしを調べた新しい調査」。",
+       "pattern": "a survey into A",
+       "example": "a survey into sleep habits"
+      }
+     ],
+     "len": 132
+    },
+    {
+     "body": "We&#x27;ll learn some useful new words and phrases, and remember – you&#x27;ll find all this episode&#x27;s vocabulary on our website, bbclearningenglish.com.",
+     "gram": "We&#x27;ll learn some useful new words and phrases, and remember – you&#x27;ll find all this episode&#x27;s vocabulary on our website, bbclearningenglish.com.",
+     "ja": "役に立つ新しい単語や表現も学びます。それから、この回の語彙はすべてウェブサイト bbclearningenglish.com にあることを覚えておいてね。",
+     "voc": [],
+     "notes": [],
+     "len": 143
+    }
+   ]
+  },
+  {
+   "t": 99,
+   "sents": [
+    {
+     "body": "Yes, but first, Phil, I have a question for you about the Global Flourishing Study.",
+     "gram": "Yes, but first, Phil, I have a question for you about the Global Flourishing Study.",
+     "ja": "そうね。でもまずは、フィル、グローバル・フラリッシング・スタディについてクイズよ。",
+     "voc": [],
+     "notes": [],
+     "len": 83
+    },
+    {
+     "body": "In terms of overall flourishing, which country do you think came out on top?",
+     "gram": "<span class=\"g\">In terms of overall flourishing<sup>13</sup></span>, <span class=\"sl\">/</span> which country <span class=\"g\">do you think<sup>14</sup></span> <span class=\"g\">came out on top<sup>15</sup></span>?",
+     "ja": "全体的な充実度で、どの国がトップだったと思う？",
+     "voc": [],
+     "notes": [
+      {
+       "no": 13,
+       "title": "in terms of A（Aの点で）",
+       "expl": "In terms of overall flourishing で「全体的な充実度の点で」。",
+       "pattern": "in terms of A",
+       "example": "in terms of cost"
+      },
+      {
+       "no": 14,
+       "title": "疑問詞 do you think V?（〜だと思う？）",
+       "expl": "which country do you think came out on top? で「どの国がトップだったと思う？」。do you think が疑問詞の直後に入る。",
+       "pattern": "Wh- do you think V?",
+       "example": "Who do you think won?"
+      },
+      {
+       "no": 15,
+       "title": "come out on top（トップになる・勝つ）",
+       "expl": "came out on top で「1位になった」。",
+       "pattern": "S comes out on top",
+       "example": "Our team came out on top."
+      }
+     ],
+     "len": 76
+    },
+    {
+     "body": "Was it: a) Indonesia, b) Denmark, or c) Brazil?",
+     "gram": "Was it: a) Indonesia, b) Denmark, or c) Brazil?",
+     "ja": "a) インドネシア、b) デンマーク、c) ブラジル、どれでしょう？",
+     "voc": [],
+     "notes": [],
+     "len": 47
+    },
+    {
+     "body": "Ooh, I&#x27;m going to guess b) Denmark, I think.",
+     "gram": "Ooh, I&#x27;m going to guess b) Denmark, I think.",
+     "ja": "おお、b) デンマークだと思うな。",
+     "voc": [],
+     "notes": [],
+     "len": 44
+    },
+    {
+     "body": "OK Phil. Well, we&#x27;ll find out the correct answer later in the programme.",
+     "gram": "OK Phil. Well, we&#x27;ll find out the correct answer later in the programme.",
+     "ja": "わかったわ、フィル。正しい答えは番組の後半でわかるよ。",
+     "voc": [],
+     "notes": [],
+     "len": 72
+    }
+   ]
+  },
+  {
+   "t": 123,
+   "sents": [
+    {
+     "body": "Now the study investigated six areas of life, including health, finances, social relationships and religion.",
+     "gram": "Now the study investigated six areas of life, including health, finances, social relationships and religion.",
+     "ja": "さて、この調査は、健康、お金、人とのつながり、宗教など、人生の6つの分野を調べました。",
+     "voc": [],
+     "notes": [],
+     "len": 108
+    },
+    {
+     "body": "Let&#x27;s listen as Claudia Hammond discusses some of the findings with psychologist Dr Peter Olusoga for BBC Radio 4&#x27;s All in the Mind.",
+     "gram": "Let&#x27;s listen <span class=\"b2\">（</span>as Claudia Hammond <span class=\"g\">discusses some of the findings with psychologist Dr Peter Olusoga<sup>16</sup></span> for BBC Radio 4&#x27;s All in the Mind<span class=\"b2\">）</span>.",
+     "ja": "クラウディア・ハモンドが、BBCラジオ4の「オール・イン・ザ・マインド」で、心理学者のピーター・オルソガ博士と結果の一部について話すのを聞きましょう。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 16,
+       "title": "discuss A with B（AについてBと話し合う）",
+       "expl": "discusses some of the findings with psychologist Dr Peter Olusoga で「心理学者のオルソガ博士と結果の一部について話す」。discuss の後ろに about は付けない。",
+       "pattern": "discuss A with B",
+       "example": "Let's discuss it with the team."
+      }
+     ],
+     "len": 132
+    }
+   ]
+  },
+  {
+   "t": 139,
+   "sents": [
+    {
+     "body": "What were the most interesting <span class=\"w\" data-m=\"（ちょっとした）貴重な話\">nuggets</span> there?",
+     "gram": "What were the most interesting nuggets there?",
+     "ja": "そこで、いちばんおもしろかった話は何でしたか？",
+     "voc": [
+      [
+       "nuggets",
+       "（ちょっとした）貴重な話",
+       "ˈnʌɡɪts"
+      ]
+     ],
+     "notes": [],
+     "len": 45
+    },
+    {
+     "body": "You&#x27;ve been diving into it.",
+     "gram": "You&#x27;ve been <span class=\"g\">diving into it<sup>17</sup></span>.",
+     "ja": "じっくり調べてこられたんですよね。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 17,
+       "title": "dive into A（Aに没頭する・じっくり調べる）",
+       "expl": "You've been diving into it で「じっくり調べてこられた」。",
+       "pattern": "dive into A",
+       "example": "She dived into the data."
+      }
+     ],
+     "len": 27
+    },
+    {
+     "body": "Some of the, sort of, headlines were: high-income countries – so Sweden, the USA, for example – scored higher on some of the more material aspects of flourishing, so things like finance.",
+     "gram": "Some of the, sort of, headlines were: <span class=\"sl\">/</span> high-income countries – so Sweden, the USA, for example – <span class=\"sl\">/</span> <span class=\"g\">scored higher on some of the more material aspects<sup>18</sup></span> of flourishing, <span class=\"sl\">/</span> so things like finance.",
+     "ja": "大きな見出しになりそうなものとしては、高所得の国、たとえばスウェーデンやアメリカは、充実度のうち、お金のような物質的な面で高い点をとりました。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 18,
+       "title": "score higher on A（Aで高い点をとる）",
+       "expl": "scored higher on some of the more material aspects で「より物質的な面のいくつかで高い点をとった」。",
+       "pattern": "score high(er) on A",
+       "example": "He scored high on the test."
+      }
+     ],
+     "len": 186
+    },
+    {
+     "body": "Middle-income countries – so Mexico, for example – scored more highly on things like meaning of relationships and kindness and social <span class=\"w\" data-m=\"結びつき\">cohesion</span>.",
+     "gram": "Middle-income countries – so Mexico, for example – <span class=\"sl\">/</span> scored more highly on things like meaning of relationships and kindness and social cohesion.",
+     "ja": "中所得の国、たとえばメキシコは、人間関係の意味、思いやり、社会の結びつきといった面で、より高い点をとりました。",
+     "voc": [
+      [
+       "cohesion",
+       "結びつき",
+       "koʊˈhiːʒn"
+      ]
+     ],
+     "notes": [],
+     "len": 143
+    }
+   ]
+  },
+  {
+   "t": 162,
+   "sents": [
+    {
+     "body": "Claudia asks about the study&#x27;s most interesting nuggets.",
+     "gram": "Claudia asks about the study&#x27;s most interesting nuggets.",
+     "ja": "クラウディアは、この調査のいちばんおもしろい nuggets について尋ねています。",
+     "voc": [],
+     "notes": [],
+     "len": 56
+    },
+    {
+     "body": "A nugget means a small piece of something good, like wisdom, or <span class=\"w\" data-m=\"貴重な\">precious</span>, like a nugget of gold.",
+     "gram": "A nugget means <span class=\"g\">a small piece of something good<sup>19</sup></span>, like wisdom, <span class=\"sl\">/</span> or precious, like a nugget of gold.",
+     "ja": "nugget とは、知恵のように良いものや、金の塊のように貴重なものの、小さなかけらのことです。",
+     "voc": [
+      [
+       "precious",
+       "貴重な",
+       "ˈpreʃəs"
+      ]
+     ],
+     "notes": [
+      {
+       "no": 19,
+       "title": "a piece of A（Aのかけら・1つ）",
+       "expl": "a small piece of something good で「良いものの小さなかけら」。",
+       "pattern": "a piece of A",
+       "example": "a piece of advice"
+      }
+     ],
+     "len": 96
+    },
+    {
+     "body": "While richer countries scored higher on material happiness, middle-income countries did better in terms of kindness and social connection.",
+     "gram": "<span class=\"b2\">（</span><span class=\"g\">While richer countries scored higher on material happiness<sup>20</sup></span><span class=\"b2\">）</span>, <span class=\"sl\">/</span> middle-income countries <span class=\"g\">did better<sup>21</sup></span> in terms of kindness and social connection.",
+     "ja": "豊かな国は物質的な幸せで高い点をとった一方、中所得の国は思いやりや人とのつながりの面で上回りました。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 20,
+       "title": "while S V（〜の一方で）",
+       "expl": "While richer countries scored higher ..., middle-income countries did better ... で「豊かな国は…で高い点をとった一方、中所得国は…で上回った」。対比の while。",
+       "pattern": "While S V, S V",
+       "example": "While I like tea, he likes coffee."
+      },
+      {
+       "no": 21,
+       "title": "do better（より良い結果を出す）",
+       "expl": "did better in terms of kindness で「思いやりの面で上回った」。",
+       "pattern": "do better (in A)",
+       "example": "She did better this time."
+      }
+     ],
+     "len": 138
+    }
+   ]
+  },
+  {
+   "t": 180,
+   "sents": [
+    {
+     "body": "There were interesting differences between men and women.",
+     "gram": "There were interesting differences between men and women.",
+     "ja": "男女の間にもおもしろい違いがありました。",
+     "voc": [],
+     "notes": [],
+     "len": 57
+    },
+    {
+     "body": "For example, in Japan women flourished more than men, while in Brazil the opposite was true.",
+     "gram": "For example, in Japan women flourished more than men, <span class=\"sl\">/</span> while in Brazil <span class=\"g\">the opposite was true<sup>22</sup></span>.",
+     "ja": "たとえば日本では女性のほうが男性より充実していましたが、ブラジルではその逆でした。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 22,
+       "title": "the opposite is true（その逆だ）",
+       "expl": "in Brazil the opposite was true で「ブラジルではその逆だった」。",
+       "pattern": "The opposite is true.",
+       "example": "Some say it's easy, but the opposite is true."
+      }
+     ],
+     "len": 92
+    },
+    {
+     "body": "And across all countries, flourishing increased after the age of 50.",
+     "gram": "And <span class=\"g\">across all countries<sup>23</sup></span>, flourishing increased after the age of 50.",
+     "ja": "そしてどの国でも、50歳を過ぎると充実度が上がりました。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 23,
+       "title": "across A（A全体で・Aにわたって）",
+       "expl": "across all countries で「どの国でも」。",
+       "pattern": "across A",
+       "example": "across the country"
+      }
+     ],
+     "len": 68
+    },
+    {
+     "body": "So, does flourishing depend on your nationality, or are there things anyone can do to feel happier wherever they live?",
+     "gram": "So, does flourishing <span class=\"g\">depend on your nationality<sup>24</sup></span>, <span class=\"sl\">/</span> or are there <span class=\"ante\" data-a=\"a5\">things</span> <span class=\"b1 rel\" data-a=\"a5\"><span class=\"b1\">〈</span></span>anyone can do<span class=\"b1\">〉</span> to feel happier <span class=\"b2\">（</span><span class=\"g\">wherever they live<sup>25</sup></span><span class=\"b2\">）</span>?",
+     "ja": "では、充実できるかどうかは国籍しだいなのでしょうか。それとも、どこに住んでいても、誰でももっと幸せを感じるためにできることがあるのでしょうか？",
+     "voc": [],
+     "notes": [
+      {
+       "no": 24,
+       "title": "depend on A（Aしだいだ）",
+       "expl": "does flourishing depend on your nationality? で「充実は国籍しだいか？」。",
+       "pattern": "S depends on A",
+       "example": "It depends on the weather."
+      },
+      {
+       "no": 25,
+       "title": "wherever S V（どこで〜しても）",
+       "expl": "wherever they live で「どこに住んでいても」。",
+       "pattern": "wherever S V",
+       "example": "I'll follow you wherever you go."
+      }
+     ],
+     "len": 118
+    },
+    {
+     "body": "Let&#x27;s find out, as Claudia Hammond talks more with Peter Olusoga for BBC Radio 4&#x27;s All in the Mind.",
+     "gram": "Let&#x27;s find out, as Claudia Hammond talks more with Peter Olusoga for BBC Radio 4&#x27;s All in the Mind.",
+     "ja": "クラウディア・ハモンドが、BBCラジオ4の「オール・イン・ザ・マインド」でピーター・オルソガとさらに話すのを聞いて、確かめましょう。",
+     "voc": [],
+     "notes": [],
+     "len": 99
+    }
+   ]
+  },
+  {
+   "t": 208,
+   "sents": [
+    {
+     "body": "So, what can any of us do to help ourselves to flourish?",
+     "gram": "So, what can <span class=\"g\">any of us<sup>26</sup></span> do <span class=\"g\">to help ourselves to flourish<sup>27</sup></span>?",
+     "ja": "では、私たちの誰もが、自分を充実させるために何ができるでしょう？",
+     "voc": [],
+     "notes": [
+      {
+       "no": 26,
+       "title": "any of us（私たちの誰でも）",
+       "expl": "what can any of us do で「私たちの誰もが何をできるか」。",
+       "pattern": "any of us",
+       "example": "Any of us can do it."
+      },
+      {
+       "no": 27,
+       "title": "help oneself to do（自分が〜するのを助ける）",
+       "expl": "to help ourselves to flourish で「自分を充実させるために」。help oneself to A（Aを自由に取る）とは別。",
+       "pattern": "help oneself to do",
+       "example": "Exercise helps me to relax."
+      }
+     ],
+     "len": 56
+    },
+    {
+     "body": "That&#x27;s the big question.",
+     "gram": "That&#x27;s <span class=\"g\">the big question<sup>28</sup></span>.",
+     "ja": "それが大きな問題ですね。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 28,
+       "title": "the big question（大きな問い・みんなが知りたいこと）",
+       "expl": "That's the big question で「それが大きな問題だ」。",
+       "pattern": "the big question is ...",
+       "example": "The big question is: when?"
+      }
+     ],
+     "len": 24
+    },
+    {
+     "body": "Well, there&#x27;s a few things that we can do, and they are supported by research as well.",
+     "gram": "Well, there&#x27;s <span class=\"ante\" data-a=\"a6\">a few things</span> <span class=\"b1 rel\" data-a=\"a6\"><span class=\"b1\">〈</span></span>that we can do<span class=\"b1\">〉</span>, <span class=\"sl\">/</span> and they <span class=\"g\">are supported by research<sup>29</sup></span> as well.",
+     "ja": "私たちにできることはいくつかあって、研究でも裏づけられています。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 29,
+       "title": "be supported by A（Aに裏づけられる）",
+       "expl": "they are supported by research で「研究で裏づけられている」。",
+       "pattern": "S is supported by A",
+       "example": "The idea is supported by data."
+      }
+     ],
+     "len": 86
+    },
+    {
+     "body": "So, things that are as simple as just practising <span class=\"w\" data-m=\"感謝\">gratitude</span>, right?",
+     "gram": "So, <span class=\"ante\" data-a=\"a7\">things</span> <span class=\"b1 rel\" data-a=\"a7\"><span class=\"b1\">〈</span></span>that are <span class=\"g\">as simple as just practising<sup>30</sup></span> gratitude<span class=\"b1\">〉</span>, right?",
+     "ja": "たとえば、ただ感謝を習慣にするといった、とても簡単なことですね。",
+     "voc": [
+      [
+       "gratitude",
+       "感謝",
+       "ˈɡrætɪtuːd"
+      ]
+     ],
+     "notes": [
+      {
+       "no": 30,
+       "title": "as simple as -ing（〜するくらい簡単な）",
+       "expl": "things that are as simple as just practising gratitude で「ただ感謝を習慣にするくらい簡単なこと」。",
+       "pattern": "as simple as -ing",
+       "example": "It's as simple as pressing a button."
+      }
+     ],
+     "len": 66
+    },
+    {
+     "body": "Being thankful for what we have is a way of increasing the amount of flourishing that we have in our lives.",
+     "gram": "<span class=\"g\">Being thankful for <span class=\"b3\">［</span>what we have<span class=\"b3\">］</span><sup>31</sup></span> <span class=\"sl\">/</span> is <span class=\"g\">a way of increasing the amount of flourishing<sup>32</sup></span> <span class=\"b1\">〈</span>that we have in our lives<span class=\"b1\">〉</span>.",
+     "ja": "持っているものに感謝することは、人生の充実を増やす1つの方法です。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 31,
+       "title": "動名詞の主語（-ing が主語）",
+       "expl": "Being thankful ... / Being kind and connecting ... / savouring each small win が主語。「〜すること」。",
+       "pattern": "-ing ... is ...",
+       "example": "Saying thank you is important."
+      },
+      {
+       "no": 32,
+       "title": "a way of -ing（〜する方法）",
+       "expl": "a way of increasing the amount of flourishing で「充実を増やす方法」。",
+       "pattern": "a way of -ing",
+       "example": "a way of saving money"
+      }
+     ],
+     "len": 107
+    },
+    {
+     "body": "Showing kindness, which helps us to develop connection with other people.",
+     "gram": "Showing kindness, <span class=\"sl\">/</span> <span class=\"b1\">〈</span>which <span class=\"g\">helps us to develop connection with other people<sup>33</sup></span><span class=\"b1\">〉</span>.",
+     "ja": "思いやりを示すこと。これはほかの人とのつながりを育てる助けになります。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 33,
+       "title": "help A to do（Aが〜するのを助ける）",
+       "expl": "which helps us to develop connection with other people で「それがほかの人とのつながりを育てる助けになる」。",
+       "pattern": "help A to do",
+       "example": "It helps me to focus."
+      }
+     ],
+     "len": 73
+    },
+    {
+     "body": "And just celebrating our own <span class=\"w\" data-m=\"達成したこと\">accomplishments</span> – I think we&#x27;ve spoken on the programme before about <span class=\"w\" data-m=\"味わうこと\">savouring</span>.",
+     "gram": "And just celebrating our own accomplishments – <span class=\"sl\">/</span> I think <span class=\"b3\">［</span>we&#x27;ve spoken on the programme before about savouring<span class=\"b3\">］</span>.",
+     "ja": "それに、自分が成しとげたことを祝うこと。前にこの番組で「味わうこと」について話しましたよね。",
+     "voc": [
+      [
+       "accomplishments",
+       "達成したこと",
+       "əˈkɑːmplɪʃmənts"
+      ],
+      [
+       "savouring",
+       "味わうこと",
+       "ˈseɪvərɪŋ"
+      ]
+     ],
+     "notes": [],
+     "len": 108
+    },
+    {
+     "body": "Oh yeah, we have.",
+     "gram": "Oh yeah, we have.",
+     "ja": "ええ、話しました。",
+     "voc": [],
+     "notes": [],
+     "len": 17
+    },
+    {
+     "body": "Yes, savouring those good moments.",
+     "gram": "Yes, savouring those good moments.",
+     "ja": "そう、良い瞬間を味わうことです。",
+     "voc": [],
+     "notes": [],
+     "len": 34
+    },
+    {
+     "body": "Exactly.",
+     "gram": "Exactly.",
+     "ja": "そのとおり。",
+     "voc": [],
+     "notes": [],
+     "len": 8
+    },
+    {
+     "body": "Just taking the time to really appreciate some of those small wins.",
+     "gram": "Just <span class=\"g\">taking the time to really appreciate<sup>34</sup></span> some of those <span class=\"g\">small wins<sup>35</sup></span>.",
+     "ja": "小さな成功のいくつかを、時間をとって本当にありがたく思うことです。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 34,
+       "title": "take the time to do（時間をとって〜する）",
+       "expl": "taking the time to really appreciate ... で「時間をとって…を本当にありがたく思うこと」。",
+       "pattern": "take the time to do",
+       "example": "Take the time to read it."
+      },
+      {
+       "no": 35,
+       "title": "small wins（小さな成功）",
+       "expl": "長い目標に近づく、小さな達成。",
+       "pattern": "small wins",
+       "example": "Celebrate the small wins."
+      }
+     ],
+     "len": 67
+    }
+   ]
+  },
+  {
+   "t": 238,
+   "sents": [
+    {
+     "body": "Claudia asks the big question.",
+     "gram": "Claudia asks the big question.",
+     "ja": "クラウディアは the big question を尋ねています。",
+     "voc": [],
+     "notes": [],
+     "len": 30
+    },
+    {
+     "body": "In other words, the thing everyone would like to know – how do people flourish?",
+     "gram": "<span class=\"g\">In other words<sup>36</sup></span>, <span class=\"ante\" data-a=\"a8\">the thing</span> <span class=\"b1 rel\" data-a=\"a8\"><span class=\"b1\">〈</span></span>everyone would like to know<span class=\"b1\">〉</span> – <span class=\"sl\">/</span> how do people flourish?",
+     "ja": "言いかえれば、みんなが知りたいこと、つまり、人はどうすれば充実できるのか、ということです。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 36,
+       "title": "in other words（言いかえれば）",
+       "expl": "前の内容を言いかえるときに使う。",
+       "pattern": "In other words, S V",
+       "example": "In other words, we lost."
+      }
+     ],
+     "len": 79
+    },
+    {
+     "body": "There are simple things anyone can do, starting with gratitude – feeling thankful and <span class=\"w\" data-m=\"ありがたく思う\">appreciative</span> for what you have.",
+     "gram": "There are <span class=\"ante\" data-a=\"a9\">simple things</span> <span class=\"b1 rel\" data-a=\"a9\"><span class=\"b1\">〈</span></span>anyone can do<span class=\"b1\">〉</span>, <span class=\"sl\">/</span> <span class=\"g\">starting with gratitude<sup>37</sup></span> – <span class=\"sl\">/</span> feeling thankful and appreciative for <span class=\"b3\">［</span>what you have<span class=\"b3\">］</span>.",
+     "ja": "誰にでもできる簡単なことがあります。まずは gratitude、持っているものに感謝し、ありがたく思うことです。",
+     "voc": [
+      [
+       "appreciative",
+       "ありがたく思う",
+       "əˈpriːʃətɪv"
+      ]
+     ],
+     "notes": [
+      {
+       "no": 37,
+       "title": "starting with A（Aから始めて）",
+       "expl": "starting with gratitude で「まず感謝から」。",
+       "pattern": "..., starting with A",
+       "example": "Let's start with you."
+      }
+     ],
+     "len": 117
+    },
+    {
+     "body": "Being kind and connecting with others are also <span class=\"w\" data-m=\"しるし・指標\">indicators</span> of flourishing.",
+     "gram": "<span class=\"g\">Being kind and connecting with others<sup>31</sup></span> are also indicators of flourishing.",
+     "ja": "思いやりを持つことや、ほかの人とつながることも、充実のしるしです。",
+     "voc": [
+      [
+       "indicators",
+       "しるし・指標",
+       "ˈɪndɪkeɪtərz"
+      ]
+     ],
+     "notes": [],
+     "len": 73
+    },
+    {
+     "body": "The study also recommends savouring life.",
+     "gram": "The study also <span class=\"g\">recommends savouring life<sup>38</sup></span>.",
+     "ja": "この調査は、人生を味わうこともすすめています。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 38,
+       "title": "recommend -ing（〜することをすすめる）",
+       "expl": "recommends savouring life で「人生を味わうことをすすめる」。",
+       "pattern": "recommend -ing",
+       "example": "I recommend walking."
+      }
+     ],
+     "len": 41
+    },
+    {
+     "body": "To savour means to fully enjoy something by experiencing it slowly and <span class=\"w\" data-m=\"意識を向けて\">mindfully</span>.",
+     "gram": "To savour means to fully enjoy something <span class=\"g\">by experiencing it slowly and<sup>39</sup></span> mindfully.",
+     "ja": "savour とは、ゆっくり意識を向けて体験することで、何かを存分に楽しむことです。",
+     "voc": [
+      [
+       "mindfully",
+       "意識を向けて",
+       "ˈmaɪndfəli"
+      ]
+     ],
+     "notes": [
+      {
+       "no": 39,
+       "title": "by -ing（〜することによって）",
+       "expl": "by experiencing it slowly and mindfully で「ゆっくり意識を向けて体験することによって」。",
+       "pattern": "by -ing",
+       "example": "Learn by doing."
+      }
+     ],
+     "len": 81
+    },
+    {
+     "body": "It involves taking time out to enjoy good moments – to stop and smell the roses, as we say.",
+     "gram": "It <span class=\"g\">involves taking time out<sup>40</sup></span> to enjoy good moments – <span class=\"sl\">/</span> <span class=\"g\">to stop and smell the roses<sup>41</sup></span>, as we say.",
+     "ja": "良い瞬間を楽しむために、ひと休みすることでもあります。よく言う「立ち止まってバラの香りをかぐ」ということです。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 40,
+       "title": "involve -ing（〜することを含む）",
+       "expl": "It involves taking time out で「ひと休みすることも含む」。take time out は「ひと休みする・時間をとる」。",
+       "pattern": "involve -ing",
+       "example": "The job involves travelling."
+      },
+      {
+       "no": 41,
+       "title": "stop and smell the roses（立ち止まって人生を楽しむ）",
+       "expl": "忙しさを止めて、身の回りの良いことを楽しむ、という慣用句。",
+       "pattern": "stop and smell the roses",
+       "example": "You should stop and smell the roses."
+      }
+     ],
+     "len": 91
+    }
+   ]
+  },
+  {
+   "t": 272,
+   "sents": [
+    {
+     "body": "This links to the phrase small wins – minor achievements or successes which bring you a little closer to your long-term goals in life.",
+     "gram": "This <span class=\"g\">links to the phrase small wins<sup>42</sup></span> – <span class=\"sl\">/</span> <span class=\"ante\" data-a=\"a10\">minor achievements or successes</span> <span class=\"b1 rel\" data-a=\"a10\"><span class=\"b1\">〈</span></span>which <span class=\"g\">bring you a little closer to your long-term goals<sup>43</sup></span> in life<span class=\"b1\">〉</span>.",
+     "ja": "これは small wins という言葉につながります。人生の長い目標に少し近づけてくれる、小さな達成や成功のことです。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 42,
+       "title": "link to A（Aにつながる）",
+       "expl": "This links to the phrase small wins で「これは small wins という言葉につながる」。",
+       "pattern": "A links to B",
+       "example": "This links to our last topic."
+      },
+      {
+       "no": 43,
+       "title": "bring A closer to B（AをBに近づける）",
+       "expl": "bring you a little closer to your long-term goals で「長い目標に少し近づけてくれる」。",
+       "pattern": "bring A closer to B",
+       "example": "Each step brings us closer to home."
+      }
+     ],
+     "len": 134
+    },
+    {
+     "body": "There&#x27;s an old saying – a journey of a thousand miles starts with a single step.",
+     "gram": "There&#x27;s an old saying – a journey of a thousand miles starts with a single step.",
+     "ja": "昔からのことわざがあります。「千里の道も一歩から」。",
+     "voc": [],
+     "notes": [],
+     "len": 80
+    },
+    {
+     "body": "And savouring each small win along the way is vital to flourishing.",
+     "gram": "And <span class=\"g\">savouring each small win<sup>31</sup></span> <span class=\"g\">along the way<sup>44</sup></span> <span class=\"sl\">/</span> <span class=\"g\">is vital to flourishing<sup>45</sup></span>.",
+     "ja": "そして、その途中の小さな成功を1つずつ味わうことが、充実にはとても大事なのです。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 44,
+       "title": "along the way（その途中で）",
+       "expl": "savouring each small win along the way で「途中の小さな成功を1つずつ味わうこと」。",
+       "pattern": "along the way",
+       "example": "We made friends along the way."
+      },
+      {
+       "no": 45,
+       "title": "be vital to A（Aにとって欠かせない）",
+       "expl": "is vital to flourishing で「充実にとって欠かせない」。",
+       "pattern": "A is vital to B",
+       "example": "Water is vital to life."
+      }
+     ],
+     "len": 67
+    }
+   ]
+  },
+  {
+   "t": 293,
+   "sents": [
+    {
+     "body": "Flourishing seems to be a big new idea, in some countries at least, which reminds me of your question, Georgie.",
+     "gram": "Flourishing <span class=\"g\">seems to be a big new idea<sup>46</sup></span>, <span class=\"sl\">/</span> in some countries <span class=\"g\">at least<sup>47</sup></span>, <span class=\"sl\">/</span> <span class=\"b1\">〈</span>which <span class=\"g\">reminds me of your question<sup>48</sup></span><span class=\"b1\">〉</span>, Georgie.",
+     "ja": "flourishing は、少なくとも一部の国では大きな新しい考え方のようだね。それで思い出したけど、ジョージー、クイズは？",
+     "voc": [],
+     "notes": [
+      {
+       "no": 46,
+       "title": "seem to be A（Aのようだ）",
+       "expl": "Flourishing seems to be a big new idea で「flourishing は大きな新しい考え方のようだ」。",
+       "pattern": "S seems to be A",
+       "example": "He seems to be tired."
+      },
+      {
+       "no": 47,
+       "title": "at least（少なくとも）",
+       "expl": "in some countries at least で「少なくとも一部の国では」。",
+       "pattern": "at least",
+       "example": "at least once a week"
+      },
+      {
+       "no": 48,
+       "title": "remind A of B（AにBを思い出させる）",
+       "expl": "which reminds me of your question で「それで思い出したけど、きみのクイズ」。which は前の文全体を受けている。",
+       "pattern": "remind A of B",
+       "example": "This song reminds me of you."
+      }
+     ],
+     "len": 111
+    },
+    {
+     "body": "Yes. Phil, I asked you, in the Global Flourishing Study, which country came out on top?",
+     "gram": "Yes. Phil, I asked you, in the Global Flourishing Study, which country came out on top?",
+     "ja": "そうね。フィル、グローバル・フラリッシング・スタディで、どの国がトップだったか聞いたわね。",
+     "voc": [],
+     "notes": [],
+     "len": 87
+    },
+    {
+     "body": "And the options were Indonesia, Denmark or Brazil.",
+     "gram": "And the options were Indonesia, Denmark or Brazil.",
+     "ja": "選択肢はインドネシア、デンマーク、ブラジルだった。",
+     "voc": [],
+     "notes": [],
+     "len": 50
+    },
+    {
+     "body": "And I said Denmark.",
+     "gram": "And I said Denmark.",
+     "ja": "ぼくはデンマークと答えた。",
+     "voc": [],
+     "notes": [],
+     "len": 19
+    },
+    {
+     "body": "...which Phil, I&#x27;m afraid that is the wrong answer.",
+     "gram": "...which Phil, <span class=\"g\">I&#x27;m afraid<sup>49</sup></span> that is the wrong answer.",
+     "ja": "…それはね、フィル、残念ながら不正解。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 49,
+       "title": "I'm afraid ...（残念ながら〜）",
+       "expl": "言いにくいことを丁寧に伝える前置き。",
+       "pattern": "I'm afraid S V",
+       "example": "I'm afraid I'm busy."
+      }
+     ],
+     "len": 51
+    },
+    {
+     "body": "The correct answer is Indonesia.",
+     "gram": "The correct answer is Indonesia.",
+     "ja": "正解はインドネシアです。",
+     "voc": [],
+     "notes": [],
+     "len": 32
+    }
+   ]
+  },
+  {
+   "t": 316,
+   "sents": [
+    {
+     "body": "OK. Let&#x27;s recap the vocabulary we&#x27;ve learned, starting with buzzword – a word or expression on a certain topic that has become fashionable and much used.",
+     "gram": "OK. Let&#x27;s recap <span class=\"ante\" data-a=\"a11\">the vocabulary</span> <span class=\"b1 rel\" data-a=\"a11\"><span class=\"b1\">〈</span></span>we&#x27;ve learned<span class=\"b1\">〉</span>, <span class=\"sl\">/</span> starting with buzzword – <span class=\"sl\">/</span> <span class=\"ante\" data-a=\"a12\">a word or expression on a certain topic</span> <span class=\"b1 rel\" data-a=\"a12\"><span class=\"b1\">〈</span></span>that has become fashionable and much used<span class=\"b1\">〉</span>.",
+     "ja": "では、学んだ語彙をおさらいしましょう。まずは buzzword、あるテーマについての、はやりになってよく使われている言葉や表現です。",
+     "voc": [],
+     "notes": [],
+     "len": 153
+    },
+    {
+     "body": "A nugget is a small piece of something good or precious, such as a nugget of gold or a nugget of wisdom.",
+     "gram": "A nugget is a small piece of something good or precious, such as a nugget of gold or a nugget of wisdom.",
+     "ja": "nugget は、金の塊や知恵のかけらのように、良いものや貴重なものの小さなかけらです。",
+     "voc": [],
+     "notes": [],
+     "len": 104
+    },
+    {
+     "body": "The big question is the thing everyone would like to know.",
+     "gram": "The big question is the thing everyone would like to know.",
+     "ja": "the big question は、みんなが知りたいことです。",
+     "voc": [],
+     "notes": [],
+     "len": 58
+    },
+    {
+     "body": "Gratitude means being thankful for what you have.",
+     "gram": "Gratitude means being thankful for what you have.",
+     "ja": "gratitude は、持っているものに感謝することです。",
+     "voc": [],
+     "notes": [],
+     "len": 49
+    },
+    {
+     "body": "If you savour something, you enjoy something as much as possible by experiencing it slowly.",
+     "gram": "<span class=\"b2\">（</span>If you savour something<span class=\"b2\">）</span>, <span class=\"sl\">/</span> you enjoy something <span class=\"g\">as much as possible<sup>50</sup></span> by experiencing it slowly.",
+     "ja": "何かを savour するとは、それをゆっくり体験して、できるだけ楽しむことです。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 50,
+       "title": "as much as possible（できるだけ）",
+       "expl": "enjoy something as much as possible で「できるだけ楽しむ」。",
+       "pattern": "as 〜 as possible",
+       "example": "as soon as possible"
+      }
+     ],
+     "len": 91
+    },
+    {
+     "body": "And finally, small wins are minor successes which contribute to a larger life goal.",
+     "gram": "And finally, small wins are <span class=\"ante\" data-a=\"a13\">minor successes</span> <span class=\"b1 rel\" data-a=\"a13\"><span class=\"b1\">〈</span></span>which <span class=\"g\">contribute to a larger life goal<sup>51</sup></span><span class=\"b1\">〉</span>.",
+     "ja": "そして最後に、small wins は、人生のより大きな目標につながる小さな成功です。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 51,
+       "title": "contribute to A（Aに貢献する・つながる）",
+       "expl": "which contribute to a larger life goal で「人生のより大きな目標につながる」。",
+       "pattern": "contribute to A",
+       "example": "Exercise contributes to good health."
+      }
+     ],
+     "len": 83
+    }
+   ]
+  },
+  {
+   "t": 351,
+   "sents": [
+    {
+     "body": "Once again, our six minutes are up, but if you want ways to help your English flourish, try the quiz and worksheet for this episode, available now on our website, bbclearningenglish.com.",
+     "gram": "Once again, our six minutes <span class=\"g\">are up<sup>52</sup></span>, <span class=\"sl\">/</span> but <span class=\"b2\">（</span>if you want ways <span class=\"g\">to help your English flourish<sup>53</sup></span><span class=\"b2\">）</span>, <span class=\"sl\">/</span> try the quiz and worksheet for this episode, <span class=\"sl\">/</span> <span class=\"g\">available now on our website<sup>54</sup></span>, bbclearningenglish.com.",
+     "ja": "今回も6分が終わりました。でも、英語を充実させる方法がほしければ、この回のクイズとワークシートをやってみてね。ウェブサイト bbclearningenglish.com で今すぐ使えます。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 52,
+       "title": "S is/are up（時間が終わる）",
+       "expl": "our six minutes are up で「6分が終わった」。",
+       "pattern": "time is up",
+       "example": "Time's up!"
+      },
+      {
+       "no": 53,
+       "title": "help A do（Aが〜するのを助ける）",
+       "expl": "ways to help your English flourish で「英語を充実させる方法」。to なしの原形。",
+       "pattern": "help A do",
+       "example": "This will help you sleep."
+      },
+      {
+       "no": 54,
+       "title": "名詞, available ...（〜で利用できる）",
+       "expl": "available now on our website で「ウェブサイトで今すぐ使える」。前の名詞を後ろから説明。",
+       "pattern": "A, available on B",
+       "example": "the app, available on iPhone"
+      }
+     ],
+     "len": 186
+    },
+    {
+     "body": "Goodbye for now.",
+     "gram": "Goodbye for now.",
+     "ja": "ではまた。",
+     "voc": [],
+     "notes": [],
+     "len": 16
+    },
+    {
+     "body": "Goodbye!",
+     "gram": "Goodbye!",
+     "ja": "さようなら！",
+     "voc": [],
+     "notes": [],
+     "len": 8
+    }
+   ]
+  }
+ ]
+}
