@@ -1,0 +1,1073 @@
+{
+ "id": "D9jZMLm72a8",
+ "title": "Who does the housework?",
+ "source": "BBC 6 Minute English",
+ "duration": 374,
+ "ted": "https://www.bbc.co.uk/learningenglish/english/features/6-minute-english",
+ "linkLabel": "BBCのページ",
+ "slug": "who-does-the-housework",
+ "added": "2026-12-22",
+ "minutes": 6,
+ "paras": [
+  {
+   "t": 7,
+   "sents": [
+    {
+     "body": "Hello, this is 6 Minute English from BBC Learning English.",
+     "gram": "Hello, this is 6 Minute English from BBC Learning English.",
+     "ja": "こんにちは、BBCラーニング・イングリッシュの「6ミニット・イングリッシュ」です。",
+     "voc": [],
+     "notes": [],
+     "len": 58
+    },
+    {
+     "body": "I&#x27;m Neil.",
+     "gram": "I&#x27;m Neil.",
+     "ja": "ニールです。",
+     "voc": [],
+     "notes": [],
+     "len": 9
+    },
+    {
+     "body": "And I&#x27;m Pippa.",
+     "gram": "And I&#x27;m Pippa.",
+     "ja": "ピッパです。",
+     "voc": [],
+     "notes": [],
+     "len": 14
+    }
+   ]
+  },
+  {
+   "t": 13,
+   "sents": [
+    {
+     "body": "When it comes to household <span class=\"w\" data-m=\"家事・雑用\">chores</span>, jobs like cleaning, washing clothes or looking after the kids, it&#x27;s often women who do most of the work.",
+     "gram": "<span class=\"g\">When it comes to household chores<sup>1</sup></span>, <span class=\"sl\">/</span> jobs like cleaning, washing clothes or looking after the kids, <span class=\"sl\">/</span> <span class=\"g\">it&#x27;s often women who do<sup>2</sup></span> most of the work.",
+     "ja": "掃除や洗濯、子どもの世話といった家事となると、たいてい女性がほとんどをこなしています。",
+     "voc": [
+      [
+       "chores",
+       "家事・雑用",
+       "tʃɔːrz"
+      ]
+     ],
+     "notes": [
+      {
+       "no": 1,
+       "title": "when it comes to A（Aのこととなると）",
+       "expl": "When it comes to household chores で「家事のこととなると」。話題を示す。",
+       "pattern": "When it comes to A, ...",
+       "example": "When it comes to food, he's picky."
+      },
+      {
+       "no": 2,
+       "title": "強調構文 it's A who ...（〜するのはAだ）",
+       "expl": "it's often women who do most of the work で「仕事のほとんどをするのは、たいてい女性だ」。",
+       "pattern": "It's A who/that ...",
+       "example": "It was Tom who called."
+      }
+     ],
+     "len": 139
+    },
+    {
+     "body": "Here, two female listeners of BBC World Service programme People Fixing the World share their experiences.",
+     "gram": "Here, two female listeners of BBC World Service programme People Fixing the World share their experiences.",
+     "ja": "ここで、BBCワールド・サービスの番組「ピープル・フィクシング・ザ・ワールド」の女性リスナー2人が、自分の体験を話してくれます。",
+     "voc": [],
+     "notes": [],
+     "len": 106
+    },
+    {
+     "body": "Do they sound familiar to you?",
+     "gram": "Do they <span class=\"g\">sound familiar<sup>3</sup></span> to you?",
+     "ja": "あなたにも身に覚えがありますか？",
+     "voc": [],
+     "notes": [
+      {
+       "no": 3,
+       "title": "sound familiar（聞き覚えがある・身に覚えがある）",
+       "expl": "Do they sound familiar to you? で「あなたにも覚えがある？」。",
+       "pattern": "S sounds familiar (to A)",
+       "example": "Your name sounds familiar."
+      }
+     ],
+     "len": 30
+    }
+   ]
+  },
+  {
+   "t": 30,
+   "sents": [
+    {
+     "body": "I do everything.",
+     "gram": "I do everything.",
+     "ja": "私が全部やっています。",
+     "voc": [],
+     "notes": [],
+     "len": 16
+    },
+    {
+     "body": "I do all the house chores, I do the food shopping, I do all the cooking, I clean the bathroom.",
+     "gram": "I <span class=\"g\">do all the house chores<sup>4</sup></span>, I do the food shopping, I do all the cooking, <span class=\"sl\">/</span> I clean the bathroom.",
+     "ja": "家事は全部、食料品の買い物も、料理も全部私がやるし、お風呂の掃除もします。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 4,
+       "title": "do the 名詞（〜をする）",
+       "expl": "do the food shopping / do the cooking で「買い物をする」「料理をする」。家事は do で言うことが多い。",
+       "pattern": "do the -ing / do chores",
+       "example": "I do the washing on Sundays."
+      }
+     ],
+     "len": 94
+    },
+    {
+     "body": "Are the chores done equally between me and my husband?",
+     "gram": "<span class=\"g\">Are the chores done equally<sup>5</sup></span> between me and my husband?",
+     "ja": "家事は私と夫で平等に分けられているか？",
+     "voc": [],
+     "notes": [
+      {
+       "no": 5,
+       "title": "受け身の疑問文 Are the chores done ...?",
+       "expl": "「家事は…にされているか？」。",
+       "pattern": "Are S 過去分詞 ...?",
+       "example": "Is breakfast included?"
+      }
+     ],
+     "len": 54
+    },
+    {
+     "body": "No, they&#x27;re not done equally.",
+     "gram": "No, they&#x27;re not done equally.",
+     "ja": "いいえ、平等ではありません。",
+     "voc": [],
+     "notes": [],
+     "len": 29
+    },
+    {
+     "body": "I do most of the chores.",
+     "gram": "I do most of the chores.",
+     "ja": "家事のほとんどは私がやっています。",
+     "voc": [],
+     "notes": [],
+     "len": 24
+    }
+   ]
+  },
+  {
+   "t": 46,
+   "sents": [
+    {
+     "body": "So, you&#x27;re a family man, Neil.",
+     "gram": "So, you&#x27;re a family man, Neil.",
+     "ja": "ニールは家庭的な人だよね。",
+     "voc": [],
+     "notes": [],
+     "len": 30
+    },
+    {
+     "body": "Do you do your <span class=\"w\" data-m=\"応分の分担\">fair share</span> of household chores?",
+     "gram": "Do you <span class=\"g\">do your fair share of household chores<sup>6</sup></span>?",
+     "ja": "家事はちゃんと自分の分を担当してる？",
+     "voc": [
+      [
+       "fair share",
+       "応分の分担",
+       "fer ʃer"
+      ]
+     ],
+     "notes": [
+      {
+       "no": 6,
+       "title": "do one's fair share of A（Aを応分に分担する）",
+       "expl": "do your fair share of household chores で「家事の自分の分をちゃんとやる」。",
+       "pattern": "do one's fair share (of A)",
+       "example": "Everyone should do their fair share."
+      }
+     ],
+     "len": 46
+    },
+    {
+     "body": "I think so.",
+     "gram": "I think so.",
+     "ja": "そう思うよ。",
+     "voc": [],
+     "notes": [],
+     "len": 11
+    },
+    {
+     "body": "My wife works part time and I work full time, so when I&#x27;m not working, I do things, and when she&#x27;s not working, she does things.",
+     "gram": "My wife works part time and I work full time, <span class=\"sl\">/</span> so <span class=\"b2\">（</span>when I&#x27;m not working<span class=\"b2\">）</span>, I do things, <span class=\"sl\">/</span> and <span class=\"b2\">（</span>when she&#x27;s not working<span class=\"b2\">）</span>, she does things.",
+     "ja": "妻はパートで、ぼくはフルタイムで働いているから、ぼくが仕事じゃないときはぼくがやって、妻が仕事じゃないときは妻がやるんだ。",
+     "voc": [],
+     "notes": [],
+     "len": 128
+    },
+    {
+     "body": "Yeah, it&#x27;s similar in my house, so me and my husband try to split things, but it&#x27;s difficult, isn&#x27;t it?",
+     "gram": "Yeah, it&#x27;s similar in my house, <span class=\"sl\">/</span> so me and my husband try to <span class=\"g\">split things<sup>7</sup></span>, <span class=\"sl\">/</span> but it&#x27;s difficult, <span class=\"g\">isn&#x27;t it<sup>8</sup></span>?",
+     "ja": "うちも似たような感じ。夫と分担しようとしてるけど、難しいよね？",
+     "voc": [],
+     "notes": [
+      {
+       "no": 7,
+       "title": "split things（分担する）",
+       "expl": "split は「分ける」。split the bill（割り勘にする）なども。",
+       "pattern": "split A",
+       "example": "Let's split the cost."
+      },
+      {
+       "no": 8,
+       "title": "付加疑問 ..., isn't it?",
+       "expl": "it's difficult, isn't it? で「難しいよね？」と同意を求める。",
+       "pattern": "S is ..., isn't it?",
+       "example": "It's cold, isn't it?"
+      }
+     ],
+     "len": 103
+    },
+    {
+     "body": "It is.",
+     "gram": "It is.",
+     "ja": "そうだね。",
+     "voc": [],
+     "notes": [],
+     "len": 6
+    }
+   ]
+  },
+  {
+   "t": 70,
+   "sents": [
+    {
+     "body": "Of course, no one enjoys cleaning the toilet or taking out the bins, but there is a serious side to the issue.",
+     "gram": "Of course, no one <span class=\"g\">enjoys cleaning the toilet or taking out the bins<sup>9</sup></span>, <span class=\"sl\">/</span> but there is <span class=\"g\">a serious side to the issue<sup>10</sup></span>.",
+     "ja": "もちろん、トイレ掃除やゴミ出しが好きな人はいませんが、この問題には深刻な面もあります。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 9,
+       "title": "enjoy -ing（〜するのを楽しむ）",
+       "expl": "enjoys cleaning the toilet or taking out the bins で「トイレ掃除やゴミ出しを楽しむ」。enjoy の後ろは -ing。take out the bins は「ゴミを出す」。",
+       "pattern": "enjoy -ing",
+       "example": "I enjoy cooking."
+      },
+      {
+       "no": 10,
+       "title": "there's a serious side to A（Aには深刻な面がある）",
+       "expl": "to は「〜に関して」。",
+       "pattern": "There's a 形容詞 side to A",
+       "example": "There's a funny side to it."
+      }
+     ],
+     "len": 110
+    },
+    {
+     "body": "Figures from UN Women, an organisation promoting gender <span class=\"w\" data-m=\"平等\">equality</span>, suggest that every day women around the world spend three hours more than men on unpaid care and <span class=\"w\" data-m=\"家庭の\">domestic</span> work.",
+     "gram": "Figures from UN Women, an organisation <span class=\"g\">promoting gender equality<sup>11</sup></span>, <span class=\"sl\">/</span> suggest <span class=\"b3\">［</span>that every day women around the world <span class=\"g\">spend three hours more than men on unpaid care<sup>12</sup></span> and domestic work<span class=\"b3\">］</span>.",
+     "ja": "男女平等を進める機関UNウィメンの数字によると、世界の女性は毎日、無償の世話や家事に男性より3時間多く時間を使っています。",
+     "voc": [
+      [
+       "equality",
+       "平等",
+       "iˈkwɑːləti"
+      ],
+      [
+       "domestic",
+       "家庭の",
+       "dəˈmestɪk"
+      ]
+     ],
+     "notes": [
+      {
+       "no": 11,
+       "title": "名詞 ＋ -ing（〜している名詞）",
+       "expl": "an organisation promoting gender equality で「男女平等を進める組織」。a project trying to change ... / everyone else doing the same job も同じ形。",
+       "pattern": "名詞 -ing ...",
+       "example": "people living in cities"
+      },
+      {
+       "no": 12,
+       "title": "spend 時間 on A（Aに時間を使う）",
+       "expl": "spend three hours more than men on unpaid care で「無償の世話に男性より3時間多く使う」。",
+       "pattern": "spend 時間 on A",
+       "example": "I spend too much time on my phone."
+      }
+     ],
+     "len": 177
+    }
+   ]
+  },
+  {
+   "t": 87,
+   "sents": [
+    {
+     "body": "So, in this episode, we&#x27;ll be hearing about two projects helping husbands and wives share the housework more fairly.",
+     "gram": "So, in this episode, <span class=\"sl\">/</span> we&#x27;ll be hearing about two projects <span class=\"g\">helping husbands and wives share the housework<sup>13</sup></span> more fairly.",
+     "ja": "そこで今回は、夫婦が家事をもっと公平に分けられるよう手助けする2つの取り組みについて聞いていきます。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 13,
+       "title": "help O do（Oが〜するのを助ける）",
+       "expl": "projects helping husbands and wives share the housework で「夫婦が家事を分け合うのを助ける取り組み」。",
+       "pattern": "help O do",
+       "example": "She helped me move."
+      }
+     ],
+     "len": 116
+    },
+    {
+     "body": "And as usual, you&#x27;ll find a quiz and a worksheet to go with this episode on our website, bbclearningenglish.com.",
+     "gram": "And as usual, <span class=\"sl\">/</span> you&#x27;ll find a quiz and a worksheet <span class=\"g\">to go with this episode<sup>14</sup></span> <span class=\"sl\">/</span> on our website, bbclearningenglish.com.",
+     "ja": "そしていつものように、この回に合わせたクイズとワークシートがウェブサイト bbclearningenglish.com にあります。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 14,
+       "title": "名詞 to go with A（Aに合わせた名詞）",
+       "expl": "a quiz and a worksheet to go with this episode で「この回に合わせたクイズとワークシート」。",
+       "pattern": "名詞 to go with A",
+       "example": "a sauce to go with the fish"
+      }
+     ],
+     "len": 112
+    }
+   ]
+  },
+  {
+   "t": 102,
+   "sents": [
+    {
+     "body": "But now I have a question for you, Pippa.",
+     "gram": "But now I have a question for you, Pippa.",
+     "ja": "でも今はクイズだよ、ピッパ。",
+     "voc": [],
+     "notes": [],
+     "len": 41
+    },
+    {
+     "body": "According to a survey conducted by Good Housekeeping magazine earlier this year, what is the most hated household chore in Britain?",
+     "gram": "<span class=\"g\">According to a survey<sup>15</sup></span> <span class=\"g\">conducted by Good Housekeeping magazine<sup>16</sup></span> earlier this year, <span class=\"sl\">/</span> what is the most hated household chore in Britain?",
+     "ja": "今年の初めに雑誌「グッド・ハウスキーピング」が行った調査によると、イギリスでいちばん嫌われている家事は何でしょう？",
+     "voc": [],
+     "notes": [
+      {
+       "no": 15,
+       "title": "according to A（Aによると）",
+       "expl": "According to a survey ... で「…の調査によると」。",
+       "pattern": "according to A",
+       "example": "According to the map, ..."
+      },
+      {
+       "no": 16,
+       "title": "名詞 ＋ 過去分詞（〜された名詞）",
+       "expl": "a survey conducted by Good Housekeeping magazine で「グッド・ハウスキーピング誌が行った調査」。the tasks done in the house は「家の中で行われる仕事」。",
+       "pattern": "名詞 過去分詞 by A",
+       "example": "a book written by her"
+      }
+     ],
+     "len": 131
+    },
+    {
+     "body": "Is it: a) deep cleaning the oven, b) <span class=\"w\" data-m=\"ごしごし洗う\">scrubbing</span> the toilet, or c) cleaning the windows?",
+     "gram": "Is it: a) deep cleaning the oven, b) scrubbing the toilet, or c) cleaning the windows?",
+     "ja": "a) オーブンの大掃除、b) トイレをごしごし洗うこと、c) 窓ふき、どれでしょう？",
+     "voc": [
+      [
+       "scrubbing",
+       "ごしごし洗う",
+       "ˈskrʌbɪŋ"
+      ]
+     ],
+     "notes": [],
+     "len": 86
+    }
+   ]
+  },
+  {
+   "t": 122,
+   "sents": [
+    {
+     "body": "Hmm. I&#x27;m going to say deep cleaning the oven because I really hate that job.",
+     "gram": "Hmm. I&#x27;m going to say deep cleaning the oven because I really hate that job.",
+     "ja": "うーん、オーブンの大掃除にする。あの仕事は本当に嫌いだから。",
+     "voc": [],
+     "notes": [],
+     "len": 76
+    },
+    {
+     "body": "I hardly ever do it.",
+     "gram": "I <span class=\"g\">hardly ever do it<sup>17</sup></span>.",
+     "ja": "ほとんどやらないもん。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 17,
+       "title": "hardly ever（めったに〜ない）",
+       "expl": "I hardly ever do it で「ほとんどやらない」。",
+       "pattern": "S hardly ever 動詞",
+       "example": "I hardly ever watch TV."
+      }
+     ],
+     "len": 20
+    },
+    {
+     "body": "I don&#x27;t like any of those, but we&#x27;ll find out the answer at the end of the programme.",
+     "gram": "I <span class=\"g\">don&#x27;t like any of those<sup>18</sup></span>, <span class=\"sl\">/</span> but we&#x27;ll find out the answer at the end of the programme.",
+     "ja": "ぼくはどれも嫌だな。でも答えは番組の最後にわかるよ。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 18,
+       "title": "not ... any of A（Aのどれも〜ない）",
+       "expl": "I don't like any of those で「どれも好きじゃない」。",
+       "pattern": "not ... any of A",
+       "example": "I don't know any of them."
+      }
+     ],
+     "len": 85
+    }
+   ]
+  },
+  {
+   "t": 134,
+   "sents": [
+    {
+     "body": "Now, the first project we&#x27;re going to look at is on the remote Indonesian island of Rote.",
+     "gram": "Now, <span class=\"ante\" data-a=\"a1\">the first project</span> <span class=\"b1 rel\" data-a=\"a1\"><span class=\"b1\">〈</span></span>we&#x27;re going to look at<span class=\"b1\">〉</span> is on the remote Indonesian island of Rote.",
+     "ja": "さて、最初に見ていく取り組みは、インドネシアの離島ロテ島でのものです。",
+     "voc": [],
+     "notes": [],
+     "len": 89
+    },
+    {
+     "body": "Here, men traditionally work as rice farmers or fishermen, while women look after the home, the children and older people.",
+     "gram": "Here, men traditionally work as rice farmers or fishermen, <span class=\"sl\">/</span> <span class=\"b2\">（</span><span class=\"g\">while women look after the home<sup>19</sup></span>, the children and older people<span class=\"b2\">）</span>.",
+     "ja": "ここでは昔から、男性は米農家や漁師として働き、女性は家や子ども、お年寄りの世話をしています。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 19,
+       "title": "while（〜である一方で）",
+       "expl": "men work as ..., while women look after ... で「男性は…として働く一方、女性は…の世話をする」。",
+       "pattern": "S V, while S V",
+       "example": "I like tea, while he likes coffee."
+      }
+     ],
+     "len": 122
+    },
+    {
+     "body": "But with few washing machines and no running water, these domestic chores take a long time.",
+     "gram": "But <span class=\"g\">with few washing machines and no running water<sup>20</sup></span>, <span class=\"sl\">/</span> these domestic chores take a long time.",
+     "ja": "でも洗濯機がほとんどなく水道もないので、こうした家事にはとても時間がかかります。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 20,
+       "title": "with A,（Aがあるので・Aの状況で）",
+       "expl": "with few washing machines and no running water で「洗濯機がほとんどなく水道もないので」。",
+       "pattern": "With A, S V",
+       "example": "With no car, it's hard to get around."
+      }
+     ],
+     "len": 91
+    }
+   ]
+  },
+  {
+   "t": 154,
+   "sents": [
+    {
+     "body": "The NGO ARUNGI runs a project trying to change <span class=\"w\" data-m=\"考え方・態度\">attitudes</span> about the role of the island&#x27;s women.",
+     "gram": "The NGO ARUNGI runs a project <span class=\"g\">trying to change attitudes<sup>11</sup></span> about the role of the island&#x27;s women.",
+     "ja": "NGOのアルンギは、島の女性の役割についての考え方を変えようとする取り組みを行っています。",
+     "voc": [
+      [
+       "attitudes",
+       "考え方・態度",
+       "ˈætɪtuːdz"
+      ]
+     ],
+     "notes": [],
+     "len": 94
+    },
+    {
+     "body": "They work alongside community leaders like Mama Shilpa, who spoke with BBC World Service reporter Ade Mardiyati.",
+     "gram": "They <span class=\"g\">work alongside community leaders<sup>21</sup></span> like <span class=\"ante\" data-a=\"a2\">Mama Shilpa</span>, <span class=\"b1 rel\" data-a=\"a2\"><span class=\"b1\">〈</span></span>who spoke with BBC World Service reporter Ade Mardiyati<span class=\"b1\">〉</span>.",
+     "ja": "彼らは、ママ・シルパのような地域のリーダーと一緒に活動しています。シルパはBBCワールド・サービスのアデ・マルディヤティ記者に話をしてくれました。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 21,
+       "title": "work alongside A（Aと一緒に働く）",
+       "expl": "alongside は「〜と並んで・〜と一緒に」。",
+       "pattern": "work alongside A",
+       "example": "I work alongside great people."
+      }
+     ],
+     "len": 112
+    }
+   ]
+  },
+  {
+   "t": 167,
+   "sents": [
+    {
+     "body": "It is expected that the tasks done in the house, like holding the child, feeding the child, washing dishes, cooking, will all be done by the mother.",
+     "gram": "<span class=\"g\">It is expected that<sup>22</sup></span> the tasks <span class=\"g\">done in the house<sup>16</sup></span>, <span class=\"sl\">/</span> like holding the child, feeding the child, washing dishes, cooking, <span class=\"sl\">/</span> <span class=\"g\">will all be done by the mother<sup>23</sup></span>.",
+     "ja": "家の中の仕事、たとえば子どもを抱いたり、食べさせたり、皿を洗ったり、料理したりすることは、すべて母親がやるものだと思われています。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 22,
+       "title": "It is expected that ...（〜と思われている・期待されている）",
+       "expl": "形式主語 it が that 以下を指す受け身の形。",
+       "pattern": "It is expected that S V",
+       "example": "It is expected that prices will rise."
+      },
+      {
+       "no": 23,
+       "title": "未来の受け身 will be done（〜されるだろう）",
+       "expl": "will all be done by the mother で「すべて母親がやるものとされる」。all は主語の the tasks を受ける。",
+       "pattern": "will be 過去分詞",
+       "example": "The work will be done tomorrow."
+      }
+     ],
+     "len": 148
+    },
+    {
+     "body": "Shilpa tells me these are all considered women&#x27;s work.",
+     "gram": "Shilpa tells me <span class=\"b3\">［</span>these <span class=\"g\">are all considered women&#x27;s work<sup>24</sup></span><span class=\"b3\">］</span>.",
+     "ja": "シルパによれば、こうしたことはすべて「女の仕事」とされているそうです。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 24,
+       "title": "be considered A（Aとみなされる）",
+       "expl": "these are all considered women's work で「これらはすべて女の仕事とされる」。consider O C の受け身。",
+       "pattern": "S is considered A",
+       "example": "He is considered an expert."
+      }
+     ],
+     "len": 54
+    },
+    {
+     "body": "And you might be thinking, Well, the man is busy in the fields, so it&#x27;s just a fair division of labour.",
+     "gram": "And you <span class=\"g\">might be thinking<sup>25</sup></span>, <span class=\"sl\">/</span> Well, the man is busy in the fields, <span class=\"sl\">/</span> so it&#x27;s just a fair division of labour.",
+     "ja": "「男性は畑で忙しいのだから、それは公平な分業にすぎない」と思うかもしれません。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 25,
+       "title": "might be -ing（〜しているかもしれない）",
+       "expl": "you might be thinking で「あなたは…と思っているかもしれない」。",
+       "pattern": "S might be -ing",
+       "example": "You might be wondering why."
+      }
+     ],
+     "len": 103
+    },
+    {
+     "body": "But Shilpa tells me women also help out in the fields.",
+     "gram": "But Shilpa tells me <span class=\"b3\">［</span>women also <span class=\"g\">help out<sup>26</sup></span> in the fields<span class=\"b3\">］</span>.",
+     "ja": "でもシルパによれば、女性は畑仕事も手伝っているんです。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 26,
+       "title": "help out（手伝う）",
+       "expl": "help out in the fields で「畑仕事を手伝う」。help out with A は「Aを手伝う」。",
+       "pattern": "help out (with A)",
+       "example": "Can you help out with the party?"
+      }
+     ],
+     "len": 54
+    }
+   ]
+  },
+  {
+   "t": 194,
+   "sents": [
+    {
+     "body": "On Rote, cleaning, cooking and sweeping are considered women&#x27;s work – a negative term for boring and <span class=\"w\" data-m=\"くり返しの多い\">repetitive</span> tasks which are traditionally done by women.",
+     "gram": "On Rote, <span class=\"sl\">/</span> cleaning, cooking and sweeping are considered women&#x27;s work – <span class=\"sl\">/</span> a negative term for <span class=\"ante\" data-a=\"a3\">boring and repetitive tasks</span> <span class=\"b1 rel\" data-a=\"a3\"><span class=\"b1\">〈</span></span>which are traditionally done by women<span class=\"b1\">〉</span>.",
+     "ja": "ロテ島では、掃除や料理、掃き掃除は women's work とされています。これは、昔から女性がやるものとされてきた、退屈でくり返しの多い仕事を表す否定的な言葉です。",
+     "voc": [
+      [
+       "repetitive",
+       "くり返しの多い",
+       "rɪˈpetətɪv"
+      ]
+     ],
+     "notes": [],
+     "len": 156
+    },
+    {
+     "body": "Many cultures have a <span class=\"w\" data-m=\"分業\">division of labour</span> – a way of organising work where different tasks are done by different groups of people.",
+     "gram": "Many cultures have a division of labour – <span class=\"sl\">/</span> <span class=\"ante\" data-a=\"a4\">a way of organising work</span> <span class=\"b1 rel\" data-a=\"a4\"><span class=\"b1\">〈</span></span><span class=\"g\">where<sup>27</sup></span> different tasks are done by different groups of people<span class=\"b1\">〉</span>.",
+     "ja": "多くの文化には division of labour、つまり、それぞれの仕事を別々の人の集団が担う、仕事の分け方があります。",
+     "voc": [
+      [
+       "division of labour",
+       "分業",
+       "dɪˈvɪʒn əv ˈleɪbər"
+      ]
+     ],
+     "notes": [
+      {
+       "no": 27,
+       "title": "関係副詞 where",
+       "expl": "a way of organising work where different tasks are done by ... で「さまざまな仕事が…によって行われる、仕事の分け方」。",
+       "pattern": "名詞 where S V",
+       "example": "a system where everyone votes"
+      }
+     ],
+     "len": 128
+    },
+    {
+     "body": "But on Rote this means women work even harder, helping out with the farming and fishing too.",
+     "gram": "But on Rote this means <span class=\"b3\">［</span>women work <span class=\"g\">even harder<sup>28</sup></span><span class=\"b3\">］</span>, <span class=\"sl\">/</span> <span class=\"g\">helping out with the farming and fishing too<sup>29</sup></span>.",
+     "ja": "でもロテ島では、そのせいで女性はいっそう働くことになり、農業や漁業まで手伝っているんです。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 28,
+       "title": "even 比較級（さらに〜）",
+       "expl": "work even harder で「いっそう懸命に働く」。",
+       "pattern": "even 比較級",
+       "example": "It got even worse."
+      },
+      {
+       "no": 29,
+       "title": "分詞構文 ..., -ing（〜しながら）",
+       "expl": "helping out with the farming and fishing too で「農業や漁業も手伝いながら」。前の内容の説明を足している。",
+       "pattern": "S V, -ing ...",
+       "example": "She sat there, reading a book."
+      }
+     ],
+     "len": 92
+    }
+   ]
+  },
+  {
+   "t": 217,
+   "sents": [
+    {
+     "body": "You might think this only happens in traditional societies, but research suggests that women in wealthy countries also spend much more time on unpaid care work than men.",
+     "gram": "You might think <span class=\"b3\">［</span>this only happens in traditional societies<span class=\"b3\">］</span>, <span class=\"sl\">/</span> but research suggests <span class=\"b3\">［</span>that women in wealthy countries also <span class=\"g\">spend much more time on unpaid care work<sup>12</sup></span> than men<span class=\"b3\">］</span>.",
+     "ja": "これは伝統的な社会でだけ起きることだと思うかもしれませんが、研究によると、豊かな国の女性も男性よりずっと多くの時間を無償の世話に使っています。",
+     "voc": [],
+     "notes": [],
+     "len": 169
+    },
+    {
+     "body": "One such country is Croatia, where the NGO Status M run their Superdads project.",
+     "gram": "<span class=\"g\">One such country<sup>30</sup></span> is <span class=\"ante\" data-a=\"a5\">Croatia</span>, <span class=\"b1 rel\" data-a=\"a5\"><span class=\"b1\">〈</span></span>where the NGO Status M run their Superdads project<span class=\"b1\">〉</span>.",
+     "ja": "その1つがクロアチアで、NGOのステータスMが「スーパーダッド」という取り組みを行っています。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 30,
+       "title": "one such 名詞（そのような〜の1つ）",
+       "expl": "One such country is Croatia で「そうした国の1つがクロアチアだ」。",
+       "pattern": "One such 名詞 is A",
+       "example": "One such example is Japan."
+      }
+     ],
+     "len": 80
+    },
+    {
+     "body": "Project worker Anamarija Soča leads <span class=\"w\" data-m=\"講座・ワークショップ\">workshops</span> encouraging dads and sons to take some of the pressure off mums.",
+     "gram": "Project worker Anamarija Soča leads workshops <span class=\"sl\">/</span> <span class=\"g\">encouraging dads and sons to take<sup>31</sup></span> some of <span class=\"g\">the pressure off mums<sup>32</sup></span>.",
+     "ja": "担当者のアナマリヤ・ソチャは、父親や息子が母親の負担を少しでも減らすよう促す講座を開いています。",
+     "voc": [
+      [
+       "workshops",
+       "講座・ワークショップ",
+       "ˈwɜːrkʃɑːps"
+      ]
+     ],
+     "notes": [
+      {
+       "no": 31,
+       "title": "encourage O to do（Oに〜するよう促す）",
+       "expl": "encouraging dads and sons to take some of the pressure off mums で「父親や息子に母親の負担を減らすよう促す」。",
+       "pattern": "encourage O to do",
+       "example": "My teacher encouraged me to try."
+      },
+      {
+       "no": 32,
+       "title": "take the pressure off A（Aの負担を減らす）",
+       "expl": "take some of the pressure off mums で「母親の負担を少し減らす」。",
+       "pattern": "take the pressure off A",
+       "example": "This will take the pressure off you."
+      }
+     ],
+     "len": 110
+    },
+    {
+     "body": "Here, she explains the benefits of this to the BBC World Service.",
+     "gram": "Here, she explains the benefits of this to the BBC World Service.",
+     "ja": "ここで彼女が、BBCワールド・サービスにその効果を説明しています。",
+     "voc": [],
+     "notes": [],
+     "len": 65
+    }
+   ]
+  },
+  {
+   "t": 246,
+   "sents": [
+    {
+     "body": "Mothers have, you know, of course, more space for their careers, or hobbies, or just simply to rest – I mean, just to <span class=\"w\" data-m=\"ひと息つく\">take a breather</span>.",
+     "gram": "Mothers have, you know, of course, more space for their careers, or hobbies, <span class=\"sl\">/</span> or just simply to rest – <span class=\"sl\">/</span> <span class=\"g\">I mean<sup>33</sup></span>, just to take a breather.",
+     "ja": "母親は、もちろん、仕事や趣味のための余裕、あるいはただ休むための余裕が増えます。つまり、ひと息つくためのね。",
+     "voc": [
+      [
+       "take a breather",
+       "ひと息つく",
+       "teɪk ə ˈbriːðər"
+      ]
+     ],
+     "notes": [
+      {
+       "no": 33,
+       "title": "I mean,（つまり）",
+       "expl": "言い直したり、説明を足したりするときの口語。",
+       "pattern": "..., I mean, ...",
+       "example": "It's big – I mean, really big."
+      }
+     ],
+     "len": 134
+    },
+    {
+     "body": "Women tend to especially <span class=\"w\" data-m=\"ありがたく思う\">appreciate</span> men who do these kinds of chores.",
+     "gram": "Women <span class=\"g\">tend to especially appreciate<sup>34</sup></span> <span class=\"ante\" data-a=\"a6\">men</span> <span class=\"b1 rel\" data-a=\"a6\"><span class=\"b1\">〈</span></span>who do these kinds of chores<span class=\"b1\">〉</span>.",
+     "ja": "女性は、こうした家事をする男性を特にありがたく思う傾向があります。",
+     "voc": [
+      [
+       "appreciate",
+       "ありがたく思う",
+       "əˈpriːʃieɪt"
+      ]
+     ],
+     "notes": [
+      {
+       "no": 34,
+       "title": "tend to do（〜する傾向がある）",
+       "expl": "Women tend to especially appreciate men who ... で「女性は…する男性を特にありがたく思う傾向がある」。",
+       "pattern": "S tend to do",
+       "example": "I tend to wake up early."
+      }
+     ],
+     "len": 69
+    },
+    {
+     "body": "And when they start pulling their weight, then they jokingly say that, yeah, women tend to <span class=\"w\" data-m=\"がみがみ言う\">nag</span> less.",
+     "gram": "And <span class=\"b2\">（</span>when they <span class=\"g\">start pulling their weight<sup>35</sup></span><span class=\"b2\">）</span>, <span class=\"sl\">/</span> then they jokingly say <span class=\"b3\">［</span>that, yeah, women tend to nag less<span class=\"b3\">］</span>.",
+     "ja": "そして男性が自分の分をちゃんとやりはじめると、冗談めかして「女性の小言が減った」と言うんです。",
+     "voc": [
+      [
+       "nag",
+       "がみがみ言う",
+       "næɡ"
+      ]
+     ],
+     "notes": [
+      {
+       "no": 35,
+       "title": "pull one's weight（自分の分の仕事をちゃんとする）",
+       "expl": "start pulling their weight で「自分の分をやりはじめる」。",
+       "pattern": "pull one's weight",
+       "example": "Everyone needs to pull their weight."
+      }
+     ],
+     "len": 100
+    }
+   ]
+  },
+  {
+   "t": 270,
+   "sents": [
+    {
+     "body": "Sometimes mums need to take a breather – an informal way of saying stop and rest a while.",
+     "gram": "Sometimes mums need to take a breather – <span class=\"sl\">/</span> an informal way <span class=\"g\">of saying stop and rest a while<sup>36</sup></span>.",
+     "ja": "母親はときどき take a breather する必要があります。少し手を止めて休む、というくだけた言い方です。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 36,
+       "title": "a way of -ing（〜する方法・言い方）",
+       "expl": "an informal way of saying ... で「…のくだけた言い方」。",
+       "pattern": "a way of -ing",
+       "example": "a way of saying thanks"
+      }
+     ],
+     "len": 89
+    },
+    {
+     "body": "Anamarija also thinks women appreciate it when their husbands pull their weight.",
+     "gram": "Anamarija also thinks <span class=\"b3\">［</span>women <span class=\"g\">appreciate it when<sup>37</sup></span> their husbands pull their weight<span class=\"b3\">］</span>.",
+     "ja": "アナマリヤは、夫が pull their weight すると、女性はありがたく思うとも考えています。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 37,
+       "title": "appreciate it when ...（〜してくれるとありがたい）",
+       "expl": "it は when 以下を指す。",
+       "pattern": "appreciate it when S V",
+       "example": "I appreciate it when you help."
+      }
+     ],
+     "len": 80
+    },
+    {
+     "body": "If you pull your weight, you work as hard as everyone else.",
+     "gram": "<span class=\"b2\">（</span>If you pull your weight<span class=\"b2\">）</span>, <span class=\"sl\">/</span> you work <span class=\"g\">as hard as everyone else<sup>38</sup></span>.",
+     "ja": "pull your weight とは、ほかのみんなと同じくらい一生懸命働くことです。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 38,
+       "title": "as 副詞 as A（Aと同じくらい〜）",
+       "expl": "work as hard as everyone else で「ほかのみんなと同じくらい懸命に働く」。",
+       "pattern": "as 副詞 as A",
+       "example": "Run as fast as you can."
+      }
+     ],
+     "len": 59
+    },
+    {
+     "body": "Both these NGO projects agree about one thing – men doing more to help around the house results in happier homes, even if that means cleaning the toilet now and then.",
+     "gram": "Both these NGO projects agree about one thing – <span class=\"sl\">/</span> <span class=\"b3\">［</span>men doing more to help around the house<span class=\"b3\">］</span> <span class=\"g\">results in happier homes<sup>39</sup></span>, <span class=\"sl\">/</span> <span class=\"b2\">（</span><span class=\"g\">even if that means cleaning the toilet<sup>40</sup></span> <span class=\"g\">now and then<sup>41</sup></span><span class=\"b2\">）</span>.",
+     "ja": "どちらのNGOの取り組みも、1つのことで意見が一致しています。男性が家のことをもっと手伝えば、たとえそれがたまにトイレ掃除をすることでも、家庭はもっと幸せになる、ということです。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 39,
+       "title": "result in A（Aという結果になる）",
+       "expl": "men doing more ... results in happier homes で「男性がもっと手伝うと、家庭がもっと幸せになる」。主語は men doing more（男性がもっとすること）。",
+       "pattern": "S results in A",
+       "example": "The storm resulted in delays."
+      },
+      {
+       "no": 40,
+       "title": "even if ...（たとえ〜でも）",
+       "expl": "even if that means cleaning the toilet で「たとえそれがトイレ掃除をすることでも」。",
+       "pattern": "even if S V",
+       "example": "Even if it rains, we'll go."
+      },
+      {
+       "no": 41,
+       "title": "now and then（ときどき）",
+       "expl": "every now and then とも言う。",
+       "pattern": "now and then",
+       "example": "I see him now and then."
+      }
+     ],
+     "len": 166
+    }
+   ]
+  },
+  {
+   "t": 294,
+   "sents": [
+    {
+     "body": "And speaking of cleaning the toilet, what was the answer to your quiz question, Neil?",
+     "gram": "And <span class=\"g\">speaking of cleaning the toilet<sup>42</sup></span>, <span class=\"sl\">/</span> what was the answer to your quiz question, Neil?",
+     "ja": "トイレ掃除といえば、クイズの答えは何だったの、ニール？",
+     "voc": [],
+     "notes": [
+      {
+       "no": 42,
+       "title": "speaking of A（Aといえば）",
+       "expl": "speaking of cleaning the toilet で「トイレ掃除といえば」。",
+       "pattern": "Speaking of A, ...",
+       "example": "Speaking of food, I'm hungry."
+      }
+     ],
+     "len": 85
+    },
+    {
+     "body": "I asked you what chore is the most hated in Britain.",
+     "gram": "I asked you what chore is the most hated in Britain.",
+     "ja": "イギリスでいちばん嫌われている家事は何か、と聞いたね。",
+     "voc": [],
+     "notes": [],
+     "len": 52
+    },
+    {
+     "body": "I thought it was cleaning the oven.",
+     "gram": "I thought it was cleaning the oven.",
+     "ja": "わたしはオーブン掃除だと思った。",
+     "voc": [],
+     "notes": [],
+     "len": 35
+    },
+    {
+     "body": "Well, I&#x27;m afraid that&#x27;s not the right answer.",
+     "gram": "Well, <span class=\"g\">I&#x27;m afraid<sup>43</sup></span> that&#x27;s not the right answer.",
+     "ja": "残念だけど、それは正解じゃないんだ。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 43,
+       "title": "I'm afraid ...（残念ながら〜）",
+       "expl": "言いにくいことを丁寧に伝える前置き。",
+       "pattern": "I'm afraid (that) S V",
+       "example": "I'm afraid we're closed."
+      }
+     ],
+     "len": 45
+    },
+    {
+     "body": "People hate cleaning the windows even more than scrubbing the oven.",
+     "gram": "People hate cleaning the windows <span class=\"g\">even more than scrubbing the oven<sup>44</sup></span>.",
+     "ja": "人はオーブンをごしごし洗うよりも、窓ふきのほうがもっと嫌いなんだ。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 44,
+       "title": "even more than A（Aよりもっと）",
+       "expl": "hate cleaning the windows even more than scrubbing the oven で「オーブン洗いよりも窓ふきのほうがもっと嫌い」。",
+       "pattern": "動詞 A even more than B",
+       "example": "I like it even more than before."
+      }
+     ],
+     "len": 67
+    },
+    {
+     "body": "Apparently, 23% of the people who did the survey said cleaning the windows.",
+     "gram": "<span class=\"g\">Apparently<sup>45</sup></span>, <span class=\"sl\">/</span> 23% of <span class=\"ante\" data-a=\"a7\">the people</span> <span class=\"b1 rel\" data-a=\"a7\"><span class=\"b1\">〈</span></span>who did the survey<span class=\"b1\">〉</span> said cleaning the windows.",
+     "ja": "調査に答えた人の23％が窓ふきと答えたそうだよ。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 45,
+       "title": "Apparently,（〜らしい）",
+       "expl": "人から聞いた話や調べたことを伝えるときの言い方。",
+       "pattern": "Apparently, S V",
+       "example": "Apparently, he's moving."
+      }
+     ],
+     "len": 75
+    }
+   ]
+  },
+  {
+   "t": 318,
+   "sents": [
+    {
+     "body": "OK. Let&#x27;s recap the vocabulary we&#x27;ve learned, starting with &#x27;chores&#x27; – household tasks like cleaning, washing and ironing that have to be done regularly.",
+     "gram": "OK. Let&#x27;s recap <span class=\"ante\" data-a=\"a8\">the vocabulary</span> <span class=\"b1 rel\" data-a=\"a8\"><span class=\"b1\">〈</span></span>we&#x27;ve learned<span class=\"b1\">〉</span>, <span class=\"sl\">/</span> <span class=\"g\">starting with &#x27;chores&#x27;<sup>46</sup></span> – <span class=\"sl\">/</span> household tasks like cleaning, washing and ironing <span class=\"b1\">〈</span>that have to be done regularly<span class=\"b1\">〉</span>.",
+     "ja": "では、学んだ語彙をおさらいしましょう。まずは chores、掃除や洗濯、アイロンがけのように、いつもやらなければならない家の仕事。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 46,
+       "title": "starting with A（Aから始めて）",
+       "expl": "starting with 'chores' で「chores から始めて」。",
+       "pattern": "..., starting with A",
+       "example": "Let's start with you."
+      }
+     ],
+     "len": 153
+    },
+    {
+     "body": "If you do your fair share of work, you do a reasonable amount.",
+     "gram": "If you do your fair share of work, you do a reasonable amount.",
+     "ja": "fair share of work をするとは、妥当な量の仕事をすることです。",
+     "voc": [],
+     "notes": [],
+     "len": 62
+    },
+    {
+     "body": "&#x27;Women&#x27;s work&#x27; is a negative term for the boring and repetitive tasks which are <span class=\"w\" data-m=\"固定観念として\">stereotypically</span> done by women.",
+     "gram": "&#x27;Women&#x27;s work&#x27; is a negative term for <span class=\"ante\" data-a=\"a9\">the boring and repetitive tasks</span> <span class=\"b1 rel\" data-a=\"a9\"><span class=\"b1\">〈</span></span>which are stereotypically done by women<span class=\"b1\">〉</span>.",
+     "ja": "women's work は、固定観念として女性がやるものとされる、退屈でくり返しの多い仕事を表す否定的な言葉です。",
+     "voc": [
+      [
+       "stereotypically",
+       "固定観念として",
+       "ˌsteriəˈtɪpɪkli"
+      ]
+     ],
+     "notes": [],
+     "len": 110
+    },
+    {
+     "body": "The &#x27;division of labour&#x27; is a way of organising work where different tasks are done by different groups of people.",
+     "gram": "The &#x27;division of labour&#x27; is a way of organising work where different tasks are done by different groups of people.",
+     "ja": "division of labour は、それぞれの仕事を別々の人の集団が担う、仕事の分け方です。",
+     "voc": [],
+     "notes": [],
+     "len": 114
+    },
+    {
+     "body": "The idiom &#x27;take a breather&#x27; means to stop what you&#x27;re doing for a short time and rest.",
+     "gram": "The idiom &#x27;take a breather&#x27; means to stop <span class=\"b3\">［</span><span class=\"g\">what you&#x27;re doing<sup>47</sup></span><span class=\"b3\">］</span> for a short time and rest.",
+     "ja": "take a breather という慣用句は、していることを少しの間やめて休むという意味です。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 47,
+       "title": "what 節（〜していること）",
+       "expl": "stop what you're doing で「していることをやめる」。what = the thing which。",
+       "pattern": "動詞 what S V",
+       "example": "Tell me what you want."
+      }
+     ],
+     "len": 86
+    },
+    {
+     "body": "And finally, if you pull your weight, you work as hard as everyone else doing the same job.",
+     "gram": "And finally, <span class=\"b2\">（</span>if you pull your weight<span class=\"b2\">）</span>, <span class=\"sl\">/</span> you work as hard as everyone else <span class=\"g\">doing the same job<sup>11</sup></span>.",
+     "ja": "そして最後に、pull your weight とは、同じ仕事をしているほかのみんなと同じくらい一生懸命働くことです。",
+     "voc": [],
+     "notes": [],
+     "len": 91
+    }
+   ]
+  },
+  {
+   "t": 355,
+   "sents": [
+    {
+     "body": "Once again, our six minutes are up, but remember, you can find a free transcript including all the vocabulary on our website, at bbclearningenglish.com.",
+     "gram": "Once again, our six minutes <span class=\"g\">are up<sup>48</sup></span>, <span class=\"sl\">/</span> but remember, <span class=\"sl\">/</span> you can find a free transcript <span class=\"g\">including all the vocabulary<sup>49</sup></span> <span class=\"sl\">/</span> on our website, at bbclearningenglish.com.",
+     "ja": "今回も6分が終わりました。でも、ウェブサイト bbclearningenglish.com で、すべての語彙を含む無料の文字起こしが見られることを覚えておいてね。",
+     "voc": [],
+     "notes": [
+      {
+       "no": 48,
+       "title": "S is/are up（時間が終わる）",
+       "expl": "our six minutes are up で「6分が終わった」。",
+       "pattern": "time is up",
+       "example": "Time's up!"
+      },
+      {
+       "no": 49,
+       "title": "including A（Aを含む）",
+       "expl": "a free transcript including all the vocabulary で「すべての語彙を含む無料の文字起こし」。",
+       "pattern": "名詞 including A",
+       "example": "Ten people, including me, came."
+      }
+     ],
+     "len": 152
+    },
+    {
+     "body": "Goodbye for now. Goodbye!",
+     "gram": "Goodbye for now. Goodbye!",
+     "ja": "それではまた。さようなら！",
+     "voc": [],
+     "notes": [],
+     "len": 25
+    }
+   ]
+  }
+ ]
+}
