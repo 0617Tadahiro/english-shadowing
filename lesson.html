@@ -208,7 +208,7 @@ const mmss=t=>`${Math.floor(t/60)}:${String(Math.floor(t%60)).padStart(2,'0')}`;
 const pStart=pi=>L.paras[pi].t, pEnd=pi=>pi<L.paras.length-1?L.paras[pi+1].t:L.duration;
 
 /* ---------- text ---------- */
-function render(){
+function render(sync){
   const T=$('#text');
   T.className='bview'+(gramOn?' gview':'');
   document.body.classList.toggle('gview',gramOn);
@@ -220,7 +220,7 @@ function render(){
     const notes=s.notes.map(n=>`<div class="note"><div class="nt"><span class="no">${n.no}</span>${n.title}</div><p>${n.expl}</p><div class="row"><span class="lb">型</span><span>${n.pattern}</span></div><div class="row"><span class="lb">例</span><span class="ex">${n.example}</span></div></div>`).join('');
     return `<div class="sent" data-i="${i}"><p class="en">${s.gram}</p><p class="ja">${esc(s.ja)}</p>${voc&&vocOn?`<p class="gvoc"><span class="vl">語句</span>${voc}</p>`:''}${notes}</div>`;
   }).join('')+'</div></div>').join('');
-  requestAnimationFrame(relayout);
+  sync?relayout():requestAnimationFrame(relayout);
 }
 function closePop(){document.querySelectorAll('.pop').forEach(e=>e.remove());document.querySelectorAll('.w.act').forEach(e=>e.classList.remove('act'));}
 function relayout(){if(!L)return;if(gramOn)drawArrows();layoutNotes();}
@@ -298,12 +298,49 @@ $('#text').addEventListener('click',e=>{
   closePop();
 });
 
+/* ---------- keep the reading position when a switch changes the text height ----------
+   The word at the top of the screen stays where it is; explanations open below it. */
+const letters=en=>{const out=[],tw=document.createTreeWalker(en,NodeFilter.SHOW_TEXT);let n;
+  while(n=tw.nextNode()){if(n.parentElement.closest('sup,.sl,.b1,.b2,.b3,svg'))continue;const v=n.nodeValue;for(let i=0;i<v.length;i++)if(!/\s/.test(v[i]))out.push([n,i]);}
+  return out;};
+const chTop=([n,i])=>{const r=document.createRange();r.setStart(n,i);r.setEnd(n,i+1);return r.getBoundingClientRect();};
+const viewKey=()=>[gramOn,vocOn,jaOn].join();
+let held=null;                                                    // {a:anchor, sy:scrollY, pos:{view:scrollY}} since the last scroll
+function findAnchor(what){
+  const lim=$('.top').getBoundingClientRect().bottom+12;
+  for(const sn of document.querySelectorAll('#text .sent')){
+    if(sn.getBoundingClientRect().bottom<=lim)continue;
+    const i=sn.dataset.i,ls=letters(sn.querySelector('.en'));
+    let lo=0,hi=ls.length;while(lo<hi){const m=(lo+hi)>>1;chTop(ls[m]).bottom>lim?hi=m:lo=m+1;}
+    if(lo<ls.length)return{i,c:lo,y:chTop(ls[lo]).top};           // English line at the top
+    const seen=(q,k)=>{const e=sn.querySelectorAll(q)[k||0],r=e&&e.getBoundingClientRect();return r&&r.height&&r.bottom>lim?r:null;};
+    let r;
+    if(what!=='ja'&&(r=seen('.ja')))return{i,q:'.ja',k:0,y:r.top};
+    const n=sn.querySelectorAll('.note').length;
+    for(let k=0;k<n;k++)if(r=seen('.note',k))return what==='gram'?{i,c:0,y:lim+6}:{i,q:'.note',k,y:r.top}; // closing the note being read: show its sentence
+  }
+  return null;
+}
+function keepPlace(what,change){
+  if(!L){change();return;}
+  if(!held||Math.abs(scrollY-held.sy)>=2)held={a:findAnchor(what),pos:{}};
+  held.pos[what==='gram'?[!gramOn,vocOn,jaOn].join():what==='voc'?[gramOn,!vocOn,jaOn].join():[gramOn,vocOn,!jaOn].join()]=scrollY;
+  const st=document.documentElement.style;st.overflowAnchor='none';change();
+  const a=held.a,back=held.pos[viewKey()];let to=scrollY;
+  if(back!=null)to=back;                                          // switched back without scrolling: exactly where it was
+  else if(a){const sn=document.querySelector(`#text .sent[data-i="${a.i}"]`),e=a.q&&sn.querySelectorAll(a.q)[a.k];
+    if(e&&e.getBoundingClientRect().height)to+=e.getBoundingClientRect().top-a.y;
+    else{const ls=letters(sn.querySelector('.en'));to+=chTop(ls[Math.min(a.c||0,ls.length-1)]).top-a.y;}}
+  scrollTo({top:to,behavior:'instant'});held.sy=scrollY;
+  requestAnimationFrame(()=>requestAnimationFrame(()=>{st.overflowAnchor='';}));
+}
+
 /* ---------- switches ---------- */
 const sw=(id,on)=>$(id).setAttribute('aria-pressed',on);
 sw('#gsw',gramOn);sw('#vsw',vocOn);sw('#jsw',jaOn);document.body.classList.toggle('hideja',!jaOn);
-$('#gsw').onclick=()=>{gramOn=!gramOn;sw('#gsw',gramOn);LS.set('gram',gramOn?'1':'0');render();};
-$('#vsw').onclick=()=>{vocOn=!vocOn;sw('#vsw',vocOn);LS.set('voc',vocOn?'1':'0');render();};
-$('#jsw').onclick=()=>{jaOn=!jaOn;sw('#jsw',jaOn);LS.set('ja',jaOn?'1':'0');document.body.classList.toggle('hideja',!jaOn);requestAnimationFrame(relayout);};
+$('#gsw').onclick=()=>{gramOn=!gramOn;sw('#gsw',gramOn);LS.set('gram',gramOn?'1':'0');keepPlace('gram',()=>render(true));};
+$('#vsw').onclick=()=>{vocOn=!vocOn;sw('#vsw',vocOn);LS.set('voc',vocOn?'1':'0');keepPlace('voc',()=>render(true));};
+$('#jsw').onclick=()=>{jaOn=!jaOn;sw('#jsw',jaOn);LS.set('ja',jaOn?'1':'0');keepPlace('ja',()=>{document.body.classList.toggle('hideja',!jaOn);relayout();});};
 
 /* ---------- player controls ---------- */
 const ok=()=>player&&player.getCurrentTime;
@@ -407,7 +444,7 @@ rs.addEventListener('pointerup',rsEnd);rs.addEventListener('pointercancel',rsEnd
 setSize(+LS.get('miniW')||200);
 setCorner(LS.get('miniC')||'br');
 
-let rz;addEventListener('resize',()=>{clearTimeout(rz);rz=setTimeout(()=>{setSize(+mini.dataset.w||200);setCorner(mini.dataset.c);closeBoxes();relayout();},150)});
+let rz;addEventListener('resize',()=>{clearTimeout(rz);rz=setTimeout(()=>{held=null;setSize(+mini.dataset.w||200);setCorner(mini.dataset.c);closeBoxes();relayout();},150)});
 document.fonts&&document.fonts.ready.then(()=>relayout());
 
 /* ---------- load ---------- */
